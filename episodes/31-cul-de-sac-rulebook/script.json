@@ -70,10 +70,11 @@
     },
     {
      "vo": "Your great-grandparents' street ran straight, with a grocery right on the corner.",
-     "prompt": "A mother in a long dress and a small boy walking up to a corner grocery with a large flat shop board above the window reading \"CORNER GROCERY\", mother carrying a woven basket, straight 1920s brick row-house street, hazy daylight, medium-wide shot",
+     "prompt": "A mother in a long dress carrying a woven basket, standing on the left, and a small boy standing on the right with space between them, both facing the viewer in front of a 1920s corner grocery with a striped canvas awning and shop window full of crates of apples and bread, no signs or lettering, straight brick row-house street, hazy daylight, medium shot",
      "title": "The *Straight* Street",
      "move": "push",
-     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing"
+     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing",
+     "seed": 8922
     },
     {
      "vo": "So why does almost every American suburb end in a cul-de-sac?",
@@ -131,9 +132,10 @@
     },
     {
      "vo": "They were Clarence Stein and Henry Wright, and they called their new town Radburn, a town for the motor age.",
-     "prompt": "Two 1920s architects in shirtsleeves and ties at a large drafting table, the man on the left pointing at a blank sheet of paper, the man on the right holding a pencil, T-square and pencils on the table, bright studio window daylight, medium shot",
+     "prompt": "A single 1920s architect in shirtsleeves and tie, waist-up, facing the viewer at a large drafting table, holding a pencil over a sheet densely covered with ink-drawn street plans and house outlines, T-square and pencils beside him, bright studio window daylight, medium close-up",
      "move": "push",
-     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing"
+     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing",
+     "seed": 8928
     },
     {
      "vo": "But by the late 1920s, cars were killing more than twenty thousand Americans a year, many of them children playing in the street.",
@@ -217,9 +219,10 @@
     },
     {
      "vo": "A typical 1920s home loan wanted around half down and came due in about five years, so when it ended, you refinanced or lost the house.",
-     "prompt": "A man in a worn suit sitting alone on the steps of his small house, holding an unopened envelope in both hands, head bowed, face in shadow, 1932, late afternoon light, close-up",
+     "prompt": "A man in a worn suit sitting alone on the steps of his small house, waist-up, head bowed, face lit softly, a small folded letter resting in his hands low in the frame, 1932, late afternoon light, close-up",
      "move": "push",
-     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing"
+     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing",
+     "seed": 8937
     },
     {
      "vo": "Then the banks themselves started failing, so there was nobody left to refinance anyone.",
@@ -241,7 +244,7 @@
     },
     {
      "vo": "That one guarantee made twenty-year loans with twenty percent down possible, and millions of renters suddenly became buyers.",
-     "prompt": "A young family standing proudly in front of a small new white cottage with a picket fence, a flat board on the lawn reading \"SOLD\", father, mother and two children, bright sunny day, wide shot",
+     "prompt": "A father on the left and a mother on the right, standing side by side with space between them and facing the viewer, smiling proudly in front of a small new white cottage with a picket fence and green lawn, no signs or boards, bright sunny day, medium shot",
      "move": "push",
      "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing",
      "photo": {
@@ -251,7 +254,8 @@
       "credit": "Pixabay (Pexels)",
       "page": "https://pixabay.com/photos/house-garage-driveway-architecture-1867187/",
       "card": 0.72
-     }
+     },
+     "seed": 8941
     },
     {
      "vo": "But insurance always has a catch: the insurer decides what counts as a safe bet.",
@@ -425,9 +429,10 @@
     },
     {
      "vo": "Within a generation, the curving lane wasn't a federal suggestion anymore; in many towns it was simply the local law.",
-     "prompt": "A large flat paper notice reading \"SUBDIVISION CODE\" pinned to a corkboard beside a clerk's window, a clerk behind it stamping a form, 1960s town hall, fluorescent light, medium shot",
+     "prompt": "A town hall clerk, waist-up, facing the viewer behind a service window and stamping a form, fluorescent light, 1960s, a corkboard at the edge of the frame covered with many small overlapping colorful papers and notes, no large blank sheet, medium shot",
      "move": "push",
-     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing"
+     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing",
+     "seed": 8961
     },
     {
      "vo": "Buyers came to love it: later studies found houses on the round end sold for a premium over the same house on a through street.",
@@ -465,7 +470,7 @@
    "shots": [
     {
      "vo": "Stand at the end of a cul-de-sac and the school might be a quarter mile away, right over the back fence.",
-     "prompt": "A child standing at a tall wooden backyard fence at the end of a cul-de-sac, a school building visible just beyond the rooftops, child on the left, morning light, over-the-shoulder medium shot",
+     "prompt": "A single child on the left, seen from behind and slightly to the side, standing at a tall weathered wooden backyard fence at the end of a cul-de-sac, a brick school building with no signs visible beyond the rooftops, nobody else in view, morning light, medium shot",
      "move": "push",
      "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing",
      "photo": {
@@ -475,7 +480,8 @@
       "credit": "Pixabay (Hans)",
       "page": "https://pixabay.com/photos/signs-dead-end-red-blue-80937/",
       "card": 0.72
-     }
+     },
+     "seed": 8964
     },
     {
      "vo": "But the streets don't connect, so that walk turns into a mile along a four-lane road with no sidewalk.",
@@ -556,5 +562,29 @@
  "photos_checked": true,
  "released_at": "2026-11-29 03:09",
  "voice_ok": "voice-31-cul-de-sac-rulebook-cddf563750",
- "voice_approved_at": "2026-11-29 03:09"
+ "voice_approved_at": "2026-11-29 03:09",
+ "repaint": {
+  "shots": [
+   3,
+   9,
+   18,
+   22,
+   42,
+   45
+  ],
+  "thumbs": [],
+  "at": "2026-11-29 04:30"
+ },
+ "shot_qc": {
+  "rounds": 1,
+  "recheck": [
+   3,
+   9,
+   18,
+   22,
+   42,
+   45
+  ]
+ },
+ "auto_regen": 1
 }
