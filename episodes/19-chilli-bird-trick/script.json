@@ -55,10 +55,10 @@
     },
     {
      "vo": "Before we go on, one thing: every episode like this takes research, scripting, voiceover and editing, but subscribing to the channel is free. Let's begin.",
-     "subscribe_ask": true,
      "prompt": "a storyteller's desk at night: handwritten script pages, a studio microphone with headphones, a laptop glowing with a video-editing timeline, warm lamp light, cosy and calm, every page and screen without readable text",
      "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing",
-     "move": "push"
+     "move": "push",
+     "cut": true
     }
    ]
   },
@@ -462,10 +462,11 @@
      "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing"
     },
     {
-     "vo": "Subscribe if you want more. Next time: why the last coach of every Indian train wears a big X.",
+     "vo": "If you're enjoying this video, don't forget to subscribe. It motivates us to make more videos like this.",
      "prompt": "The last coach of an Indian passenger train disappearing down the tracks at sunset, a bold painted X on its back, wide cinematic view. No text, no logos.",
      "move": "push",
-     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing"
+     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing",
+     "subscribe_ask": true
     }
    ]
   }

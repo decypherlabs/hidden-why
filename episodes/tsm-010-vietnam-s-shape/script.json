@@ -847,10 +847,10 @@
    "shots": [
     {
      "vo": "Before the next part, one thing: episodes like this take real work, and subscribing is free.",
-     "subscribe_ask": true,
      "prompt": "Duotone archival plate, dark slate and muted orange: a wide river estuary at low tide, rows of tall wooden stakes rising from the mud, distant wooden ships with sails, figures small, no faces, no text, no signs or lettering on any storefront, screen or package",
      "seed": 1500,
-     "kind": "still"
+     "kind": "still",
+     "cut": true
     },
     {
      "vo": "A thousand years ago, the Vietnamese state held only the northern basket, the Red River Delta and its hills.",
@@ -2394,6 +2394,10 @@
       ],
       "label": "Next: Chile"
      }
+    },
+    {
+     "vo": "If you're enjoying this video, don't forget to subscribe. It motivates us to make more videos like this.",
+     "subscribe_ask": true
     }
    ]
   }
@@ -2408,11 +2412,10 @@
  "review": "auto",
  "art_style": "duotone archival plate, dark slate grey and one muted orange, grainy historical photograph look, no faces in close-up, no readable text, no logos",
  "repaint": {
-  "shots": [
-   1
-  ],
+  "shots": [],
   "thumbs": [],
-  "at": "2026-11-23 12:51"
+  "at": "2026-11-29 04:36",
+  "why": "subscribe ask moved to the end (edit only)"
  },
  "shot_qc": {
   "rounds": 1,

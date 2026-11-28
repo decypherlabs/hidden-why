@@ -613,11 +613,11 @@
    "shots": [
     {
      "vo": "आगे बढ़ने से पहले एक बात: ऐसी एक वीडियो के पीछे बहुत मेहनत लगती है, पर चैनल को सब्सक्राइब करना बिल्कुल फ़्री है।",
-     "subscribe_ask": true,
      "prompt": "A black honey badger with a silver-white back stripe standing alert on a rock in Indian scrubland, head raised, calm and confident, plain evening sky behind, medium shot, photorealistic documentary film still, wide 16:9 composition, natural true-to-life colour, sharp detail",
      "seed": 9419,
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
-     "move": "pan_left"
+     "move": "pan_left",
+     "cut": true
     },
     {
      "vo": "कोबरा का ज़हर सीधे नस और मांसपेशी के बीच के संदेश पर वार करता है।",
@@ -2449,6 +2449,14 @@
      "move": "pan_left",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
      "seed": 9016
+    },
+    {
+     "vo": "अगर आपको ये वीडियो पसंद आ रही है, तो चैनल को सब्सक्राइब करना न भूलें। इससे हमें ऐसी और वीडियो बनाने की प्रेरणा मिलती है।",
+     "subscribe_ask": true,
+     "prompt": "A mongoose standing still in an Indian village courtyard after the cobra has fled, chest heaving, fur still bristled, sunlight on its face, bare mud wall behind, medium shot, photorealistic documentary film still, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "seed": 9516,
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "move": "pan_left"
     }
    ]
   }
