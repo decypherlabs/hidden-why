@@ -447,9 +447,10 @@
     },
     {
      "vo": "पर उसके बाद की हज़ारों ट्रेनें कब और किस पटरी पर चलेंगी? ये पहले से लिखा होता है।",
-     "prompt": "A thick printed railway working timetable book open on a railway official's desk, columns of tiny times on the page, a pencil lying across it, a window with a platform behind, warm lamp light, close-up, photorealistic documentary film still, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "prompt": "A railway controller and a clerk standing at a long control room desk, the controller pointing along a huge wall diagram of glowing coloured railway tracks with small train markers, the clerk writing in a thick register, Indian men in plain shirts, bright fluorescent office light, medium shot, photorealistic documentary film still, wide 16:9 composition, natural true-to-life colour, sharp detail",
      "move": "pan_left",
-     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "seed": 1300
     }
    ]
   },
@@ -893,7 +894,7 @@
     },
     {
      "vo": "क्योंकि मोटरमैन हर बार ट्रेन एक तय निशान पर रोकता है। प्लेटफ़ॉर्म के सिरे पर बारह या पंद्रह डिब्बों का बोर्ड लगा होता है।",
-     "prompt": "A flat white board reading \"12 CAR STOP\" on a post at the platform end facing the camera, a Mumbai local stopped right beside it, bright daylight, medium shot, photorealistic documentary film still, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "prompt": "A motorman in grey uniform leaning out of the cab of a stopped Mumbai local train, looking ahead along the platform, the front of the train aligned with a tall yellow marker post at the platform end, the train seen from its left side, front on the right, a few commuters waiting on the platform, bright daylight, wide shot, photorealistic documentary film still, wide 16:9 composition, natural true-to-life colour, sharp detail",
      "move": "push",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
      "caption": "क्योंकि मोटरमैन हर बार ट्रेन एक तय निशान पर रोकता है। प्लेटफ़ॉर्म के सिरे पर 12 या 15 डिब्बों का बोर्ड लगा होता है।",
@@ -1022,7 +1023,8 @@
         }
        ]
       }
-     }
+     },
+     "seed": 1300
     },
     {
      "vo": "लेडीज़ डिब्बा और फ़र्स्ट क्लास भी हर बार उसी जगह आते हैं।",
@@ -1650,7 +1652,7 @@
     },
     {
      "vo": "रेलवे इसकी सूचना पहले से देती है, ताकि लोग अपना सफ़र पहले से तय कर सकें।",
-     "prompt": "Indian commuters reading a large printed paper notice pasted flat on a platform pillar, the notice reading \"रविवार मेगा ब्लॉक\" facing the camera, bright daylight, medium shot, photorealistic documentary film still, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "prompt": "A crowd of Indian commuters standing close together on a Mumbai railway platform, a man in a blue shirt on the left showing his phone to a woman in a green saree on the right, both looking at it, others waiting calmly with bags, a local train far down the track, bright morning sun, medium shot, photorealistic documentary film still, wide 16:9 composition, natural true-to-life colour, sharp detail",
      "move": "push",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
      "words": {
@@ -1778,7 +1780,8 @@
         }
        ]
       }
-     }
+     },
+     "seed": 1300
     },
     {
      "vo": "ताकि सोमवार सुबह फिर वही तीन मिनट का गैप बना रहे, और पचहत्तर लाख लोग काम पर पहुँचें।",
@@ -1853,14 +1856,18 @@
  "voice_approved_at": "2026-11-23 23:01",
  "repaint": {
   "shots": [
+   24,
    53,
+   62,
    66,
+   94,
    95,
    97,
    99
   ],
   "thumbs": [],
-  "at": "2026-11-28 22:05"
+  "at": "2026-11-29 04:52",
+  "why": "no boards or papers (owner, 29 Nov 2026)"
  },
  "shot_qc": {
   "rounds": 1,
