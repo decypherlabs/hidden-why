@@ -12,6 +12,7 @@
   "plane": "High aerial painting of a single small suburban American supermarket sitting far back behind a vast, nearly empty asphalt parking lot with crisp white painted lines, bright midday summer daylight, saturated natural colours, neutral white balance. The store is a small box at the left middle; the enormous lot fills the lower two thirds; ONE lone red car parked by itself in the empty rows at lower right (x 0.64, y 0.72), clearly visible as the only car. Top 35% of the frame is plain clear blue sky. No logos, no text, no signs, no brand names, no watermark."
  },
  "approved": true,
+ "paint_hold": true,
  "review": "auto",
  "voice_review": true,
  "spoken": true,
@@ -52,7 +53,15 @@
      "vo": "Picture your grocery store behind its sea of empty asphalt.",
      "prompt": "A wide empty asphalt parking lot stretching to the horizon, seen through a car windshield from the driver's seat, one small plain windowless low building far away, a few scattered cars, present day, bright afternoon sun, sharp focus, wide shot",
      "move": "push",
-     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing"
+     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing",
+     "photo": {
+      "src": "https://pixabay.com/get/g50b9cea63027da83c2b0512a46e0a7ab181afa1f12becbbbbb039f9fd0f610dd354c76e9162184323777a1849e8ac817f6da9343ea8086f8ffd1ab24fc520718_1280.jpg",
+      "w": 4123,
+      "h": 2320,
+      "credit": "Pixabay (harutmovsisyan)",
+      "page": "https://pixabay.com/photos/parking-space-man-city-person-1487891/",
+      "card": 0.72
+     }
     },
     {
      "vo": "In Paris, the store meets the sidewalk, and you just walk in.",
@@ -66,13 +75,29 @@
      "prompt": "Aerial view of a small single-storey brick building surrounded by a huge parking lot many times larger than the building, white painted lines, only a few cars, present day, clear daylight, wide shot from above",
      "title": "In *America*",
      "move": "push",
-     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing"
+     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing",
+     "photo": {
+      "src": "https://pixabay.com/get/g4be20bb26b4d4637775fd46c6b4e4ca63147144d68a6e7a7ad620bce0cb349c884b06fb677321bcc8ded4b0c76a04ab15bc99c17e66bdd98e184bb39b44cf4fd_1280.jpg",
+      "w": 6000,
+      "h": 4000,
+      "credit": "Pixabay (MekongMedia)",
+      "page": "https://pixabay.com/photos/car-parking-street-scenery-vietnam-8814158/",
+      "card": 0.72
+     }
     },
     {
      "vo": "And you pay for every empty space at the register.",
      "prompt": "Close-up of a shopper's hand taking a long white paper receipt from a cashier's hand across a checkout counter, groceries in a bag beside it, bright indoor light, sharp focus, close-up",
      "move": "push",
-     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing"
+     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing",
+     "photo": {
+      "src": "https://pixabay.com/get/g11420cd72a7c2d570a72326662319d332389ca68814ad01733c7e20a6a1a1931eda16092393aa2ba661e46924e1f48e3067d32564f0d407fc970a88a0eb6cf07_1280.jpg",
+      "w": 3405,
+      "h": 2255,
+      "credit": "Pixabay (ClickerHappy)",
+      "page": "https://pixabay.com/photos/register-cash-money-shop-business-810546/",
+      "card": 0.72
+     }
     },
     {
      "vo": "Who ordered it? A greedy developer? A secret law? A mistake nobody caught?",
@@ -111,25 +136,57 @@
      "vo": "By 1923, cars were filling Columbus streets built for horses, so the city wrote a rule: new apartment buildings had to supply their own off-street parking.",
      "prompt": "A 1920s city street built for horses, a horse-drawn cart on the left and early black automobiles crowding the road on the right, brick buildings, people in hats, bright daylight, wide shot",
      "move": "push",
-     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing"
+     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing",
+     "photo": {
+      "src": "https://pixabay.com/get/gc1abe486cee038553e0fa778817dfb3d45e15d915431cb70c4ae0ea28114f961e2ec2ed5cf18f30cb2dacaf4e3d9a495_1280.jpg",
+      "w": 4564,
+      "h": 3712,
+      "credit": "Pixabay (WikiImages)",
+      "page": "https://pixabay.com/photos/automobile-defect-broken-car-wreck-62827/",
+      "card": 0.72
+     }
     },
     {
      "vo": "It sounded sensible, a tidy fix that moved the cars off public streets and onto private land.",
      "prompt": "A 1920s red brick apartment building with a small gravel yard behind it holding three parked black cars, rear view of the building, bright daylight, medium wide shot",
      "move": "push",
-     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing"
+     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing",
+     "photo": {
+      "src": "https://pixabay.com/get/gee78a72c8d3afd0fa46abb6799e71b448eb9426bbbed388d15ea0f3277142456472f286345d01a8edb7245aa2182558d0d4700f58868e3b0db743178fa41af56_1280.jpg",
+      "w": 4545,
+      "h": 3409,
+      "credit": "Pixabay (StockSnap)",
+      "page": "https://pixabay.com/photos/green-trees-plants-park-outdoor-2557669/",
+      "card": 0.72
+     }
     },
     {
      "vo": "Then the Second World War ended, and sixteen million Americans in uniform came home wanting a house and a car.",
      "prompt": "Soldiers in 1946 olive uniforms stepping off a steam train onto a crowded platform, a young soldier in the centre hugging a smiling woman, families waving around them, bright daylight, medium wide shot",
      "move": "push",
-     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing"
+     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing",
+     "photo": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Gli_inglesi_paracadutati_%28red_berets%29_in_Val_Portule_%E2%80%93_gennaio_1945.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "w": 1551,
+      "h": 1000,
+      "credit": "Gli inglesi paracadutati (red berets) in Val Portule – gennaio 1945.jpg by Unknown authorUnknown author, PUBLIC DOMAIN, Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Gli_inglesi_paracadutati_(red_berets)_in_Val_Portule_%E2%80%93_gennaio_1945.jpg",
+      "card": 0.5
+     }
     },
     {
      "vo": "Between 1945 and 1955, the passenger cars on American roads doubled, from about twenty-six million to fifty-two million.",
      "prompt": "A 1950s American highway packed with rounded sedans in pastel blue, pink and cream, new small suburban houses along the roadside, bright daylight, sharp focus, wide shot",
      "move": "push",
-     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing"
+     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing",
+     "photo": {
+      "src": "https://pixabay.com/get/ga84947351a71c9d23ba75edeadace022d8a810114cfc920316b064c2bc5cbe1ec31503c9e0a762d5bfe6660ef01d616b35699f87b41cfdd4cf260fa7b458c647_1280.jpg",
+      "w": 4611,
+      "h": 3074,
+      "credit": "Pixabay (Olavi-a)",
+      "page": "https://pixabay.com/photos/car-glider-american-veteran-7385272/",
+      "card": 0.72
+     }
     },
     {
      "vo": "Cities copied the Columbus idea, and soon it wasn't only apartments: stores, churches and diners owed parking too.",
@@ -163,27 +220,53 @@
     },
     {
      "vo": "Inside Southdale he built that dream under one roof, and outside he wrapped it in acres of parking.",
-     "prompt": "High view of a 1950s enclosed mall surrounded on every side by a wide ring of parked sedans on new black asphalt, flat green farmland beyond, bright daylight, aerial wide shot",
-     "move": "push",
-     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing"
+     "clip": {
+      "id": 12876,
+      "tags": "shopping center, escalators, modern, shopping, consumption, department store, shopping mall, stairs, escalator, passenger transport, rise, purchasing, to buy",
+      "page": "https://pixabay.com/videos/id-12876/"
+     }
     },
     {
      "vo": "Shoppers loved it, developers copied it, and the zoning codes of new suburbs copied the mall pattern.",
      "prompt": "Bulldozers grading a huge flat bare lot in front of a new low 1960s shopping plaza building, a few workers in hard hats, rows of fresh painted lines beginning, bright daylight, wide shot",
      "move": "push",
-     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing"
+     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing",
+     "photo": {
+      "src": "https://pixabay.com/get/g195e16b63332533df9f86d9fb9489ec13946c02ab94b55cb72180e197469debcf065667e52f978017a847acb215cf67c191ccbf0f68b0b843d152a15075a3f99_1280.jpg",
+      "w": 6217,
+      "h": 4145,
+      "credit": "Pixabay (AntiM_photography)",
+      "page": "https://pixabay.com/photos/shopping-mall-shopping-center-mall-7340181/",
+      "card": 0.72
+     }
     },
     {
      "vo": "One parking space, plus its share of the driving lane, eats roughly three hundred square feet of land.",
      "prompt": "Close top-down view of one empty parking space with fresh white lines and the driving lane beside it, a tape measure stretched across the space, dark asphalt texture, present day, bright daylight",
      "move": "push",
-     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing"
+     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing",
+     "photo": {
+      "src": "https://pixabay.com/get/gc00fad4164ae141a8c4d1d648e9658cb68f1eb8a265cdc260ded5cf2599f6f555ac6f2b6f77cfbe598376e76188c83726169351cc592e2695ae970652c42ee47_1280.jpg",
+      "w": 6000,
+      "h": 4000,
+      "credit": "Pixabay (MekongMedia)",
+      "page": "https://pixabay.com/photos/car-parking-street-scenery-vietnam-8814158/",
+      "card": 0.72
+     }
     },
     {
      "vo": "That's bigger than many bedrooms, and every new store now had to pave dozens or even hundreds of them.",
      "prompt": "A small furnished American bedroom with a double bed, wooden dresser and a window, floor marked with white paint lines like a parking space, bright daylight through the window, wide shot",
      "move": "push",
-     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing"
+     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing",
+     "photo": {
+      "src": "https://pixabay.com/get/gd41e5ee245baaba9027c64434c3cc85a3d549561267212cde743f76e5b963de86593faeaaae6ce9b8a8dea867c45cc6ad83a1c0d59b9574a799bdf2f561afe4d_1280.jpg",
+      "w": 3347,
+      "h": 2337,
+      "credit": "Pixabay (moinzon)",
+      "page": "https://pixabay.com/photos/cars-parking-parking-lot-6381364/",
+      "card": 0.72
+     }
     },
     {
      "vo": "Gruen watched his town squares turn into islands in asphalt, and in 1978 he turned on his own creation.",
@@ -213,25 +296,57 @@
      "vo": "It didn't size them for a normal Tuesday; it sized them for a design hour near the top of the shopping year, about the 20th busiest.",
      "prompt": "A 1960s shopping lot completely packed with parked cars, shoppers in winter coats carrying wrapped gift boxes toward a low building, bare trees, cold bright daylight, wide shot",
      "move": "push",
-     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing"
+     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing",
+     "photo": {
+      "src": "https://pixabay.com/get/gdf0a42a48f649f68569688a0d2681422d19d8ebf4a9ff395a6af0d868e999001af4d3569d5b073ff480e33ea492e20b9f65618f772a3546df2a4ced091fe51d1_1280.jpg",
+      "w": 6217,
+      "h": 4145,
+      "credit": "Pixabay (AntiM_photography)",
+      "page": "https://pixabay.com/photos/shopping-mall-shopping-center-mall-7340181/",
+      "card": 0.72
+     }
     },
     {
      "vo": "The study recommended five and a half parking spaces for every thousand square feet of store floor.",
      "prompt": "The interior of a 1960s department floor with racks of clothes, shoppers browsing, a woman holding a dress in the centre, bright ceiling lights, sharp focus, wide shot",
      "move": "push",
-     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing"
+     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing",
+     "photo": {
+      "src": "https://pixabay.com/get/ga784aeed4bb36235265eeece4a9b11f9256e44999e59ff26d63866512c0fd4f56ead43bf4ea7970c586c62f47bcd54ae792e36ce13e491cb1cc417feaa3f0cc6_1280.jpg",
+      "w": 6000,
+      "h": 4000,
+      "credit": "Pixabay (MekongMedia)",
+      "page": "https://pixabay.com/photos/car-parking-street-scenery-vietnam-8814158/",
+      "card": 0.72
+     }
     },
     {
      "vo": "At three hundred square feet a space, that makes the parking about two-thirds bigger than the store itself.",
      "prompt": "Aerial view of a mid-size low building with a parking lot clearly two-thirds larger than the building, white lines, scattered cars, present day, bright daylight, wide shot from above",
      "move": "push",
-     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing"
+     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing",
+     "photo": {
+      "src": "https://pixabay.com/get/g1889639fe7ceadac38bd29010ac5373bfea6a490535824a1f9d04f4cc2a3b598f92ea891d74e42a9cb58ce424cda6e5e2d02dbb564d5b1397d811169c0c3915b_1280.jpg",
+      "w": 6000,
+      "h": 4000,
+      "credit": "Pixabay (MekongMedia)",
+      "page": "https://pixabay.com/photos/car-parking-street-scenery-vietnam-8814158/",
+      "card": 0.72
+     }
     },
     {
      "vo": "For the rest of the year that crush never comes, and the back rows sit empty in sun, rain and snow.",
      "prompt": "A half-empty big-box lot on an ordinary weekday, a few scattered cars near the entrance, the back rows empty, a cart corral with shopping carts, bright sun, sharp focus, wide shot",
      "move": "push",
-     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing"
+     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing",
+     "photo": {
+      "src": "https://pixabay.com/get/g6f9d39953bbd5262b0c363a6e8a9c332c1927c54c09130567a8b90107758a185d0cf6e46be624a307a74b5cb3be502f5ad0256f761ad039775553f8932df9a17_1280.jpg",
+      "w": 4123,
+      "h": 2320,
+      "credit": "Pixabay (harutmovsisyan)",
+      "page": "https://pixabay.com/photos/parking-space-man-city-person-1487891/",
+      "card": 0.72
+     }
     },
     {
      "vo": "Every Black Friday, a nonprofit called Strong Towns asks Americans to photograph the parking lots of their local stores.",
@@ -243,7 +358,15 @@
      "vo": "The pictures pour in from across the country, and on one of the busiest shopping days, row after row sits empty.",
      "prompt": "A big-box building on Black Friday morning, only the front rows of the huge lot filled with cars, the back rows completely empty, a few shoppers walking in, cold bright daylight, wide shot",
      "move": "push",
-     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing"
+     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing",
+     "photo": {
+      "src": "https://pixabay.com/get/gfe0ed7e9db393d1a3af7e7489742993e34780fefdb0cd8ddab2194c5656db41827f38601015f77254934adf3407e7708a9c443af93bd83959356dce86138f1b5_1280.jpg",
+      "w": 4123,
+      "h": 2320,
+      "credit": "Pixabay (harutmovsisyan)",
+      "page": "https://pixabay.com/photos/parking-space-man-city-person-1487891/",
+      "card": 0.72
+     }
     },
     {
      "vo": "So if the lots are too big even on Black Friday, where did cities get their numbers in the first place?",
@@ -279,7 +402,15 @@
      "vo": "He found many were counted at suburban sites with plenty of free parking and hardly a bus stop or sidewalk nearby.",
      "prompt": "A suburban office park of glass buildings surrounded by a huge free parking lot, a wide empty road beside it, no sidewalks and no bus stop, bright daylight, wide shot",
      "move": "push",
-     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing"
+     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing",
+     "photo": {
+      "src": "https://pixabay.com/get/gcaade3dfb3f0a32cbd10b3c0608e8449ef7e102d34ddffde29139ad92a792fbc97ef0e55bd675bd238de512848111f8d7c0da7eba653dbc8bfad1a091fa6f8f1_1280.jpg",
+      "w": 4123,
+      "h": 2320,
+      "credit": "Pixabay (harutmovsisyan)",
+      "page": "https://pixabay.com/photos/parking-space-man-city-person-1487891/",
+      "card": 0.72
+     }
     },
     {
      "vo": "Some rates rested on only a handful of surveys, yet cities pasted them into law as if they were exact science.",
@@ -291,13 +422,29 @@
      "vo": "Here's the trap: require free parking, people drive, you count the cars, and the count proves you need more parking.",
      "prompt": "A long row of cars queuing on a wide suburban road to turn into a big free parking lot, a few cars already inside, present day, bright daylight, wide shot",
      "move": "push",
-     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing"
+     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing",
+     "photo": {
+      "src": "https://pixabay.com/get/g095f4a1fe65c592faaf84cb598c95031fff16aa5ec9e2a0d2526942e84b5cf63e38eeaf6f0101a44d7caff0a52e089134945f16d2f16ab085f8f39fed804ce19_1280.jpg",
+      "w": 3000,
+      "h": 2226,
+      "credit": "Pixabay (Eu_eugen)",
+      "page": "https://pixabay.com/photos/lockdown-quarantine-isolation-empty-4984859/",
+      "card": 0.72
+     }
     },
     {
      "vo": "Shoup called it a vicious circle, and in 2005 he laid it out in a book of more than seven hundred pages.",
      "prompt": "A very thick hardback book lying on a wooden desk beside reading glasses and a pencil, soft daylight from a window, sharp focus, close shot",
      "move": "push",
-     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing"
+     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing",
+     "photo": {
+      "src": "https://pixabay.com/get/g3787212387752d6a6af9a800bea149dd38a440421aa96fa6877874c37a9025bf2a55282760a262fd903b9b8ca6aa039ccbc78b5874ac29fca6f44f5d2abaee73_1280.jpg",
+      "w": 5281,
+      "h": 3521,
+      "credit": "Pixabay (Hermann)",
+      "page": "https://pixabay.com/photos/books-literature-knowledge-5937716/",
+      "card": 0.72
+     }
     }
    ]
   },
@@ -315,13 +462,29 @@
      "vo": "Stores don't charge you at a gate, so the cost hides in their rent and in the price of everything on the shelf.",
      "prompt": "A shopper reaching for a carton of milk on a lit grocery shelf in a clean aisle, a shelf price tag reading \"$4.29\", the tag large, flat and turned toward the camera, bright indoor light, medium shot",
      "move": "push",
-     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing"
+     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing",
+     "photo": {
+      "src": "https://pixabay.com/get/g9eb52726fc5a9b42460c3b9ac26c37e79d48e98e0fee8c1e4a497a18b8544b9bf0e3a7c0b96a7987ee1d1d57a1a5128987f76a0debaf9fc1e2ec0337e7e73bd7_1280.jpg",
+      "w": 5472,
+      "h": 3648,
+      "credit": "Pixabay (stevepb)",
+      "page": "https://pixabay.com/photos/grocery-shopping-supermarket-1232944/",
+      "card": 0.72
+     }
     },
     {
      "vo": "Shoup estimated that the free parking Americans use is worth well over a hundred billion dollars every single year.",
      "prompt": "Aerial view of a sprawling American suburb where each low shop is surrounded by its own large grey parking lot, rows of houses beyond, present day, bright daylight, wide shot from above",
      "move": "push",
-     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing"
+     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing",
+     "photo": {
+      "src": "https://pixabay.com/get/g310aefd20046601b96fc78a80baff26af6dc3f4e081fd45dfaed57eec2278f441c9742894fd5b9fdfc096caa6c2e964f0de99e50ffdbe79272aa8b7527e6577a_1280.jpg",
+      "w": 4123,
+      "h": 2320,
+      "credit": "Pixabay (harutmovsisyan)",
+      "page": "https://pixabay.com/photos/parking-space-man-city-person-1487891/",
+      "card": 0.72
+     }
     },
     {
      "vo": "And you pay that bill even if you never drive, but one country made drivers prove they had a space before buying a car.",
@@ -333,13 +496,29 @@
      "vo": "That country was Japan, and its rule from 1962 did the opposite: in designated urban areas, you must prove you have a parking space before you can register a car.",
      "prompt": "A narrow Tokyo residential street with small houses, one tiny private parking spot squeezed beside a house holding a small white car, the street itself empty of cars, present day, bright daylight, sharp focus",
      "move": "push",
-     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing"
+     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing",
+     "photo": {
+      "src": "https://pixabay.com/get/g63646861a54de28e120580050e7c2624d71e954ba55a145d6f86bb1d80d32e89833abf5e7bbd6b7d07f689ebc9ad090a07192f5fb4c661f174f42a91da300df8_1280.jpg",
+      "w": 4000,
+      "h": 2666,
+      "credit": "Pixabay (xegxef)",
+      "page": "https://pixabay.com/photos/tokyo-streets-traffic-cars-rain-5772125/",
+      "card": 0.72
+     }
     },
     {
      "vo": "In 2004 the London Plan set parking maximums instead of minimums, following earlier national guidance known as PPG13, capping how much parking new buildings are allowed to add.",
      "prompt": "A London high street of shops opening straight onto a busy sidewalk, red double-decker buses passing, pedestrians with umbrellas, present day, overcast daylight, sharp focus, wide shot",
      "move": "push",
-     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing"
+     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing",
+     "photo": {
+      "src": "https://pixabay.com/get/gc6b241fa651dcd6918da444e4bc5027430a4ad5879b8e0504cd6ddf18e3c4e24cc65e5cdecf4cdb88083b9f89c7ba6957423667758813af9305819d078baa366_1280.jpg",
+      "w": 5439,
+      "h": 3626,
+      "credit": "Pixabay (KaiPilger)",
+      "page": "https://pixabay.com/photos/city-of-london-bank-london-england-4481399/",
+      "card": 0.72
+     }
     },
     {
      "vo": "There the store sits right on the sidewalk, and the driver pays for the space, not every shopper in line.",
@@ -351,7 +530,15 @@
      "vo": "Back in the US, the rule did something worse: it locked up old main streets, where a building without a lot often couldn't legally reopen as a new shop.",
      "prompt": "An old brick American main street shopfront with a paper notice reading \"CLOSED\" on the glass door, the notice large, flat and turned toward the camera, empty narrow street beside it, bright daylight, medium shot",
      "move": "push",
-     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing"
+     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing",
+     "photo": {
+      "src": "https://pixabay.com/get/g60dd128dc635ad3e1d3cb9cc0d2636ed076c39e6d1ef05ebe7fd01bbb10d927b9185e74da1d16148d5e3b1f08982134fe48c34dc92771412924918a1df393cbf_1280.jpg",
+      "w": 4111,
+      "h": 2259,
+      "credit": "Pixabay (scottwebb)",
+      "page": "https://pixabay.com/photos/urban-montreal-downtown-streetscape-2004494/",
+      "card": 0.72
+     }
     }
    ]
   },
@@ -381,7 +568,15 @@
      "vo": "But there is a catch no law can fix: the lots built under the old rules will sit there for decades.",
      "prompt": "A shopper walking alone across a half-empty American parking lot toward a distant building entrance, long rows of empty spaces on both sides, present day, bright daylight, wide shot",
      "move": "push",
-     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing"
+     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing",
+     "photo": {
+      "src": "https://pixabay.com/get/gee68810acd9c2411771e5a83b7360c330bf4bc7258258e6d20f652f25645bab8f18546a93ce7159efc972633b49a9e893ac88125f109d127a12075c221cd6f68_1280.jpg",
+      "w": 4123,
+      "h": 2320,
+      "credit": "Pixabay (harutmovsisyan)",
+      "page": "https://pixabay.com/photos/parking-space-man-city-person-1487891/",
+      "card": 0.72
+     }
     }
    ]
   },
@@ -393,19 +588,43 @@
      "vo": "So who ordered the empty lots? No villain and no secret: a 1923 apartment rule, a 1965 study, and one busy hour, copied into law until every store paved for a crowd that almost never comes.",
      "prompt": "Aerial view of a small low building at the centre of a vast parking lot with only a handful of cars, white lines stretching to the edges, present day, bright daylight, wide shot from above",
      "move": "push",
-     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing"
+     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing",
+     "photo": {
+      "src": "https://pixabay.com/get/g26e0ff70de9fd2b23a57bdbab2f61fc4d6eac747ea15ddfb8d8f6c3f6037ee007ffac1e9fd3886c09e346b900753393240774466f4bad914bc4e7671f604cc29_1280.jpg",
+      "w": 4123,
+      "h": 2320,
+      "credit": "Pixabay (harutmovsisyan)",
+      "page": "https://pixabay.com/photos/parking-space-man-city-person-1487891/",
+      "card": 0.72
+     }
     },
     {
      "vo": "One of the busiest hours of the year set the size of every lot, and for the other 8,700-odd hours, you pay for the empty rows.",
      "prompt": "A cashier handing a long paper receipt to a shopper at a checkout counter, a nearly empty parking lot visible through the large front windows behind them, bright indoor light, medium close shot",
      "move": "push",
-     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing"
+     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing",
+     "photo": {
+      "src": "https://pixabay.com/get/ge18cf908f4388e38e440a20bf125c77d916812064b519f2bf92ead7c5b9bf114073fa4f2407ec2ba285cba49cf00a86066e9a9f55ed897f3b1e8e5dc580b88d3_1280.jpg",
+      "w": 4548,
+      "h": 2979,
+      "credit": "Pixabay (Pexels)",
+      "page": "https://pixabay.com/photos/brick-wall-empty-lighted-night-1834446/",
+      "card": 0.72
+     }
     },
     {
      "vo": "Next time: why American bathroom stall doors leave that awkward gap, and who decided it.",
      "prompt": "A row of beige public restroom stall doors with a visible gap at the hinges and a wide gap above the floor, tiled floor, present day, bright fluorescent light, sharp focus, medium wide shot",
      "move": "push",
-     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing"
+     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing",
+     "photo": {
+      "src": "https://pixabay.com/get/gf48fcc1ec25496848eb4f005d2feb04250cfc5f83de609520d8d5db3065b61d19db91954d7019552a6d7cbe0374149f33d1ec9b7edfa37506b79c4f3ac2f9e6e_1280.jpg",
+      "w": 4902,
+      "h": 3247,
+      "credit": "Pixabay (jarmoluk)",
+      "page": "https://pixabay.com/photos/toilets-toilet-purely-public-toilet-265279/",
+      "card": 0.72
+     }
     },
     {
      "vo": "If you're enjoying this video, don't forget to subscribe. It motivates us to make more videos like this.",
@@ -417,7 +636,5 @@
    ]
   }
  ],
- "framework": "2026-11-29 03:31",
- "released_at": "2026-11-29 03:32",
- "voice_requested": "voice-32-empty-store-parking-lots-eacea5b249"
+ "photos_checked": true
 }
