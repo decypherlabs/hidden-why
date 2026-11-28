@@ -162,7 +162,7 @@
     },
     {
      "vo": "Then the Second World War ended, and sixteen million Americans in uniform came home wanting a house and a car.",
-     "prompt": "Soldiers in 1946 olive uniforms stepping off a steam train onto a crowded platform, a young soldier in the centre hugging a smiling woman, families waving around them, bright daylight, medium wide shot",
+     "prompt": "Soldiers in 1946 olive uniforms stepping off a steam train onto a station platform, a young soldier in the foreground waist-up facing the viewer with a duffel bag on his shoulder, and a smiling woman in a 1940s coat standing to his right with space between them, both facing the viewer, plain brick station wall behind with no signs and no text, bright daylight, sharp focus, medium shot",
      "move": "push",
      "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing",
      "photo": {
@@ -172,7 +172,8 @@
       "credit": "Gli inglesi paracadutati (red berets) in Val Portule – gennaio 1945.jpg by Unknown authorUnknown author, PUBLIC DOMAIN, Wikimedia Commons",
       "page": "https://commons.wikimedia.org/wiki/File:Gli_inglesi_paracadutati_(red_berets)_in_Val_Portule_%E2%80%93_gennaio_1945.jpg",
       "card": 0.5
-     }
+     },
+     "seed": 8930
     },
     {
      "vo": "Between 1945 and 1955, the passenger cars on American roads doubled, from about twenty-six million to fifty-two million.",
@@ -190,9 +191,10 @@
     },
     {
      "vo": "Cities copied the Columbus idea, and soon it wasn't only apartments: stores, churches and diners owed parking too.",
-     "prompt": "A 1950s roadside diner with a shiny chrome and red front, a freshly paved lot of parked rounded sedans beside it, a family walking in, bright daylight, wide shot",
+     "prompt": "A 1950s roadside diner with a shiny chrome and red front, plain with no signs and no lettering, a freshly paved lot of parked rounded 1950s sedans beside it, one man and one woman side by side walking toward the door with space between them, bright daylight, wide shot",
      "move": "push",
-     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing"
+     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing",
+     "seed": 8932
     },
     {
      "vo": "But a rule needs a number, and the one behind every store was picked in a single hour of a single year.",
@@ -323,7 +325,7 @@
     },
     {
      "vo": "At three hundred square feet a space, that makes the parking about two-thirds bigger than the store itself.",
-     "prompt": "Aerial view of a mid-size low building with a parking lot clearly two-thirds larger than the building, white lines, scattered cars, present day, bright daylight, wide shot from above",
+     "prompt": "Aerial view of a mid-size low 1960s flat-roofed shopping building with a parking lot clearly two-thirds larger than the building, white lines, scattered rounded 1960s sedans only, no modern cars, no people, no signs or text, bright daylight, wide shot from above",
      "move": "push",
      "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing",
      "photo": {
@@ -333,7 +335,8 @@
       "credit": "Pixabay (MekongMedia)",
       "page": "https://pixabay.com/photos/car-parking-street-scenery-vietnam-8814158/",
       "card": 0.72
-     }
+     },
+     "seed": 8945
     },
     {
      "vo": "For the rest of the year that crush never comes, and the back rows sit empty in sun, rain and snow.",
@@ -435,7 +438,7 @@
     },
     {
      "vo": "Shoup called it a vicious circle, and in 2005 he laid it out in a book of more than seven hundred pages.",
-     "prompt": "A very thick hardback book lying on a wooden desk beside reading glasses and a pencil, soft daylight from a window, sharp focus, close shot",
+     "prompt": "A very thick closed hardback book with a plain dark green cloth cover lying on a wooden desk beside reading glasses and a pencil, no text on the cover, soft daylight from a window, sharp focus, close shot",
      "move": "push",
      "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing",
      "photo": {
@@ -445,7 +448,8 @@
       "credit": "Pixabay (Hermann)",
       "page": "https://pixabay.com/photos/books-literature-knowledge-5937716/",
       "card": 0.72
-     }
+     },
+     "seed": 8956
     }
    ]
   },
@@ -617,7 +621,7 @@
     },
     {
      "vo": "Next time: why American bathroom stall doors leave that awkward gap, and who decided it.",
-     "prompt": "A row of beige public restroom stall doors with a visible gap at the hinges and a wide gap above the floor, tiled floor, present day, bright fluorescent light, sharp focus, medium wide shot",
+     "prompt": "A row of closed beige public restroom stall doors seen straight on, with a visible gap at the hinges and a wide gap above the tiled floor, empty room, no people, no text, present day, bright fluorescent light, sharp focus, medium wide shot",
      "move": "push",
      "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing",
      "photo": {
@@ -627,14 +631,16 @@
       "credit": "Pixabay (jarmoluk)",
       "page": "https://pixabay.com/photos/toilets-toilet-purely-public-toilet-265279/",
       "card": 0.72
-     }
+     },
+     "seed": 8971
     },
     {
      "vo": "If you're enjoying this video, don't forget to subscribe. It motivates us to make more videos like this.",
-     "prompt": "A suburban American street at golden hour, a small corner shop right on the sidewalk with a, a couple walking toward it, warm low sun, sharp focus, wide shot",
+     "prompt": "A suburban American street at golden hour, a small brick corner shop built right on the sidewalk with plain unlettered awning and no signs or text, one woman waist-up walking toward it facing the viewer, warm low sun, sharp focus, medium wide shot",
      "subscribe_ask": true,
      "move": "push",
-     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing"
+     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing",
+     "seed": 8972
     }
    ]
   }
@@ -642,5 +648,29 @@
  "photos_checked": true,
  "released_at": "2026-11-29 03:42",
  "voice_ok": "voice-32-empty-store-parking-lots-eacea5b249",
- "voice_approved_at": "2026-11-29 03:42"
+ "voice_approved_at": "2026-11-29 03:42",
+ "repaint": {
+  "shots": [
+   11,
+   13,
+   26,
+   37,
+   52,
+   53
+  ],
+  "thumbs": [],
+  "at": "2026-11-29 05:26"
+ },
+ "shot_qc": {
+  "rounds": 1,
+  "recheck": [
+   11,
+   13,
+   26,
+   37,
+   52,
+   53
+  ]
+ },
+ "auto_regen": 1
 }
