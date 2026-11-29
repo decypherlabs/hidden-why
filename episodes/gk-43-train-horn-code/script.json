@@ -388,7 +388,7 @@
     },
     {
      "vo": "फाटक से कुछ सौ मीटर पहले, पटरी किनारे एक बोर्ड खड़ा है।",
-     "prompt": "A square yellow metal board on a post beside a railway track in open countryside, the track running toward a distant crossing, the board facing the camera, bright daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "prompt": "A railway track in open countryside seen from the side, a yellow metal trackside board on a post seen from behind as a plain flat unmarked back, small and far from the camera at the edge of the frame, the track running toward a distant level crossing with lowered barriers, no text anywhere, bright daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
      "move": "push",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
      "photo": {
@@ -398,7 +398,8 @@
       "credit": "Pixabay (chrisp120)",
       "page": "https://pixabay.com/photos/train-heritage-diesel-4441348/",
       "card": 0.72
-     }
+     },
+     "seed": 8956
     },
     {
      "vo": "उस पर लिखा है 'सी/फा'। यानी सीटी बजाओ, फाटक आ रहा है। अंग्रेज़ी में डब्ल्यू/एल।",
@@ -409,10 +410,11 @@
     },
     {
      "vo": "बोर्ड दिखते ही फाटक वाला ख़ास पैटर्न: लंबे और छोटे हॉर्न का तय क्रम।",
-     "prompt": "A middle-aged loco pilot in grey uniform and white cap pressing the horn button with his thumb, his eyes on a yellow trackside board passing outside the window, bright daylight, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "prompt": "A middle-aged loco pilot in grey uniform and white cap seated in an Indian electric locomotive cab, facing the viewer, his right thumb pressing the black horn button, one hand only visible on the control, through the side window a small out-of-focus yellow post far outside, no pointing, no signs or text, bright daylight, waist-up medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
      "move": "pull",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
-     "caption": "बोर्ड दिखते ही फाटक वाला ख़ास pattern: लंबे और छोटे हॉर्न का तय क्रम।"
+     "caption": "बोर्ड दिखते ही फाटक वाला ख़ास pattern: लंबे और छोटे हॉर्न का तय क्रम।",
+     "seed": 8958
     },
     {
      "vo": "ये आवाज़ बाइक वाले, ट्रैक्टर वाले, और गेटमैन, सबके लिए है: ट्रेन आ रही है।",
@@ -423,7 +425,7 @@
     },
     {
      "vo": "वहाँ एक मानवरहित फाटक था। न बैरियर, न गेट, बस सड़क और पटरी।",
-     "prompt": "A narrow village road meeting a railway track with no gate, no barrier and no hut, only a small plain signpost, dry fields on both sides, bright morning sun, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "prompt": "A narrow empty village road meeting a railway track with no gate, no barrier, no hut and no signboard, only a bare short wooden stake at the roadside, dry fields on both sides, no text or lettering anywhere, bright morning sun, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
      "move": "push",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
      "caption": "वहाँ एक मानवरहित फाटक था। न barrier, न gate, बस सड़क और पटरी।",
@@ -434,7 +436,8 @@
       "credit": "Pixabay (652234)",
       "page": "https://pixabay.com/photos/rails-soft-tracks-railroad-3309912/",
       "card": 0.72
-     }
+     },
+     "seed": 8960
     },
     {
      "vo": "सुबह का वक़्त था, बच्चे स्कूल जा रहे थे। एक स्कूल वैन पटरी पर चढ़ी।",
@@ -458,7 +461,7 @@
     },
     {
      "vo": "मोटर व्हीकल्स एक्ट की धारा एक सौ इकतीस कहती है: बिना गेट वाले फाटक पर रुको, देखो, तब पार करो।",
-     "prompt": "A white car stopped well before an ungated railway crossing, its driver, a man in a grey shirt, standing beside it looking both ways down the track, bright daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "prompt": "A white car stopped well before an ungated railway crossing on a dry village road, a man in a grey shirt standing alone beside the car, looking along the track, no signboards, no text or lettering anywhere, bright daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
      "move": "push",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
      "caption": "Motor Vehicles Act की धारा 131 कहती है: बिना gate वाले फाटक पर रुको, देखो, तब पार करो।",
@@ -469,7 +472,8 @@
       "credit": "Pixabay (knerri61)",
       "page": "https://pixabay.com/photos/stop-sign-traffic-sign-road-sign-634941/",
       "card": 0.72
-     }
+     },
+     "seed": 8964
     },
     {
      "vo": "पर हॉर्न तभी काम करता है, जब कोई सुने। तो रेलवे ने फाटक ही बदल दिए।",
@@ -1024,10 +1028,22 @@
  "voice_approved_at": "2026-11-28 22:48",
  "repaint": {
   "shots": [
-   70
+   37,
+   39,
+   41,
+   45
   ],
   "thumbs": [],
-  "at": "2026-11-29 04:52",
-  "why": "no boards or papers (owner, 29 Nov 2026)"
- }
+  "at": "2026-11-29 15:36"
+ },
+ "shot_qc": {
+  "rounds": 1,
+  "recheck": [
+   37,
+   39,
+   41,
+   45
+  ]
+ },
+ "auto_regen": 1
 }
