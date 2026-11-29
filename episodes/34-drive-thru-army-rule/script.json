@@ -174,9 +174,10 @@
    "shots": [
     {
      "vo": "In 1947, on Route 66 in Springfield, Missouri, Sheldon 'Red' Chaney ran a burger stand called Red's Giant Hamburg.",
-     "prompt": "A small roadside burger stand beside a two-lane highway, a tall flat sign standing in front of it reading \"RED'S\", large, plain, facing the camera, 1940s cars passing, clear daylight, wide shot, sharp focus",
+     "prompt": "A small roadside burger stand beside a two-lane highway, a tall pole sign in front of it painted with a large red and yellow hamburger illustration and a red arrow shape, no letters, no words, no text anywhere, the stand's red-and-white striped awning behind, two 1940s cars passing on the road, clear daylight, wide shot, sharp focus",
      "move": "push",
-     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing"
+     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing",
+     "seed": 8934
     },
     {
      "vo": "Highway travelers were in a hurry, so Red started handing burgers straight out a window to people sitting in their cars.",
@@ -420,9 +421,10 @@
     },
     {
      "vo": "Then one state passed a law that made it hard.",
-     "prompt": "A grand white state capitol building with columns on a clear day, lawmakers in suits walking up the wide steps, wide shot, sharp focus",
+     "prompt": "A state capitol building with a tall dome and stone columns, seen from a slight angle, detailed carved stone pediment with sculpted figures, tall trees and flags on either side, two lawmakers in dark suits walking up the wide steps, one on the left and one on the right with space between them, facing the viewer, clear day, medium-wide shot, sharp focus",
      "move": "push",
-     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing"
+     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing",
+     "seed": 8962
     }
    ]
   },
@@ -607,5 +609,21 @@
  "photos_checked": true,
  "released_at": "2026-11-29 06:09",
  "voice_ok": "voice-34-drive-thru-army-rule-dce0dc6dff",
- "voice_approved_at": "2026-11-29 06:09"
+ "voice_approved_at": "2026-11-29 06:09",
+ "repaint": {
+  "shots": [
+   15,
+   43
+  ],
+  "thumbs": [],
+  "at": "2026-11-29 15:40"
+ },
+ "shot_qc": {
+  "rounds": 1,
+  "recheck": [
+   15,
+   43
+  ]
+ },
+ "auto_regen": 1
 }
