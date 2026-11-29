@@ -688,7 +688,7 @@ class Shot:
         if self.move in ("pan_left", "pan_right"):
             span = max(0.0, w / 2 - half_w)
             cx = w / 2 + span * (0.8 * (u - 0.5)) * (1 if self.move == "pan_right" else -1) * 2
-        if FX:  # a slow handheld drift, so a still never feels frozen
+        if FX and not SLIDE:  # a slow handheld drift, so a still never feels frozen
             cx += w * 0.004 * np.sin(2 * np.pi * (0.9 * u + 0.13 * (hash(self.move) % 7)))
             cy0 += h * 0.003 * np.sin(2 * np.pi * (0.7 * u + 0.37))
         cx = float(np.clip(cx, half_w, w - half_w))
@@ -1444,6 +1444,8 @@ def paint_read(f):
     return cv2.cvtColor(hsv.astype(np.uint8), cv2.COLOR_HSV2BGR)
 
 
+SLIDE = False  # brand "slideshow" (owner, 29 Nov 2026: "random movement... on transition... why can't we have normal slideshow"): one
+# steady move per picture and a plain dissolve between them (dip at chapter cards); no whip/zoom/leak, no handheld drift
 FX = False  # brand "motion_fx" (Logos & Legends, owner 7 Nov 2026: "make it more engaging, with some motion")
 YEAR = re.compile(r"\b(1[89]\d\d|20\d\d)\b")
 AMOUNT = re.compile(r"₹\s?[\d,]+(?:\.\d+)?\s*(?:करोड़|लाख|crore|lakh)?|\b\d+(?:\.\d+)?\s?%")
@@ -1586,13 +1588,14 @@ def load_mp3(path, seconds):
 
 
 def main(script_path, out_dir):
-    global W, H, XF, FX
+    global W, H, XF, FX, SLIDE
     script = json.loads(Path(script_path).read_text())
     src = Path(script_path).parent.parent / str(script.get("paint_from") or "-") / "script.json"
     WORDS.update(words.table(json.loads(src.read_text())) if src.is_file() else {})  # a Short on its episode's paintings
     WORDS.update(words.table(script))
     short = script.get("format") == "short"
     FX = not short and bool(K.B.get("motion_fx"))
+    SLIDE = bool(K.B.get("slideshow"))
     PANEL = short and K.B.get("short_layout") == "panel"  # Logos & Legends Shorts: the landscape painting whole (8 Nov 2026)
     TEASER = short and K.B.get("short_layout") == "teaser"  # LL Shorts: fast, punchy, question after question (8 Nov 2026)
     hits = []  # TEASER: (time, punch word) at every new question
@@ -2008,7 +2011,7 @@ def main(script_path, out_dir):
                 if FX:
                     ns = items[idx + 1][0]
                     kind = "dip" if any(abs(ns - c) < 0.01 for c in cards_at) or any(abs(start - c) < 0.01 for c in cards_at) \
-                        else (("whip", "zoom", "leak", "dissolve")[idx % 4] if items[idx + 1][3] is not None else "dissolve")
+                        else (("whip", "zoom", "leak", "dissolve")[idx % 4] if items[idx + 1][3] is not None and not SLIDE else "dissolve")
                     fr = transition(fr, nxt.frame(0.0), 1 - left / XF, kind)
                 else:
                     fr = cv2.addWeighted(fr, left / XF, nxt.frame(0.0), 1 - left / XF, 0)
