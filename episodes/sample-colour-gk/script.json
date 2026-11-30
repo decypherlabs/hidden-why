@@ -16,17 +16,39 @@
    "shots": [
     {
      "vo": "-",
-     "prompt": "a Mumbai local train arriving at a crowded platform in morning daylight, Indian commuters in colourful clothes, wide shot",
+     "prompt": "A blue-and-white Mumbai local train pulling into a crowded open-air platform, a dense crowd of Indian commuters in colourful kurtas, sarees and shirts standing along the edge, train carriage sides plain and unmarked, no signboards in frame, bright morning sunlight, sharp focus throughout, wide shot",
      "move": "push",
-     "negative": "text, letters, words, logo, brand name, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry"
+     "negative": "text, letters, words, logo, brand name, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
+     "seed": 8920
     },
     {
      "vo": "-",
-     "prompt": "inside an Indian Railways control room, Indian operators at large screens showing track diagrams, bright modern lighting, medium shot",
+     "prompt": "Two Indian railway operators in plain shirts seated at a long desk, facing a bank of large glowing monitors showing glowing coloured lines and dots of crossing railway tracks, one operator pointing at a monitor, plain bare walls, bright even overhead lighting, sharp focus throughout, medium shot",
      "move": "push",
-     "negative": "text, letters, words, logo, brand name, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry"
+     "negative": "text, letters, words, logo, brand name, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
+     "seed": 8921
     }
    ]
   }
- ]
+ ],
+ "repaint": {
+  "shots": [
+   1,
+   2
+  ],
+  "thumbs": [],
+  "at": "2026-12-01 04:23"
+ },
+ "shot_qc": {
+  "checked": "2026-11-28T03:19:33Z",
+  "rounds": 1,
+  "why": {
+   "1": "Painted-in text on the station signs and on the train's destination board (garbled letters)",
+   "2": "Painted-in text on the screens and on the wall signs (garbled labels)"
+  },
+  "recheck": [
+   "1",
+   "2"
+  ]
+ }
 }
