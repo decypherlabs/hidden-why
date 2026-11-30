@@ -15,9 +15,10 @@
    "shots": [
     {
      "vo": "-",
-     "prompt": "a busy American supermarket aisle in 1985, shoppers seen from behind, shelves of red soda cans, bright fluorescent light, wide shot",
+     "prompt": "a crowded American grocery aisle in 1985, shoppers seen from the side in 1980s clothes pushing metal carts, tall shelves stacked with plain red cans and plain red-and-white cartons, bright fluorescent ceiling light, sharp focus throughout, wide shot",
      "move": "push",
-     "negative": "text, letters, words, logo, brand name, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry"
+     "negative": "text, letters, words, logo, brand name, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
+     "seed": 8920
     },
     {
      "vo": "-",
@@ -28,5 +29,22 @@
    ]
   }
  ],
- "art_style": "natural-colour modern documentary photograph, neutral white balance, true-to-life colours with clear blues, greens and crisp whites, natural light, people only from behind or in silhouette, no readable text, no logos, storefront signs blank or out of frame"
+ "art_style": "natural-colour modern documentary photograph, neutral white balance, true-to-life colours with clear blues, greens and crisp whites, natural light, people only from behind or in silhouette, no readable text, no logos, storefront signs blank or out of frame",
+ "repaint": {
+  "shots": [
+   1
+  ],
+  "thumbs": [],
+  "at": "2026-12-01 04:24"
+ },
+ "shot_qc": {
+  "checked": "2026-11-28T03:53:46Z",
+  "rounds": 1,
+  "why": {
+   "1": "Painted text: the green aisle sign shows garbled letters, and the cans carry lettering."
+  },
+  "recheck": [
+   "1"
+  ]
+ }
 }
