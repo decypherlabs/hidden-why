@@ -463,10 +463,10 @@
     },
     {
      "vo": "आधे डिब्बे एक लाइन पर, आधे दूसरी पर। ट्रेन पटरी से उतर जाएगी।",
-     "prompt": "A plain coach bogie on railway points, its front wheels on the left track and its rear wheels on the right track, the coach tilting off the rails, plain unmarked coach side, seen from a low side angle, bright daylight, medium-wide shot, sharp focus, photorealistic documentary photograph, natural colour, sharp detail",
+     "prompt": "A single coach straddling two diverging tracks at railway points, its front wheels on the left track and its rear wheels on the right track, the coach body slanted across both, plain unmarked coach side, seen from a low side angle, bright daylight, medium-wide shot, sharp focus, photorealistic documentary photograph, natural colour, sharp detail",
      "move": "push",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
-     "seed": 8960
+     "seed": 16879
     },
     {
      "vo": "इसलिए पॉइंट के नीचे भी ट्रैक सर्किट लगा होता है। जब तक उसका रिले गिरा है, पॉइंट हिलेगा ही नहीं।",
@@ -1029,37 +1029,19 @@
  "voice_approved_at": "2026-11-30 06:53",
  "repaint": {
   "shots": [
-   17,
-   21,
-   30,
-   41,
-   60,
-   69,
-   73
+   41
   ],
   "thumbs": [],
-  "at": "2026-11-30 19:49"
+  "at": "2026-11-30 20:25"
  },
  "shot_qc": {
-  "checked": "2026-11-30T04:19:14Z",
-  "rounds": 1,
+  "checked": "2026-11-30T14:53:38Z",
+  "rounds": 2,
   "why": {
-   "17": "World map on the wall behind him, and a strong orange/yellow colour cast",
-   "21": "Modern colour-light signal with a '70' sign and gibberish plate in an 1870s scene; there is no semaphore arm",
-   "30": "Signal glows lime-yellow, not clearly green",
-   "41": "Gibberish lettering painted on the coach, and the front wheels are not shown going onto one track and the rear onto the other",
-   "60": "Wagon wheel is a spoked car-style wheel, not a solid railway wheel",
-   "69": "Shows a loco/EMU facing the camera next to a wagon, not the last wagon passing a sensor; stray watermark text at the bottom",
-   "73": "Shows one big spoked wheel, not two wheels joined by a solid axle"
+   "41": "The coach looks like it is sitting normally on the track. The line's defining element isn't shown: front wheels on one track and rear wheels on the other, with the coach tilting off the rails."
   },
   "recheck": [
-   "17",
-   "21",
-   "30",
-   "41",
-   "60",
-   "69",
-   "73"
+   "41"
   ]
  }
 }
