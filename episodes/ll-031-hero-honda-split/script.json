@@ -71,9 +71,10 @@
     },
     {
      "vo": "क्या झगड़ा हुआ? किसी को घाटा था?",
-     "prompt": "An older Indian businessman in a white kurta and Nehru cap on the left and a Japanese executive in a dark suit on the right, standing apart at a long wooden table with two motorcycle keys lying between them, both with open palms and puzzled faces, warm lamp light, medium shot, every motorcycle complete and real, both wheels, the tank, seat and engine fully in frame, its headlamp at the front, plain tanks with no brand badge or lettering unless the prompt quotes it, clear air, crisp detail, vivid true-to-life colour",
+     "prompt": "An older Indian businessman in a white kurta and Nehru cap on the left and a Japanese executive in a dark suit on the right, standing apart at a long wooden table, two motorcycle keys lying between them, both with open palms and puzzled faces, bright neutral daylight from a window, white balance neutral, medium shot, sharp focus, natural colour",
      "move": "pull",
-     "negative": "text, letters, words, logo, brand name, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry"
+     "negative": "text, letters, words, logo, brand name, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
+     "seed": 8922
     },
     {
      "vo": "या होंडा को हीरो की ज़रूरत ही नहीं रही?",
@@ -142,13 +143,14 @@
    "shots": [
     {
      "vo": "शुरुआत होंडा की शर्त से नहीं, उसके चुनाव से हुई। उस दौर में फ़ॉरेन कंपनी इंडिया में किसी इंडियन पार्टनर के साथ ही आ सकती थी।",
-     "prompt": "A Japanese executive in a dark suit stepping out of a white 1980s sedan on the right, an Indian official in a white shirt waiting with folded hands on the left, stone New Delhi government building behind, overcast daylight, wide shot, clear air, crisp detail, vivid true-to-life colour",
+     "prompt": "A Japanese executive in a dark suit stepping out of a boxy white 1980s Ambassador-style sedan on the right, an Indian official in a white shirt on the left standing with both palms pressed together in greeting, stone New Delhi government building behind, no modern cars, overcast daylight, wide shot, sharp focus, natural colour",
      "move": "pan_right",
      "negative": "text, letters, words, logo, brand name, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
      "more": [
       "Indian officials in safari suits greeting the Japanese executives on the building steps, overcast light, clear air, crisp detail, vivid true-to-life colour"
      ],
-     "caption": "शुरुआत Honda की शर्त से नहीं, उसके चुनाव से हुई। उस दौर में foreign company India में किसी Indian partner के साथ ही आ सकती थी।"
+     "caption": "शुरुआत Honda की शर्त से नहीं, उसके चुनाव से हुई। उस दौर में foreign company India में किसी Indian partner के साथ ही आ सकती थी।",
+     "seed": 8929
     },
     {
      "vo": "और होंडा ने अपना इंडिया वाला दाँव दो हिस्सों में बाँटा। स्कूटर के लिए पुणे की काइनेटिक, और मोटरसाइकिल के लिए लुधियाना की हीरो।",
@@ -210,14 +212,15 @@
     },
     {
      "vo": "तो बनी हीरो होंडा मोटर्स। हीरो का हिस्सा छब्बीस प्रतिशत, होंडा का भी छब्बीस प्रतिशत, बाकी पब्लिक और इंस्टिट्यूशंस के पास।",
-     "prompt": "Two identical tall stacks of gold coins of equal height side by side on a dark wooden desk, a wide low spread of loose coins beside them, a motorcycle key resting between the stacks, soft lamp light, close-up, clear air, crisp detail, vivid true-to-life colour",
+     "prompt": "Two identical tall stacks of gold coins, each exactly ten coins high and the same height, side by side on a dark wooden desk, a motorcycle key resting between the stacks, a few loose coins on the desk, soft lamp light, close-up, sharp focus, natural colour",
      "move": "pan_left",
      "negative": "text, letters, words, logo, brand name, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
-     "caption": "तो बनी Hero Honda Motors। Hero का हिस्सा 26%, Honda का भी 26%, बाकी public और institutions के पास।"
+     "caption": "तो बनी Hero Honda Motors। Hero का हिस्सा 26%, Honda का भी 26%, बाकी public और institutions के पास।",
+     "seed": 8935
     },
     {
      "vo": "काग़ज़ पर बराबरी। पर बराबरी की ताक़त? वो अलग बात थी।",
-     "prompt": "An old brass balance scale on a dark table, a gleaming motorcycle engine on one pan sinking low, a bare bicycle frame on the other pan rising, dramatic side light, medium shot, every motorcycle complete and real, both wheels, the tank, seat and engine fully in frame, its headlamp at the front, plain tanks with no brand badge or lettering unless the prompt quotes it, clear air, crisp detail, vivid true-to-life colour",
+     "prompt": "An old brass balance scale on a dark table, the left pan sinking low holding a gleaming motorcycle engine, the right pan raised high holding a bare bicycle frame, both pans clearly at different heights, dramatic side light, medium shot, sharp focus, natural colour",
      "move": "push",
      "negative": "text, letters, words, logo, brand name, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
      "split": {
@@ -225,7 +228,8 @@
       "right": "18",
       "l": "CYCLE",
       "r": "ENGINE"
-     }
+     },
+     "seed": 8936
     },
     {
      "vo": "क्योंकि इंजन की टेक्नोलॉजी होंडा की थी। और बिना इंजन के, मोटरसाइकिल बस लोहे का ढाँचा है।",
@@ -322,24 +326,26 @@
     },
     {
      "vo": "मतलब टैंक भरो, ढक्कन बंद करो, और भूल जाओ। पेट्रोल पंप के चक्कर ख़त्म।",
-     "prompt": "A petrol pump attendant in a khaki shirt filling the fuel tank of a red-and-black 1980s motorcycle with a nozzle, the rider sitting on it facing forward, motorcycle seen from its left side, roadside Indian petrol pump, bright noon sun, medium shot, every motorcycle complete and real, both wheels, the tank, seat and engine fully in frame, its headlamp at the front, plain tanks with no brand badge or lettering unless the prompt quotes it, the rider sitting astride the seat facing forward the same way as the headlamp, both hands on the handlebar, both feet on the footpegs, clear air, crisp detail, vivid true-to-life colour",
+     "prompt": "A fuel attendant in a khaki shirt on the left holding a nozzle into the fuel tank of a red-and-black 1980s motorcycle, rider sitting astride facing forward, motorcycle seen from its left side, both wheels visible, roadside hand-pump fuel station, no signboards, bright noon sun, medium shot, sharp focus, natural colour",
      "move": "push",
      "negative": "text, letters, words, logo, brand name, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
      "more": [
       "Close-up of a hand snapping the chrome fuel cap shut, clear air, crisp detail, vivid true-to-life colour",
       "The red-and-black motorcycle riding away down a long open Indian road, every motorcycle complete and real, both wheels, the tank, seat and engine fully in frame, its headlamp at the front, plain tanks with no brand badge or lettering unless the prompt quotes it, the rider sitting astride the seat facing forward the same way as the headlamp, both hands on the handlebar, both feet on the footpegs, clear air, crisp detail, vivid true-to-life colour"
      ],
-     "caption": "मतलब tank भरो, ढक्कन बंद करो, और भूल जाओ। Petrol pump के चक्कर ख़त्म।"
+     "caption": "मतलब tank भरो, ढक्कन बंद करो, और भूल जाओ। Petrol pump के चक्कर ख़त्म।",
+     "seed": 8944
     },
     {
      "vo": "कंपनी का दावा था: एक लीटर में कमाल का माइलेज। उस ज़माने में ये बात किसी जादू से कम नहीं थी.",
-     "prompt": "A red-and-black 1980s motorcycle riding straight past a stone roadside milestone on an empty Indian highway, rider facing forward, motorcycle seen from its left side, long shadows, clear late afternoon, wide shot, every motorcycle complete and real, both wheels, the tank, seat and engine fully in frame, its headlamp at the front, plain tanks with no brand badge or lettering unless the prompt quotes it, the rider sitting astride the seat facing forward the same way as the headlamp, both hands on the handlebar, both feet on the footpegs, clear air, crisp detail, vivid true-to-life colour",
+     "prompt": "A red-and-black 1980s motorcycle riding straight along an empty Indian highway past a plain unmarked stone marker at the roadside, rider facing forward, motorcycle seen from its left side, both wheels visible, long shadows, clear late afternoon, wide shot, sharp focus, natural colour",
      "move": "pan_right",
      "negative": "text, letters, words, logo, brand name, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
      "more": [
       "Close-up of the motorcycle's analog odometer ticking over, sunlight on the glass, clear air, crisp detail, vivid true-to-life colour"
      ],
-     "caption": "Company का दावा था: एक लीटर में कमाल का mileage। उस ज़माने में ये बात किसी जादू से कम नहीं थी."
+     "caption": "Company का दावा था: एक लीटर में कमाल का mileage। उस ज़माने में ये बात किसी जादू से कम नहीं थी.",
+     "seed": 8945
     },
     {
      "vo": "अब सोचिए अस्सी के दशक का एक क्लर्क, जिसकी पूरी सैलरी का हिसाब पेट्रोल के दाम से बिगड़ जाता था।",
@@ -374,7 +380,7 @@
     },
     {
      "vo": "डीलर्स के बाहर लाइनें लगने लगीं, और मोहल्ले में सी डी सौ वाले की अलग इज़्ज़त थी।",
-     "prompt": "A long queue of Indian men outside a small 1980s motorcycle shop whose front reads \"HERO HONDA\", a young Indian salesman with neatly combed hair, pale blue shirt, dark tie, writing names in a thick register at the door, overcast day, wide shot, every motorcycle complete and real, both wheels, the tank, seat and engine fully in frame, its headlamp at the front, plain tanks with no brand badge or lettering unless the prompt quotes it, clear air, crisp detail, vivid true-to-life colour",
+     "prompt": "A long queue of Indian men outside a small 1980s motorcycle shop, a large flat shop board reading \"HERO HONDA\" turned toward the camera, a young Indian salesman with neatly combed hair, pale blue shirt, dark tie, writing names in a thick register at the door, overcast day, wide shot, sharp focus, natural colour",
      "move": "pan_right",
      "negative": "text, letters, words, logo, brand name, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
      "caption": "Dealers के बाहर लाइनें लगने लगीं, और मोहल्ले में CD 100 वाले की अलग इज़्ज़त थी।",
@@ -383,17 +389,19 @@
        "src": "9cca6a599cc7",
        "items": []
       }
-     }
+     },
+     "seed": 8949
     },
     {
      "vo": "होंडा ने दिया इंजन, हीरो ने दिया इंडिया का मार्केट और कस्टमर्स का भरोसा। जोड़ी एकदम परफ़ेक्ट लग रही थी।",
-     "prompt": "A Japanese engineer in a grey factory jacket on the left shaking hands with an Indian manager in a white shirt on the right, a row of new red-and-black motorcycles behind them, clear golden afternoon, medium shot, every motorcycle complete and real, both wheels, the tank, seat and engine fully in frame, its headlamp at the front, plain tanks with no brand badge or lettering unless the prompt quotes it, clear air, crisp detail, vivid true-to-life colour",
+     "prompt": "A Japanese engineer in a grey factory jacket on the left shaking hands with an Indian manager in a white shirt on the right, their clasped hands large in the centre, a row of new complete red-and-black motorcycles behind them, clear afternoon light, neutral white balance, medium shot, sharp focus, natural colour",
      "move": "pull",
      "negative": "text, letters, words, logo, brand name, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
      "more": [
       "Close-up of both men laughing mid-handshake, clear air, crisp detail, vivid true-to-life colour"
      ],
-     "caption": "Honda ने दिया engine, Hero ने दिया India का market और customers का भरोसा। जोड़ी एकदम perfect लग रही थी।"
+     "caption": "Honda ने दिया engine, Hero ने दिया India का market और customers का भरोसा। जोड़ी एकदम perfect लग रही थी।",
+     "seed": 8950
     },
     {
      "vo": "पर इस कामयाबी के साथ एक शर्त भी आई थी, जो तब किसी ने नहीं पढ़ी।",
@@ -631,14 +639,15 @@
     },
     {
      "vo": "और दो हज़ार एक में हीरो होंडा बन गई दुनिया की सबसे बड़ी टू-व्हीलर कंपनी। लुधियाना की साइकिल कंपनी से नंबर वन, सिर्फ़ सत्रह साल में!",
-     "prompt": "Aerial view of a massive Indian motorcycle factory with endless rows of finished motorcycles in the yard at golden hour, trucks lined up to carry them, wide shot, every motorcycle complete and real, both wheels, the tank, seat and engine fully in frame, its headlamp at the front, plain tanks with no brand badge or lettering unless the prompt quotes it, clear air, crisp detail, vivid true-to-life colour",
+     "prompt": "Aerial view of a massive Indian motorcycle factory with endless rows of finished black motorcycles in the yard, trucks lined up to carry them, bright neutral daylight, neutral white balance, wide shot, sharp focus, natural colour",
      "move": "pull",
      "negative": "text, letters, words, logo, brand name, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
      "more": [
       "An old 1950s Indian bicycle and a new black commuter motorcycle side by side in a softly lit factory hall, the silhouette of the older Indian businessman in a white kurta looking at them, face in shadow, every motorcycle complete and real, both wheels, the tank, seat and engine fully in frame, its headlamp at the front, plain tanks with no brand badge or lettering unless the prompt quotes it, clear air, crisp detail, vivid true-to-life colour"
      ],
      "caption": "और 2001 में Hero Honda बन गई दुनिया की सबसे बड़ी two-wheeler company। Ludhiana की cycle company से नंबर 1, सिर्फ़ 17 साल में!",
-     "date": "2001"
+     "date": "2001",
+     "seed": 8962
     },
     {
      "vo": "पर उसी साल एक स्कूटर लॉन्च हुआ। और उस पर नाम था सिर्फ़ होंडा।",
@@ -802,7 +811,7 @@
     },
     {
      "vo": "और हीरो होंडा रुकी भी नहीं। दो हज़ार एक में पैशन, दो हज़ार तीन में करिज़्मा, जवान लड़कों का सपना।",
-     "prompt": "A sleek red 2000s sports motorcycle seen from its left side with its fuel tank reading \"KARIZMA\", parked outside an Indian college gate at night under streetlights, a group of young Indian students staring at it, wide shot, every motorcycle complete and real, both wheels, the tank, seat and engine fully in frame, its headlamp at the front, plain tanks with no brand badge or lettering unless the prompt quotes it, clear air, crisp detail, vivid true-to-life colour",
+     "prompt": "A sleek red 2000s sports motorcycle seen exactly from its left side, a large flat fuel tank reading \"KARIZMA\", parked outside an Indian college gate at night under streetlights, a group of young Indian students staring at it, both wheels visible, wide shot, sharp focus, natural colour",
      "move": "pull",
      "negative": "text, letters, words, logo, brand name, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
      "more": [
@@ -934,7 +943,8 @@
         }
        ]
       }
-     }
+     },
+     "seed": 8966
     },
     {
      "vo": "पर दो हज़ार चार में वो हुआ, जिसका डर था। एच एम एस आई ने अपनी पहली मोटरसाइकिल उतारी: यूनिकॉर्न, एक सौ पचास सीसी।",
@@ -1082,14 +1092,15 @@
     },
     {
      "vo": "दो हज़ार आठ तक हीरो होंडा साल में तीस लाख से ज़्यादा बाइक्स बेच रही थी। पर एच एम एस आई भी हर साल तेज़ी से बढ़ रही थी।",
-     "prompt": "Aerial view of two motorcycle factory yards side by side, the left yard filled with parked black motorcycles, the right yard with silver motorcycles and more trucks arriving, bright daylight, wide shot, every motorcycle complete and real, both wheels, the tank, seat and engine fully in frame, its headlamp at the front, plain tanks with no brand badge or lettering unless the prompt quotes it, clear air, crisp detail, vivid true-to-life colour",
+     "prompt": "Aerial view of two motorcycle factory yards side by side, the left yard filled with parked black motorcycles, the right yard filled only with silver motorcycles and trucks arriving, no cars anywhere, bright daylight, wide shot, sharp focus, natural colour",
      "move": "pan_right",
      "negative": "text, letters, words, logo, brand name, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
      "more": [
       "A second, newer factory yard filling up with white scooters and silver motorcycles, Japanese supervisors watching, every motorcycle complete and real, both wheels, the tank, seat and engine fully in frame, its headlamp at the front, plain tanks with no brand badge or lettering unless the prompt quotes it, clear air, crisp detail, vivid true-to-life colour"
      ],
      "caption": "2008 तक Hero Honda साल में 30 लाख से ज़्यादा bikes बेच रही थी। पर HMSI भी हर साल तेज़ी से बढ़ रही थी।",
-     "date": "2008"
+     "date": "2008",
+     "seed": 8969
     },
     {
      "vo": "सोचिए, आपका पार्टनर आपका साथी भी है, और बगल वाली दुकान में आपका कॉम्पिटिटर भी।",
@@ -1169,7 +1180,7 @@
     },
     {
      "vo": "और ये तब हुआ, जब इंडिया में बिकने वाली हर दूसरी मोटरसाइकिल हीरो होंडा की थी।",
-     "prompt": "A busy Indian highway toll gate packed with black commuter motorcycles in several lanes, riders facing forward, clear winter afternoon, wide shot, every motorcycle complete and real, both wheels, the tank, seat and engine fully in frame, its headlamp at the front, plain tanks with no brand badge or lettering unless the prompt quotes it, the rider sitting astride the seat facing forward the same way as the headlamp, both hands on the handlebar, both feet on the footpegs, clear air, crisp detail, vivid true-to-life colour",
+     "prompt": "A busy Indian highway packed with black commuter motorcycles in several lanes passing a wide open toll barrier, riders facing forward, both wheels and headlamp of each visible, no signs anywhere, clear winter afternoon, wide shot, sharp focus, natural colour",
      "move": "pan_right",
      "negative": "text, letters, words, logo, brand name, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
      "more": [
@@ -1301,7 +1312,8 @@
         }
        ]
       }
-     }
+     },
+     "seed": 8977
     },
     {
      "vo": "डील ये थी: मुंजाल फ़ैमिली होंडा का पूरा छब्बीस प्रतिशत हिस्सा ख़रीदेगी। होंडा का कोई हिस्सा नहीं, कंट्रोल पूरी तरह मुंजाल परिवार के पास।",
@@ -1564,7 +1576,7 @@
     },
     {
      "vo": "उधर एक्टिवा और शाइन के दम पर एच एम एस आई लंबे समय तक इंडिया में नंबर दो रही, और एक्टिवा घर-घर का स्कूटर बना।",
-     "prompt": "A packed Indian city parking area at night full of white scooters and silver motorcycles under streetlights, Indian office-goers walking out, wide shot, every motorcycle complete and real, both wheels, the tank, seat and engine fully in frame, its headlamp at the front, plain tanks with no brand badge or lettering unless the prompt quotes it, clear air, crisp detail, vivid true-to-life colour",
+     "prompt": "A packed Indian city parking area at night full of white scooters and silver motorcycles under streetlights, Indian office-goers walking out toward them, wide shot, sharp focus, natural colour",
      "move": "pull",
      "negative": "text, letters, words, logo, brand name, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
      "more": [
@@ -1696,7 +1708,8 @@
         }
        ]
       }
-     }
+     },
+     "seed": 8990
     },
     {
      "vo": "मतलब दोनों जीते। तो फिर इतनी कामयाब जोड़ी टूटी क्यों? याद है उन्नीस सौ चौरासी के दस्तख़त में छिपी वो शर्तें?",
@@ -1805,7 +1818,7 @@
     },
     {
      "vo": "हीरो ने रखी स्प्लेंडर, फ़ैक्ट्रीज़ और आपकी गली के कस्टमर। होंडा ने रखी इंजन की टेक्नोलॉजी और अपनी कंपनी।",
-     "prompt": "Split picture: on the left a crowded Indian motorcycle shop full of black commuter motorcycles and families, on the right a quiet Japanese engineering lab with an engine on a stand, warm light on the left and cool light on the right, wide shot, every motorcycle complete and real, both wheels, the tank, seat and engine fully in frame, its headlamp at the front, plain tanks with no brand badge or lettering unless the prompt quotes it, clear air, crisp detail, vivid true-to-life colour",
+     "prompt": "Split picture: on the left a crowded Indian motorcycle shop full of black commuter motorcycles and families, on the right a quiet Japanese engineering lab with an engine on a stand, warm light on the left and cool light on the right, wide shot, sharp focus, natural colour",
      "move": "pan_right",
      "negative": "text, letters, words, logo, brand name, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
      "more": [
@@ -1937,7 +1950,8 @@
         }
        ]
       }
-     }
+     },
+     "seed": 9001
     },
     {
      "vo": "पार्टनरशिप का असली सबक यही है: जोड़ी तब तक चलती है, जब तक दोनों के सपने एक ही सड़क पर हों।",
@@ -1987,17 +2001,71 @@
  "voice_approved_at": "2026-11-29 07:34",
  "repaint": {
   "shots": [
-   23,
-   73,
-   83
+   3,
+   10,
+   16,
+   17,
+   25,
+   26,
+   30,
+   31,
+   43,
+   47,
+   50,
+   58,
+   71,
+   82
   ],
-  "thumbs": [],
-  "at": "2026-11-30 07:15"
+  "thumbs": [
+   "shot-10-2.png",
+   "shot-25-2.png",
+   "shot-25-3.png",
+   "shot-26-2.png",
+   "shot-31-2.png",
+   "shot-43-2.png",
+   "shot-47-2.png",
+   "shot-50-2.png",
+   "shot-58-2.png",
+   "shot-71-2.png",
+   "shot-82-2.png"
+  ],
+  "at": "2026-11-30 11:18"
  },
  "shot_qc": {
-  "checked": "2026-11-30T01:58:59Z",
-  "rounds": 1,
-  "left": []
+  "checked": "2026-11-30T04:21:04Z",
+  "rounds": 2,
+  "why": {
+   "3": "strong yellow/orange cast over the whole picture",
+   "10": "the sedan looks modern, not 1980s, and the official with folded hands is missing",
+   "16": "shows one tall stack and loose coins, not two identical equal stacks",
+   "17": "a clock sits where the balance scale should be, with no pans sinking or rising",
+   "25": "no petrol attendant filling the tank, the rider just sits at the pump",
+   "26": "milestone sign carries painted gibberish lettering",
+   "30": "shop front doesn't read HERO HONDA, and the plates are gibberish",
+   "31": "no Japanese engineer and no handshake, just one man among red bikes",
+   "43": "amber/orange cast over the whole yard",
+   "47": "tank doesn't read KARIZMA, and the college gate sign is gibberish",
+   "50": "the right yard holds black cars, not silver motorcycles",
+   "58": "big gibberish toll-gate sign",
+   "71b": "ACTIVA card looks pasted on",
+   "82b": "SPLENDOR label is a white blob pasted on the tank"
+  },
+  "recheck": [
+   "3",
+   "10",
+   "16",
+   "17",
+   "25",
+   "26",
+   "30",
+   "31",
+   "43",
+   "47",
+   "50",
+   "58",
+   "71",
+   "82"
+  ]
  },
  "auto_regen": 3
 }
