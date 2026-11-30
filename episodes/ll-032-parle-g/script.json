@@ -230,14 +230,14 @@
     },
     {
      "vo": "सोचिए ज़रा, जिस मार्केट पर विदेशी कंपनियों का राज था, उसमें बारह लोगों की एक फ़ैमिली उतर रही थी.",
-     "prompt": "A family of a dozen Indian men in white dhotis standing small on a 1920s lane, facing a tall shop window full of towering stacks of shiny imported toffee tins, the front man holding one small jar of hand-made sweets, empty lane, no cars or modern vehicles, bright daylight, sharp focus, wide shot, vivid true-to-life colour",
+     "prompt": "A family of a dozen Indian men in white dhotis seen from the side, standing small on a 1920s lane and looking toward a tall glass window full of towering stacks of shiny imported toffee tins, the front man holding one small jar of hand-made sweets, no lettering anywhere, no cars or modern vehicles, bright daylight, sharp focus, wide shot, vivid true-to-life colour",
      "move": "pan_left",
      "negative": "text, letters, words, logo, brand name, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
      "more": [
       "Close-up of the young Indian factory worker with a thin moustache in a white cotton cap and khaki half-sleeve shirt wiping oil off a machine gear, focused face, bright daylight, clear air, crisp detail, vivid true-to-life colour"
      ],
      "caption": "सोचिए ज़रा, जिस market पर विदेशी companies का राज था, उसमें 12 लोगों की एक family उतर रही थी.",
-     "seed": 8935
+     "seed": 16854
     },
     {
      "vo": "कंपनी का नाम पड़ा इलाके के नाम पर, पारले. और विले पार्ले की ऑरेंज कैंडी बाज़ार तक पहुँची.",
@@ -1087,7 +1087,7 @@
     },
     {
      "vo": "सोचिए, जिस कंपनी में एक साल पहले नौकरियाँ जाने की बात थी, उसी का बिस्कुट मुश्किल वक़्त का सहारा बन गया.",
-     "prompt": "The tired Indian migrant worker in his 30s with a beige towel on his head and a cloth bag on his shoulder, and his small daughter of about 5 in a faded pink frock holding a half-empty yellow packet, arriving at their village, an old Indian grandmother in a white sari hugging the little girl, clear late-afternoon daylight, sharp focus, wide shot, vivid true-to-life colour",
+     "prompt": "The tired Indian migrant worker in his 30s with a beige towel on his head and a cloth bag on his shoulder, standing beside his small daughter of about 5 in a faded pink frock who holds a half-empty yellow packet, the two walking into their village of mud houses, natural clear late-afternoon daylight, no signage, sharp focus, wide shot, vivid true-to-life colour",
      "move": "pull",
      "negative": "text, letters, words, logo, brand name, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
      "more": [
@@ -1100,7 +1100,7 @@
       "l": "2019",
       "r": "2020"
      },
-     "seed": 16909
+     "seed": 24828
     },
     {
      "vo": "पर अब असली सवाल. पाँच रुपये के पैकेट पर इतना बड़ा बिज़नेस चलता कैसे है? प्रॉफ़िट आता कहाँ से?",
@@ -1418,34 +1418,23 @@
  "repaint": {
   "shots": [
    16,
-   22,
-   56,
-   59,
    71
   ],
   "thumbs": [
    "shot-16-2.png",
-   "shot-22-2.png",
-   "shot-59-2.png",
    "shot-71-2.png"
   ],
-  "at": "2026-11-30 11:17"
+  "at": "2026-11-30 11:56"
  },
  "shot_qc": {
-  "checked": "2026-11-30T04:21:40Z",
-  "rounds": 2,
+  "checked": "2026-11-30T06:24:13Z",
+  "rounds": 3,
   "why": {
-   "16": "A modern car with a licence plate is parked at the right edge of a 1920s scene.",
-   "22": "Big painted gibberish lettering ('WERER TAUK') sits on the building behind the 1940s army truck.",
-   "56": "The building isn't North Block, and painted gibberish text ('NORTH OF DALLT') is on its facade.",
-   "59": "Large painted gibberish lettering covers the dark wall at right.",
-   "71": "The line names the migrant's small daughter of about 5. The picture shows an adult woman in red and no child."
+   "16": "Painted gibberish on the big shop sign (\"HANY IMPORTED OIIER\"). The men also face the camera instead of the shop window.",
+   "71": "It doesn't match the line: an old woman holds a toddler, where the line has the father and his 5-year-old daughter. There is also gibberish signage and an orange cast over the picture."
   },
   "recheck": [
    "16",
-   "22",
-   "56",
-   "59",
    "71"
   ]
  },
