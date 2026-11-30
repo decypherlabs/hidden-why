@@ -63,10 +63,17 @@
     },
     {
      "vo": "आज इन्फ़ोसिस में तीन लाख लोग हैं.",
-     "prompt": "Wide aerial view of a vast modern Indian IT campus, glass buildings among green lawns and palm-lined roads, a gate sign reading \"INFOSYS\" at the entrance, thousands of Indian employees walking between blocks, bright clear daylight, realistic cinematic painting, clear air, crisp detail, vivid true-to-life colour",
+     "prompt": "A vast modern Indian IT campus with a large flat gate board facing the camera reading \"INFOSYS\" at the entrance, glass buildings among green lawns and palm-lined roads, thousands of Indian employees walking between blocks, bright clear daylight, wide aerial shot",
      "move": "pan_right",
      "negative": "text, letters, words, logo, brand name, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
-     "caption": "आज Infosys में 3 लाख लोग हैं."
+     "caption": "आज Infosys में 3 लाख लोग हैं.",
+     "words": {
+      "02": {
+       "src": "00bbdd05ad31",
+       "items": []
+      }
+     },
+     "seed": 8921
     },
     {
      "vo": "पर उन्नीस सौ इक्यासी में एक पत्नी ने अपनी सारी बचत, दस हज़ार रुपये,",
@@ -256,14 +263,15 @@
     },
     {
      "vo": "उन्नीस सौ चौहत्तर में उन्होंने जे आर डी टाटा को पोस्टकार्ड लिखकर पूछा था: ये जॉब सिर्फ़ लड़कों के लिए क्यों?",
-     "prompt": "A young Indian woman in a cotton saree with her hair in a plait dropping a postcard into a red Indian pillar letterbox on a 1974 Pune street, side view, face bowed, old buildings behind, clear daylight, medium shot, clear air, crisp detail, vivid true-to-life colour",
+     "prompt": "A young Indian woman in a cotton saree with her hair in a plait standing at a red Indian pillar letterbox on a 1974 Pune street, her own hand holding a postcard at the slot, side view, face bowed, her whole body in frame, old buildings behind, clear daylight, medium shot",
      "move": "push",
      "negative": "text, letters, words, logo, brand name, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
      "more": [
       "Close-up of two older Indian men on the panel exchanging surprised glances, cool overcast light, clear air, crisp detail, vivid true-to-life colour"
      ],
      "caption": "1974 में उन्होंने JRD Tata को postcard लिखकर पूछा था: ये job सिर्फ़ लड़कों के लिए क्यों?",
-     "date": "1974"
+     "date": "1974",
+     "seed": 8940
     },
     {
      "vo": "और सोचिए, वही लड़की सात साल बाद, एक नई कंपनी के पीछे चुपचाप खड़ी थी.",
@@ -294,7 +302,133 @@
       "A tiny empty office room at night, a bare desk, two folding chairs and an empty wall socket where a phone should be, cool blue moonlight through the window, clear air, crisp detail, vivid true-to-life colour"
      ],
      "caption": "2 July 1981. Infosys Consultants Private Limited बन गई. पर काम किस पर करें? न computer था, न telephone.",
-     "date": "2 JULY 1981"
+     "date": "2 JULY 1981",
+     "words": {
+      "24": {
+       "src": "923afacbfbca",
+       "items": [
+        {
+         "text": "INFOSYS",
+         "grid": [
+          [
+           [
+            685.7,
+            516.0
+           ],
+           [
+            707.8,
+            513.9
+           ],
+           [
+            730.2,
+            511.7
+           ],
+           [
+            752.5,
+            509.5
+           ],
+           [
+            774.2,
+            507.4
+           ],
+           [
+            796.2,
+            505.3
+           ],
+           [
+            818.1,
+            503.2
+           ]
+          ],
+          [
+           [
+            685.8,
+            521.5
+           ],
+           [
+            707.9,
+            520.0
+           ],
+           [
+            730.3,
+            518.5
+           ],
+           [
+            752.5,
+            517.1
+           ],
+           [
+            774.2,
+            515.7
+           ],
+           [
+            796.1,
+            514.2
+           ],
+           [
+            817.8,
+            512.8
+           ]
+          ],
+          [
+           [
+            685.9,
+            526.9
+           ],
+           [
+            708.0,
+            526.2
+           ],
+           [
+            730.3,
+            525.4
+           ],
+           [
+            752.5,
+            524.6
+           ],
+           [
+            774.1,
+            523.8
+           ],
+           [
+            795.9,
+            523.1
+           ],
+           [
+            817.6,
+            522.3
+           ]
+          ]
+         ],
+         "style": "sign",
+         "color": "#3a2a10",
+         "corners": [
+          [
+           676,
+           500
+          ],
+          [
+           827,
+           499
+          ],
+          [
+           826,
+           537
+          ],
+          [
+           677,
+           539
+          ]
+         ],
+         "band": [
+          0.15,
+          0.85
+         ]
+        }
+       ]
+      }
+     }
     }
    ]
   },
@@ -944,7 +1078,7 @@
     },
     {
      "vo": "दो हज़ार चार तक रेवेन्यू एक बिलियन डॉलर पार कर चुका था. तेईस साल पहले की एक अलमारी से, सोचो!",
-     "prompt": "A grey steel almirah from the 1981 flat standing alone in the glass lobby of a giant modern office tower, crisp morning daylight, wide shot, clear air, crisp detail, vivid true-to-life colour",
+     "prompt": "A grey steel almirah from the 1981 flat standing alone, large at centre, in the glass lobby of a giant modern office tower, its door slightly open, crisp morning daylight, wide shot",
      "move": "pull",
      "negative": "text, letters, words, logo, brand name, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
      "more": [
@@ -956,7 +1090,8 @@
       "right": "79",
       "l": "1981: अलमारी",
       "r": "2004: $1 BILLION"
-     }
+     },
+     "seed": 8998
     },
     {
      "vo": "लेकिन इस पूरी कहानी में एक नाम, हर जश्न से ग़ायब था. वही, जिसने पहले दस हज़ार रुपये दिए थे.",
@@ -1148,5 +1283,31 @@
  "released_at": "2026-11-30 09:31",
  "voice_requested": "voice-ll-033-infosys-10000-223679fc9d",
  "voice_ok": "voice-ll-033-infosys-10000-223679fc9d",
- "voice_approved_at": "2026-11-30 10:09"
+ "voice_approved_at": "2026-11-30 10:09",
+ "repaint": {
+  "shots": [
+   2,
+   21,
+   79
+  ],
+  "thumbs": [
+   "shot-21-2.png",
+   "shot-79-2.png"
+  ],
+  "at": "2026-11-30 11:16"
+ },
+ "shot_qc": {
+  "checked": "2026-11-30T05:37:10Z",
+  "rounds": 1,
+  "why": {
+   "21": "A disembodied hand and arm comes out of the postbox slot, separate from the woman, so a hand has no body. She is not the one posting the card.",
+   "79": "The line is about the 1981 grey steel almirah, but the picture is an empty glass office lobby and no almirah is in it.",
+   "2": "no blank surface for its words"
+  },
+  "recheck": [
+   "2",
+   "21",
+   "79"
+  ]
+ }
 }
