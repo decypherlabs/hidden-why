@@ -15,9 +15,10 @@
    "shots": [
     {
      "vo": "-",
-     "prompt": "a quiet American suburban street on a sunny morning, wooden houses with white siding and green lawns, a yellow school bus at the curb, wide shot",
+     "prompt": "A bright yellow school bus parked at the curb of a quiet American suburban street, plain yellow body with no lettering, wooden houses with white siding and green lawns behind it, bus seen exactly from its left side with the front on the right, bright morning sun, sharp focus throughout, wide shot",
      "move": "push",
-     "negative": "text, letters, words, logo, brand name, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry"
+     "negative": "text, letters, words, logo, brand name, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
+     "seed": 8920
     },
     {
      "vo": "-",
@@ -27,5 +28,22 @@
     }
    ]
   }
- ]
+ ],
+ "repaint": {
+  "shots": [
+   1
+  ],
+  "thumbs": [],
+  "at": "2026-12-01 04:24"
+ },
+ "shot_qc": {
+  "checked": "2026-11-28T03:55:48Z",
+  "rounds": 1,
+  "why": {
+   "1": "Painted-in text: the bus has \"SCHOOL BUS\" lettering on it. The edit adds its own text."
+  },
+  "recheck": [
+   "1"
+  ]
+ }
 }
