@@ -6,6 +6,7 @@
  "lang": "hi",
  "words_in_edit": true,
  "approved": true,
+ "paint_hold": true,
  "review": "auto",
  "voice_review": true,
  "title": "Track Circuit कैसे काम करता है: पटरी को कैसे पता चलता है कि ट्रेन खड़ी है? 🚆",
@@ -40,14 +41,30 @@
      "vo": "सोचिए, आपकी ट्रेन किसी सुनसान जगह रुकी है।",
      "prompt": "A young passenger leaning toward the open window bars of an Indian sleeper coach, looking out at empty dry scrubland where the train stands still, no buildings in sight, young man in a blue shirt, bright afternoon sun, medium shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
      "move": "push",
-     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "photo": {
+      "src": "https://pixabay.com/get/g3b07652ebd9c916f57bd9c087e5d8666722a8a0424eca2e575f447ea095af58ab42709ba809c7212d546a13d146b199b9b684e20dcf79a5d86db1e80396059e3_1280.jpg",
+      "w": 5760,
+      "h": 3840,
+      "credit": "Pixabay (KIMDAEJEUNG)",
+      "page": "https://pixabay.com/photos/tunnel-railroad-dark-rail-railway-5840091/",
+      "card": 0.72
+     }
     },
     {
      "vo": "न स्टेशन, न आदमी। फिर भी पीछे का सिग्नल लाल हो गया।",
      "prompt": "A red colour light signal glowing red beside an empty railway line through open countryside, the tail of a standing passenger train small in the distance ahead, no people, bright morning sun, wide shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
      "move": "pan_right",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
-     "caption": "न स्टेशन, न आदमी। फिर भी पीछे का signal लाल हो गया।"
+     "caption": "न स्टेशन, न आदमी। फिर भी पीछे का signal लाल हो गया।",
+     "photo": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Red_signal%2C_Holmwood_railway_station%2C_Surrey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "w": 1886,
+      "h": 2515,
+      "credit": "Red signal, Holmwood railway station, Surrey.jpg by Mertbiol, CC0, Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Red_signal,_Holmwood_railway_station,_Surrey.jpg",
+      "card": 0.72
+     }
     },
     {
      "vo": "ट्रैक सर्किट कैसे जानता है कि पटरी पर ट्रेन खड़ी है,",
@@ -74,7 +91,15 @@
      "prompt": "A single ordinary AA pencil cell battery lying on top of a steel rail head beside grey ballast stones, large and centred, bright daylight, sharp close-up, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
      "move": "pan_right",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
-     "caption": "जवाब छिपा है सिर्फ़ 2 volt के करंट में, जो पेंसिल सेल जितना कमज़ोर है।"
+     "caption": "जवाब छिपा है सिर्फ़ 2 volt के करंट में, जो पेंसिल सेल जितना कमज़ोर है।",
+     "photo": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/13/18650%2C_AA%2C_and_AAA_battery_with_penny.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "w": 1239,
+      "h": 1964,
+      "credit": "18650, AA, and AAA battery with penny.jpg by JayCubby, CC BY-SA 4.0, Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:18650,_AA,_and_AAA_battery_with_penny.jpg",
+      "card": 0.5
+     }
     },
     {
      "vo": "ये दोनों पटरियाँ सिर्फ़ रास्ता नहीं, बिजली के तार भी हैं।",
@@ -94,7 +119,15 @@
      "prompt": "A colour light signal beside an Indian railway track glowing bright red, large in frame, a train standing on the line beyond it, dusk light, medium shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
      "move": "push",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
-     "caption": "और सबसे अजीब बात: ये करंट रुके, तो signal लाल होता है, हरा नहीं।"
+     "caption": "और सबसे अजीब बात: ये करंट रुके, तो signal लाल होता है, हरा नहीं।",
+     "photo": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/6a/NSW_Single_Aspect_Rail_Signal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "w": 1920,
+      "h": 2560,
+      "credit": "NSW Single Aspect Rail Signal.jpg by Geez-oz, CC BY-SA 3.0, Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:NSW_Single_Aspect_Rail_Signal.jpg",
+      "card": 0.72
+     }
     },
     {
      "vo": "रेलवे ने इसे जानबूझकर उल्टा बनाया है।",
@@ -158,7 +191,15 @@
      "vo": "रॉबिन्सन ने सोचा, क्यों न पटरी ख़ुद बताए कि उस पर ट्रेन है? और पटरी से बात करने का ज़रिया बनी बिजली।",
      "prompt": "The young engineer with short brown hair and dark waistcoat bent over a wooden workbench, copper wires and a glass battery jar in front of him, a lit oil lamp, warm lamp light, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
      "move": "pull",
-     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "photo": {
+      "src": "https://pixabay.com/get/g71f833dc851cc74418049dfed9ac2ae47aa4c5e69c2a9e4aa8ce0b139ea96737da5603b416f7962539ffb73f917d5e4e5bf2735c01aeed3566719e3f8b09be9f_1280.jpg",
+      "w": 6000,
+      "h": 4000,
+      "credit": "Pixabay (Van3ssa_)",
+      "page": "https://pixabay.com/photos/railway-train-tracks-sunset-5248195/",
+      "card": 0.72
+     }
     },
     {
      "vo": "अठारह सौ सत्तर में, न्यूयॉर्क की एक प्रदर्शनी में, उन्होंने अपना पहला मॉडल दिखाया। करंट तभी बहता, जब ट्रेन आकर सर्किट पूरा करे। तब सिग्नल बदलता।",
@@ -178,14 +219,30 @@
      "prompt": "A snapped copper wire hanging loose from a rail beside an 1870s track, a cracked glass battery jar lying large on the ground in front, overcast daylight, medium shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
      "move": "pan_right",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
-     "caption": "सोचिए, कहीं तार टूट गया, या battery मर गई। अब ट्रेन आएगी, पर करंट बहेगा ही नहीं।"
+     "caption": "सोचिए, कहीं तार टूट गया, या battery मर गई। अब ट्रेन आएगी, पर करंट बहेगा ही नहीं।",
+     "photo": {
+      "src": "https://pixabay.com/get/ge00cf713b04021ad0c5c58c61f0836b8bce56ffb66fcd35de614a5eeb45194b428d9041bddf60d230369bc2097bca065c653557bf0396f87f046e14d4faddf5d_1280.jpg",
+      "w": 2639,
+      "h": 1466,
+      "credit": "Pixabay (moritz320)",
+      "page": "https://pixabay.com/photos/pencil-fracture-broken-cracks-1203977/",
+      "card": 0.72
+     }
     },
     {
      "vo": "कोई सिग्नल नहीं बदलेगा। और इस ख़ामोशी का मतलब निकलेगा: रास्ता साफ़। पीछे वाली ट्रेन पूरी रफ़्तार से आ जाएगी।",
      "prompt": "An 1870s steam locomotive speeding along a curve toward another steam train standing on the same track far ahead, smoke streaming, the standing train small on the right, bright daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
      "move": "pull",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
-     "caption": "कोई signal नहीं बदलेगा। और इस ख़ामोशी का मतलब निकलेगा: रास्ता साफ़। पीछे वाली ट्रेन पूरी रफ़्तार से आ जाएगी।"
+     "caption": "कोई signal नहीं बदलेगा। और इस ख़ामोशी का मतलब निकलेगा: रास्ता साफ़। पीछे वाली ट्रेन पूरी रफ़्तार से आ जाएगी।",
+     "photo": {
+      "src": "https://pixabay.com/get/g29b767a5f0bedeee992f439b6dd7008fbd200fcdef731460507915bef0be5cd2d20fa71b24cf0020e40e53b359f60263941b325f429a8deb5a42ee944269ae32_1280.jpg",
+      "w": 5760,
+      "h": 3840,
+      "credit": "Pixabay (KIMDAEJEUNG)",
+      "page": "https://pixabay.com/photos/tunnel-railroad-dark-rail-railway-5840091/",
+      "card": 0.72
+     }
     },
     {
      "vo": "तो रॉबिन्सन ने पूरी सोच उल्टी कर दी। करंट हमेशा बहेगा। ट्रेन आएगी, तो करंट रुकेगा।",
@@ -198,7 +255,15 @@
      "prompt": "An 1870s railway signal arm raised in the danger position on a wooden post beside the track, a steam locomotive stopped on the line behind it, large and clear, evening light, medium-wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
      "move": "push",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
-     "caption": "अब कुछ भी बिगड़े, battery ख़त्म हो, तार चोरी हो, relay ख़राब हो, नतीजा एक ही: signal लाल।"
+     "caption": "अब कुछ भी बिगड़े, battery ख़त्म हो, तार चोरी हो, relay ख़राब हो, नतीजा एक ही: signal लाल।",
+     "photo": {
+      "src": "https://pixabay.com/get/ga8229e2e5e711076ce03b89e0841817a629d458042f0241af725f4e8bd657908d0b55d74b5c8512887de3d0068c6f2097ff95b8ba82569d0609ee43838ea3280_1280.jpg",
+      "w": 4288,
+      "h": 2848,
+      "credit": "Pixabay (wal_172619)",
+      "page": "https://pixabay.com/photos/lamps-headlights-lighting-7570568/",
+      "card": 0.72
+     }
     },
     {
      "vo": "रेलवे इसे कहता है फ़ेल-सेफ़: मशीन बिगड़े, तो ख़तरा बताए। बीस अगस्त अठारह सौ बहत्तर को इस आइडिया को पेटेंट मिला।",
@@ -267,35 +332,68 @@
      "prompt": "A colour light signal glowing bright green beside an empty straight Indian track, large in frame, clear sky, bright morning sun, medium shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
      "move": "pan_right",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
-     "caption": "रेलवे की भाषा में अब relay 'pick up' है। मतलब पटरी का ये टुकड़ा खाली है, और आगे का signal हरा हो सकता है।"
+     "caption": "रेलवे की भाषा में अब relay 'pick up' है। मतलब पटरी का ये टुकड़ा खाली है, और आगे का signal हरा हो सकता है।",
+     "photo": {
+      "src": "https://pixabay.com/get/ga1d4ca3b87afff571b135056390a3c6bd6ca512700d6b0ac1dceee54c5fb195903033984461bab397a4869c4cc919cef9f8e92d9915df22c2400f062f29df33e_1280.jpg",
+      "w": 6000,
+      "h": 4000,
+      "credit": "Pixabay (Alexei_other)",
+      "page": "https://pixabay.com/photos/railway-traffic-light-green-4507579/",
+      "card": 0.72
+     }
     },
     {
      "vo": "पर पूरी लाइन एक सर्किट नहीं होती। उसे छोटे-छोटे टुकड़ों में बाँटा जाता है, और हर टुकड़े का अपना सिग्नल होता है।",
      "prompt": "A long straight Indian railway line across green fields seen from above, signals standing at regular intervals along it, bright afternoon sun, aerial wide shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
      "move": "pull",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
-     "caption": "पर पूरी लाइन एक circuit नहीं होती। उसे छोटे-छोटे टुकड़ों में बाँटा जाता है, और हर टुकड़े का अपना signal होता है।"
+     "caption": "पर पूरी लाइन एक circuit नहीं होती। उसे छोटे-छोटे टुकड़ों में बाँटा जाता है, और हर टुकड़े का अपना signal होता है।",
+     "photo": {
+      "src": "https://pixabay.com/get/ge6fef8ceff993f722777d3e9755d2429dc8d43d206be1609254e4ba57d9bc3059b91330f975366c98a9490a4e197388ba24a7e6ae4d0fe1cd4feed3f9b67e377_1280.jpg",
+      "w": 4608,
+      "h": 3072,
+      "credit": "Pixabay (652234)",
+      "page": "https://pixabay.com/photos/railway-tracks-railway-railroad-3455169/",
+      "card": 0.72
+     }
     },
     {
      "vo": "बाँटने के लिए जोड़ पर इन्सुलेटेड जॉइंट लगता है। दो पटरियों के सिरों के बीच एक पतली परत, जो करंट को रोक देती है।",
-     "prompt": "Close-up of an insulated rail joint on an Indian track, a thin white insulating gap between the two rail ends, steel fishplates and bolts holding them, bright daylight, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
-     "move": "pan_left",
-     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
-     "caption": "बाँटने के लिए जोड़ पर insulated joint लगता है। दो पटरियों के सिरों के बीच एक पतली परत, जो करंट को रोक देती है।"
+     "clip": {
+      "id": 3639,
+      "tags": "rails, drive train, train, track, railroads, railroad, rail, transport, station, platform, rail transport, railroad track, locomotive, traffic, trains, 60fps",
+      "page": "https://pixabay.com/videos/id-3639/"
+     }
     },
     {
      "vo": "कई नई लाइनों पर ये जोड़ मज़बूत गोंद से चिपके होते हैं। कुछ सर्किट तो अलग-अलग फ़्रीक्वेंसी के करंट से, बिना किसी जोड़ के, टुकड़े बाँट लेते हैं।",
      "prompt": "A smooth glued rail joint on a modern Indian line, the two rail ends bonded with a thin dark seam, fishplates glued on, concrete sleepers, bright daylight, close-up, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
      "move": "push",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
-     "caption": "कई नई लाइनों पर ये जोड़ मज़बूत गोंद से चिपके होते हैं। कुछ circuit तो अलग-अलग frequency के करंट से, बिना किसी जोड़ के, टुकड़े बाँट लेते हैं।"
+     "caption": "कई नई लाइनों पर ये जोड़ मज़बूत गोंद से चिपके होते हैं। कुछ circuit तो अलग-अलग frequency के करंट से, बिना किसी जोड़ के, टुकड़े बाँट लेते हैं।",
+     "photo": {
+      "src": "https://pixabay.com/get/g2795e4ce7aaf2f0013cfde36df8514eb220147989d7c9f0c3f1ca947a5c54b6789ebe05636649cce491f7185c3e2e6100a8c910d2f2231232f312ed3a058371d_1280.jpg",
+      "w": 6000,
+      "h": 4000,
+      "credit": "Pixabay (Alexei_other)",
+      "page": "https://pixabay.com/photos/narrow-gauge-railroad-rails-rusty-4916729/",
+      "card": 0.72
+     }
     },
     {
      "vo": "हर टुकड़े की अपनी बैटरी, अपना रिले, अपना सिग्नल।",
      "prompt": "Two railway signalling technicians in grey uniforms crouching beside a grey trackside box next to an insulated rail joint, one opening the box, bright daylight, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
      "move": "pan_right",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
-     "caption": "हर टुकड़े की अपनी battery, अपना relay, अपना signal।"
+     "caption": "हर टुकड़े की अपनी battery, अपना relay, अपना signal।",
+     "photo": {
+      "src": "https://pixabay.com/get/g61a2c8091b18d5130c15fa1d4ee8b155e2e4eda0de6c0a3104c5036cc758edaa564f1a272a544be885d94c0b48c6d1f76664abb8e3ce530c637459860e80a1d1_1280.jpg",
+      "w": 5161,
+      "h": 3441,
+      "credit": "Pixabay (UnFlOb)",
+      "page": "https://pixabay.com/photos/switch-technology-data-the-internet-3199563/",
+      "card": 0.72
+     }
     },
     {
      "vo": "अब ट्रेन आती है। इंजन का पहला पहिया जॉइंट पार करता है।",
@@ -336,14 +434,30 @@
      "prompt": "Railway points at an Indian station yard, the moving switch rails and the grey point machine beside them, tracks splitting in two, bright daylight, wide shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
      "move": "pull",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
-     "caption": "स्टेशन के पास पटरी बदलने वाले point होते हैं। वही, जो ट्रेन को एक लाइन से दूसरी पर ले जाते हैं।"
+     "caption": "स्टेशन के पास पटरी बदलने वाले point होते हैं। वही, जो ट्रेन को एक लाइन से दूसरी पर ले जाते हैं।",
+     "photo": {
+      "src": "https://pixabay.com/get/gbaf354a14c7fc67907c64f4ce498208d9cd69244c5b4c1f6675066aa66de0416fe86854e4ac7757be65031c3b418566e1e8836854e3a144ab683c3c124ad4582_1280.jpg",
+      "w": 4288,
+      "h": 2848,
+      "credit": "Pixabay (Istvan_Karoly_Bocs)",
+      "page": "https://pixabay.com/photos/bill-of-exchange-track-rail-7498921/",
+      "card": 0.72
+     }
     },
     {
      "vo": "सोचिए, ट्रेन ठीक पॉइंट के ऊपर से गुज़र रही है, और उसी वक़्त कोई पॉइंट घुमा दे।",
      "prompt": "The wheels of a passenger coach bogie rolling over railway points where the track splits, seen from a low side angle, bright daylight, medium shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
      "move": "pan_left",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
-     "caption": "सोचिए, ट्रेन ठीक point के ऊपर से गुज़र रही है, और उसी वक़्त कोई point घुमा दे।"
+     "caption": "सोचिए, ट्रेन ठीक point के ऊपर से गुज़र रही है, और उसी वक़्त कोई point घुमा दे।",
+     "photo": {
+      "src": "https://pixabay.com/get/g24d9f1df7db01a3df23dd35be693edb53a1aa6b612f9dc050bfc1e6e468fa1866c39c30a48ab47372b4401c6ac26aae3e368122a7eecd02c1148ae1798a518ac_1280.jpg",
+      "w": 3872,
+      "h": 2592,
+      "credit": "Pixabay (Skibka)",
+      "page": "https://pixabay.com/photos/author-skibka-4494260/",
+      "card": 0.72
+     }
     },
     {
      "vo": "आधे डिब्बे एक लाइन पर, आधे दूसरी पर। ट्रेन पटरी से उतर जाएगी।",
@@ -363,7 +477,15 @@
      "prompt": "An Indian station master in a white uniform sitting at a control desk with a large rotary control knob and a row of lit lamps, his hand on the knob, looking out of a window at the yard, warm indoor light, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
      "move": "pull",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
-     "caption": "केबिन में बैठा आदमी बटन दबाए, तब भी नहीं। मशीन ख़ुद ताला लगा देती है। ये interlocking का हिस्सा है।"
+     "caption": "केबिन में बैठा आदमी बटन दबाए, तब भी नहीं। मशीन ख़ुद ताला लगा देती है। ये interlocking का हिस्सा है।",
+     "photo": {
+      "src": "https://pixabay.com/get/g67d4437addacc8455dc48ad49d87739997654b9140c2121a47d9c70bcb678c4364c6454c1363cf8bfcbf11ed08086ea16d341f44d00c4a86c65513ec1fa2721c_1280.jpg",
+      "w": 4608,
+      "h": 3072,
+      "credit": "Pixabay (652234)",
+      "page": "https://pixabay.com/photos/railway-tracks-railway-railroad-3455169/",
+      "card": 0.72
+     }
     },
     {
      "vo": "यानी दो वोल्ट का एक छोटा सा करंट तय करता है कि हज़ारों टन की ट्रेन के नीचे लोहा हिले या नहीं।",
@@ -422,9 +544,11 @@
     },
     {
      "vo": "लंबी जुड़ी हुई पटरी इतनी खिंच जाती है कि कभी-कभी चटककर टूट जाती है।",
-     "prompt": "A steel rail on a North Indian line in winter with a clean crack across it, white frost on the grey ballast, foggy cold morning light, medium close-up, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
-     "move": "pan_left",
-     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+     "clip": {
+      "id": 142723,
+      "tags": "tracks, railroad tracks, train, rail, railway road, rails, locomotive, autumn",
+      "page": "https://pixabay.com/videos/id-142723/"
+     }
     },
     {
      "vo": "दरार कई बार बाल जितनी पतली होती है। और एक सौ तीस किलोमीटर प्रति घंटे की ट्रेन हर सेकंड छत्तीस मीटर दौड़ती है।",
@@ -438,7 +562,15 @@
      "prompt": "A long view along an Indian track toward a distant grey cable box, a cracked rail large in the foreground, bright daylight, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
      "move": "pan_right",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
-     "caption": "पर याद कीजिए, करंट इसी पटरी पर दौड़कर relay तक जाता है।"
+     "caption": "पर याद कीजिए, करंट इसी पटरी पर दौड़कर relay तक जाता है।",
+     "photo": {
+      "src": "https://pixabay.com/get/gb3c38caba189e49719c1e2371c79e5457fd12b0fc1cacc326cc041a482110aad1b40fa2af0456ae34e06d4da2fdc342ed6d5140c9d1b7618eb9ca8627d37b1ae_1280.jpg",
+      "w": 6000,
+      "h": 2639,
+      "credit": "Pixabay (anncapictures)",
+      "page": "https://pixabay.com/photos/rails-track-railway-line-2476467/",
+      "card": 0.72
+     }
     },
     {
      "vo": "पटरी पूरी टूटी, तो करंट का रास्ता भी टूटा। रिले तक कुछ नहीं पहुँचता।",
@@ -459,20 +591,44 @@
      "prompt": "An Indian station master in a white uniform holding a telephone to his ear in a small office, worried face, a control panel with a red lit section behind him, warm indoor light, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
      "move": "push",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
-     "caption": "स्टेशन मास्टर के सामने वो टुकड़ा 'occupied' दिखता है। पर उस पर कोई ट्रेन है ही नहीं।"
+     "caption": "स्टेशन मास्टर के सामने वो टुकड़ा 'occupied' दिखता है। पर उस पर कोई ट्रेन है ही नहीं।",
+     "photo": {
+      "src": "https://pixabay.com/get/g885055c833a554a91eae2a69f8e57b4b9e7b319db6d9fc109f61af872496d7195df5be91c1495c691796f4a4c7cc54782f56e336d5ae9ecd07cdfbf1e2b3f5ea_1280.jpg",
+      "w": 5332,
+      "h": 3555,
+      "credit": "Pixabay (Pexels)",
+      "page": "https://pixabay.com/photos/controls-indoors-room-computer-1853330/",
+      "card": 0.72
+     }
     },
     {
      "vo": "यही इशारा है कि कुछ गड़बड़ है। ट्रैकमेन की टीम उस टुकड़े की ओर भेजी जाती है।",
      "prompt": "Four Indian railway trackmen in orange vests walking fast along the line carrying iron tools, seen from the side, bright morning sun, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
      "move": "pan_right",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
-     "caption": "यही इशारा है कि कुछ गड़बड़ है। trackmen की टीम उस टुकड़े की ओर भेजी जाती है।"
+     "caption": "यही इशारा है कि कुछ गड़बड़ है। trackmen की टीम उस टुकड़े की ओर भेजी जाती है।",
+     "photo": {
+      "src": "https://pixabay.com/get/g50ed4d71240e6399aae5a2dc55792b85120c4eed370658fea882716ea1a2ee859040498c27d140916cbbbee855659270685ae841a23618fab5cde17d288b2222_1280.jpg",
+      "w": 7087,
+      "h": 4724,
+      "credit": "Pixabay (Javad_esmaeili)",
+      "page": "https://pixabay.com/photos/railway-workers-men-railway-7351185/",
+      "card": 0.72
+     }
     },
     {
      "vo": "और वहाँ उन्हें मिलती है टूटी पटरी, जिस पर कुछ ही देर में सैकड़ों यात्रियों वाली ट्रेन दौड़ने वाली थी।",
      "prompt": "Indian trackmen in orange vests kneeling beside a broken rail, one pointing at the crack, the others looking, bright daylight, medium shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
      "move": "pull",
-     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "photo": {
+      "src": "https://pixabay.com/get/gc26bfcbb96bb8dc16955bbed658a11abd1bba3f4b14274d8d7318e7c65dcac631e51f3e11d184131b3ea7b54a38fb76d0b48d22852a03ab426c7faf1b97eb409_1280.jpg",
+      "w": 3500,
+      "h": 2333,
+      "credit": "Pixabay (pixifant)",
+      "page": "https://pixabay.com/photos/railway-rocks-sunset-sun-sunlight-1555348/",
+      "card": 0.72
+     }
     },
     {
      "vo": "हर दरार नहीं पकड़ी जाती। पर पूरी टूटी पटरी पर ये ख़ामोश करंट अक्सर पहली चेतावनी बनता है।",
@@ -497,7 +653,15 @@
      "prompt": "A quiet Indian railway siding with weeds growing between the sleepers and rusty rails, no train, bright afternoon sun, wide shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
      "move": "pan_right",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
-     "caption": "कुछ पटरियों पर दिन में बस एक-दो ट्रेनें चलती हैं। जैसे कोई siding, या कम इस्तेमाल वाली लाइन।"
+     "caption": "कुछ पटरियों पर दिन में बस एक-दो ट्रेनें चलती हैं। जैसे कोई siding, या कम इस्तेमाल वाली लाइन।",
+     "photo": {
+      "src": "https://pixabay.com/get/g779f617f08f06865c917f9e8ac3491ea4446edac8c2d112e64932ddf465b52ebe97eb60728d859809e6c619c8c0d66232e1cbca62ee27b6976ef4fbca19a3975_1280.jpg",
+      "w": 6000,
+      "h": 4000,
+      "credit": "Pixabay (10512837)",
+      "page": "https://pixabay.com/photos/route-connection-locomotive-shed-6885605/",
+      "card": 0.72
+     }
     },
     {
      "vo": "वहाँ पटरी के ऊपर ज़ंग की परत जम जाती है। और ज़ंग बिजली को ठीक से बहने नहीं देता।",
@@ -509,27 +673,59 @@
      "vo": "एक मालगाड़ी आकर खड़ी होती है। पहिया पटरी पर टिका है, पर पहिये और पटरी के बीच ज़ंग।",
      "prompt": "An Indian freight wagon wheel resting on a rusty rail on a siding, a visible layer of orange rust between wheel and rail, bright daylight, close-up, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
      "move": "pan_left",
-     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "photo": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Freight_NMG_%28new_modified_goods%29_train_at_Pithapuram_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "w": 1257,
+      "h": 943,
+      "credit": "Freight NMG (new modified goods) train at Pithapuram 01.jpg by Adityamadhav83, CC BY-SA 3.0, Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Freight_NMG_(new_modified_goods)_train_at_Pithapuram_01.jpg",
+      "card": 0.5
+     }
     },
     {
      "vo": "करंट पहियों में घुस ही नहीं पाता। वो पहले की तरह आराम से रिले तक पहुँचता रहता है।",
      "prompt": "The wheels of a goods wagon on rusty rails seen low, a grey trackside cable box beyond them, bright daylight, medium shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
      "move": "push",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
-     "caption": "करंट पहियों में घुस ही नहीं पाता। वो पहले की तरह आराम से relay तक पहुँचता रहता है।"
+     "caption": "करंट पहियों में घुस ही नहीं पाता। वो पहले की तरह आराम से relay तक पहुँचता रहता है।",
+     "photo": {
+      "src": "https://pixabay.com/get/gd79596506af8daf4f1f4f529a20f06906b63b8233df5117731f70cec2e87c650434130974e7ca3282d93d5eac0499e397b0315d3bb234bad0410371a49960d69_1280.jpg",
+      "w": 3500,
+      "h": 2333,
+      "credit": "Pixabay (TheDigitalArtist)",
+      "page": "https://pixabay.com/photos/railway-track-abandoned-railroad-2049394/",
+      "card": 0.72
+     }
     },
     {
      "vo": "रिले खिंचा रहता है। उसके हिसाब से टुकड़ा खाली है।",
      "prompt": "A railway relay in its clear case with the metal armature still pulled up and contacts closed, a green lamp glowing behind it, bright light, macro close-up, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
      "move": "pan_right",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
-     "caption": "relay खिंचा रहता है। उसके हिसाब से टुकड़ा खाली है।"
+     "caption": "relay खिंचा रहता है। उसके हिसाब से टुकड़ा खाली है।",
+     "photo": {
+      "src": "https://pixabay.com/get/g980ab538ec3aa0f1ff2a85498e1dee61d6d7d8e5e0fb15a8a9ee0753cdba51fa5fedafa4877c868c4bdd8e96f487b2facb2cc2255ef4885b8b6f8b5ba8be834b_1280.jpg",
+      "w": 3500,
+      "h": 2333,
+      "credit": "Pixabay (pixifant)",
+      "page": "https://pixabay.com/photos/railway-rocks-sunset-sun-sunlight-1555348/",
+      "card": 0.72
+     }
     },
     {
      "vo": "मतलब ट्रेन खड़ी है, पर सिस्टम के लिए ग़ायब। ये सबसे ख़तरनाक हालत है।",
      "prompt": "A goods train standing on a rusty siding, a colour light signal behind it glowing green, clear and large, bright daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
      "move": "pull",
-     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "photo": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/9f/60227_WAG12_locomotive_with_a_freight_train_at_Bharathnagar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "w": 1345,
+      "h": 821,
+      "credit": "60227 WAG12 locomotive with a freight train at Bharathnagar.jpg by Adityamadhav83, CC BY-SA 4.0, Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:60227_WAG12_locomotive_with_a_freight_train_at_Bharathnagar.jpg",
+      "card": 0.5
+     }
     },
     {
      "vo": "यही धोखा सूखे पत्तों, रेत, या बहुत हल्की गाड़ी से भी हो सकता है।",
@@ -542,7 +738,15 @@
      "prompt": "An Indian electric locomotive under overhead wires on an electrified line, the thick overhead wire and its masts clear, bright daylight, wide shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
      "move": "push",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
-     "caption": "फिर एक और मुश्किल। ऊपर 25,000 volt के तार, और बिजली वाली ट्रेन का करंट इन्हीं पटरियों से लौटता है।"
+     "caption": "फिर एक और मुश्किल। ऊपर 25,000 volt के तार, और बिजली वाली ट्रेन का करंट इन्हीं पटरियों से लौटता है।",
+     "photo": {
+      "src": "https://pixabay.com/get/g3c54354be044da827cf243ea8c6208315e8ce50130772f4aadd710bbe8e0c7cea057dd1d4642857de35c38cbef301cbe04e828258851a5a704f21685743c5bc6_1280.jpg",
+      "w": 3993,
+      "h": 1997,
+      "credit": "Pixabay (Jolanda66)",
+      "page": "https://pixabay.com/photos/railway-bridge-train-red-clouds-10299570/",
+      "card": 0.72
+     }
     },
     {
      "vo": "उस भारी करंट के शोर में रिले को अपना दो वोल्ट का करंट पहचानना है। इसलिए ऐसी लाइनों पर ख़ास सर्किट लगते हैं।",
@@ -556,14 +760,30 @@
      "prompt": "A grey axle counter sensor clamped to the side of a steel rail on an Indian track, bright daylight, close-up, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
      "move": "pull",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
-     "caption": "और इसीलिए Indian Railways कई जगह एक और तरीका भी लगाती है: axle counter।"
+     "caption": "और इसीलिए Indian Railways कई जगह एक और तरीका भी लगाती है: axle counter।",
+     "photo": {
+      "src": "https://pixabay.com/get/g5fa17873e2c788d60c139fbfe5ced95d13476ad06c4f05dfd426d120eafc6758157a3bfd6f634a58354718fec290c843f37bdd8bd9deea5a3baeb403ac96d723_1280.jpg",
+      "w": 4288,
+      "h": 2848,
+      "credit": "Pixabay (athree23)",
+      "page": "https://pixabay.com/photos/rails-modern-railroad-transport-3699384/",
+      "card": 0.72
+     }
     },
     {
      "vo": "पटरी पर लगा सेंसर हर गुज़रते एक्सल को गिनता है। अट्ठावन डिब्बों की मालगाड़ी में दो सौ बत्तीस एक्सल।",
      "prompt": "The wheels of a long Indian goods train passing an axle counter sensor clamped on the rail, wagon after wagon in a row, bright daylight, low medium shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
      "move": "pan_left",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
-     "caption": "पटरी पर लगा sensor हर गुज़रते axle को गिनता है। 58 डिब्बों की मालगाड़ी में 232 axle।"
+     "caption": "पटरी पर लगा sensor हर गुज़रते axle को गिनता है। 58 डिब्बों की मालगाड़ी में 232 axle।",
+     "photo": {
+      "src": "https://pixabay.com/get/g6d46c553571db031153487c92999dc0bb803f7bf120686fab88d70ae6beff38c6034333568ca4535a96d822b88d050d063261698f3e15995db1c2d702efff4ed_1280.jpg",
+      "w": 4621,
+      "h": 3070,
+      "credit": "Pixabay (fancycrave1)",
+      "page": "https://pixabay.com/photos/train-sunset-tracks-railroad-821500/",
+      "card": 0.72
+     }
     },
     {
      "vo": "अंदर दो सौ बत्तीस गए, तो बाहर भी दो सौ बत्तीस निकलने चाहिए। गिनती बराबर, तो टुकड़ा खाली।",
@@ -577,7 +797,15 @@
      "prompt": "A red signal glowing beside a track, a single lone goods wagon left standing on the line in the section, the rest of the train gone, dusk light, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
      "move": "pan_right",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
-     "caption": "एक भी कम, यानी कोई डिब्बा पीछे छूट गया। signal लाल।"
+     "caption": "एक भी कम, यानी कोई डिब्बा पीछे छूट गया। signal लाल।",
+     "photo": {
+      "src": "https://pixabay.com/get/gdccd8b8e8baa4414aab2e7bfca9006b723a5bd6de76550e4dac1788f3d3af2fcffed4cfdea8ff53c0199dc109fa96c2ff3986297542329d0aca991d5034a1270_1280.jpg",
+      "w": 6000,
+      "h": 4000,
+      "credit": "Pixabay (GoranH)",
+      "page": "https://pixabay.com/photos/railroad-signal-cables-red-signal-5990492/",
+      "card": 0.72
+     }
     },
     {
      "vo": "पर ट्रैक सर्किट को गिनती नहीं आती। तो वो ट्रेन को पहचानता कैसे है? अब उसी सुनसान जगह लौटिए।",
@@ -604,7 +832,15 @@
      "prompt": "A wheelset standing in an Indian Railways workshop: two steel wheels joined by one solid steel axle, two workers in blue overalls beside it, bright workshop light, medium shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
      "move": "push",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
-     "caption": "हर axle के दोनों पहिये और बीच की धुरी, सब एक ही ठोस steel का बना है।"
+     "caption": "हर axle के दोनों पहिये और बीच की धुरी, सब एक ही ठोस steel का बना है।",
+     "photo": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/af/Locomotive_crank_axle_%28drawing%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "w": 918,
+      "h": 783,
+      "credit": "Locomotive crank axle (drawing).jpg by SCHolar44, CC0, Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Locomotive_crank_axle_(drawing).jpg",
+      "card": 0.5
+     }
     },
     {
      "vo": "बायाँ पहिया बाईं पटरी पर, दायाँ दाईं पर। बीच में एक्सल, यानी दोनों पटरियों के बीच एक लोहे का पुल।",
@@ -645,7 +881,15 @@
      "prompt": "A railway relay with its metal armature dropped and contacts open in a quiet relay room, a red lamp lit behind it, bright light, close-up, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
      "move": "pull",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
-     "caption": "इतना कम कि वो खिंचा नहीं रह पाता। गिर जाता है। पीछे का signal लाल, आगे का point लॉक।"
+     "caption": "इतना कम कि वो खिंचा नहीं रह पाता। गिर जाता है। पीछे का signal लाल, आगे का point लॉक।",
+     "photo": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/AZ7_small-signal_relay%2C_ca.1985.jpg/1920px-AZ7_small-signal_relay%2C_ca.1985.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 2261,
+      "h": 1507,
+      "credit": "AZ7 small-signal relay, ca.1985.jpg by Retired electrician, CC0, Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:AZ7_small-signal_relay,_ca.1985.jpg",
+      "card": 0.72
+     }
     },
     {
      "vo": "रेलवे इसे शंट कहता है। और आपकी ट्रेन के नीचे एक नहीं, सौ ऐसे पुल एक साथ।",
@@ -671,19 +915,43 @@
      "vo": "किसी ने देखा नहीं। किसी ने बताया नहीं। ट्रेन ने कोई संदेश भेजा भी नहीं।",
      "prompt": "Empty open countryside around a railway line, no person in sight, a passenger train small in the frame, bright afternoon sun, wide shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
      "move": "pull",
-     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "photo": {
+      "src": "https://pixabay.com/get/g6abdb3f7fb11da4c3952cea15f24d049e289e26450c6c80d8c7f97a44e7b40cae47dc2c336e2ad37fc87b81a33365c49616be634ca33d632ee0f839278315ee7_1280.jpg",
+      "w": 5760,
+      "h": 3840,
+      "credit": "Pixabay (KIMDAEJEUNG)",
+      "page": "https://pixabay.com/photos/tunnel-railroad-dark-rail-railway-5840091/",
+      "card": 0.72
+     }
     },
     {
      "vo": "पटरी ट्रेन को देखती नहीं, बस अपना करंट ग़ायब होता महसूस करती है।",
      "prompt": "Macro close-up where a steel train wheel meets the rail, the contact patch shining, bright daylight, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
      "move": "pan_left",
-     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "photo": {
+      "src": "https://pixabay.com/get/gd3281ed3d6cd479958a116bfc46d73c9f9404da609385472455cc5c852396815234987d071c3887b3ad684595f123979deb5674d8f221c3be0b2ea288a089de0_1280.jpg",
+      "w": 5251,
+      "h": 3590,
+      "credit": "Pixabay (GoranH)",
+      "page": "https://pixabay.com/photos/railway-rail-track-railroad-7914047/",
+      "card": 0.72
+     }
     },
     {
      "vo": "और जब तक आपकी ट्रेन वहाँ खड़ी है, उसके पहिये पीछे वाली हर ट्रेन से कह रहे हैं: रुको।",
      "prompt": "A second passenger train stopped at a red signal far behind a standing train on the same line, both on a straight track through fields, dusk light, wide shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
      "move": "push",
-     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "photo": {
+      "src": "https://pixabay.com/get/g3da3305ecdaa5d3a770298ceef8a02910dc3fa9a79cbc269020ba6085bce1bc07a9f10e109fb425cdefc42d69d0377bd862575c71be0cd5f354995e39fecbeb3_1280.jpg",
+      "w": 4608,
+      "h": 3072,
+      "credit": "Pixabay (652234)",
+      "page": "https://pixabay.com/photos/railway-tracks-railway-railroad-3455169/",
+      "card": 0.72
+     }
     }
    ]
   },
@@ -709,7 +977,15 @@
      "vo": "अगले एपिसोड में: ट्रेन के डिब्बे आपस में कैसे जुड़ते हैं, और हज़ारों टन खींचकर भी टूटते क्यों नहीं।",
      "prompt": "Close-up of the coupler joining two Indian coaches, heavy steel link and buffers, bright daylight, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
      "move": "pan_left",
-     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "photo": {
+      "src": "https://pixabay.com/get/g18c8a19fe3eed1b86e74ba1dc4fe2c87b19e368975f58ee5ac4a6c7a67eb38bad6dfa366c7124b5dc071b4a4ed70b3d3bb17743293545a91d39b6611d910dc01_1280.jpg",
+      "w": 5100,
+      "h": 3400,
+      "credit": "Pixabay (marcelkessler)",
+      "page": "https://pixabay.com/photos/clutch-trains-connected-coupled-4888550/",
+      "card": 0.72
+     }
     },
     {
      "vo": "अगर आपको ये वीडियो पसंद आ रही है, तो चैनल को सब्सक्राइब करना न भूलें। इससे हमें ऐसी और वीडियो बनाने की प्रेरणा मिलती है।",
@@ -741,7 +1017,5 @@
    1
   ]
  },
- "framework": "2026-11-29 23:01",
- "released_at": "2026-11-29 23:01",
- "voice_requested": "voice-gk-45-track-circuit-train-871b28a3a8"
+ "photos_checked": true
 }
