@@ -114,10 +114,10 @@
     },
     {
      "vo": "So Taber soaked clay with benzene, a liquid that shrinks when it freezes, and chilled it from the top.",
-     "prompt": "A gloved hand pouring clear liquid from an amber glass flask into a cylinder of grey clay standing in a tub of ice, flask with a plain brown glass surface, 1929 lab bench with wooden shelves and glass jars, window light, close-up",
+     "prompt": "A tall cylinder of grey clay standing in a tub of ice, a man in a lab coat on the right pouring clear liquid from an amber glass flask over it, 1929 lab bench with wooden shelves, neutral window light, medium shot",
      "move": "push",
      "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing",
-     "seed": 8929
+     "seed": 16848
     },
     {
      "vo": "If swelling did the damage, the clay should have sunk, but instead it slowly rose out of the cylinder.",
@@ -194,10 +194,10 @@
     },
     {
      "vo": "A wagon backed up to the curb, and a man poured tons of coal down a chute through the basement window.",
-     "prompt": "A horse-drawn coal wagon at the curb, its weathered dark-green painted wooden side with gold scrollwork trim, a man in a cap tipping coal down a metal chute into a basement window, brick row houses behind, 1910s Chicago residential street, overcast daylight, wide shot",
+     "prompt": "A man in a cap tipping a sack of black coal into a metal chute that runs into a low basement window, a plain open wooden wagon with a brown horse at the curb behind him, brick row houses, 1910s Chicago street, overcast daylight, wide shot",
      "move": "push",
      "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing",
-     "seed": 8941
+     "seed": 16860
     },
     {
      "vo": "Down there sat the furnace, the coal bin, the jars of canned peaches, and the washtub, all out of the way.",
@@ -436,11 +436,11 @@
     },
     {
      "vo": "If you're enjoying this video, don't forget to subscribe. It motivates us to make more videos like this.",
-     "prompt": "A brass-toned toggle light switch on a wallpapered American hallway wall with a small framed-free floral pattern, a wooden door frame beside it, warm evening lamplight, sharp focus close-up, no hands in frame",
+     "prompt": "A large white plastic toggle light switch filling the frame on a plain pale grey wall, a plain wooden door frame beside it, neutral white daylight, sharp focus close-up, no hands in frame",
      "subscribe_ask": true,
      "move": "push",
      "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing",
-     "seed": 8976
+     "seed": 16895
     }
    ]
   }
@@ -452,37 +452,25 @@
  "voice_approved_at": "2026-11-29 05:49",
  "repaint": {
   "shots": [
-   5,
    10,
-   20,
    22,
-   26,
-   32,
-   34,
-   41,
-   54,
-   55,
-   56,
    57
   ],
   "thumbs": [],
-  "at": "2026-11-29 15:39"
+  "at": "2026-12-01 04:23"
  },
  "shot_qc": {
-  "rounds": 1,
+  "checked": "2026-11-29T11:07:40Z",
+  "rounds": 2,
+  "why": {
+   "10": "The liquid is poured into another glass flask sitting in ice. There is no grey clay cylinder, which is the defining element of the line.",
+   "22": "The wagon is a covered wagon with painted gibberish lettering ('CAIL CORN'). No man tipping coal down a chute into a basement window is visible.",
+   "57": "A strong amber/orange cast covers the whole picture, and the light switch is small and unclear."
+  },
   "recheck": [
-   5,
-   10,
-   20,
-   22,
-   26,
-   32,
-   34,
-   41,
-   54,
-   55,
-   56,
-   57
+   "10",
+   "22",
+   "57"
   ]
  },
  "auto_regen": 1
