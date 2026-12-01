@@ -69,8 +69,128 @@
      "caption": "आज Infosys में 3 लाख लोग हैं.",
      "words": {
       "02": {
-       "src": "00bbdd05ad31",
-       "items": []
+       "src": "baeb1758905c",
+       "items": [
+        {
+         "text": "INFOSYS",
+         "grid": [
+          [
+           [
+            591.2,
+            451.9
+           ],
+           [
+            652.1,
+            451.4
+           ],
+           [
+            714.0,
+            450.9
+           ],
+           [
+            776.0,
+            450.4
+           ],
+           [
+            836.9,
+            449.8
+           ],
+           [
+            898.8,
+            449.2
+           ],
+           [
+            960.8,
+            448.5
+           ]
+          ],
+          [
+           [
+            591.2,
+            481.6
+           ],
+           [
+            652.1,
+            481.6
+           ],
+           [
+            714.0,
+            481.5
+           ],
+           [
+            776.0,
+            481.3
+           ],
+           [
+            836.9,
+            481.0
+           ],
+           [
+            898.8,
+            480.6
+           ],
+           [
+            960.8,
+            480.1
+           ]
+          ],
+          [
+           [
+            591.2,
+            511.3
+           ],
+           [
+            652.1,
+            511.8
+           ],
+           [
+            714.0,
+            512.1
+           ],
+           [
+            776.0,
+            512.3
+           ],
+           [
+            836.9,
+            512.2
+           ],
+           [
+            898.8,
+            512.0
+           ],
+           [
+            960.8,
+            511.6
+           ]
+          ]
+         ],
+         "style": "sign",
+         "color": "#1b3a6b",
+         "corners": [
+          [
+           566,
+           440
+          ],
+          [
+           986,
+           440
+          ],
+          [
+           986,
+           524
+          ],
+          [
+           566,
+           524
+          ]
+         ],
+         "band": [
+          0.15,
+          0.85
+         ]
+        }
+       ]
       }
      },
      "seed": 8921
@@ -263,7 +383,7 @@
     },
     {
      "vo": "उन्नीस सौ चौहत्तर में उन्होंने जे आर डी टाटा को पोस्टकार्ड लिखकर पूछा था: ये जॉब सिर्फ़ लड़कों के लिए क्यों?",
-     "prompt": "A young Indian woman in a cotton saree with her hair in a plait standing at a red Indian pillar letterbox on a 1974 Pune street, her own hand holding a postcard at the slot, side view, face bowed, her whole body in frame, old buildings behind, clear daylight, medium shot",
+     "prompt": "A young Indian woman in a cotton saree with hair in a plait dropping a postcard into the slot of a red Indian pillar letterbox on a 1974 Pune street, side view, face bowed, whole body in frame, old stone buildings behind, no cars, clear daylight, medium shot, sharp focus",
      "move": "push",
      "negative": "text, letters, words, logo, brand name, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
      "more": [
@@ -271,7 +391,7 @@
      ],
      "caption": "1974 में उन्होंने JRD Tata को postcard लिखकर पूछा था: ये job सिर्फ़ लड़कों के लिए क्यों?",
      "date": "1974",
-     "seed": 8940
+     "seed": 16859
     },
     {
      "vo": "और सोचिए, वही लड़की सात साल बाद, एक नई कंपनी के पीछे चुपचाप खड़ी थी.",
@@ -1286,28 +1406,22 @@
  "voice_approved_at": "2026-11-30 10:09",
  "repaint": {
   "shots": [
-   2,
-   21,
-   79
+   21
   ],
   "thumbs": [
-   "shot-21-2.png",
-   "shot-79-2.png"
+   "shot-21-2.png"
   ],
-  "at": "2026-11-30 11:16"
+  "at": "2026-12-01 11:14"
  },
  "shot_qc": {
-  "checked": "2026-11-30T05:37:10Z",
-  "rounds": 1,
+  "checked": "2026-11-30T06:56:56Z",
+  "rounds": 2,
   "why": {
-   "21": "A disembodied hand and arm comes out of the postbox slot, separate from the woman, so a hand has no body. She is not the one posting the card.",
-   "79": "The line is about the 1981 grey steel almirah, but the picture is an empty glass office lobby and no almirah is in it.",
-   "2": "no blank surface for its words"
+   "21": "A 1974 street scene shows a modern hatchback car, a modern motorcycle, a wall AC unit and modern shop signage. The 'POST' lettering on the letterbox is garbled ('P02T').",
+   "21b": "Two elderly men in a modern street. It shows neither the young woman, the postcard nor the letterbox from the line, and it has modern signage and scooters."
   },
   "recheck": [
-   "2",
-   "21",
-   "79"
+   "21"
   ]
  }
 }
