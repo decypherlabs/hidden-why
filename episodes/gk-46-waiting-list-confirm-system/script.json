@@ -1,0 +1,890 @@
+{
+ "slug": "gk-46-waiting-list-confirm-system",
+ "format": "long",
+ "brand": "hidden-why-hindi",
+ "build": "github",
+ "lang": "hi",
+ "words_in_edit": true,
+ "approved": true,
+ "paint_hold": true,
+ "review": "auto",
+ "voice_review": true,
+ "title": "Railway Waiting List कैसे काम करती है: भरी ट्रेन में सीट निकलती कहाँ से है? 🚆",
+ "thumbnail": {
+  "text": "सीटें *रोककर* रखी जातीं",
+  "plane": "Photoreal close dramatic shot inside a packed Indian Railways sleeper coach: a TTE in a black coat with a small hand-held ticket machine points at the one empty blue lower berth in a fully occupied bay, a young Indian traveller with a backpack staring at it in disbelief, every other berth full of sleeping passengers and luggage, warm cabin light from above, deep shadows, natural colour, no text"
+ },
+ "music": {
+  "intense": [
+   "cold_open",
+   "ch3",
+   "ch5"
+  ],
+  "reflective": [
+   "ch1",
+   "ch2",
+   "ch4",
+   "ch6",
+   "outro"
+  ],
+  "epic": [
+   "ch7"
+  ]
+ },
+ "source": "Indian Railways Commercial Manual; Railway Board reservation circulars (ARP 60 days from 1 Nov 2024; chart preparation timing 2025); IRCTC passenger and refund rules; CRIS Passenger Reservation System",
+ "journey_score": 7,
+ "sections": [
+  {
+   "id": "cold_open",
+   "card": null,
+   "shots": [
+    {
+     "vo": "सोचिए, आपकी टिकट पर लिखा है डब्ल्यू एल अड़तीस, और ट्रेन पूरी भरी है।",
+     "prompt": "A young Indian man anxiously staring along a jam-packed blue sleeper train, short black hair, light beard, mustard-yellow shirt, grey backpack, faces filling every barred coach window, busy platform, bright morning sun, medium-wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "सोचिए, आपकी टिकट पर लिखा है WL 38, और ट्रेन पूरी भरी है।"
+    },
+    {
+     "vo": "तो रेलवे वेटिंग लिस्ट में आपकी सीट निकलेगी कहाँ से?",
+     "prompt": "Passengers filling every berth and the whole aisle of an Indian sleeper coach, blue berths stacked three high, people sitting shoulder to shoulder, trunks and bags crammed underneath, view straight down the corridor, bright daylight through barred windows, sharp wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "तो Railway Waiting List में आपकी सीट निकलेगी कहाँ से?",
+     "photo": {
+      "src": "https://pixabay.com/get/g710a8e088f98c56f2ccbe3af6680f699eb656b493cc6e02ae14ff1267eea4891a4130668a52d2fdfbfbf49805d5eda5c_1280.jpg",
+      "w": 2048,
+      "h": 1536,
+      "credit": "Pixabay (Simon)",
+      "page": "https://pixabay.com/photos/india-mumbai-bombay-train-crowds-296/",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "फिर भी कई बार चार्ट बनते ही मैसेज आता है: कन्फ़र्म्ड, एस चार, बर्थ तेईस।",
+     "prompt": "A young Indian man leaping up from a chair with a huge relieved smile, short black hair, light beard, mustard-yellow shirt, phone in his raised hand with its plain back to the camera, his happy mother clapping beside him, small Indian home, warm daylight, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "फिर भी कई बार चार्ट बनते ही message आता है: Confirmed, S4, बर्थ 23।",
+     "photo": {
+      "src": "https://pixabay.com/get/g3917eeafd3c0e59f8ba0412091cbd0b4271ca5a5ba97d302abfd7b60081fa5295648ee29e1301b7b0f76a5467a09dee0af2b9c22e04b390abd082987eed8f987_1280.jpg",
+      "w": 5446,
+      "h": 3631,
+      "credit": "Pixabay (vlrondon)",
+      "page": "https://pixabay.com/photos/passenger-train-station-commuter-5593947/",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "ये सीट आई कहाँ से? किसी ने टिकट कैंसल की? कोई चढ़ा ही नहीं? कोई सीट छिपाकर रखी थी? या वही जो लोग कहते हैं, अंदर कोई 'सेटिंग' चलती है?",
+     "prompt": "One completely empty blue lower berth gleaming in a tightly packed Indian sleeper coach, a folded white bedsheet and pillow on it, curious passengers squeezed on the opposite berth and aisle staring at the empty place, soft window light, sharp medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "ये सीट आई कहाँ से? किसी ने टिकट cancel की? कोई चढ़ा ही नहीं? कोई सीट छिपाकर रखी थी? या वही जो लोग कहते हैं, अंदर कोई 'setting' चलती है?"
+    },
+    {
+     "vo": "और हैरानी ये कि किसी दूसरी लाइन का डब्ल्यू एल पाँच आपके डब्ल्यू एल अड़तीस से ज़्यादा फँस सकता है।",
+     "prompt": "A young Indian man in a green checked shirt and spectacles standing stranded on the platform with his duffel bag, face fallen, left, while his friend in a mustard-yellow shirt waves from the door of the departing blue sleeper train, right, overcast daylight, medium-wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "और हैरानी ये कि किसी दूसरी लाइन का WL 5 आपके WL 38 से ज़्यादा फँस सकता है।",
+     "photo": {
+      "src": "https://pixabay.com/get/g5d730f2865e40b2cd27a1b5f2b55dfa32aad37f648bc80d4bd21ade67af9553273a07449fc1a0afb4bad24f303c8dc399d3ed607db25d35a481ef913d764a160_1280.jpg",
+      "w": 4896,
+      "h": 3264,
+      "credit": "Pixabay (mmamontov)",
+      "page": "https://pixabay.com/photos/train-railway-locomotive-station-4971800/",
+      "card": 0.72
+     }
+    }
+   ]
+  },
+  {
+   "id": "ch1",
+   "card": "बुकिंग की दौड़",
+   "shots": [
+    {
+     "vo": "सुबह आठ बजे आप नई दिल्ली से पटना की टिकट माँगते हैं, और उसी मिनट पूरे देश से हज़ारों-लाखों लोग भी। घर से, दफ़्तर से, काउंटर की लाइन से।",
+     "prompt": "Long queues of Indian travellers pressing toward a row of glass ticket windows in a crowded railway booking hall, men and women with bags, clerks behind the glass, ceiling fans, plain bare walls, bright eight o'clock morning sun through tall windows, high wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "सुबह 8 बजे आप नई दिल्ली से पटना की टिकट माँगते हैं, और उसी मिनट पूरे देश से हज़ारों-लाखों लोग भी। घर से, दफ़्तर से, counter की लाइन से।"
+    },
+    {
+     "vo": "ये सारी माँगें एक ही दरवाज़े पर पहुँचती हैं: पी आर एस, यानी पैसेंजर रिज़र्वेशन सिस्टम।",
+     "prompt": "Thousands of thin glowing light cables converging into one single open steel doorway of a modern server room, long rows of black server racks with small green lights visible inside, clean polished floor, cool white light, symmetrical sharp wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "ये सारी माँगें एक ही दरवाज़े पर पहुँचती हैं: PRS, यानी Passenger Reservation System।"
+    },
+    {
+     "vo": "इसे रेलवेज़ का अपना आई टी संगठन क्रिस बनाता और संभालता है।",
+     "prompt": "Two Indian software engineers working together on a large computer system, a woman in a teal kurta seated at a desk, a man in a light blue shirt leaning beside her pointing at the keyboard, server racks behind glass, bright clean office, daylight, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "इसे Railways का अपना IT संगठन CRIS बनाता और संभालता है।"
+    },
+    {
+     "vo": "पर आपसे पहले ये दरवाज़ा बॉट्स और दलाल खटखटा सकते हैं। इसीलिए आधार का पहरा लगा।",
+     "prompt": "A swarm of small metal spider-like robots and a sly thin man in a grey shirt crowding against a tall closed iron gate, a sturdy uniformed guard standing firmly before it with raised palm, an ordinary woman passenger waiting safely beside him, bright daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "पर आपसे पहले ये दरवाज़ा bots और दलाल खटखटा सकते हैं। इसीलिए Aadhaar का पहरा लगा।",
+     "photo": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/15/Specimen_of_an_Aadhaar_Card_2024.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "w": 1738,
+      "h": 557,
+      "credit": "Specimen of an Aadhaar Card 2024.png by [Sajidarvizhveedvukodanoor.povellaikkdvukeralapin695013phone85907 80242[User:Say, CC BY-SA 4.0, Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Specimen_of_an_Aadhaar_Card_2024.png",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "एक अक्टूबर दो हज़ार पच्चीस से पहले पंद्रह मिनट आधार-वेरिफ़ाइड अकाउंट के लिए रखे गए, और जनवरी दो हज़ार छब्बीस से बुकिंग खुलने वाले पूरे दिन ऑनलाइन सिर्फ़ वही बुक कर सकते हैं।",
+     "prompt": "An Indian guard opening a steel gate for one smiling young woman in a yellow kurta while a crowd of other people waits behind a rope barrier, her thumb raised toward a small fingerprint reader on the gatepost, bright morning light, medium-wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "1 अक्टूबर 2025 से पहले 15 मिनट Aadhaar-verified account के लिए रखे गए, और जनवरी 2026 से बुकिंग खुलने वाले पूरे दिन online सिर्फ़ वही बुक कर सकते हैं।"
+    },
+    {
+     "vo": "ये दौड़ पहले एक सौ बीस दिन पहले शुरू होती थी। एक नवंबर दो हज़ार चौबीस से रेलवेज़ ने इसे साठ दिन कर दिया।",
+     "prompt": "An Indian family with suitcases sprinting along a platform toward a long blue sleeper train, father in a white shirt leading, mother in a green saree and young son close behind, parked train stretching along the right, bright morning sun, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "ये दौड़ पहले 120 दिन पहले शुरू होती थी। 1 नवंबर 2024 से Railways ने इसे 60 दिन कर दिया।"
+    },
+    {
+     "vo": "वजह थी बेकार जाती बर्थें। रेलवेज़ के मुताबिक़ इकसठ से एक सौ बीस दिन पहले हुई बुकिंग में करीब इक्कीस प्रतिशत कैंसल हो जाती थीं, और चार-पाँच प्रतिशत यात्री आते ही नहीं थे।",
+     "prompt": "Rows of empty blue berths inside a nearly deserted section of an Indian sleeper coach, bare mattresses untouched, while through the barred window a dense crowd of travellers with bags stands left behind on the platform, bright daylight, sharp wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "वजह थी बेकार जाती बर्थें। Railways के मुताबिक़ 61 से 120 दिन पहले हुई बुकिंग में करीब 21% cancel हो जाती थीं, और 4-5% यात्री आते ही नहीं थे।"
+    },
+    {
+     "vo": "यानी इतनी पहले की सौ बुकिंग में से लगभग पच्चीस पर सफ़र होता ही नहीं था।",
+     "prompt": "An Indian ticket examiner in a black blazer, grey moustache, standing puzzled among several vacant blue berths in a sleeper coach, arms spread toward the empty places, a few passengers seated farther down, clear afternoon light through barred windows, medium-wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "पर इस सिस्टम के पास आपके लिए सच में कितनी सीटें हैं?",
+     "prompt": "A very long blue Indian sleeper train standing at a platform, seen exactly from its side, passengers visible at many barred windows, a bearded man in a white kurta in the foreground scratching his head and wondering, clear morning sky, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    }
+   ]
+  },
+  {
+   "id": "ch2",
+   "card": "सीटों का बँटवारा",
+   "shots": [
+    {
+     "vo": "पूरी ट्रेन नहीं। सीटें पहले से रास्ते के हिसाब से अलग-अलग हिस्सों में बँटी होती हैं।",
+     "prompt": "Blue Indian sleeper coaches uncoupled slightly apart in a neat row on one track, showing the train divided into separate sections, one long section much bigger than the others, seen from a high footbridge, clear sunny daylight, sharp wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "photo": {
+      "src": "https://pixabay.com/get/g153922981960ea34ed3e59093bd72c5fc489ae62dbb3b85b21f9cf2cbbb64fc781bbac20c81944c5e292161f92fb54c0bc3918dd9415d9e3a16b4add28708074_1280.jpg",
+      "w": 4896,
+      "h": 3264,
+      "credit": "Pixabay (mmamontov)",
+      "page": "https://pixabay.com/photos/train-railway-locomotive-station-4971800/",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "सबसे बड़ा हिस्सा है जनरल कोटा, यानी जी एन।",
+     "prompt": "A large happy crowd of Indian passengers with suitcases boarding the wide open doors of one long blue sleeper coach at its starting station, empty berths visible through the barred windows, clean platform, bright morning sun, medium-wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "सबसे बड़ा हिस्सा है General Quota, यानी GN।"
+    },
+    {
+     "vo": "ये कोटा मुख्यतः ट्रेन के शुरुआती हिस्से से चढ़ने वालों के लिए है, और आमतौर पर सबसे ज़्यादा सीटें इसी में होती हैं।",
+     "prompt": "Many Indian passengers settling onto blue berths at the start of a journey, a woman in a pink saree spreading a white bedsheet in front, a man lifting a suitcase to the upper berth, every berth being claimed, bright morning window light, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "ये quota मुख्यतः ट्रेन के शुरुआती हिस्से से चढ़ने वालों के लिए है, और आमतौर पर सबसे ज़्यादा सीटें इसी में होती हैं।",
+     "photo": {
+      "src": "https://pixabay.com/get/g03a6cb212a1f99319935a12e04ede9f9360ba951095398b61efe46b3458e9307ca4006dcdc9da66b452852858cb560cfa0309d3b30fa1f09222a7e920e4232ee_1280.jpg",
+      "w": 4896,
+      "h": 3264,
+      "credit": "Pixabay (mmamontov)",
+      "page": "https://pixabay.com/photos/train-railway-locomotive-station-4971800/",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "त्योहारों वाली ट्रेनों में जी एन की सीटें आठ बजे के कुछ ही मिनटों में ख़त्म हो जाती हैं।",
+     "prompt": "A huge festival crowd of Indian travellers with bundles, sweet boxes and bags surging toward the doors of a blue sleeper train, women in bright sarees, men carrying trunks on their heads, packed platform, early morning sun, high wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "त्योहारों वाली ट्रेनों में GN की सीटें 8 बजे के कुछ ही मिनटों में ख़त्म हो जाती हैं।"
+    },
+    {
+     "vo": "उसके बाद आप बनते हैं जी एन डब्ल्यू एल अड़तीस। यानी इसी एक लाइन में आपसे आगे सैंतीस लोग।",
+     "prompt": "A young Indian man standing far back in a very long single-file queue, short black hair, light beard, mustard-yellow shirt, grey backpack, craning his neck to see past dozens of travellers ahead, long railway platform, bright daylight, shot from beside him, medium-wide, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "उसके बाद आप बनते हैं GNWL 38। यानी इसी एक लाइन में आपसे आगे 37 लोग।"
+    },
+    {
+     "vo": "हर क्लास की वेटिंग की भी एक हद है। दो हज़ार पच्चीस से ये हद आमतौर पर कुल बर्थों के करीब एक-चौथाई रखी जाती है।",
+     "prompt": "A uniformed Indian railway attendant raising his open palm to stop more people at the door of a completely packed blue sleeper coach, a short roped queue of travellers with bags beside the step, bright afternoon sun, medium-wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "हर क्लास की waiting की भी एक हद है। 2025 से ये हद आमतौर पर कुल बर्थों के करीब एक-चौथाई रखी जाती है।"
+    },
+    {
+     "vo": "वो भी भर गई, तो लिखा आता है: रिग्रेट। उस क्लास में बुकिंग ही बंद।",
+     "prompt": "A dismayed Indian woman in a maroon saree turning away from a closed wooden shutter of a ticket window, empty hands spread, bag on her shoulder, disappointed people behind her, plain bare walls, flat overcast daylight, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "वो भी भर गई, तो लिखा आता है: REGRET। उस क्लास में बुकिंग ही बंद।"
+    },
+    {
+     "vo": "पर रुकिए। आपका दोस्त कानपुर से चढ़ेगा, और उसकी लाइन बिलकुल अलग है।",
+     "prompt": "A young Indian man in a green checked shirt and spectacles waiting with a brown duffel bag on a big mid-route station platform, standing apart in his own short queue of three people, blue sleeper train arriving on the right, bright noon sun, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "ट्रेन नई दिल्ली से पटना जा रही है, बीच में कानपुर और प्रयागराज।",
+     "map": {
+      "center": [
+       26.9,
+       81.2
+      ],
+      "span": 6,
+      "from_span": 14,
+      "countries": [
+       {
+        "iso": "IND",
+        "label": "भारत",
+        "color": "white"
+       }
+      ],
+      "points": [
+       {
+        "lat": 28.643,
+        "lon": 77.2194,
+        "label": "नई दिल्ली"
+       },
+       {
+        "lat": 26.4537,
+        "lon": 80.351,
+        "label": "कानपुर"
+       },
+       {
+        "lat": 25.4447,
+        "lon": 81.8256,
+        "label": "प्रयागराज"
+       },
+       {
+        "lat": 25.603,
+        "lon": 85.136,
+        "label": "पटना"
+       }
+      ]
+     }
+    },
+    {
+     "vo": "कानपुर जैसे बड़े बीच के स्टेशन के लिए कुछ सीटें अलग रखी जाती हैं। ये है रिमोट लोकेशन कोटा, और इसकी वेटिंग आर एल डब्ल्यू एल।",
+     "prompt": "A large station board reading 'KANPUR CENTRAL' flat and facing the camera above a busy north Indian platform, passengers with bags gathered below under a long canopy, a blue sleeper train arriving on the right, bright morning sun, sharp wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "कानपुर जैसे बड़े बीच के स्टेशन के लिए कुछ सीटें अलग रखी जाती हैं। ये है Remote Location quota, और इसकी waiting RLWL।"
+    },
+    {
+     "vo": "और बाक़ी छोटे-मोटे सफ़र? जैसे कई ट्रेनों में दिल्ली से किसी छोटे स्टेशन तक, या प्रयागराज से पटना तक?",
+     "prompt": "A few Indian villagers with cloth bundles stepping down from a blue sleeper train at a tiny rural station, an old man in a white dhoti first, a woman in an orange saree behind, one low platform, green fields beyond, bright afternoon sun, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "उनके लिए एक साझा पूल है: पूल्ड कोटा। इसकी वेटिंग होती है पी क्यू डब्ल्यू एल।",
+     "prompt": "A small group of five Indian short-journey travellers with little bags sharing one compact bay of blue berths in a sleeper coach, sitting close together, a farmer in a white turban in front, bright daylight through barred windows, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "उनके लिए एक साझा पूल है: Pooled Quota। इसकी waiting होती है PQWL।"
+    },
+    {
+     "vo": "ये पूल शुरुआत से बीच तक, बीच के दो स्टेशनों के बीच, या बीच से आख़िरी स्टेशन तक के कुछ सफ़रों पर लग सकता है।",
+     "prompt": "Passengers stepping down and others climbing up through the same open door of a blue sleeper coach at a mid-route station, a woman in a green saree getting off on the left, a man with a suitcase boarding on the right, midday sun, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "और तत्काल की अपनी अलग वेटिंग है: टी क्यू डब्ल्यू एल। तो किस लाइन की बारी पहले आती है?",
+     "prompt": "Indian travellers rushing with bags at dawn toward the open door of a blue sleeper coach, a young man in a red shirt running in front, separate small queues at other doors far behind, platform, golden early sun, medium-wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "और Tatkal की अपनी अलग waiting है: TQWL। तो किस लाइन की बारी पहले आती है?"
+    }
+   ]
+  },
+  {
+   "id": "ch3",
+   "card": "लाइनों का नियम",
+   "shots": [
+    {
+     "vo": "चार्ट से पहले, आम तौर पर एक लाइन का कैंसलेशन उसी लाइन को आगे बढ़ाता है।",
+     "prompt": "Three separate queues of Indian travellers standing side by side on a wide platform, each line leading to its own door of a blue sleeper train, clear gaps between the lines, seen from a footbridge above, bright sunny daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "चार्ट से पहले, आम तौर पर एक लाइन का cancellation उसी लाइन को आगे बढ़ाता है।"
+    },
+    {
+     "vo": "अब दिल्ली से पटना का जी एन कोटा वाला कन्फ़र्म्ड यात्री अपनी टिकट कैंसल करता है।",
+     "clip": {
+      "id": 3176,
+      "tags": "smartphone, iphone, typing, writing, ios, app, mobile, device, modern, communication, internet, wireless, touchscreen, technology, digital, cellphone, gadget, telephone, using, equipment, hand, cellular, multimedia, smart phone, communicator, screen",
+      "page": "https://pixabay.com/videos/id-3176/"
+     }
+    },
+    {
+     "vo": "उसकी सीट जी एन की लाइन में जाती है। कानपुर वाले आर एल डब्ल्यू एल को उसका कुछ नहीं मिलता।",
+     "prompt": "A smiling woman in a purple saree at the front of a queue placing her bag on a newly empty blue berth, while a man in a brown sweater stands far back at the coach door, empty-handed and watching, sleeper coach, daylight, medium-wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "उसकी सीट GN की लाइन में जाती है। कानपुर वाले RLWL को उसका कुछ नहीं मिलता।"
+    },
+    {
+     "vo": "इसीलिए कई बार जी एन डब्ल्यू एल अड़तीस कन्फ़र्म हो जाता है, और आर एल डब्ल्यू एल पाँच वहीं अटका रहता है।",
+     "prompt": "A beaming young Indian man in a mustard-yellow shirt, light beard, lifting his grey backpack and stepping toward the train door, left, while his friend in a green checked shirt and spectacles stands frozen and stunned with his duffel bag, right, sunny platform, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "इसीलिए कई बार GNWL 38 confirm हो जाता है, और RLWL 5 वहीं अटका रहता है।"
+    },
+    {
+     "vo": "आर एल और पी क्यू के हिस्से छोटे होते हैं। वहाँ गिनी-चुनी सीटें हैं, तो कैंसलेशन भी गिने-चुने।",
+     "prompt": "Only two blue berths standing vacated in a small section of a sleeper coach, a short line of three waiting travellers with bags looking at them, a woman in a yellow saree in front, rest of the coach crowded, daylight, medium-wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "RL और PQ के हिस्से छोटे होते हैं। वहाँ गिनी-चुनी सीटें हैं, तो cancellation भी गिने-चुने।"
+    },
+    {
+     "vo": "मतलब दो दोस्तों के डब्ल्यू एल नंबर की तुलना बेकार है, जब तक आगे के अक्षर न देखें।",
+     "prompt": "Two young Indian friends on a platform bench puzzling over their tickets on their phones, plain phone backs to the camera, left one in a mustard-yellow shirt with light beard, right one in a green checked shirt with spectacles, bright daylight, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "मतलब दो दोस्तों के WL नंबर की तुलना बेकार है, जब तक आगे के अक्षर न देखें।"
+    },
+    {
+     "vo": "आमतौर पर सबसे ज़्यादा उम्मीद जी एन डब्ल्यू एल की होती है, क्योंकि उसका हिस्सा सबसे बड़ा है।",
+     "prompt": "A long cheerful queue of many Indian travellers moving briskly into the doors of a very long blue sleeper train at its starting station, a smiling woman in a red saree in front stepping aboard, clear morning sun, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "आमतौर पर सबसे ज़्यादा उम्मीद GNWL की होती है, क्योंकि उसका हिस्सा सबसे बड़ा है।"
+    },
+    {
+     "vo": "तो आपकी जी एन लाइन आगे कैसे खिसकती है?",
+     "prompt": "A queue of Indian travellers with bags inching forward toward the open door of a blue sleeper coach, a young man in a mustard-yellow shirt, light beard, grey backpack, taking an eager step, platform, bright morning light, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "तो आपकी GN लाइन आगे कैसे खिसकती है?",
+     "photo": {
+      "src": "https://pixabay.com/get/g7cbd8afad0def1954c1c5f6444821b55609d06a056a0e75eca2bd3445434183343ad72d7cfa9d8e0f84a2bd3d2e8435d23346dce92e12eea41c057785edbfbb4_1280.jpg",
+      "w": 5446,
+      "h": 3631,
+      "credit": "Pixabay (vlrondon)",
+      "page": "https://pixabay.com/photos/passenger-train-station-commuter-5593947/",
+      "card": 0.72
+     }
+    }
+   ]
+  },
+  {
+   "id": "ch4",
+   "card": "आधी सीट का खेल",
+   "shots": [
+    {
+     "vo": "पहला दरवाज़ा है कैंसलेशन। पर हर कैंसलेशन सीधा आपके पास नहीं आता।",
+     "prompt": "An Indian woman in a cream salwar kameez hanging a glittering red wedding outfit back inside a wooden cupboard, her face disappointed, a half-packed suitcase open on the bed beside her, her trip called off, warm lamp light, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "पहला दरवाज़ा है cancellation। पर हर cancellation सीधा आपके पास नहीं आता।"
+    },
+    {
+     "vo": "आपकी वेटिंग लाइन से आगे एक और लाइन खड़ी है: आर ए सी।",
+     "prompt": "Two Indian passengers sitting side by side on one side lower berth, waiting ahead of a line of standing travellers with bags in the aisle behind them, a woman in a blue saree and a man in a grey shirt, sleeper coach, daylight, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "आपकी waiting लाइन से आगे एक और लाइन खड़ी है: RAC।"
+    },
+    {
+     "vo": "आर ए सी मतलब रिज़र्वेशन अगेंस्ट कैंसलेशन। ये लोग ट्रेन में चढ़ सकते हैं, उनकी जगह पक्की है।",
+     "prompt": "Two Indian passengers with bags happily stepping up through the open door of a blue sleeper coach, a man in a grey shirt first, a woman in a blue saree behind him, a ticket examiner in a black blazer welcoming them, morning sun, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "RAC मतलब Reservation Against Cancellation। ये लोग ट्रेन में चढ़ सकते हैं, उनकी जगह पक्की है।"
+    },
+    {
+     "vo": "पर पूरी बर्थ नहीं मिलती। स्लीपर में एक साइड लोअर बर्थ पर दो लोग बैठते हैं।",
+     "prompt": "Two strangers sharing one narrow side lower berth in a sleeper coach, sitting at opposite ends with knees almost touching, a young man in a red t-shirt on the left, an old man in a white kurta on the right, each hugging a bag, daylight, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "पर पूरी बर्थ नहीं मिलती। sleeper में एक side lower बर्थ पर दो लोग बैठते हैं।"
+    },
+    {
+     "vo": "पूरी रात, एक बर्थ, दो अजनबी। एक सोए, तो दूसरा जागे।",
+     "prompt": "One tired passenger sleeping curled at one end of a narrow side lower berth while the other sits wide awake at the opposite end, young man in a red t-shirt asleep left, old man in a white kurta awake right, dim blue night cabin light, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "अब कोई कन्फ़र्म्ड यात्री अपनी टिकट कैंसल करता है। शादी टली, या छुट्टी रद्द हुई।",
+     "prompt": "A disappointed Indian man in a cream kurta setting down a packed suitcase and wedding gift box beside his front door, cancelling the journey, marigold garlands lying folded on a table, small Indian home, soft afternoon light, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "अब कोई confirmed यात्री अपनी टिकट cancel करता है। शादी टली, या छुट्टी रद्द हुई।",
+     "photo": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Indian_Wedding_Ceremony_%28591%29.jpg/1920px-Indian_Wedding_Ceremony_%28591%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 6000,
+      "h": 4000,
+      "credit": "Indian Wedding Ceremony (591).jpg by Benipal hardarshan, CC BY-SA 3.0, Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Indian_Wedding_Ceremony_(591).jpg",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "उसकी ख़ाली बर्थ सबसे पहले आर ए सी एक को मिलती है।",
+     "prompt": "A delighted young man in a red t-shirt stretching out both legs onto a whole empty blue berth, hugging a white pillow, first in line to get it, sleeper coach, bright warm daylight through barred windows, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "उसकी ख़ाली बर्थ सबसे पहले RAC 1 को मिलती है।"
+    },
+    {
+     "vo": "आर ए सी एक के जाने से साइड लोअर पर आधी जगह बनी। अब डब्ल्यू एल एक बन जाता है आर ए सी।",
+     "prompt": "A woman in a green salwar kameez happily sitting down on the freed end of a side lower berth, her bag on her lap, greeting an old man in a white kurta at the other end, sleeper coach, bright daylight, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "RAC 1 के जाने से side lower पर आधी जगह बनी। अब WL 1 बन जाता है RAC।"
+    },
+    {
+     "vo": "और पूरी वेटिंग लिस्ट एक-एक क़दम आगे खिसक जाती है। आपका डब्ल्यू एल अड़तीस अब डब्ल्यू एल सैंतीस।",
+     "prompt": "A long line of Indian travellers with bags all stepping one pace forward together on a platform, a young man in a mustard-yellow shirt, light beard, grey backpack, striding in front, seen from the side, bright morning sun, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "और पूरी waiting list एक-एक क़दम आगे खिसक जाती है। आपका WL 38 अब WL 37।",
+     "photo": {
+      "src": "https://pixabay.com/get/ge2e072caa8fb49f8d112e859a8188d8acdab87bb8c2721a39ed80161beb901f4bf7a786e0bd2c54f2f36ecde50a7eb852d6493997dae41572110dcf4bab59925_1280.jpg",
+      "w": 5446,
+      "h": 3631,
+      "credit": "Pixabay (vlrondon)",
+      "page": "https://pixabay.com/photos/passenger-train-station-commuter-5593947/",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "साठ दिनों में लोगों के प्लान्स बदलते हैं। हर ऐसा कैंसलेशन इस चेन को एक धक्का देता है।",
+     "prompt": "A chain of Indian passengers in a sleeper coach aisle shuffling forward with their bags toward one freshly emptied blue berth, a man with a suitcase leaving it, a woman in an orange saree next in line, daylight, medium-wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "60 दिनों में लोगों के plans बदलते हैं। हर ऐसा cancellation इस chain को एक धक्का देता है।",
+     "photo": {
+      "src": "https://pixabay.com/get/gd6b97443cd2cd9bfabd1714c2c85ec2f59878ae8f2cb10b5cad01caf94c19c7601c634e204394ea2b5086cbd48e78d6441625052ee68fae8928786cc7a2e1937_1280.jpg",
+      "w": 5472,
+      "h": 3648,
+      "credit": "Pixabay (Pexels)",
+      "page": "https://pixabay.com/photos/arm-hand-write-planner-planning-1284248/",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "पर एक बात अजीब है। कई बार डब्ल्यू एल एक ही झटके में बीसों नंबर कूद जाता है।",
+     "prompt": "A young Indian man suddenly sitting bolt upright on his bed, eyes wide with astonishment, mouth open, short black hair, light beard, mustard-yellow shirt, phone in his hand with its plain back to the camera, small bedroom, bright morning light, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "पर एक बात अजीब है। कई बार WL एक ही झटके में बीसों नंबर कूद जाता है।"
+    },
+    {
+     "vo": "इतने लोग एक साथ कैंसल नहीं करते। तो ये सीटें आईं कहाँ से?",
+     "prompt": "A surprised ticket examiner in a black blazer, grey moustache, looking along a crowded sleeper coach where several blue berths suddenly stand empty, hand on his chin, passengers glancing around, bright evening window light, wide view down the coach, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "इतने लोग एक साथ cancel नहीं करते। तो ये सीटें आईं कहाँ से?"
+    }
+   ]
+  },
+  {
+   "id": "ch5",
+   "card": "चार्ट की घड़ी",
+   "shots": [
+    {
+     "vo": "पहला सुराग: ये छलाँग ज़्यादातर उसी वक़्त आती है, जब चार्ट बनता है।",
+     "prompt": "A railway worker in an orange vest inspecting a long empty blue sleeper train being readied before departure, walking alongside the parked coaches with a lit lantern, platform lamps and bright floodlights, clear night, sharp wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "चार्ट वो पल है, जब पूरी ट्रेन का हिसाब एक साथ होता है। हर कैंसलेशन, हर ख़ाली बर्थ, हर लाइन।",
+     "prompt": "An Indian woman engineer in a teal kurta watching a whole wall of server racks light up together at once, hundreds of green lamps glowing, her face lit and attentive, clean data room, cool bright light, medium-wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "चार्ट वो पल है, जब पूरी ट्रेन का हिसाब एक साथ होता है। हर cancellation, हर ख़ाली बर्थ, हर लाइन।"
+    },
+    {
+     "vo": "पहले ये चार्ट ट्रेन छूटने से करीब चार घंटे पहले बनता था। वेटिंग वाले आख़िरी पल तक लटके रहते थे।",
+     "prompt": "An Indian family sitting tensely on tied luggage beside their open front door, father in a white shirt checking his wristwatch, mother in a yellow saree and small daughter waiting, uncertain faces, small home, low late afternoon sun, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "पहले ये चार्ट ट्रेन छूटने से करीब 4 घंटे पहले बनता था। waiting वाले आख़िरी पल तक लटके रहते थे।"
+    },
+    {
+     "vo": "दो हज़ार पच्चीस में रेलवेज़ ने चार्ट कई घंटे पहले बनाना शुरू किया, ताकि वेटिंग वालों को दूसरा इंतज़ाम करने का वक़्त मिले।",
+     "prompt": "An Indian family calmly making a new travel plan early at home, father in a white shirt talking on his phone, mother in a yellow saree closing a suitcase, relaxed unhurried faces, wide open window with bright morning sun, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "2025 में Railways ने चार्ट कई घंटे पहले बनाना शुरू किया, ताकि waiting वालों को दूसरा इंतज़ाम करने का वक़्त मिले।"
+    },
+    {
+     "vo": "अब सुबह पाँच से दोपहर दो बजे तक छूटने वाली ट्रेनों का पहला चार्ट पिछली रात ही बन जाता है। बाक़ी का भी, कई घंटे पहले।",
+     "prompt": "A blue sleeper train standing ready at a quiet platform late at night while a railway clerk in a white shirt works at a computer inside a lit office window beside it, seen from his side, dark sky, warm lamps, sharp wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "अब सुबह 5 से दोपहर 2 बजे तक छूटने वाली ट्रेनों का पहला चार्ट पिछली रात ही बन जाता है। बाक़ी का भी, कई घंटे पहले।"
+    },
+    {
+     "vo": "यहीं कन्फ़र्म हुए लोगों को असली बर्थ मिलती है, कोच और नंबर के साथ। इसीलिए एक परिवार कई बार अलग-अलग कोच में बँट जाता है।",
+     "prompt": "An Indian family splitting up toward two different coach doors, a mother in a red saree waving to her teenage son walking away, a large blue coach side facing the camera with 'S4' painted on it, sunny platform, medium-wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "यहीं confirm हुए लोगों को असली बर्थ मिलती है, कोच और नंबर के साथ। इसीलिए एक परिवार कई बार अलग-अलग कोच में बँट जाता है।"
+    },
+    {
+     "vo": "यहीं विकल्प भी काम करता है। बुकिंग में चुना हो, तो उसी रूट की दूसरी ट्रेन में सीट मिल सकती है, पर गारंटी नहीं।",
+     "prompt": "An Indian man with a brown suitcase crossing a platform from one crowded blue sleeper train toward the open door of a second red-and-grey train on the next track, hopeful but unsure face, two parallel trains, bright daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "यहीं VIKALP भी काम करता है। बुकिंग में चुना हो, तो उसी रूट की दूसरी ट्रेन में सीट मिल सकती है, पर गारंटी नहीं।"
+    },
+    {
+     "vo": "और जिनकी ई-टिकट चार्ट के बाद भी पूरी वेटिंग रही? वो अपने आप कैंसल होती है, पैसा थोड़ी कटौती के साथ लौट आता है।",
+     "prompt": "A young Indian woman sadly unpacking folded clothes from her suitcase onto her bed, trip cancelled, a few rupee notes lying beside the suitcase, long black braid, light blue kurta, simple bedroom, soft overcast window light, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "और जिनकी e-ticket चार्ट के बाद भी पूरी waiting रही? वो अपने आप cancel होती है, पैसा थोड़ी कटौती के साथ लौट आता है।"
+    },
+    {
+     "vo": "पर जिस पी एन आर पर कुछ लोग कन्फ़र्म हो गए, वो ई-टिकट अपने आप कैंसल नहीं होती।",
+     "prompt": "An Indian family of four with bags walking together toward a blue sleeper coach door, smiling father and daughter in front, mother and son following with hopeful uncertain faces, all travelling as one group, sunny platform, medium-wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "पर जिस PNR पर कुछ लोग confirm हो गए, वो e-ticket अपने आप cancel नहीं होती।"
+    },
+    {
+     "vo": "और काउंटर की वेटिंग टिकट भी अपने आप नहीं कटती। पैसे के लिए उसे तय समय के अंदर खिड़की पर लौटाना पड़ता है।",
+     "prompt": "An older Indian man in a white kurta and spectacles handing a small plain ticket through a glass ticket window while the clerk passes rupee notes back, a wall clock behind the clerk, plain walls, bright daylight, medium shot from the side, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "और counter की waiting टिकट भी अपने आप नहीं कटती। पैसे के लिए उसे तय समय के अंदर खिड़की पर लौटाना पड़ता है।"
+    },
+    {
+     "vo": "फिर उसी चार्ट पर कुछ लोगों का डब्ल्यू एल अचानक सी एन एफ़ कैसे हो जाता है?",
+     "prompt": "A young Indian man jumping up from his packed bag with arms raised in sudden joy and disbelief, short black hair, light beard, mustard-yellow shirt, his two friends cheering far behind, hostel room, bright afternoon sun, medium shot, feet on the floor, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "फिर उसी चार्ट पर कुछ लोगों का WL अचानक CNF कैसे हो जाता है?"
+    },
+    {
+     "vo": "क्योंकि चार्ट के पल एक ताला खुलता है, जिस पर हम अभी लौटेंगे।",
+     "prompt": "A large old brass padlock springing open on the sliding door of a blue sleeper coach, its shackle lifted free, extremely large in the centre, station platform behind, warm evening lamps and clear natural colour, sharp close-up, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "photo": {
+      "src": "https://pixabay.com/get/g9e1ebeec489d4ff5e80c6d70e509e8cb0e912c60747e7ebdf2da899909fe6f7e7ec95c19b2b4ae7249d289395f48d1d8d9a7343aa6bc451274c4d3d1371fdc22_1280.jpg",
+      "w": 5700,
+      "h": 3800,
+      "credit": "Pixabay (haalkab)",
+      "page": "https://pixabay.com/photos/door-lock-blue-door-rusted-1587863/",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "पर चार्ट के बाद भी कोई कन्फ़र्म्ड यात्री न आए, तो?",
+     "prompt": "A single empty blue berth in the middle of a packed moving sleeper coach, white pillow untouched, passengers on the surrounding berths glancing at it, green countryside outside the barred window, bright daylight, sharp medium-wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "पर चार्ट के बाद भी कोई confirmed यात्री न आए, तो?"
+    }
+   ]
+  },
+  {
+   "id": "ch6",
+   "card": "चलती ट्रेन में",
+   "shots": [
+    {
+     "vo": "ट्रेन चलते ही बारी आती है टी टी ई की। कई ट्रेनों में उसके हाथ में एक छोटी मशीन है: हैंड हेल्ड टर्मिनल।",
+     "prompt": "An Indian ticket examiner holding a small black hand-held machine in both hands, its screen turned toward himself, black blazer, white shirt, grey moustache, standing in the aisle of a moving sleeper coach, passengers on berths, bright daylight, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "ट्रेन चलते ही बारी आती है TTE की। कई ट्रेनों में उसके हाथ में एक छोटी मशीन है: Hand Held Terminal।"
+    },
+    {
+     "vo": "जिसकी बर्थ कन्फ़र्म्ड थी पर वो चढ़ा ही नहीं, टी टी ई उसे 'नहीं आया' मार्क करता है।",
+     "prompt": "An Indian ticket examiner pointing at a completely empty blue berth while tapping the small black machine in his other hand, black blazer, grey moustache, a woman passenger opposite shaking her head, sleeper coach, daylight, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "जिसकी बर्थ confirmed थी पर वो चढ़ा ही नहीं, TTE उसे 'नहीं आया' मार्क करता है।"
+    },
+    {
+     "vo": "पहले ये सब काग़ज़ पर पेन से होता था, और अगले स्टेशनों को ख़ाली बर्थ का तुरंत पता नहीं चलता था।",
+     "prompt": "An older Indian ticket examiner walking down a dim sleeper coach at night with a thick closed cloth-bound register under his arm, peering at an empty berth, black blazer, grey moustache, old wooden-slat berths, no electronic devices, warm yellow bulbs, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "अब ये ख़बर मशीन से रिज़र्वेशन सिस्टम तक पहुँचती है। सिस्टम जानता है कि एस सात की बर्थ इकतालीस ख़ाली है।",
+     "prompt": "An Indian ticket examiner pressing a key on his black hand-held machine beside an empty blue berth, screen turned toward himself, black blazer, grey moustache, thin glowing signal rings rising from the device, sleeper coach, bright daylight, medium close-up, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "अब ये ख़बर मशीन से reservation सिस्टम तक पहुँचती है। सिस्टम जानता है कि S7 की बर्थ 41 ख़ाली है।"
+    },
+    {
+     "vo": "पर उस पर कोई वेटिंग वाला चुपके से नहीं बैठ सकता। पूरी वेटिंग वाली टिकट पर रिज़र्व्ड डिब्बे में सफ़र की इजाज़त नहीं है।",
+     "prompt": "An Indian ticket examiner firmly raising his palm to stop a man in a brown shirt from sitting on an empty blue berth, the man holding his bag and hesitating, black blazer, grey moustache, sleeper coach, bright daylight, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "पर उस पर कोई waiting वाला चुपके से नहीं बैठ सकता। पूरी waiting वाली टिकट पर reserved डिब्बे में सफ़र की इजाज़त नहीं है।"
+    },
+    {
+     "vo": "वो ख़ाली बर्थ उसी ट्रेन के आर ए सी यात्री को दी जा सकती है।",
+     "prompt": "An Indian ticket examiner pointing a young man in a red t-shirt from his cramped shared side berth toward an empty full berth opposite, black blazer, grey moustache, the young man rising with a hopeful smile, sleeper coach, daylight, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "वो ख़ाली बर्थ उसी ट्रेन के RAC यात्री को दी जा सकती है।"
+    },
+    {
+     "vo": "साइड लोअर पर सिकुड़कर बैठे दो अजनबी। अब दोनों को पूरी बर्थ।",
+     "prompt": "Two happy men lying stretched out full length on two separate blue berths facing each other, a young man in a red t-shirt left, an old man in a white kurta right, white pillows, sleeper coach, warm evening light, medium-wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "side lower पर सिकुड़कर बैठे दो अजनबी। अब दोनों को पूरी बर्थ।"
+    },
+    {
+     "vo": "और जिस सीट का कोई दावेदार ही न बचे?",
+     "prompt": "One neatly made empty blue berth with a folded white sheet and pillow that nobody claims, large in the centre of a sleeper coach during a halt, station platform visible through the barred window, bright afternoon sun, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "चार्ट के बाद बची सीटें करंट बुकिंग में बिकती हैं, काउंटर पर भी और ऑनलाइन भी।",
+     "prompt": "An Indian man in a striped shirt eagerly paying rupee notes through a glass ticket window on a platform, a clerk handing him a small plain ticket, a blue sleeper train waiting right behind, bright daylight, medium shot from the side, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "चार्ट के बाद बची सीटें current booking में बिकती हैं, counter पर भी और online भी।"
+    },
+    {
+     "vo": "ट्रेन छूटने से करीब आधा घंटा पहले दूसरा चार्ट बनता है। उसके बाद ये खिड़की भी बंद।",
+     "prompt": "A railway clerk pulling down the wooden shutter of a platform ticket window as a blue sleeper train stands ready to leave behind, the last passenger climbing aboard far off, clerk in a white shirt, late afternoon sun, medium-wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "पर ये सब ट्रेन के आख़िरी घंटों का खेल है। इसमें घर बैठे डब्ल्यू एल अड़तीस के हाथ कुछ नहीं आता।",
+     "prompt": "A young Indian man sitting helplessly at home on his packed grey backpack, chin in his hands, short black hair, light beard, mustard-yellow shirt, window beside him showing a dusk sky, warm lamp light, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "पर ये सब ट्रेन के आख़िरी घंटों का खेल है। इसमें घर बैठे WL 38 के हाथ कुछ नहीं आता।"
+    },
+    {
+     "vo": "तो डब्ल्यू एल अड़तीस को एक झटके में आगे धकेलने वाली सबसे बड़ी उम्मीद कौन सी बची?",
+     "prompt": "A young Indian man gazing searchingly along a very long blue sleeper train, wondering which hope remains, short black hair, light beard, mustard-yellow shirt, grey backpack, standing in the foreground of the platform, dramatic golden evening sun, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "तो WL 38 को एक झटके में आगे धकेलने वाली सबसे बड़ी उम्मीद कौन सी बची?"
+    }
+   ]
+  },
+  {
+   "id": "ch7",
+   "card": "रोकी हुई सीटें",
+   "shots": [
+    {
+     "vo": "ट्रेन छूटने में बस कुछ घंटे हैं, आप अब भी वेटिंग में हैं, और पूरी वेटिंग रही तो ई-टिकट अपने आप कट जाएगी।",
+     "clip": {
+      "id": 202987,
+      "tags": "phone, smartphone, mobile, portable, screen, digital, communication, texting, business, work",
+      "page": "https://pixabay.com/videos/id-202987/"
+     }
+    },
+    {
+     "vo": "रास्ते वाले बँटवारे के ऊपर एक और ताला लगा था।",
+     "prompt": "A second heavy iron padlock and chain locking shut the door of a blue sleeper coach, very large in the centre, a smaller open lock hanging beside it, platform at evening, warm lamps, clear natural colour, sharp close-up, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "हर ट्रेन में कुछ सीटें ख़ास लोगों के लिए पहले से रोककर रखी जाती हैं। आम बुकिंग में ये मिलती ही नहीं।",
+     "prompt": "A red rope barrier closing off a row of neatly made empty blue berths reserved inside a sleeper coach, a crowd of ordinary passengers with bags held back behind the rope, bright daylight through barred windows, sharp medium-wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "तत्काल के लिए, जो उन्नीस सौ सत्तानवे में अचानक सफ़र वालों के लिए शुरू हुआ। इसकी बुकिंग सिर्फ़ एक दिन पहले खुलती है।",
+     "prompt": "An Indian man hurrying with a small overnight bag up to a glass ticket window early in the morning for an urgent next-day journey, blue shirt, tousled hair, others rushing in behind, plain booking hall walls, golden sunlight, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "Tatkal के लिए, जो 1997 में अचानक सफ़र वालों के लिए शुरू हुआ। इसकी बुकिंग सिर्फ़ एक दिन पहले खुलती है।",
+     "photo": {
+      "src": "https://pixabay.com/get/gb59d08f773e17cc50f2676ed4fba580977de60edd3cf04a4d55dd49aff2cbb48909ec2a11b41b3f037f8060fa0b43b6f644a95445c7f1d1c516f91def8fab704_1280.jpg",
+      "w": 4896,
+      "h": 3264,
+      "credit": "Pixabay (mmamontov)",
+      "page": "https://pixabay.com/photos/train-railway-locomotive-station-4971800/",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "लेडीज़ कोटा, अकेले या समूह में सफ़र करती महिलाओं के लिए। स्लीपर में आमतौर पर छह बर्थ।",
+     "prompt": "A young Indian woman travelling alone placing her bag on a lower berth in a sleeper coach, purple kurta, long black braid, confident smile, several other women settling on the neighbouring berths, bright daylight through barred windows, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "Ladies quota, अकेले या समूह में सफ़र करती महिलाओं के लिए। sleeper में आमतौर पर 6 बर्थ।"
+    },
+    {
+     "vo": "बुज़ुर्गों, पैंतालीस पार की महिलाओं और गर्भवती महिलाओं के लिए हर कोच में कुछ लोअर बर्थ।",
+     "prompt": "A young man gently helping an elderly Indian woman in a white saree sit down on a lower blue berth, her silver hair tied in a bun, his hands supporting her arm, sleeper coach, bright soft daylight, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "बुज़ुर्गों, 45 पार की महिलाओं और गर्भवती महिलाओं के लिए हर कोच में कुछ lower बर्थ।",
+     "photo": {
+      "src": "https://pixabay.com/get/gad6fe13b6b0fc8f3c2ad67c04fa55a76607471c5d39293ceed052b51edd8c200d3440b59d00144aaf2ddae52a07fc4776297b6975bb0ff243745dbf7b05d34e9_1280.jpg",
+      "w": 6000,
+      "h": 4000,
+      "credit": "Pixabay (balouriarajesh)",
+      "page": "https://pixabay.com/photos/old-couple-reading-newspaper-5051770/",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "और सबसे दिलचस्प: इमरजेंसी कोटा।",
+     "prompt": "A single special blue berth standing empty behind a bright red cord inside a sleeper coach, a white pillow on it, a small red emergency lantern glowing beside it, dim surroundings, dramatic warm side light, sharp medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "और सबसे दिलचस्प: Emergency Quota।"
+    },
+    {
+     "vo": "सांसद, बड़े अधिकारी, या अचानक इलाज के लिए जाते मरीज़। इनकी अर्ज़ियाँ आमतौर पर सफ़र से एक दिन पहले तक पहुँचनी होती हैं।",
+     "prompt": "A worried Indian woman in a green saree pushing her sick elderly father in a wheelchair toward a blue sleeper train, the old man wrapped in a brown shawl, holding a medical file bag on his lap, station platform, morning sun, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "photo": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Sansad_Bhavan%2C_Delhi%2C_BNK.jpg/1920px-Sansad_Bhavan%2C_Delhi%2C_BNK.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 2808,
+      "h": 1848,
+      "credit": "Sansad Bhavan, Delhi, BNK.jpg by Nikhilb239, CC BY-SA 4.0, Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Sansad_Bhavan,_Delhi,_BNK.jpg",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "रेलवे के अफ़सर तय करते हैं कि इनमें से किसे सीट मिले।",
+     "prompt": "A senior Indian railway officer in a grey suit deciding between two plain unmarked envelopes held in his hands at a wooden desk, silver hair, spectacles, a woman assistant waiting far behind, office with bare walls, warm daylight, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "Railway के अफ़सर तय करते हैं कि इनमें से किसे सीट मिले।"
+    },
+    {
+     "vo": "साठ दिन तक ये सीटें आपकी पहुँच से बाहर थीं। फिर आता है चार्ट का पल।",
+     "prompt": "A blue sleeper coach bay of empty made-up berths sealed behind a thick chain and brass padlock, a young man in a mustard-yellow shirt, light beard, reaching toward it from the aisle but held back, dramatic window light, medium-wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "60 दिन तक ये सीटें आपकी पहुँच से बाहर थीं। फिर आता है चार्ट का पल।"
+    },
+    {
+     "vo": "तत्काल, लेडीज़, इमरजेंसी: इन कोटों में जो सीटें भरी नहीं, वो खुल जाती हैं।",
+     "prompt": "A ticket examiner unhooking a thick chain to open a row of empty made-up blue berths to waiting passengers, black blazer, grey moustache, brass padlock hanging open, eager travellers with bags behind him, sleeper coach, bright warm light, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "Tatkal, ladies, emergency: इन कोटों में जो सीटें भरी नहीं, वो खुल जाती हैं।",
+     "photo": {
+      "src": "https://pixabay.com/get/g3deeb7802c1102dd5be2fbe47ca48721ad49f70af1e0f7f9e4a94b3cc6c31d48c0d1d48df353c550c8a6ebdc2c721a644e7eceb67905472bae089d52a1b7dc10_1280.jpg",
+      "w": 4288,
+      "h": 2848,
+      "credit": "Pixabay (ComMkt)",
+      "page": "https://pixabay.com/photos/tools-padlocks-unlock-lock-access-2836960/",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "आम तौर पर पहले आर ए सी वालों को पूरी बर्थ, फिर वेटिंग वालों की बारी, हालाँकि कुछ कोटों के अपने प्रायोरिटी नियम हैं।",
+     "prompt": "A happy woman in a blue saree moving from a shared side berth onto a full empty lower berth with her bag, while a man with a suitcase waits next in the aisle, sleeper coach, bright warm daylight, medium-wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "आम तौर पर पहले RAC वालों को पूरी बर्थ, फिर waiting वालों की बारी, हालाँकि कुछ कोटों के अपने priority नियम हैं।",
+     "photo": {
+      "src": "https://pixabay.com/get/g0745db4a9e948a8daa35c37fa96d0b805438cb1acb93db336b250521250798cdd16d9cfc779af6d4d27937499592cc80827ce434510a0ba4eca21b6f00a29c3f_1280.jpg",
+      "w": 4896,
+      "h": 3264,
+      "credit": "Pixabay (mmamontov)",
+      "page": "https://pixabay.com/photos/train-railway-locomotive-station-4971800/",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "इसीलिए डब्ल्यू एल अड़तीस एक ही रात में सी एन एफ़ बन सकता है।",
+     "prompt": "A young Indian man lying happily on his own lower berth in a sleeper coach, short black hair, light beard, mustard-yellow shirt, head on a white pillow, grey backpack at his feet, night lights outside the window, warm cabin light, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "इसीलिए WL 38 एक ही रात में CNF बन सकता है।"
+    },
+    {
+     "vo": "भरी ट्रेन पूरी भरी थी ही नहीं: कुछ सीटें ताले में थीं, और चार्ट उस ताले की चाबी है।",
+     "prompt": "A large brass key turning in an open brass padlock on a sleeper coach door, a hand gripping the key, the door sliding open to reveal several empty made-up blue berths inside, warm evening light, sharp close-up with deep focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "card": null,
+   "shots": [
+    {
+     "vo": "अगली बार डब्ल्यू एल से पहले के अक्षर पढ़िए: जी एन, आर एल, पी क्यू या टी क्यू। वही बताते हैं आपकी लाइन कौन सी है।",
+     "prompt": "A young Indian woman on a platform leaning in to look closely at the small plain ticket in her hand with a knowing smile, long black braid, light blue kurta, blue sleeper train beside her, bright morning sun, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "अगली बार WL से पहले के अक्षर पढ़िए: GN, RL, PQ या TQ। वही बताते हैं आपकी लाइन कौन सी है।"
+    },
+    {
+     "vo": "अगली बार: दो डिब्बों को जोड़ने वाला छोटा सा कपलर पूरी ट्रेन का वज़न कैसे खींचता है?",
+     "prompt": "A heavy black steel coupler locking two Indian railway coaches together, large in the centre like two clasped iron fists, round buffers and thick hoses around it, rails below, dramatic golden side light, sharp close-up, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "अगली बार: दो डिब्बों को जोड़ने वाला छोटा सा coupler पूरी ट्रेन का वज़न कैसे खींचता है?"
+    },
+    {
+     "vo": "अगर आपको ये वीडियो पसंद आ रही है, तो चैनल को सब्सक्राइब करना न भूलें। इससे हमें ऐसी और वीडियो बनाने की प्रेरणा मिलती है।",
+     "prompt": "A long blue Indian sleeper train curving away into the distance across green countryside, last coach seen from behind, gleaming rails in the foreground, warm orange sunset sky, sharp wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "subscribe_ask": true
+    }
+   ]
+  }
+ ],
+ "topic_demand": {
+  "median": 38893,
+  "hits": 3,
+  "outliers": 6,
+  "q": "waiting ticket कैसे confirm होता",
+  "matched": "2/9"
+ },
+ "late_intro": true,
+ "playbook": {
+  "topic_type": "system",
+  "points": [
+   1,
+   1,
+   0,
+   1,
+   1,
+   0,
+   1
+  ]
+ },
+ "photos_checked": true
+}
