@@ -636,7 +636,7 @@
    "shots": [
     {
      "vo": "किसी डिब्बे में किसी ने अलार्म चेन खींच दी है।",
-     "prompt": "A single hand gripping and pulling down a red alarm chain handle that hangs from a bracket above a window inside an Indian train coach, the thick red chain taut and large in the frame, the window and green seat backs softly behind, plain wall with no plate, no sign, no text or lettering anywhere, bright daylight, close-up, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "prompt": "A thick red chain hanging in a taut loop from the ceiling of an Indian train coach, a passenger's hand gripping it and pulling it down, the chain large and unmistakable in the frame, green seat backs and an open barred window behind, bare walls, bright daylight, close-up, photorealistic documentary photograph, natural colour",
      "move": "pan_left",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
      "caption": "किसी डिब्बे में किसी ने alarm chain खींच दी है।",
@@ -774,7 +774,7 @@
        ]
       }
      },
-     "seed": 8979
+     "seed": 16898
     },
     {
      "vo": "चेन खिंचते ही ब्रेक पाइप की हवा निकलती है, और पूरी ट्रेन के ब्रेक लगने लगते हैं।",
@@ -1290,12 +1290,16 @@
    60
   ],
   "thumbs": [],
-  "at": "2026-11-30 20:56"
+  "at": "2026-12-02 08:52"
  },
  "shot_qc": {
-  "rounds": 1,
+  "checked": "2026-11-30T14:47:42Z",
+  "rounds": 2,
+  "why": {
+   "60": "The chain is missing: the hand grips a small red handle with a white plate behind it, and a second plate sits on the window. These plates are not part of a train coach. The thick red alarm chain that the line is about is not shown. The 'ALARM CHAIN' text is painted onto a plate, not onto a real surface."
+  },
   "recheck": [
-   60
+   "60"
   ]
  },
  "auto_regen": 3
