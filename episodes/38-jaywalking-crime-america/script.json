@@ -12,6 +12,7 @@
   "plane": "Oil painting, bright clear midday, a busy 1920s American downtown street seen at eye level from the sidewalk: in the centre a young woman in a cloche hat and long coat steps off the curb in the middle of the block, her shoe just landing on the cobbled road at the lower centre of the frame (the detail at x 0.5, y 0.74), while a shiny black 1923 sedan approaches from the right and a traffic policeman in a blue uniform on the left points at her and blows a whistle; the top 35% of the frame is clean pale blue sky above low brick buildings with no signs; saturated colours, crisp light, shallow depth, 35mm lens. No text, no letters, no logos, no brands, no signs, no posters."
  },
  "approved": true,
+ "paint_hold": true,
  "review": "auto",
  "voice_review": true,
  "spoken": true,
@@ -270,15 +271,17 @@
     },
     {
      "vo": "Think how that lands: a child is hit on her own street, and the morning story asks why she was in the road.",
-     "prompt": "A stern father at a breakfast table frowning over a folded newspaper held low, a worried mother beside him hugging their little daughter, who has a bandaged arm, 1920s working-class kitchen with plain walls, soft morning window light, medium shot, natural colour photograph",
+     "prompt": "A stern man pointing at the road while scolding a little girl with a white bandaged arm, girl left looking down, man in flat cap and waistcoat right, 1920s American residential street, one black vintage car parked far behind, no modern vehicles, soft morning light, medium shot, natural colour photograph",
      "move": "push",
-     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing"
+     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing",
+     "seed": 1300
     },
     {
      "vo": "As that same framing spread through newspapers, readers absorbed a new idea of who belonged on the street.",
-     "prompt": "Rows of 1920s commuters in felt hats and cloche hats absorbed in folded newspapers inside a wooden streetcar, the nearest man large in the foreground frowning as he reads, pages angled away from view, morning sunlight through the windows, medium-wide shot, natural colour photograph",
+     "prompt": "A 1920s mother pulling her young son back onto the sidewalk from the road's edge, her hand gripping his, woman in cloche hat left, boy in short trousers right, one black vintage car seen exactly side-on in the open street, plain brick buildings, no modern vehicles, bright morning sun, wide shot, natural colour photograph",
      "move": "push",
-     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing"
+     "negative": "text, letters, words, numbers, logo, watermark, brand name, signs, lettering, writing",
+     "seed": 1300
     },
     {
      "vo": "Mothers, doctors and police had once called the car the danger; now the danger was a careless person on foot.",
@@ -445,6 +448,5 @@
   }
  ],
  "photos_checked": true,
- "released_at": "2026-12-04 02:25",
- "voice_requested": "voice-38-jaywalking-crime-america-b6a85287b3"
+ "manual_release": true
 }
