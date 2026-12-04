@@ -171,7 +171,7 @@
     },
     {
      "vo": "महाराष्ट्र एफ़ डी ए पुणे के पास कैडबरी की फ़ैक्ट्री तक पहुँचती है, स्टॉक ज़ब्त होता है।",
-     "prompt": "A clean painted map of western Maharashtra showing the route from Mumbai to Pune, a red marker on each city and a factory icon near Pune, with a simple timeline strip below marked at one point for October 2003, blank label plates for text, natural neutral colours, clear air, crisp detail, vivid true-to-life colour",
+     "prompt": "Indian food officials in navy jackets loading stacked purple chocolate cartons from a factory loading bay into a white government jeep, a distant factory building beside them near Pune, grey daylight, wide shot, realistic cinematic painting, crisp detail, natural colour",
      "move": "pan_left",
      "negative": "text, letters, words, logo, brand name, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
      "more": [
@@ -184,7 +184,8 @@
       "query": "Pune, India",
       "lat": 18.5214,
       "lon": 73.8545
-     }
+     },
+     "seed": 8931
     },
     {
      "vo": "कैडबरी कहती है, गड़बड़ हमारी फ़ैक्ट्री की नहीं। लेकिन अब सवाल उसकी पैकेजिंग पर उठता है।",
@@ -339,7 +340,7 @@
     },
     {
      "vo": "लॉजिक में दम था। लेकिन लोगों को ये बात हज़म नहीं हुई। रैपर पर नाम कैडबरी का था, दुकान वाले का नहीं।",
-     "prompt": "An Indian mother in her thirties in a green cotton saree at a Mumbai shop counter pushing a purple chocolate bar back toward an Indian shopkeeper in his fifties with grey stubble, round spectacles and a white kurta, both faces tense, overcast daylight, realistic cinematic painting, clear air, crisp detail, vivid true-to-life colour",
+     "prompt": "An Indian mother in her thirties in a green cotton saree on the left pushing a purple chocolate bar back across a Mumbai shop counter toward an Indian shopkeeper in his fifties with grey stubble, round spectacles and a white kurta on the right, both faces tense, overcast daylight, medium shot, realistic cinematic painting, crisp detail, natural colour",
      "move": "pan_right",
      "negative": "text, letters, words, logo, brand name, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
      "more": [
@@ -348,7 +349,8 @@
      "caption": "Logic में दम था। लेकिन लोगों को ये बात हज़म नहीं हुई। Wrapper पर नाम Cadbury का था, दुकान वाले का नहीं।",
      "quote": {
       "text": "Wrapper पर नाम Cadbury का था, दुकान वाले का नहीं"
-     }
+     },
+     "seed": 8945
     },
     {
      "vo": "सोचिए आप कस्टमर हो। आपको गोदाम और शेल्फ़ से क्या? आपके लिए बस एक बात थी: चॉकलेट ख़राब निकली।",
@@ -421,21 +423,23 @@
     },
     {
      "vo": "और ये कोशिश काम भी कर रही थी। उन्नीस सौ चौरानवे के एक मशहूर ऐड में एक लड़की ख़ुशी से नाचती हुई क्रिकेट ग्राउंड में आ जाती है।",
-     "prompt": "A young Indian woman in a 1990s floral dress dancing joyfully past the boundary rope of a cricket ground as an Indian stadium crowd cheers, bright clear daylight, realistic cinematic painting, clear air, crisp detail, vivid true-to-life colour",
+     "prompt": "A young Indian woman in a 1990s floral dress dancing joyfully across the green grass of a cricket ground past the boundary rope, a cheering Indian stadium crowd behind her, bright clear daylight, wide shot, realistic cinematic painting, crisp detail, natural colour",
      "move": "push",
      "negative": "text, letters, words, logo, brand name, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
      "more": [
       "Close-up of the young Indian woman's laughing face, wind in her hair, realistic cinematic painting, clear air, crisp detail, vivid true-to-life colour"
      ],
      "caption": "और ये कोशिश काम भी कर रही थी। 1994 के एक मशहूर ad में एक लड़की ख़ुशी से नाचती हुई cricket ground में आ जाती है।",
-     "date": "1994"
+     "date": "1994",
+     "seed": 8952
     },
     {
      "vo": "उसी दौर से डेयरी मिल्क सिर्फ़ बच्चों की नहीं, बड़ों की ख़ुशी भी बनने लगी थी।",
-     "prompt": "Young Indian office colleagues sharing a purple chocolate bar at a desk in a bright 2000s Mumbai office, laughing, crisp white light, realistic cinematic painting, clear air, crisp detail, vivid true-to-life colour",
+     "prompt": "Young Indian office colleagues sharing a purple chocolate bar around a desk in a bright 2000s Mumbai office, laughing, a half-broken bar held out in the centre, crisp white light, medium shot, realistic cinematic painting, crisp detail, natural colour",
      "move": "pan_right",
      "negative": "text, letters, words, logo, brand name, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
-     "caption": "उसी दौर से Dairy Milk सिर्फ़ बच्चों की नहीं, बड़ों की ख़ुशी भी बनने लगी थी।"
+     "caption": "उसी दौर से Dairy Milk सिर्फ़ बच्चों की नहीं, बड़ों की ख़ुशी भी बनने लगी थी।",
+     "seed": 8953
     },
     {
      "vo": "पच्चीस अक्टूबर दो हज़ार तीन, दिवाली। वो दिन, जब चॉकलेट कंपनी साल का सबसे बड़ा हिसाब देखती है।",
@@ -514,13 +518,14 @@
     },
     {
      "vo": "दूसरा: ग़लती कहीं भी हुई हो, ठीक ख़ुद करो। कैडबरी ने दूसरा रास्ता चुना, और शुरुआत वहाँ से की जहाँ कोई देखता भी नहीं था।",
-     "prompt": "Indian managers standing up around a boardroom table, sleeves rolled up, determined faces, cool overcast light, realistic cinematic painting, clear air, crisp detail, vivid true-to-life colour",
+     "prompt": "Indian managers in white shirts standing up around a boardroom table with sleeves rolled up, determined faces, one pointing to the door, cool overcast light, medium-wide shot, realistic cinematic painting, crisp detail, natural colour",
      "move": "pan_right",
      "negative": "text, letters, words, logo, brand name, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
      "more": [
       "Close-up of an Indian manager placing a purple chocolate bar next to a small model of a kirana shop, realistic cinematic painting, clear air, crisp detail, vivid true-to-life colour"
      ],
-     "caption": "दूसरा: ग़लती कहीं भी हुई हो, ठीक ख़ुद करो। Cadbury ने दूसरा रास्ता चुना, और शुरुआत वहाँ से की जहाँ कोई देखता भी नहीं था।"
+     "caption": "दूसरा: ग़लती कहीं भी हुई हो, ठीक ख़ुद करो। Cadbury ने दूसरा रास्ता चुना, और शुरुआत वहाँ से की जहाँ कोई देखता भी नहीं था।",
+     "seed": 8961
     }
    ]
   },
@@ -689,7 +694,7 @@
     },
     {
      "vo": "कैडबरी ने फ़ैसला किया: करीब पंद्रह करोड़ रुपये लगाकर पूरी पैकेजिंग बदलेंगे, गिरती सेल्स के बीच भी।",
-     "prompt": "A clean side-by-side painted diagram: on the left an old chocolate wrapper with thin foil and a loose paper sleeve with an open edge, on the right a new metallised wrapper heat-sealed on all sides, an arrow from old to new, a blank price plate above for the investment amount, natural neutral colours, clear air, crisp detail, vivid true-to-life colour",
+     "prompt": "An old purple chocolate wrapper with a loose paper sleeve and open edge lying on the left of a wooden table, a new shiny sealed metallic purple wrapper on the right, an Indian manager's hand pointing at the new one, bright daylight, medium shot, realistic cinematic painting, crisp detail, natural colour",
      "move": "pan_right",
      "negative": "text, letters, words, logo, brand name, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
      "more": [
@@ -699,7 +704,8 @@
      "news": {
       "headline": "Cadbury बदलेगी पूरी packaging",
       "sub": "करीब ₹15 करोड़ का ख़र्च"
-     }
+     },
+     "seed": 8977
     },
     {
      "vo": "नया पैक था मेटलाइज़्ड पॉली-फ़्लो रैपर। चारों तरफ़ से हीट-सील किया हुआ, कहीं कोई किनारा खुला नहीं।",
@@ -761,14 +767,15 @@
     },
     {
      "vo": "चॉकलेट अब पहले से कहीं बेहतर बंद थी। लेकिन ये बात लोगों तक पहुँचाएगा कौन? और किसकी बात पर माँ-बाप फिर से बार उठाएँगे?",
-     "prompt": "An Indian mother in her thirties in a green cotton saree at a shop counter looking at the new shiny bar, still unsure, overcast daylight, realistic cinematic painting, clear air, crisp detail, vivid true-to-life colour",
+     "prompt": "An Indian mother in her thirties in a green cotton saree at a shop counter holding a new shiny sealed purple chocolate bar, looking at it unsure, an Indian shopkeeper in his fifties with grey stubble, round spectacles and a white kurta waiting beside her, overcast daylight, medium shot, realistic cinematic painting, crisp detail, natural colour",
      "move": "pan_left",
      "negative": "text, letters, words, logo, brand name, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
      "more": [
       "Close-up of her hesitant hand hovering over the bar, realistic cinematic painting, clear air, crisp detail, vivid true-to-life colour",
       "Indian ad agency team in a softly lit Mumbai office at night around a table of new chocolate bars, an empty chair at the head of the table, rainy window, realistic cinematic painting, clear air, crisp detail, vivid true-to-life colour"
      ],
-     "caption": "Chocolate अब पहले से कहीं बेहतर बंद थी। लेकिन ये बात लोगों तक पहुँचाएगा कौन? और किसकी बात पर माँ-बाप फिर से bar उठाएँगे?"
+     "caption": "Chocolate अब पहले से कहीं बेहतर बंद थी। लेकिन ये बात लोगों तक पहुँचाएगा कौन? और किसकी बात पर माँ-बाप फिर से bar उठाएँगे?",
+     "seed": 8983
     }
    ]
   },
@@ -954,5 +961,49 @@
  "released_at": "2026-12-04 07:43",
  "voice_requested": "voice-ll-038-cadbury-worms-2003-bb46d4806e",
  "voice_ok": "voice-ll-038-cadbury-worms-2003-bb46d4806e",
- "voice_approved_at": "2026-12-04 09:10"
+ "voice_approved_at": "2026-12-04 09:10",
+ "repaint": {
+  "shots": [
+   12,
+   26,
+   33,
+   34,
+   42,
+   58,
+   64
+  ],
+  "thumbs": [
+   "shot-12-2.png",
+   "shot-26-2.png",
+   "shot-33-2.png",
+   "shot-42-2.png",
+   "shot-58-2.png",
+   "shot-64-2.png",
+   "shot-64-3.png"
+  ],
+  "at": "2026-12-04 10:46",
+  "by": "owner"
+ },
+ "shot_qc": {
+  "checked": null,
+  "rounds": 1,
+  "why": {
+   "12": "the owner marked it as garbled or wrong",
+   "26": "the owner marked it as garbled or wrong",
+   "33": "the owner marked it as garbled or wrong",
+   "34": "the owner marked it as garbled or wrong",
+   "42": "the owner marked it as garbled or wrong",
+   "58": "the owner marked it as garbled or wrong",
+   "64": "the owner marked it as garbled or wrong"
+  },
+  "recheck": [
+   "12",
+   "26",
+   "33",
+   "34",
+   "42",
+   "58",
+   "64"
+  ]
+ }
 }
