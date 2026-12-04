@@ -1,0 +1,709 @@
+{
+ "slug": "gk-47-train-ohe-power-supply",
+ "format": "long",
+ "brand": "hidden-why-hindi",
+ "build": "github",
+ "lang": "hi",
+ "words_in_edit": true,
+ "approved": true,
+ "paint_hold": true,
+ "review": "auto",
+ "voice_review": true,
+ "title": "Train बिजली सप्लाई कैसे काम करती है: करंट वापस कहाँ जाता है? ⚡",
+ "thumbnail": {
+  "text": "सिर पर *25,000* वोल्ट",
+  "plane": "Extreme close-up of an Indian Railways electric locomotive's pantograph pressing against the copper overhead contact wire at night, a bright blue-white electric arc bursting at the contact point, dark sky, the locomotive roof edge and insulators in the foreground, dramatic hard light, photoreal, no text"
+ },
+ "music": {
+  "intense": [
+   "cold_open",
+   "ch4",
+   "ch6"
+  ],
+  "reflective": [
+   "ch1",
+   "ch2",
+   "outro"
+  ],
+  "epic": [
+   "ch3",
+   "ch5"
+  ]
+ },
+ "source": "Indian Railways ACTM (AC Traction Manual), RDSO, Ministry of Railways electrification data, DFCCIL (Western DFC high-rise OHE), Central Railway history (Bombay VT-Kurla 1925)",
+ "journey_score": 8.6,
+ "sections": [
+  {
+   "id": "cold_open",
+   "card": null,
+   "shots": [
+    {
+     "vo": "सोचिए, ट्रेन की खिड़की के बाहर ट्रेन की बिजली सप्लाई वाला पतला तार भाग रहा है।",
+     "prompt": "View from inside an Indian Railways train window, green fields outside, the overhead electric wire and steel masts running alongside above the track, daylight, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "सोचिए, ट्रेन की खिड़की के बाहर Train की बिजली सप्लाई वाला पतला तार भाग रहा है।"
+    },
+    {
+     "vo": "पर तार सिर्फ़ एक, तो करंट वापस कहाँ जाता है?",
+     "prompt": "Locomotive steel wheels rolling on shining rails under a single overhead wire, low close angle, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "और इस एक तार में दौड़ते हैं पच्चीस हज़ार वोल्ट। घर के दो सौ तीस वोल्ट से सौ गुना से भी ज़्यादा।",
+     "prompt": "An ordinary Indian home wall switchboard with a ceiling fan running, warm room light, photoreal, no text, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "और इस एक तार में दौड़ते हैं 25,000 वोल्ट। घर के 230 वोल्ट से सौ गुना से भी ज़्यादा।"
+    },
+    {
+     "vo": "इंजन इसे बस छत के एक फ्रेम से हल्का सा छूता है।",
+     "prompt": "Indian Railways electric locomotive roof with its raised diamond-shaped pantograph gently touching the overhead wire, side view, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "लेकिन फिर भी, हज़ारों टन की ट्रेन बिना रुके खिंचती चली जाती है। तो करंट क्या ज़मीन में समा जाता है? इंजन में जमा होता रहता है? हवा में निकल जाता है? या, जैसा कुछ लोग मानते हैं, कोई दूसरा तार कहीं छुपा है?",
+     "prompt": "A very long Indian freight train of loaded coal wagons pulled by one electric locomotive, curving across open countryside under overhead wires, aerial view, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "रुकिए, इस तार में कुछ जगह बिजली होती ही नहीं।",
+     "prompt": "A short insulated gap section in the overhead wire with long insulator rods hanging between two masts above an Indian track, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    }
+   ]
+  },
+  {
+   "id": "ch1",
+   "card": "छत का फ्रेम",
+   "shots": [
+    {
+     "vo": "सोचिए, रात के दो बजे हैं, कोयले से लदी मालगाड़ी एक सुनसान यार्ड में खड़ी है।",
+     "prompt": "Night, an empty Indian railway yard lit by a few sodium lamps, an electric locomotive at the head of a long line of coal-loaded open wagons, overhead wires above, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "लोको पायलट स्विच दबाता है, और फ्रेम ऊपर उठने लगता है।",
+     "prompt": "Inside an Indian electric locomotive cab at night, the loco pilot's hand pressing a switch on the control desk, cab lights low, photoreal, no readable screen, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "लोको पायलट switch दबाता है, और फ्रेम ऊपर उठने लगता है।"
+    },
+    {
+     "vo": "एक सीटी सी आवाज़ आती है। इस फ्रेम को पैंटोग्राफ़ कहते हैं।",
+     "prompt": "A folded pantograph on a locomotive roof halfway through rising towards the overhead wire at night, yard lamps behind, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "एक सीटी सी आवाज़ आती है। इस फ्रेम को pantograph कहते हैं।"
+    },
+    {
+     "vo": "इसे कोई मोटर नहीं उठाती। इंजन का कम्प्रेस्ड एयर सिस्टम इसे ऊपर उठने देता है।",
+     "prompt": "Close detail of the pantograph's air cylinder and springs at its base on the locomotive roof, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "इसे कोई मोटर नहीं उठाती। इंजन का compressed air सिस्टम इसे ऊपर उठने देता है।"
+    },
+    {
+     "vo": "ऊपर पहुँचकर ये तार से सट जाता है। ज़ोर से नहीं, बस कुछ किलो के हल्के दबाव से।",
+     "prompt": "Pantograph head lightly pressed against the overhead contact wire, close side view against the sky, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "ज़्यादा दबाए तो तार ऊपर उछल जाए। कम दबाए तो संपर्क टूटे और चिंगारी उड़े।",
+     "prompt": "Pantograph on a moving train with a small spark at the wire contact point, dusk light, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "फ्रेम के सबसे ऊपर एक पट्टी है जो तार को छूती है। वो लोहे की नहीं, कार्बन की बनी है।",
+     "prompt": "Close-up of the dark carbon contact strips on top of a pantograph head, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "फ्रेम के सबसे ऊपर एक पट्टी है जो तार को छूती है। वो लोहे की नहीं, carbon की बनी है।"
+    },
+    {
+     "vo": "कार्बन नरम होता है। घिसेगा तो यही पट्टी घिसेगी, महँगा तांबे का तार नहीं।",
+     "prompt": "Railway technician on a locomotive roof in a workshop replacing a worn carbon strip on a lowered pantograph, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "carbon नरम होता है। घिसेगा तो यही पट्टी घिसेगी, महँगा तांबे का तार नहीं।"
+    },
+    {
+     "vo": "और ये तार, जिसे कॉन्टैक्ट वायर कहते हैं, तांबे का है। मोटाई लगभग बारह मिलीमीटर, छोटी उंगली से भी पतला।",
+     "prompt": "Extreme close-up painting of a thin copper railway contact wire beside a person's little finger held up for scale, the wire clearly thinner than the finger, soft daylight, natural colours, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "और ये तार, जिसे contact wire कहते हैं, तांबे का है। मोटाई लगभग 12 mm, छोटी उंगली से भी पतला।"
+    },
+    {
+     "vo": "ये पटरी से लगभग साढ़े पाँच मीटर ऊपर चलता है। करीब दो मंज़िला घर की छत जितना।",
+     "prompt": "Wide view of an Indian railway track with the overhead wire high above it and a small two-storey house beside the line for scale, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "वेस्टर्न डेडिकेटेड फ़्रेट कॉरिडोर पर ये तार लगभग साढ़े सात मीटर ऊँचा है, ताकि नीचे से डबल-स्टैक कंटेनर निकल सकें।",
+     "prompt": "An Indian freight train carrying double-stacked containers running under very high overhead wires on the Western Dedicated Freight Corridor in Gujarat-Rajasthan countryside, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "Western Dedicated Freight Corridor पर ये तार लगभग साढ़े सात मीटर ऊँचा है, ताकि नीचे से डबल-स्टैक container निकल सकें।"
+    },
+    {
+     "vo": "रात में कभी इंजन की छत पर जो नीली चमक दिखती है, वो यहीं से आती है: संपर्क का पल भर टूटना।",
+     "prompt": "Night, a blue electric arc flashing between a pantograph and the overhead contact wire on the roof of a passing Indian electric locomotive, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "ये पट्टी पूरे सफ़र में तार को एक ही जगह छुए तो क्या होगा?",
+     "prompt": "Top view of a pantograph carbon strip with the contact wire resting at its exact centre, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "सैकड़ों किलोमीटर में पट्टी के बीच एक गहरी खाँच कट जाएगी। तो रेलवे ने तार को सीधा रखा ही नहीं।",
+     "prompt": "A worn pantograph carbon strip with a deep groove cut in its middle, held in a technician's hands, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    }
+   ]
+  },
+  {
+   "id": "ch2",
+   "card": "टेढ़ा चलता तार",
+   "shots": [
+    {
+     "vo": "स्टेशन पर खड़े होकर ऊपर ध्यान से देखिए। तार पटरी के ठीक बीच में नहीं चलता।",
+     "prompt": "Looking straight down a long straight Indian track from a platform end, the overhead wire visibly offset from the track centre, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "एक खंभे पर वो थोड़ा बाएँ होता है, अगले पर थोड़ा दाएँ। पूरे रास्ते एक हल्का ज़िग-ज़ैग।",
+     "prompt": "Elevated view along a railway line showing the contact wire zig-zagging gently left and right from mast to mast, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "सीधे ट्रैक पर बीच से लगभग बीस सेंटीमीटर इधर, बीस सेंटीमीटर उधर। इसे स्टैगर कहते हैं।",
+     "prompt": "Close view of a mast's steel arm holding the contact wire off-centre above the track, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "सीधे track पर बीच से लगभग 20 सेंटीमीटर इधर, 20 सेंटीमीटर उधर। इसे stagger कहते हैं।"
+    },
+    {
+     "vo": "इससे तार पूरी कार्बन पट्टी पर इधर से उधर घूमता रहता है। पट्टी बराबर घिसती है, कहीं खाँच नहीं बनती।",
+     "prompt": "Close-up of a pantograph head with the wire touching near one end of the carbon strip as the train moves, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "इससे तार पूरी carbon पट्टी पर इधर से उधर घूमता रहता है। पट्टी बराबर घिसती है, कहीं खाँच नहीं बनती।"
+    },
+    {
+     "vo": "पर दो खंभों के बीच तार झूलता क्यों नहीं? कपड़े सुखाने की रस्सी तो बीच में लटक जाती है।",
+     "prompt": "A sagging clothesline on an Indian rooftop with clothes hanging in the middle, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "क्योंकि वहाँ एक नहीं, दो तार हैं। ऊपर वाला झूलता है, उसे कैटेनरी कहते हैं।",
+     "prompt": "Side view of overhead railway wiring: the upper catenary wire sagging in a curve between two masts, the lower contact wire straight, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "क्योंकि वहाँ एक नहीं, दो तार हैं। ऊपर वाला झूलता है, उसे catenary कहते हैं।"
+    },
+    {
+     "vo": "उससे छोटे-छोटे पतले तार नीचे लटकते हैं, जिन्हें ड्रॉपर्स कहते हैं। ये नीचे वाले तार को बिल्कुल सीधा थामे रहते हैं।",
+     "prompt": "Close-up of thin vertical dropper wires connecting the upper catenary to the lower contact wire, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "उससे छोटे-छोटे पतले तार नीचे लटकते हैं, जिन्हें droppers कहते हैं। ये नीचे वाले तार को बिल्कुल सीधा थामे रहते हैं।"
+    },
+    {
+     "vo": "पर गर्मी में तांबा फैलता है। मई की धूप में तार लंबा होकर ढीला पड़ जाए, तो पैंटोग्राफ़ उसे उछाल देगा।",
+     "prompt": "Harsh summer sun over a heat-shimmering Indian railway line with overhead wires, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "पर गर्मी में तांबा फैलता है। मई की धूप में तार लंबा होकर ढीला पड़ जाए, तो pantograph उसे उछाल देगा।"
+    },
+    {
+     "vo": "इसलिए कुछ दूरी पर, खंभों पर भारी वज़न लटके होते हैं।",
+     "prompt": "Stack of round concrete counterweights hanging on a railway mast beside the track, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "वो घिर्नियों (पुलीज़) के ऊपर से होकर तार को लगातार खींचे रखते हैं। गर्मी में वज़न नीचे सरकते हैं, सर्दी में ऊपर।",
+     "prompt": "Pulley wheel at the top of a railway mast with the wire running over it down to hanging concrete weights, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "वो घिर्नियों (pulleys) के ऊपर से होकर तार को लगातार खींचे रखते हैं। गर्मी में वज़न नीचे सरकते हैं, सर्दी में ऊपर।"
+    },
+    {
+     "vo": "पर जिस पच्चीस हज़ार वोल्ट के लिए ये सारा इंतज़ाम है, उसकी ज़्यादातर बिजली रेलवे खुद नहीं बनाता। तो आती कहाँ से है?",
+     "prompt": "Long view of tight, straight overhead wires stretching to the horizon above an Indian track, an electric locomotive waiting with pantograph raised, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "पर जिस 25,000 वोल्ट के लिए ये सारा इंतज़ाम है, उसकी ज़्यादातर बिजली रेलवे खुद नहीं बनाता। तो आती कहाँ से है?"
+    }
+   ]
+  },
+  {
+   "id": "ch3",
+   "card": "बिजली का घर",
+   "shots": [
+    {
+     "vo": "पटरी के किनारे कभी-कभी बाड़ से घिरी एक जगह दिखती है। बड़े ट्रांसफ़ॉर्मर, ऊँचे खंभे, मोटे तार।",
+     "prompt": "A fenced railway traction substation beside an Indian track with large transformers, gantries and insulators, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "पटरी के किनारे कभी-कभी बाड़ से घिरी एक जगह दिखती है। बड़े transformer, ऊँचे खंभे, मोटे तार।"
+    },
+    {
+     "vo": "ये है ट्रैक्शन सबस्टेशन। नाम से बिजलीघर लगता है, पर यहाँ बिजली बनती नहीं, सिर्फ़ बदली जाती है।",
+     "prompt": "Railway engineer in a helmet walking between big transformers inside a traction substation, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "ये है traction substation। नाम से बिजलीघर लगता है, पर यहाँ बिजली बनती नहीं, सिर्फ़ बदली जाती है।"
+    },
+    {
+     "vo": "बिजली आम तौर पर राज्य के ग्रिड से आती है, अक्सर एक लाख बत्तीस हज़ार या दो लाख बीस हज़ार वोल्ट पर, कहीं एक लाख दस हज़ार पर भी।",
+     "prompt": "High-voltage transmission towers marching across Indian farmland towards a railway substation, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "बिजली आम तौर पर राज्य के ग्रिड से आती है, अक्सर 132,000 या 220,000 वोल्ट पर, कहीं 110,000 पर भी।"
+    },
+    {
+     "vo": "यहाँ का ट्रांसफ़ॉर्मर इसे घटाकर पच्चीस हज़ार वोल्ट करता है, और सीधे पटरी के ऊपर वाले तार में भेज देता है।",
+     "prompt": "Feeder cables running from a substation gantry to the overhead wires above the railway track, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "यहाँ का transformer इसे घटाकर 25,000 वोल्ट करता है, और सीधे पटरी के ऊपर वाले तार में भेज देता है।"
+    },
+    {
+     "vo": "तीन फरवरी उन्नीस सौ पच्चीस को बॉम्बे वी टी से कुर्ला तक भारत की पहली बिजली वाली ट्रेन चली, सिर्फ़ डेढ़ हज़ार वोल्ट डी सी पर।",
+     "prompt": "Painted map of Mumbai showing the railway route from Bombay VT in the south up to Kurla, the line clearly highlighted with a marker at each end, a small early electric train on the route, blank label plates, natural colours, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "3 फरवरी 1925 को बॉम्बे VT से कुर्ला तक भारत की पहली बिजली वाली ट्रेन चली, सिर्फ़ 1,500 वोल्ट DC पर।"
+    },
+    {
+     "vo": "वोल्ट कम हो तो करंट ज़्यादा, यानी मोटे तार और थोड़ी-थोड़ी दूरी पर सबस्टेशन। पूरे देश के लिए ये बहुत महँगा पड़ता।",
+     "prompt": "Painting of a 1920s Indian electric railway line with very thick overhead cables and small substations standing close together along the track, natural colours, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "वोल्ट कम हो तो करंट ज़्यादा, यानी मोटे तार और थोड़ी-थोड़ी दूरी पर substation। पूरे देश के लिए ये बहुत महँगा पड़ता।"
+    },
+    {
+     "vo": "इसलिए उन्नीस सौ सत्तावन में रेलवे ने फ़्रांस की तकनीक देखकर पच्चीस हज़ार वोल्ट ए सी चुना, और मुंबई ने भी दो हज़ार सोलह तक पुराना डी सी छोड़ दिया।",
+     "prompt": "Painting of 1950s Indian railway engineers studying technical drawings beside a track with a new slender overhead wire and an electric locomotive, natural colours, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "इसलिए 1957 में रेलवे ने फ़्रांस की तकनीक देखकर 25,000 वोल्ट AC चुना, और मुंबई ने भी 2016 तक पुराना DC छोड़ दिया।"
+    },
+    {
+     "vo": "आज ट्रैक्शन सबस्टेशन पटरी के साथ आम तौर पर लगभग हर चालीस से साठ किलोमीटर पर होते हैं, ट्रैफ़िक और सिस्टम के हिसाब से कम-ज़्यादा।",
+     "map": {
+      "center": [
+       19.0,
+       72.86
+      ],
+      "span": 0.3,
+      "from_span": 8,
+      "countries": [
+       {
+        "iso": "IND",
+        "label": "भारत",
+        "color": "teal"
+       }
+      ],
+      "points": [
+       {
+        "lat": 18.9398,
+        "lon": 72.8355,
+        "label": "बॉम्बे VT"
+       },
+       {
+        "lat": 19.0656,
+        "lon": 72.8793,
+        "label": "कुर्ला"
+       }
+      ]
+     },
+     "caption": "आज traction substation पटरी के साथ आम तौर पर लगभग हर 40 से 60 किलोमीटर पर होते हैं, ट्रैफ़िक और सिस्टम के हिसाब से कम-ज़्यादा।"
+    },
+    {
+     "vo": "किसी एक में खराबी आ जाए, तो पड़ोसी सबस्टेशन उसका इलाक़ा भी कुछ देर संभाल लेता है।",
+     "prompt": "Painting of two distant railway traction substations along one track, one dark with a fault, the neighbouring one lit and feeding the overhead wire toward the dark stretch, natural colours, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "किसी एक में खराबी आ जाए, तो पड़ोसी substation उसका इलाक़ा भी कुछ देर संभाल लेता है।"
+    },
+    {
+     "vo": "पर पड़ोसी सबस्टेशन की बिजली आपस में मिल जाए तो?",
+     "prompt": "Painting of a railway overhead wire between two traction substations, power glowing toward each other from both sides and nearly meeting above the track, tense mood, natural colours, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "पर पड़ोसी substation की बिजली आपस में मिल जाए तो?"
+    }
+   ]
+  },
+  {
+   "id": "ch4",
+   "card": "बिना बिजली का टुकड़ा",
+   "shots": [
+    {
+     "vo": "ग्रिड की बिजली तीन अलग फ़ेज़ में आती है। हर सबस्टेशन इनमें से अलग जोड़ी उठाता है।",
+     "prompt": "Three parallel high-voltage conductors on a grid tower feeding into a railway substation, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "ग्रिड की बिजली तीन अलग phase में आती है। हर substation इनमें से अलग जोड़ी उठाता है।"
+    },
+    {
+     "vo": "ताकि ग्रिड पर बोझ बराबर बँटे। पर दो अलग फ़ेज़ आपस में छू जाएँ, तो सीधा शॉर्ट सर्किट।",
+     "prompt": "A violent electrical arc flash between two conductors in a high-voltage yard at night, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "ताकि ग्रिड पर बोझ बराबर बँटे। पर दो अलग phase आपस में छू जाएँ, तो सीधा short circuit।"
+    },
+    {
+     "vo": "इसलिए दो सबस्टेशन के इलाक़ों के बीच, तार में एक छोटा सा अलग टुकड़ा जोड़ा गया है।",
+     "prompt": "Overhead wire with long insulator rods built into it forming a short separate section above the track, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "इसलिए दो substation के इलाक़ों के बीच, तार में एक छोटा सा अलग टुकड़ा जोड़ा गया है।"
+    },
+    {
+     "vo": "उस टुकड़े में बिजली होती ही नहीं। इसे न्यूट्रल सेक्शन कहते हैं।",
+     "prompt": "Close-up of the insulated neutral section in the overhead wire, ceramic and composite insulators, sky behind, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "उस टुकड़े में बिजली होती ही नहीं। इसे neutral section कहते हैं।"
+    },
+    {
+     "vo": "उससे पहले पटरी किनारे चेतावनी आती है। लोको पायलट समझ जाता है, अब बिजली काटनी है।",
+     "prompt": "Loco pilot looking ahead through the windscreen of an electric locomotive at a straight track, hand near the controls, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "वो इंजन का मुख्य ब्रेकर खोल देता है। पैंटोग्राफ़ तार पर ही रहता है, बस करंट बंद।",
+     "prompt": "Loco pilot's hand pressing the main breaker switch on the cab desk, photoreal, no readable screen, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "वो इंजन का मुख्य breaker खोल देता है। pantograph तार पर ही रहता है, बस करंट बंद।"
+    },
+    {
+     "vo": "अब हज़ारों टन की ट्रेन बिना बिजली के चल रही है। सिर्फ़ अपनी रफ़्तार के दम पर।",
+     "prompt": "A heavy freight train coasting under the overhead wire across a quiet plain, side view, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "कुछ सेकंड में ट्रेन वो टुकड़ा पार कर लेती है। लोको पायलट ब्रेकर फिर बंद करता है।",
+     "prompt": "Pantograph passing under the insulated neutral section on a moving locomotive, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "कुछ सेकंड में ट्रेन वो टुकड़ा पार कर लेती है। लोको पायलट breaker फिर बंद करता है।"
+    },
+    {
+     "vo": "अगर ब्रेकर न खुले? तो उस टुकड़े पर भयानक चिंगारी बन सकती है, और तार और पैंटोग्राफ़ दोनों जल सकते हैं।",
+     "prompt": "Bright electric flash at a pantograph contact point on a locomotive roof at dusk, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "अगर breaker न खुले? तो उस टुकड़े पर भयानक चिंगारी बन सकती है, और तार और pantograph दोनों जल सकते हैं।"
+    },
+    {
+     "vo": "और अगर ट्रेन ठीक उसी टुकड़े के नीचे रुक जाए? तो आम तौर पर वो अपने दम पर निकल ही नहीं सकती।",
+     "prompt": "A stalled electric locomotive standing still under the insulated section, crew looking up at the wire, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "तब बिजली वालों को रास्ता बदलकर करंट देना पड़ता है, या दूसरा इंजन धक्का देता है।",
+     "prompt": "A second locomotive coupling up behind a stalled train on an Indian main line, railway staff beside the track, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "पर छत के पच्चीस हज़ार वोल्ट सीधे मोटर तक जाने दिए, तो क्या बचेगा?",
+     "prompt": "Heavy cables descending from the pantograph through roof insulators into an Indian electric locomotive, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "पर छत के 25,000 वोल्ट सीधे मोटर तक जाने दिए, तो क्या बचेगा?"
+    }
+   ]
+  },
+  {
+   "id": "ch5",
+   "card": "इंजन का दिल",
+   "shots": [
+    {
+     "vo": "पैंटोग्राफ़ से करंट छत के रास्ते नीचे उतरता है। सीधा इंजन में लगे एक भारी ट्रांसफ़ॉर्मर में।",
+     "prompt": "Underside of an Indian electric locomotive in a maintenance pit, the massive main transformer tank slung beneath the body with thick cables, workshop light, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "pantograph से करंट छत के रास्ते नीचे उतरता है। सीधा इंजन में लगे एक भारी transformer में।"
+    },
+    {
+     "vo": "ये ट्रांसफ़ॉर्मर तेल में डूबा रहता है। इतनी बिजली से ये बहुत गर्म हो जाता है।",
+     "prompt": "Close view of an oil-cooled locomotive transformer tank and its cooling radiators, workshop light, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "ये transformer तेल में डूबा रहता है। इतनी बिजली से ये बहुत गर्म हो जाता है।"
+    },
+    {
+     "vo": "यहाँ पच्चीस हज़ार वोल्ट घटकर इतने कम रह जाते हैं जितने मोटर झेल सके। सीधे जाते, तो मोटर पल में जल जाती।",
+     "prompt": "Technician in a locomotive shed inspecting cable connections on the transformer, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "यहाँ 25,000 वोल्ट घटकर इतने कम रह जाते हैं जितने मोटर झेल सके। सीधे जाते, तो मोटर पल में जल जाती।"
+    },
+    {
+     "vo": "फिर आज के नए इंजनों में इलेक्ट्रॉनिक स्विच वाली अलमारियाँ, जिन्हें कन्वर्टर कहते हैं, इस बिजली को नए सिरे से ढालती हैं।",
+     "prompt": "Rows of power converter cabinets inside an electric locomotive with doors open showing modules, photoreal, no readable screen, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "फिर आज के नए इंजनों में electronic switch वाली अलमारियाँ, जिन्हें converter कहते हैं, इस बिजली को नए सिरे से ढालती हैं।"
+    },
+    {
+     "vo": "वो तय करती हैं कि हर मोटर को कितनी बिजली मिले, ताकि भारी ट्रेन खींचते वक़्त पहिये फिसलें नहीं।",
+     "prompt": "Locomotive wheels gripping wet rails as a heavy train starts on an incline, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "इंजन की हर पहिया-जोड़ी पर एक मोटर लगी है। वही पहिये घुमाती है, और पूरी ट्रेन खिंचती है।",
+     "prompt": "Underside of an electric locomotive bogie in a maintenance pit showing traction motors beside the wheel axles, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "बिहार के मधेपुरा में बनता है डब्ल्यू ए जी-बारह बी, भारत के सबसे ताक़तवर इंजनों में से एक।",
+     "map": {
+      "center": [
+       25.92,
+       86.79
+      ],
+      "span": 3,
+      "from_span": 25,
+      "countries": [
+       {
+        "iso": "IND",
+        "label": "भारत",
+        "color": "teal"
+       }
+      ],
+      "points": [
+       {
+        "lat": 25.92,
+        "lon": 86.79,
+        "label": "मधेपुरा"
+       }
+      ]
+     },
+     "caption": "बिहार के मधेपुरा में बनता है WAG-12B, भारत के सबसे ताक़तवर इंजनों में से एक।"
+    },
+    {
+     "vo": "बारह हज़ार हॉर्सपावर। आम बोलचाल में कहें तो लगभग बारह हज़ार घोड़ों जितनी ताक़त। ये अकेला हज़ारों टन की मालगाड़ी खींच लेता है। पर इतना वज़न ढलान पर रफ़्तार पकड़ ले, तो रफ़्तार की वो सारी ऊर्जा जाएगी कहाँ?",
+     "prompt": "A long twin-section Indian electric freight locomotive leading a heavy loaded train across open land, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "12,000 horsepower। आम बोलचाल में कहें तो लगभग बारह हज़ार घोड़ों जितनी ताक़त। ये अकेला हज़ारों टन की मालगाड़ी खींच लेता है। पर इतना वज़न ढलान पर रफ़्तार पकड़ ले, तो रफ़्तार की वो सारी ऊर्जा जाएगी कहाँ?"
+    },
+    {
+     "vo": "ढलान पर या रुकते वक़्त, रीजेनरेटिव ब्रेकिंग की सुविधा वाले इंजनों और ई एम यू में यही मोटरें उल्टा काम करने लगती हैं।",
+     "prompt": "A freight train descending a gradient through hills under overhead wires, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "ढलान पर या रुकते वक़्त, regenerative braking की सुविधा वाले इंजनों और EMU में यही मोटरें उल्टा काम करने लगती हैं।"
+    },
+    {
+     "vo": "वो जनरेटर बन जाती हैं। रफ़्तार से बिजली बनती है, और ट्रेन धीमी होती है। पर एयर ब्रेक भी लगते हैं, खासकर आख़िर में रुकने के लिए।",
+     "prompt": "Locomotive wheels turning slowly on rails as the train slows, close low angle, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "वो generator बन जाती हैं। रफ़्तार से बिजली बनती है, और ट्रेन धीमी होती है। पर air brake भी लगते हैं, खासकर आख़िर में रुकने के लिए।"
+    },
+    {
+     "vo": "ये बिजली वापस ऊपर के तार में भेज दी जाती है। पास चल रही कोई दूसरी ट्रेन उसी से दौड़ती है।",
+     "prompt": "Two electric trains on parallel tracks under the same overhead wires, one going downhill, one climbing, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "पास में लेने वाली ट्रेन न हो, तो ये बिजली सबस्टेशन से होकर ग्रिड की ओर भी लौट सकती है।",
+     "prompt": "Traction substation beside the line with high-voltage grid towers rising behind it, a lone train passing, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "पास में लेने वाली ट्रेन न हो, तो ये बिजली substation से होकर ग्रिड की ओर भी लौट सकती है।"
+    },
+    {
+     "vo": "इसे रीजेनरेटिव ब्रेकिंग कहते हैं। पर बाकी वक़्त जो करंट मोटर चलाता है, वो इंजन से निकलकर आख़िर जाता कहाँ है?",
+     "prompt": "Loco pilot easing the brake handle in an electric locomotive cab, photoreal, no readable screen, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "इसे regenerative braking कहते हैं। पर बाकी वक़्त जो करंट मोटर चलाता है, वो इंजन से निकलकर आख़िर जाता कहाँ है?"
+    },
+    {
+     "vo": "और बिजली का नियम साफ़ है: वापसी का रास्ता न हो, तो एक एम्पीयर भी नहीं बहता। यानी वो रास्ता कहीं टूटा, तो ख़तरा वहीं खड़ा हो जाएगा। और वो रास्ता आपने हर स्टेशन पर अपनी आँखों से देखा है।",
+     "prompt": "Low angle of a locomotive's steel wheel pressed on the rail, nothing else in frame, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "और बिजली का नियम साफ़ है: वापसी का रास्ता न हो, तो एक ampere भी नहीं बहता। यानी वो रास्ता कहीं टूटा, तो ख़तरा वहीं खड़ा हो जाएगा। और वो रास्ता आपने हर स्टेशन पर अपनी आँखों से देखा है।"
+    }
+   ]
+  },
+  {
+   "id": "ch6",
+   "card": "करंट की वापसी",
+   "shots": [
+    {
+     "vo": "ट्रांसफ़ॉर्मर से होकर करंट इंजन के नीचे पहुँचता है। स्टील के पहियों तक।",
+     "prompt": "Close-up of a locomotive axle end with an earthing brush unit beside the wheel, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "transformer से होकर करंट इंजन के नीचे पहुँचता है। स्टील के पहियों तक।"
+    },
+    {
+     "vo": "और ये पहिये टिके हैं किस पर?",
+     "prompt": "Low close-up painting of a locomotive's steel wheels from the side, the contact point below hidden in shadow, suspenseful mood, natural colours, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "वो दूसरा तार... आपकी ट्रेन के नीचे बिछी पटरी है।",
+     "prompt": "Long view of twin steel rails gleaming in sunlight running towards a distant substation, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "पटरी के टुकड़ों के जोड़ पर धातु की मोटी पट्टियाँ या तार लगे होते हैं, जिन्हें बॉन्ड कहते हैं। ताकि रास्ता कहीं न टूटे।",
+     "prompt": "Close-up of bonding cables fixed across a rail joint beside the sleepers, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "पटरी के टुकड़ों के जोड़ पर धातु की मोटी पट्टियाँ या तार लगे होते हैं, जिन्हें bond कहते हैं। ताकि रास्ता कहीं न टूटे।"
+    },
+    {
+     "vo": "कुछ करंट ज़मीन में भी उतर जाता है, और मिट्टी से होकर सबस्टेशन तक लौटता है।",
+     "prompt": "Ballast stones and earth beneath railway sleepers, close low view, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "कुछ करंट ज़मीन में भी उतर जाता है, और मिट्टी से होकर substation तक लौटता है।"
+    },
+    {
+     "vo": "कुछ सेक्शन में बूस्टर ट्रांसफ़ॉर्मर लौटते करंट को पटरी से खींचकर खंभों के ऊपर लगे एक और तार, रिटर्न कंडक्टर, में ले आते हैं।",
+     "prompt": "Railway masts carrying an extra wire high on their outer side, above the catenary, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "कुछ सेक्शन में booster transformer लौटते करंट को पटरी से खींचकर खंभों के ऊपर लगे एक और तार, return conductor, में ले आते हैं।"
+    },
+    {
+     "vo": "वरना ज़मीन में भटकता करंट पास की टेलीफ़ोन लाइनों में भनभनाहट पैदा करता। पर जिस पटरी में ये करंट बह रहा है, उसे कोई छू ले तो क्या होगा?",
+     "prompt": "Old telephone wires on poles running alongside an electrified Indian railway line, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "वरना ज़मीन में भटकता करंट पास की telephone लाइनों में भनभनाहट पैदा करता। पर जिस पटरी में ये करंट बह रहा है, उसे कोई छू ले तो क्या होगा?"
+    },
+    {
+     "vo": "आम तौर पर झटका नहीं लगता। क्यों?",
+     "prompt": "A trackman in an orange vest kneeling and checking a rail with a spanner, overhead wires above, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "क्योंकि पटरी ज़मीन पर ही बिछी है, और सबस्टेशन का वापसी सिरा भी ज़मीन से जुड़ा है।",
+     "prompt": "Thick earthing cable running from a railway mast base into the ground beside the track, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "क्योंकि पटरी ज़मीन पर ही बिछी है, और substation का वापसी सिरा भी ज़मीन से जुड़ा है।"
+    },
+    {
+     "vo": "पटरी और ज़मीन लगभग बराबर हैं। इसलिए पटरी पर आम तौर पर बहुत कम वोल्ट रहते हैं। पूरा धक्का ऊपर वाले तार में है।",
+     "prompt": "Low angle from the rail up to the overhead contact wire high above, sky behind, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "पर टूटे बॉन्ड या किसी खराबी के पास यही पटरी ख़तरनाक हो सकती है। इसलिए पटरी को कभी न छुएँ।",
+     "prompt": "A broken bond cable hanging loose at a rail joint, trackmen keeping a safe distance, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "पर टूटे bond या किसी खराबी के पास यही पटरी ख़तरनाक हो सकती है। इसलिए पटरी को कभी न छुएँ।"
+    },
+    {
+     "vo": "इसीलिए तार पर बैठी चिड़िया बच जाती है। वो ज़मीन को नहीं छूती, तो करंट को उसके शरीर से कोई रास्ता नहीं मिलता।",
+     "prompt": "A row of small birds sitting calmly on an overhead railway wire, close view, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "पर कोई इंसान ट्रेन की छत पर चढ़ जाए, तो वो खुद वो रास्ता बन जाता है। इतने वोल्ट पर करंट हवा में कूदकर भी पकड़ लेता है।",
+     "prompt": "Roof of an Indian passenger coach directly below the overhead wire, empty, tense dusk light, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "और पतंग का गीला या धातु वाला मांझा तार में फँसे, तो वही धागा करंट को उड़ाने वाले तक ला सकता है।",
+     "prompt": "A torn kite tangled on an overhead railway wire with its string hanging down towards the track, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "card": null,
+   "shots": [
+    {
+     "vo": "अगली बार स्टेशन पर ऊपर देखिए: तार का ज़िग-ज़ैग, खंभों पर लटके वज़न, और नीचे वो पटरी जो चुपचाप करंट वापस ले जा रही है।",
+     "prompt": "View from an Indian platform of overhead wires, a mast with hanging concrete weights, and the rails below in golden-hour light, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "अगले एपिसोड में: ट्रेन के डिब्बों में पंखे और ए सी आख़िर किस बिजली से चलते हैं?",
+     "prompt": "Inside an Indian AC train coach, passengers resting, ceiling vents and lights on, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "अगले एपिसोड में: ट्रेन के डिब्बों में पंखे और AC आख़िर किस बिजली से चलते हैं?"
+    },
+    {
+     "vo": "अगर आपको ये वीडियो पसंद आ रही है, तो चैनल को सब्सक्राइब करना न भूलें। इससे हमें ऐसी और वीडियो बनाने की प्रेरणा मिलती है।",
+     "prompt": "An electric train disappearing into the distance under overhead wires at sunset, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "subscribe_ask": true
+    }
+   ]
+  }
+ ],
+ "topic_demand": {
+  "q": "train ke upar ka tar 25000 volt kaise kaam karta hai"
+ },
+ "late_intro": true,
+ "playbook": {
+  "topic_type": "system",
+  "points": [
+   1,
+   1,
+   0,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ "reference": {
+  "ids": [
+   "qxfrdTGB9Y0"
+  ],
+  "overlap": 0.0
+ },
+ "framework": "2026-12-04 21:21"
+}
