@@ -3,6 +3,8 @@
 Every writer and editor pass reads this file (studio/ll_longform.py, ll_beats.py, ll_shorts.py). Add each new piece of
 the owner's feedback here, dated, so it is never needed twice. Newest first.
 
+- 5 Dec 2026: The story brand's real logo is welcome in thumbnails, pictures and paintings (relatable). Only that
+  brand's, never ours or another's; no real person's face.
 - 8 Nov 2026: Approved the edit sample (Chetak, v2). Keep improving constantly.
 - 8 Nov 2026: Decide the whole edit with the script: a date on every time jump, a map pin on every new place (real
   coordinates), a name card on each key person's first mention; then headlines, splits, quotes, drops for rhythm.
