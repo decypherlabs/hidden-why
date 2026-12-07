@@ -707,14 +707,15 @@
    "shots": [
     {
      "vo": "जुलाई दो हज़ार बाईस में पतंजलि का एक ऐड छपा। उस ऐड में कहा गया कि एलोपैथी ग़लतफ़हमियाँ फैला रही है।",
-     "prompt": "A young Indian doctor in a white coat staring in angry disbelief at a folded newspaper in his hands, its page turned away from the camera, stethoscope around his neck, hospital canteen with tea glass, cool overcast light, medium shot, clear air, crisp detail, vivid true-to-life colour",
+     "prompt": "An Indian doctor in a white coat glaring in angry disbelief and pressing a hand to his chest, young, black hair, stethoscope, centre, large jars of herbal powders and green leaves on the table left, medicine strips and syrup bottles right, bright hospital daylight, medium shot",
      "move": "pan_left",
      "negative": "text, letters, words, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
      "more": [
       "Close-up of his colleague across the table shaking her head, clear air, crisp detail, vivid true-to-life colour"
      ],
      "caption": "July 2022 में Patanjali का एक ad छपा। उस ad में कहा गया कि allopathy ग़लतफ़हमियाँ फैला रही है।",
-     "date": "JULY 2022"
+     "date": "JULY 2022",
+     "seed": 1300
     },
     {
      "vo": "अगस्त दो हज़ार बाईस में आई एम ए ने पिटीशन डाली: पतंजलि के ऐड्स लोगों को गुमराह करते हैं।",
@@ -899,20 +900,22 @@
     },
     {
      "vo": "अब नज़र इस बात पर थी: माफ़ी छपेगी कैसी?",
-     "prompt": "Indian men in work clothes crowding a roadside tea stall, arguing with lively hands, one holding a folded newspaper turned away from the camera, steaming kettle and tea glasses in front, overcast morning, medium-wide shot, clear air, crisp detail, vivid true-to-life colour",
+     "prompt": "An Indian man at a tea stall holding his thumb and finger a tiny gap apart, asking how small, while his friend on the right spreads both hands wide, curious faces, work shirts, steaming kettle and tea glasses in front, bright morning sun, medium shot",
      "move": "pull",
      "negative": "text, letters, words, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
      "more": [
       "The plump Indian kirana shopkeeper with a grey moustache in a white half-sleeve shirt listening from his shop door with a half smile, clear air, crisp detail, vivid true-to-life colour"
-     ]
+     ],
+     "seed": 1300
     },
     {
      "vo": "माफ़ी छपी। और जो छपा, उसने कोर्ट में एक नया सवाल खड़ा कर दिया।",
-     "prompt": "Giant rollers of a newspaper printing press spinning at night, Indian press workers in blue uniforms stacking tied bundles of folded newsprint with their plain edges toward the camera, cold fluorescent light, wide shot, clear air, crisp detail, vivid true-to-life colour",
+     "prompt": "An Indian judge leaning far forward and peering through a large round magnifying glass with a puzzled frown, older man, grey hair, black robe, centre, high wooden bench, a small stack of folded newsprint below the glass, tall courtroom windows, bright daylight, medium shot",
      "move": "pan_left",
      "negative": "text, letters, words, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
      "caption": "माफ़ी छपी। और जो छपा, उसने court में एक नया सवाल खड़ा कर दिया।",
-     "drop": true
+     "drop": true,
+     "seed": 1300
     }
    ]
   },
@@ -929,7 +932,7 @@
     },
     {
      "vo": "तेईस अप्रैल दो हज़ार चौबीस। वकील मुकुल रोहतगी ने कोर्ट को बताया: माफ़ी सड़सठ अख़बारों में छपी है।",
-     "prompt": "A senior Indian advocate in a black gown speaking to the high bench with one open hand raised, side view, face in shadow, tied bundles of folded newspapers stacked on the table beside him, crowded courtroom, cold daylight, medium shot, clear air, crisp detail, vivid true-to-life colour",
+     "prompt": "An Indian advocate in a black gown proudly sweeping one open hand over many tall string-tied bundles of folded newsprint covering a long wooden table, middle-aged man, grey hair, side view, standing left, wooden courtroom, bright daylight from tall windows, medium-wide shot",
      "move": "pan_right",
      "negative": "text, letters, words, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
      "caption": "23 April 2024। वकील मुकुल रोहतगी ने court को बताया: माफ़ी 67 अख़बारों में छपी है।",
@@ -937,22 +940,25 @@
       "headline": "67 अख़बारों में छपी Patanjali की माफ़ी",
       "sub": "वकील मुकुल रोहतगी ने court को बताया",
       "date": "23 April 2024"
-     }
+     },
+     "seed": 1300
     },
     {
      "vo": "ख़र्च? करीब दस लाख रुपये। लेकिन बेंच का ध्यान ख़र्च पर नहीं, किसी और चीज़ पर था।",
-     "prompt": "A small bundle of rupee notes in the foreground on a courtroom table, a judge's hand pushing it aside and pointing past it to a tied stack of folded newspapers, plain paper edges visible, cold spotlight, close-up, clear air, crisp detail, vivid true-to-life colour",
+     "prompt": "An Indian judge's hand pushing a thick bundle of rupee notes aside to the left and pulling a folded wad of newsprint closer with the other hand, black robe sleeves, a round magnifying glass lying beside it, polished wooden bench, warm lamp light, close-up",
      "move": "pull",
      "negative": "text, letters, words, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
      "caption": "ख़र्च? करीब ₹10 लाख। लेकिन bench का ध्यान ख़र्च पर नहीं, किसी और चीज़ पर था।",
-     "label": "MUKUL ROHATGI · वकील"
+     "label": "MUKUL ROHATGI · वकील",
+     "seed": 1300
     },
     {
      "vo": "कोर्ट ने वो असली अख़बार मँगवाए, जिनमें माफ़ी छपी थी।",
-     "prompt": "An Indian court clerk in a white shirt carrying a tall tied stack of folded newspapers in both arms, plain paper edges toward the camera, long red sandstone court corridor with arches, overcast light, medium shot, clear air, crisp detail, vivid true-to-life colour",
+     "prompt": "An Indian court clerk carrying a tall string-tied stack of folded scene in both arms toward the camera, thin man, black hair, moustache, white shirt, dark trousers, the stack large and reaching his chin, red sandstone corridor with arches, bright daylight, medium shot",
      "move": "pan_left",
      "negative": "text, letters, words, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
-     "caption": "Court ने वो असली अख़बार मँगवाए, जिनमें माफ़ी छपी थी।"
+     "caption": "Court ने वो असली अख़बार मँगवाए, जिनमें माफ़ी छपी थी।",
+     "seed": 1300
     },
     {
      "vo": "कुछ दिन बाद नई, बड़ी माफ़ी छपी। तीस अप्रैल को कोर्ट ने माना कि अब सुधार दिखता है।",
