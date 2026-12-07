@@ -1,0 +1,696 @@
+{
+ "slug": "gk-50-train-guard-duty",
+ "format": "long",
+ "brand": "hidden-why-hindi",
+ "build": "github",
+ "lang": "hi",
+ "words_in_edit": true,
+ "approved": true,
+ "review": "auto",
+ "voice_review": true,
+ "title": "Train Guard कैसे काम करता है: आख़िरी डिब्बे से पूरी ट्रेन पर नज़र कैसे? 🚆",
+ "thumbnail": {
+  "text": "*700* मीटर पीछे से",
+  "plane": "Photoreal painting, big and close: an Indian Railways guard in a white uniform shirt leaning out of the open door of the last coach of a long blue passenger train, holding a green flag steady, the whole train curving away ahead of him on a bend with the electric locomotive tiny and far in the distance, late golden side light on his face, dramatic depth, no text"
+ },
+ "music": {
+  "intense": [
+   "cold_open",
+   "ch3",
+   "ch4",
+   "ch5"
+  ],
+  "reflective": [
+   "ch1",
+   "ch2",
+   "outro"
+  ],
+  "epic": [
+   "ch6"
+  ]
+ },
+ "source": "Indian Railways General & Subsidiary Rules (hand signals, exchange of all right signals, protection of a stopped train, last vehicle check); Indian Railways air brake system manuals; Railway Board order, January 2025 (guards redesignated Train Managers); The Hindu and Indian Express reports on the Kathua–Uchi Bassi runaway goods train, February 2024",
+ "journey_score": 7.1,
+ "sections": [
+  {
+   "id": "cold_open",
+   "card": null,
+   "shots": [
+    {
+     "vo": "ट्रेन की खिड़की पर बैठिए। आगे इंजन तक कुछ नहीं दिखता।",
+     "prompt": "A young Indian passenger leaning at an open window of a long blue train coach, looking forward along the curve of coaches ahead, the locomotive far away and hidden, young man in a grey shirt, bright morning sun, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "फिर भी पीछे बैठा ट्रेन गार्ड पूरी ट्रेन पर नज़र कैसे रखता है?",
+     "prompt": "A middle-aged Indian guard in a white shirt and trousers and dark cap standing at the rear door of the last coach of a long blue passenger train, looking forward along the whole train, bright daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "फिर भी पीछे बैठा Train Guard पूरी ट्रेन पर नज़र कैसे रखता है?"
+    },
+    {
+     "vo": "जम्मू के कठुआ में ढलान पर खड़ी मालगाड़ी, इंजन का हैंडब्रेक नहीं लगा।",
+     "prompt": "A long Indian goods train of open wagons heaped with grey stone chips standing on a gentle downhill slope at a small north Indian station, a station name sign reading \"KATHUA\" large, flat and facing the camera, overcast daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "डिब्बे लुढ़कने लगे, और आगे इंजन खाली है।",
+     "prompt": "Two Indian railway staff in uniform on a small station platform turning in alarm, pointing at a loaded goods train rolling away behind them, the locomotive cab at its head empty with its door open, bright daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "वो मालगाड़ी सत्तर किलोमीटर भागी, पंजाब के उची बस्सी तक।",
+     "map": {
+      "center": [
+       32.15,
+       75.6
+      ],
+      "span": 1.0,
+      "from_span": 7,
+      "countries": [
+       {
+        "iso": "IND",
+        "label": "भारत",
+        "color": "teal"
+       }
+      ],
+      "points": [
+       {
+        "lat": 32.3863,
+        "lon": 75.5173,
+        "label": "कठुआ"
+       },
+       {
+        "lat": 32.2733,
+        "lon": 75.6522,
+        "label": "पठानकोट"
+       },
+       {
+        "lat": 31.93,
+        "lon": 75.63,
+        "label": "उची बस्सी"
+       }
+      ]
+     }
+    },
+    {
+     "vo": "चेन खिंची, किसे पता? डिब्बा छूटा, कौन देखे?",
+     "prompt": "A young Indian passenger in a sleeper coach gripping and pulling a red alarm chain hanging near the ceiling with his hand, two other passengers beside him looking up startled, warm coach light, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    }
+   ]
+  },
+  {
+   "id": "ch1",
+   "card": "पीछे का केबिन",
+   "shots": [
+    {
+     "vo": "प्लेटफ़ॉर्म के आख़िरी छोर पर एक डिब्बा है, आधा सामान का, आधा गार्ड का।",
+     "prompt": "An Indian Railways luggage-cum-guard coach seen exactly from its left side at the far end of a platform, wide sliding parcel doors on the left with parcels stacked and porters loading, a small guard's door on the right, bright daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "रेलवे के नियमों में ट्रेन का इन-चार्ज यही गार्ड माना जाता है, जिसे अब ट्रेन मैनेजर भी कहा जाता है।",
+     "prompt": "A middle-aged Indian guard in a white shirt and trousers and dark cap standing upright and confident at the open door of his cabin, a long blue train stretching ahead of him along the platform, bright morning sun, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "रेलवे के नियमों में ट्रेन का in-charge यही गार्ड माना जाता है, जिसे अब Train Manager भी कहा जाता है।"
+    }
+   ]
+  },
+  {
+   "id": "ch2",
+   "card": "हरी झंडी का सच",
+   "shots": [
+    {
+     "vo": "ट्रेन छूटने का समय हो गया। आप सीट पर बैठ चुके हैं।",
+     "prompt": "A young Indian passenger seated at a train window, bag on the rack above him, looking out at a busy platform with porters and travellers, warm daylight through the window, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "आगे का सिग्नल हरा हो चुका है। तो ड्राइवर चल क्यों नहीं देता?",
+     "prompt": "A colour-light signal glowing bright green at the end of an Indian platform, a blue electric locomotive standing just behind it, evening light, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "आगे का signal हरा हो चुका है। तो ड्राइवर चल क्यों नहीं देता?"
+    },
+    {
+     "vo": "क्योंकि सिग्नल सिर्फ़ आगे की बात बताता है: आगे की पटरी खाली है।",
+     "prompt": "A completely empty straight railway track stretching ahead past a glowing green signal into open green countryside, bright morning sun, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "क्योंकि signal सिर्फ़ आगे की बात बताता है: आगे की पटरी खाली है।"
+    },
+    {
+     "vo": "पर पीछे का क्या? सारे डिब्बे जुड़े हैं? पार्सल चढ़ गया? कोई दरवाज़े पर लटका तो नहीं?",
+     "prompt": "A porter pushing the last parcel sacks into an Indian luggage van on the left, a young man hanging out of an open coach door on the right, platform crowd, bright daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "ये बताने वाला एक ही आदमी है: पीछे खड़ा गार्ड।",
+     "prompt": "A middle-aged Indian guard in a white shirt and trousers and dark cap standing at the open rear door of the last coach, looking forward along the full length of the train standing at the platform, bright daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "वो पूरी ट्रेन की लंबाई पर नज़र दौड़ाता है, और पार्सल वालों का इशारा लेता है।",
+     "prompt": "A parcel porter in a red shirt on the left raising his hand toward a middle-aged Indian guard in white shirt and dark cap on the right at the rear door, who nods back, platform, bright daylight, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "सब ठीक लगा, तो वो हरी झंडी उठाकर सीधी, बिना हिलाए पकड़ता है।",
+     "prompt": "A middle-aged Indian guard in white shirt and dark cap holding a green flag straight out and steady from the rear door of a long passenger train, arm extended, bright daylight, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "रात में यही काम उस लैंप की हरी रोशनी करती है।",
+     "prompt": "A middle-aged Indian guard in white shirt and dark cap at the rear of a train on a lit platform at night, holding up a hand lamp glowing bright green, warm station lights, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "रात में यही काम उस lamp की हरी रोशनी करती है।"
+    },
+    {
+     "vo": "तो गार्ड की हरी झंडी का मतलब सिर्फ़ 'चलो' नहीं।",
+     "prompt": "Close-up of a bright green cloth flag held out steady on a short pole by a hand, the long blue train sharp behind it on the platform, bright daylight, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "उसका मतलब है: मेरी तरफ़ से ट्रेन पूरी और तैयार है, अब चल सकते हो।",
+     "prompt": "The full length of a blue Indian passenger train standing at a platform with every door shut, no one on the track, ready to depart, a guard small at the far rear end, bright morning light, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "जाने की इजाज़त सिग्नल देता है, ट्रेन की गारंटी गार्ड। दोनों के बिना ट्रेन नहीं हिलती।",
+     "prompt": "A curved Indian station platform, a green signal glowing at the front of a standing train on the left, a guard at the rear on the right holding a green flag, whole train between them, evening light, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "जाने की इजाज़त signal देता है, ट्रेन की गारंटी गार्ड। दोनों के बिना ट्रेन नहीं हिलती।"
+    },
+    {
+     "vo": "सिग्नल हरा हो, पर पीछे से हरी झंडी न आए, तो ड्राइवर रुका ही रहता है।",
+     "prompt": "An Indian loco pilot in a navy uniform and white cap seated in his cab, hand on the controls, a green signal glowing ahead through the window, his head turned looking back along the train, daylight, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "signal हरा हो, पर पीछे से हरी झंडी न आए, तो ड्राइवर रुका ही रहता है।"
+    },
+    {
+     "vo": "हरी झंडी दिखी, तो ड्राइवर हॉर्न देता है: देख लिया, चलता हूँ।",
+     "prompt": "An Indian loco pilot in a navy uniform and white cap leaning out of his locomotive cab window, looking back along the train toward the platform, one hand raised to his ear, bright daylight, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "ट्रेन सरकती है, और गार्ड दरवाज़े पर खड़ा प्लेटफ़ॉर्म देखता रहता है।",
+     "prompt": "A middle-aged Indian guard in white shirt and dark cap standing in the open rear door of a slowly departing train, holding a green flag, watching the platform and people on it, bright daylight, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "कोई चढ़ते हुए फिसला, कोई फँसा, तो ट्रेन वहीं रोकी जा सकती है।",
+     "prompt": "A young man running on the platform beside a slowly moving train, reaching for the door handle, his foot slipping, a guard in white shirt at the rear door watching him, bright daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "फिर प्लेटफ़ॉर्म पीछे छूटता है। आगे बीस से ज़्यादा डिब्बे और दूर कहीं इंजन। अब गार्ड देखे तो क्या देखे?",
+     "prompt": "View from the rear door of a train just leaving a station, the platform falling away behind, the side of the long train stretching forward, bright daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    }
+   ]
+  },
+  {
+   "id": "ch3",
+   "card": "मोड़ पर नज़र",
+   "shots": [
+    {
+     "vo": "सीधी पटरी पर गार्ड को ट्रेन का बहुत कम हिस्सा दिखता है।",
+     "prompt": "View from a guard's side window on a straight stretch of track, a flat wall of blue coach side beside him and green fields passing, bright daylight, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "पर जैसे ही ट्रेन मोड़ लेती है, पूरी ट्रेन एक कमान की तरह सामने आ जाती है।",
+     "prompt": "A long blue Indian passenger train bending around a wide curve in open fields, every coach visible in a long arc up to the locomotive, seen from the last coach, bright sun, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "यही वो पल है जिसका गार्ड इंतज़ार करता है। वो खिड़की से झाँककर हर डिब्बे को परखता है।",
+     "prompt": "A middle-aged Indian guard in white shirt and dark cap leaning out of his cabin window, eyes narrowed, scanning the coaches ahead on a curve, wind in his shirt, bright daylight, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "किसी पहिये के पास धुआँ? किसी डिब्बे के नीचे कुछ लटक रहा? कोई दरवाज़ा खुला?",
+     "prompt": "A thin grey wisp of smoke rising from beside the wheel of one coach of a moving blue Indian train on a curve, the train seen along its side, bright daylight, medium-wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "धुरा ज़्यादा गर्म हो जाए, तो धुआँ उठता है। मोड़ पर यही दूर से दिखता है।",
+     "prompt": "Close-up of a coach wheel and axle box, grey smoke rising from the overheated axle box, black iron wheel sharp in focus, daylight, close-up, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "धुआँ दिखा, तो वो वॉकी-टॉकी पर ड्राइवर को बोलता है, या ज़रूरत हो तो अपना वाल्व खोल देता है।",
+     "prompt": "A middle-aged Indian guard in white shirt and dark cap in his cabin pressing a walkie-talkie to his mouth with one hand, the other hand on a brake valve fixed to the cabin wall, warm cabin light, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "धुआँ दिखा, तो वो walkie-talkie पर ड्राइवर को बोलता है, या ज़रूरत हो तो अपना वाल्व खोल देता है।"
+    },
+    {
+     "vo": "और गार्ड अकेला नहीं देखता। हर स्टेशन पर कोई न कोई ट्रेन को देख रहा होता है।",
+     "prompt": "An Indian railway staff member in a uniform standing at the edge of a small station platform watching a train approach in the distance, bright daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "ट्रेन बिना रुके गुज़रती है, तो प्लेटफ़ॉर्म से रेलवे का आदमी हरी झंडी दिखाता है।",
+     "prompt": "An Indian station staff member in uniform on a small platform holding out a green flag straight, an express train rushing past behind him, bright daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "गार्ड जवाब में अपनी हरी झंडी दिखाता है। ड्राइवर भी यही करता है।",
+     "prompt": "A middle-aged Indian guard in white shirt and dark cap at the rear door of a passing train holding out a green flag toward a station staff member on the platform, bright daylight, medium-wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "रेलवे इसे 'ऑल राइट सिग्नल' का लेन-देन कहता है। मतलब: हमने एक-दूसरे को देखा, ट्रेन में कुछ ग़लत नहीं दिखा।",
+     "prompt": "The tail of an express train racing past a station, the guard at the rear door on the right and a platform staff member on the left, both holding out green flags toward each other, bright daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "और अगर गड़बड़ दिखे? तो वही आदमी लाल झंडी उठाता है।",
+     "prompt": "An Indian station staff member urgently raising a red flag high toward a passing train, mouth open shouting, bright daylight, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "लाल झंडी का मतलब 'धीरे चलो' नहीं। उसका एक ही मतलब है: फ़ौरन रुको।",
+     "prompt": "A red flag held out stiffly on a pole beside a railway track in the foreground, a train approaching on the track behind it, bright daylight, close-up, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "झंडी पास न हो, तो ज़ोर-ज़ोर से हिलाया गया हाथ या कपड़ा भी रुकने का इशारा है।",
+     "prompt": "A trackside railway worker in a grey shirt waving a white cloth wildly above his head toward an oncoming train on the track ahead of him, bright daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "पर अगर ट्रेन किसी सुनसान जगह अचानक रुक जाए, और पीछे उसी पटरी पर दूसरी ट्रेन आ रही हो?",
+     "prompt": "A blue Indian passenger train standing still on a lonely stretch of track between green fields, no station in sight, overcast daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    }
+   ]
+  },
+  {
+   "id": "ch4",
+   "card": "पटरी पर पटाखे",
+   "shots": [
+    {
+     "vo": "रुकी ट्रेन पीछे से सबसे कमज़ोर होती है, और ड्राइवर को पीछे कुछ दिखता ही नहीं।",
+     "prompt": "The rear of a stopped blue passenger train on an empty line, the track behind it curving away out of sight between fields, overcast daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "तब गार्ड काम आता है। वो लाल झंडी और पटाखों का डिब्बा लेकर पीछे की ओर उतरता है।",
+     "prompt": "A middle-aged Indian guard in white shirt and dark cap climbing down from the rear door of a stopped train onto the stones, a red flag in one hand and a small round tin in the other, daylight, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "मोटे तौर पर नियम है: ब्रॉड गेज पर करीब छह सौ मीटर पीछे जाकर एक पटाखा पटरी पर बाँधना।",
+     "prompt": "A middle-aged Indian guard in white shirt and dark cap kneeling on a railway track far behind a small stopped train, clipping a flat round red detonator onto the top of the rail, daylight, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "फिर बारह सौ मीटर पर तीन पटाखे, दस-दस मीटर की दूरी पर।",
+     "prompt": "Three flat round red detonators clipped onto one steel rail a few metres apart along an empty straight track, bright daylight, low wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "पीछे वाली ट्रेन का पहिया उन पर चढ़ा, तो ज़ोरदार धमाका।",
+     "prompt": "A black locomotive wheel rolling over a flat detonator on the rail, a bright flash and puff of white smoke bursting out at the wheel, daylight, close-up, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "धुंध में झंडी न दिखे, तब भी ये धमाका ड्राइवर के केबिन तक पहुँचता है।",
+     "prompt": "A locomotive headlight cutting through thick white winter fog on a railway line at dawn, a flash of light on the rail under its wheels, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "ड्राइवर समझ जाता है: आगे पटरी पर कोई खड़ा है, रुको।",
+     "prompt": "An Indian loco pilot in a navy uniform and white cap in his cab, startled, his hand moving quickly to the brake handle, warm cab light, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "और गार्ड आम तौर पर बारह सौ मीटर पर ही लाल झंडी लेकर रुकता है, अपनी ट्रेन की ढाल बनकर।",
+     "prompt": "A lone middle-aged Indian guard in white shirt and dark cap standing between the rails on an empty track holding a red flag out, his stopped train small in the distance behind him, bright daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "अब कठुआ वाली मालगाड़ी पर लौटिए। ढलान पर खड़ी ट्रेन को सिर्फ़ हवा के ब्रेक नहीं पकड़ते।",
+     "prompt": "A long goods train of stone-loaded wagons standing on a gentle downhill slope at a small station, wagons stretching away along the track, overcast daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "उसे हाथ के ब्रेक भी पकड़ते हैं। मालगाड़ी की आख़िरी ब्रेक वैन में भी पहिये जैसा एक हैंडब्रेक होता है।",
+     "prompt": "A large iron hand brake wheel inside a goods train brake van, a guard's two hands in white sleeves turning it, warm light from a small window, close-up, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "रिपोर्ट्स के मुताबिक, उस दिन इंजन का हैंडब्रेक लगाए बिना ही क्रू उतर गया था।",
+     "prompt": "An empty locomotive cab with its door hanging open beside a stationary goods train at a small station, no one around, bright daylight, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "ढलान मिली, और तिरपन भरे डिब्बे लुढ़कने लगे। एक के बाद एक स्टेशन पीछे छूटते गए।",
+     "prompt": "A runaway goods train of stone-filled wagons rushing through a small station, two station staff on the platform staring in shock, bright daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "आख़िर उची बस्सी के पास रेलवे वालों ने पटरी पर लकड़ी के गुटके रखकर उसे रोका। रिपोर्ट्स के मुताबिक, कोई घायल नहीं हुआ।",
+     "prompt": "Three railway workers placing heavy wooden blocks on the rails ahead of a slowing goods train, the wagons grinding to a halt, bright daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "पर एक डर इससे भी बड़ा है: चलती ट्रेन बीच से टूट जाए, और आगे किसी को पता ही न चले। क्या ये हो सकता है?",
+     "prompt": "Close-up of the heavy steel coupling between two train coaches, the metal chain links pulled tight, train moving, daylight, close-up, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    }
+   ]
+  },
+  {
+   "id": "ch5",
+   "card": "LV का निशान",
+   "shots": [
+    {
+     "vo": "हाँ, हो सकता है। दो डिब्बों को जोड़ने वाला कपलिंग कभी-कभी टूट जाता है।",
+     "prompt": "Two blue train coaches separated by a gap on the track, a broken coupling hanging down between them, bright daylight, medium-wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "हाँ, हो सकता है। दो डिब्बों को जोड़ने वाला coupling कभी-कभी टूट जाता है।"
+    },
+    {
+     "vo": "तब ट्रेन दो हिस्सों में बँट जाती है, और पीछे का हिस्सा पटरी पर अकेला रह जाता है।",
+     "prompt": "A few blue coaches standing alone on an empty railway line in the countryside, the rest of the train gone far away down the track, bright daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "पीछे से अगली ट्रेन भेज दी गई, तो वो सीधे उन्हीं डिब्बों में जा घुसेगी।",
+     "prompt": "A few stranded blue coaches standing on a railway line in the foreground, a single bright train headlight far down the same track behind them, dusk, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "तो अगला स्टेशन कैसे जाने कि पूरी ट्रेन पहुँची, या आधी?",
+     "prompt": "An Indian station master in a white shirt and dark cap standing at the edge of a small station platform, looking at a train coming in, bright daylight, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "जवाब आख़िरी डिब्बे के पीछे लटका है: एक छोटी प्लेट, जिस पर लिखा है 'एल वी'।",
+     "prompt": "A small plate with the letters \"LV\" large, flat and facing the camera, fixed on the rear end of the last coach of a train, bright daylight, close-up, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "जवाब आख़िरी डिब्बे के पीछे लटका है: एक छोटी प्लेट, जिस पर लिखा है 'LV'।"
+    },
+    {
+     "vo": "एल वी यानी लास्ट व्हीकल, ट्रेन का आख़िरी डिब्बा।",
+     "prompt": "The tail of a blue passenger train receding down the track, a small plain rectangular plate fixed on the rear of its last coach, bright daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "LV यानी Last Vehicle, ट्रेन का आख़िरी डिब्बा।"
+    },
+    {
+     "vo": "रात में उसके साथ लाल बत्ती जलती है। कई गाड़ियों में ये एल ई डी बत्ती जलती-बुझती भी है।",
+     "prompt": "The rear of the last coach of a train in the dark, a bright red lamp glowing on its rear end beside a small plain plate, the track faintly lit, night, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "रात में उसके साथ लाल बत्ती जलती है। कई गाड़ियों में ये LED बत्ती जलती-बुझती भी है।"
+    },
+    {
+     "vo": "ट्रेन गुज़रती है, तो स्टेशन मास्टर इंजन नहीं, यही प्लेट ढूँढता है।",
+     "prompt": "An Indian station master in a white shirt and dark cap on a platform, head turned, watching the last coach of a passing train, eyes fixed on its rear end, bright daylight, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "एल वी दिखी, तो मतलब पूरी ट्रेन आ गई। पीछे की पटरी अब पूरी खाली है।",
+     "prompt": "An empty railway track behind a departed train, stretching straight back toward the distance, no train anywhere, bright daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "LV दिखी, तो मतलब पूरी ट्रेन आ गई। पीछे की पटरी अब पूरी खाली है।"
+    },
+    {
+     "vo": "तभी वो पीछे वाले स्टेशन को बताता है: लाइन खाली है, अगली ट्रेन भेज दो।",
+     "prompt": "An Indian station master in a white shirt and dark cap inside a small station office, speaking into an old black telephone, a train visible through the window, warm lamp light, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "और एल वी नहीं दिखी? तो वो मान लेता है कि ट्रेन का एक हिस्सा कहीं पीछे छूट गया।",
+     "prompt": "The rear of a passing train whose last coach has a plain bare rear end, an Indian station master on the platform watching it with a tense worried face, bright daylight, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "और LV नहीं दिखी? तो वो मान लेता है कि ट्रेन का एक हिस्सा कहीं पीछे छूट गया।"
+    },
+    {
+     "vo": "पीछे वाली लाइन बंद रहती है। कोई ट्रेन नहीं भेजी जाती, जब तक पटरी जाँची न जाए।",
+     "prompt": "A long line of blue trains held at a station, red signals glowing ahead, passengers peering out of the windows, bright daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "अब देखिए, वो एल वी किस डिब्बे पर लगी है? उसी पर, जिसमें गार्ड बैठा है।",
+     "prompt": "A middle-aged Indian guard in white shirt and dark cap leaning out of the door of the last coach, a small plain plate fixed on the coach end just below him, bright daylight, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "अब देखिए, वो LV किस डिब्बे पर लगी है? उसी पर, जिसमें गार्ड बैठा है।"
+    },
+    {
+     "vo": "गार्ड पहुँचा, तो ट्रेन पूरी पहुँची। वो ख़ुद ट्रेन के पूरे होने का चलता-फिरता सबूत है।",
+     "prompt": "A middle-aged Indian guard in white shirt and dark cap at the rear door of a train arriving at a station, an Indian station master on the platform raising a hand in greeting, bright daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "पर ये तो स्टेशन पर पता चलता है। दो स्टेशनों के बीच, गार्ड को एक पल में कैसे पता चले कि आगे कुछ हुआ?",
+     "prompt": "A middle-aged Indian guard in white shirt and dark cap sitting alone in his rear cabin, green fields racing past the window, his eyes on the wall in front of him, warm cabin light, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    }
+   ]
+  },
+  {
+   "id": "ch6",
+   "card": "सुई का राज़",
+   "shots": [
+    {
+     "vo": "केबिन की दीवार पर एक गोल मीटर है, जिसकी सुई पाँच पर टिकी रहती है। पूरा जवाब उसी में है।",
+     "prompt": "A round pressure gauge fixed on a cabin wall, a thin needle steady near the five mark, a steel pipe beneath it, warm light, close-up, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "इंजन से गार्ड तक, हर डिब्बे के नीचे से एक पाइप गुज़रता है: ब्रेक पाइप।",
+     "prompt": "A low view under a train coach, a long steel pipe running along the underframe from one end to the other, bright daylight, wide low shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "इंजन से गार्ड तक, हर डिब्बे के नीचे से एक पाइप गुज़रता है: brake pipe।"
+    },
+    {
+     "vo": "डिब्बों के बीच रबर की नलियाँ उसे जोड़ती हैं। पूरी ट्रेन में हवा की एक ही लंबी नली।",
+     "prompt": "Two black rubber air hoses coupled together between two train coaches, hanging between the buffers, bright daylight, close-up, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "इंजन इसमें हवा भरकर दबाव रखता है, लगभग पाँच किलो प्रति वर्ग सेंटीमीटर।",
+     "prompt": "An Indian loco pilot in a navy uniform and white cap inside an electric locomotive cab, glancing at a round pressure gauge on his panel, warm cab light, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "और नियम उल्टा है: दबाव भरा रहे, तो ब्रेक खुले। दबाव गिरे, तो ब्रेक लगें।",
+     "prompt": "Train wheels with steel brake blocks held just clear of the wheel rim, a coach underframe above, bright daylight, close-up, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "गार्ड की सुई इसी नली के आख़िरी छोर का दबाव दिखाती है।",
+     "prompt": "A round pressure gauge on a cabin wall with a steel pipe rising into it from the floor, a guard's white sleeve beside it, warm light, close-up, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "ट्रेन छूटने से पहले भी यही सुई काम आती है। गार्ड अपना वाल्व थोड़ा खोलता है।",
+     "prompt": "A middle-aged Indian guard in white shirt and dark cap at a standing train's cabin, opening a brake valve with his hand and looking at the gauge, warm cabin light, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "आगे ड्राइवर की सुई गिरी, मतलब इंजन से आख़िरी डिब्बे तक नली पूरी जुड़ी है।",
+     "prompt": "An Indian loco pilot in a navy uniform and white cap in his cab watching the needle of his pressure gauge dip, train standing at a platform outside, warm light, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "बीच में कोई नली बंद रह गई, तो पीछे के डिब्बों के ब्रेक लगेंगे ही नहीं। इसलिए ये जाँच पहले।",
+     "prompt": "A closed brass cock on the air hose between two coaches in the foreground, a railway worker's hand reaching to turn it open, bright daylight, close-up, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "अब चलती ट्रेन में किसी ने चेन खींची। उसी डिब्बे से हवा बाहर निकलती है।",
+     "prompt": "Under a train coach, a burst of white air hissing out of a valve, dust kicking up from the stones beneath, bright daylight, low close shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "अब चलती ट्रेन में किसी ने chain खींची। उसी डिब्बे से हवा बाहर निकलती है।"
+    },
+    {
+     "vo": "चेन कहीं भी खिंचे, पूरी नली का दबाव गिरता है, और गार्ड की सुई नीचे जाने लगती है।",
+     "prompt": "Extreme close-up of a pressure gauge, its needle dropping sharply away from the five mark, warm light, close-up, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "ड्राइवर की सुई भी कुछ ही सेकंड में गिरती है। कोई फ़ोन नहीं, कोई तार नहीं, बस हवा।",
+     "prompt": "An Indian loco pilot in a navy uniform and white cap in his cab staring at his own gauge with the needle falling, one hand already on the brake handle, warm light, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "ट्रेन रुकते ही गार्ड उतरता है। जिस डिब्बे में चेन खिंची, उसके बाहर लगा इंडिकेटर घूमा हुआ मिलता है।",
+     "prompt": "A middle-aged Indian guard in white shirt and dark cap walking beside a stopped train at dusk with a torch, looking up at the end of one coach where a small red alarm indicator has turned, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "ट्रेन रुकते ही गार्ड उतरता है। जिस डिब्बे में chain खिंची, उसके बाहर लगा indicator घूमा हुआ मिलता है।"
+    },
+    {
+     "vo": "अब वो डर, ट्रेन बीच से टूटने वाला। कपलिंग टूटा, तो ये नली भी वहीं से फटती है।",
+     "prompt": "Two train coaches pulling apart on the track, their black rubber air hoses torn apart between them, white air blasting out, bright daylight, medium-wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "अब वो डर, ट्रेन बीच से टूटने वाला। coupling टूटा, तो ये नली भी वहीं से फटती है।"
+    },
+    {
+     "vo": "सारी हवा एक झटके में निकलती है, और दोनों हिस्सों के ब्रेक अपने-आप लग जाते हैं।",
+     "prompt": "Both halves of a parted train grinding to a stop on the track, sparks flying from the wheels, a short gap between them, bright daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "आगे वाला हिस्सा बिना जाने भाग नहीं सकता। पीछे वाला अकेला लुढ़क नहीं सकता।",
+     "prompt": "Two halves of a stopped blue passenger train standing a short distance apart on the same straight track, empty gap between them, bright daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "और गार्ड की सुई सीधे शून्य की तरफ़ गिरती है। उसे बिना देखे पता है कि ट्रेन टूटी।",
+     "prompt": "A round pressure gauge with its needle resting at zero, a middle-aged guard in white shirt beside it reaching for a walkie-talkie, window light on his face, close-up, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "उल्टा भी चलता है। गार्ड अपना वाल्व खोले, तो इंजन में सुई गिरती है, और ड्राइवर जानता है कि पीछे से ट्रेन रोकी गई।",
+     "prompt": "A middle-aged Indian guard in white shirt and dark cap pulling an emergency brake valve handle firmly in his cabin, the long train visible through the side window ahead of him, bright light, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "तो गार्ड पूरी ट्रेन पर नज़र सिर्फ़ आँखों से नहीं रखता। वो पूरी ट्रेन को एक सुई में पढ़ता है।",
+     "prompt": "A middle-aged Indian guard in white shirt and dark cap seated calmly in his rear cabin, eyes on a round gauge on the wall, the long train curving ahead through the side window, warm light, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "card": null,
+   "shots": [
+    {
+     "vo": "मोड़ पर आँखों से, स्टेशनों पर झंडियों से, और हर पल एक सुई से, आख़िरी डिब्बे का गार्ड पूरी ट्रेन देखता है।",
+     "prompt": "A middle-aged Indian guard in white shirt and dark cap leaning out of the last coach on a curve with a green flag in hand, the whole train arcing ahead toward the engine, bright daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "अगली बार ट्रेन छूटे, तो आख़िरी डिब्बे पर वो एल वी ढूँढिए, और दरवाज़े पर खड़ा गार्ड भी।",
+     "prompt": "A young Indian man on a platform on the left pointing at the rear of a departing train, a small plain plate on its last coach, a guard in white shirt and dark cap looking out from the door on the right, bright daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "अगली बार ट्रेन छूटे, तो आख़िरी डिब्बे पर वो LV ढूँढिए, और दरवाज़े पर खड़ा गार्ड भी।"
+    },
+    {
+     "vo": "अगली बार: वो आदमी जो रोज़ पैदल पटरी नापता है, ताकि आपकी ट्रेन सुरक्षित चले।",
+     "prompt": "An Indian railway trackman in an orange vest walking alone along a long straight railway line with a heavy steel spanner on his shoulder, bright morning sun, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "अगर आपको ये वीडियो पसंद आ रही है, तो चैनल को सब्सक्राइब करना न भूलें। इससे हमें ऐसी और वीडियो बनाने की प्रेरणा मिलती है।",
+     "prompt": "The tail of a blue passenger train disappearing down a long straight track, a red lamp glowing on the rear of its last coach, dusk, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "subscribe_ask": true
+    }
+   ]
+  }
+ ],
+ "topic_demand": {
+  "median": 306370,
+  "hits": 7,
+  "outliers": 5,
+  "q": "train guard",
+  "matched": "5/10"
+ },
+ "late_intro": true,
+ "playbook": {
+  "topic_type": "system",
+  "points": [
+   0,
+   1,
+   0,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ "voice_requested": "voice-gk-50-train-guard-duty-6a37763831",
+ "released_at": "2026-12-07 07:21"
+}
