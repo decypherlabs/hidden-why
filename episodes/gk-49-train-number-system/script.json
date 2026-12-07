@@ -96,9 +96,10 @@
     },
     {
      "vo": "बीस दिसंबर, दो हज़ार दस। टिकट खिड़की पर वही ट्रेन, नंबर में एक अंक ज़्यादा।",
-     "prompt": "A busy Indian railway reservation counter, a clerk behind the glass looking at a surprised man in a checked shirt leaning in, a long queue of men and women behind him, warm lamp light, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "prompt": "A surprised Indian man in a checked shirt staring at a small plain ticket in his hand at an open counter window with iron bars, a clerk in a white shirt seated behind it on the right, plain painted wall, warm daylight, photorealistic natural colour, medium shot",
      "move": "pan_left",
-     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "seed": 8927
     }
    ]
   },
@@ -320,9 +321,10 @@
     },
     {
      "vo": "कई स्पेशल ट्रेनों का किराया भी आम ट्रेन से ज़्यादा होता है।",
-     "prompt": "An Indian passenger on the left handing a few extra rupee notes through the counter window to a clerk on the right who is counting them, warm lamp light, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "prompt": "An Indian passenger placing a thick folded stack of banknotes on a wooden counter ledge, a man in a maroon shirt on the left, a clerk in a white shirt seated behind iron bars on the right, plain wall, warm lamp light, photorealistic natural colour, medium shot",
      "move": "push",
-     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "seed": 8952
     },
     {
      "vo": "लेकिन लंबी दूरी वाली ट्रेनों में खेल यहीं ख़त्म नहीं होता। उनका दूसरा अंक एक नक्शा छिपाए बैठा है।",
@@ -352,9 +354,10 @@
     },
     {
      "vo": "जब पहला अंक एक हो, तो दूसरा अंक बताता है कि ट्रेन किस ज़ोन की है।",
-     "prompt": "A large flat coach route plate reading \"13005\" turned toward the camera, the second digit sharp, on an old express coach, bright daylight, close-up, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "prompt": "A large flat white coach route plate reading \"13005\" turned toward the camera, filling the centre of the frame, mounted on the plain blue side of an Indian express coach, even bright daylight, sharp focus, photorealistic natural colour, close-up",
      "move": "pan_left",
-     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "seed": 8955
     },
     {
      "vo": "एक एक मतलब सेंट्रल रेलवे और उसके पड़ोसी। झेलम एक्सप्रेस पुणे से चलती है, इसलिए एक एक।",
@@ -726,9 +729,10 @@
     },
     {
      "vo": "आख़िरी अंक नौ, विषम। इसकी जोड़ीदार है एक पाँच नौ एक शून्य, जो लालगढ़ से वापस डिब्रूगढ़ आती है।",
-     "prompt": "An express train crossing the Rajasthan desert with sand dunes on both sides, sunset sky, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "prompt": "A blue express train running straight and level across the flat Rajasthan desert, seen exactly from its side, the whole train on one track, low sand dunes far behind, a clear orange sunset sky, sharp focus, photorealistic natural colour, wide shot",
      "move": "pull",
-     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "seed": 8994
     },
     {
      "vo": "अब एक आठ चार सात सात। एक: लंबी दूरी। आठ: ओडिशा वाला ज़ोन। ये पुरी की कलिंग उत्कल है।",
@@ -947,5 +951,32 @@
  "released_at": "2026-12-07 07:09",
  "voice_requested": "voice-gk-49-train-number-system-601bbe0654",
  "voice_ok": "voice-gk-49-train-number-system-601bbe0654",
- "voice_approved_at": "2026-12-07 07:45"
+ "voice_approved_at": "2026-12-07 07:45",
+ "repaint": {
+  "shots": [
+   8,
+   33,
+   36,
+   75
+  ],
+  "thumbs": [],
+  "at": "2026-12-07 19:12",
+  "by": "owner"
+ },
+ "shot_qc": {
+  "checked": null,
+  "rounds": 1,
+  "why": {
+   "8": "the owner marked it as garbled or wrong",
+   "33": "the owner marked it as garbled or wrong",
+   "36": "the owner marked it as garbled or wrong",
+   "75": "the owner marked it as garbled or wrong"
+  },
+  "recheck": [
+   "8",
+   "33",
+   "36",
+   "75"
+  ]
+ }
 }
