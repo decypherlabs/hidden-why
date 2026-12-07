@@ -5,6 +5,7 @@
  "build": "github",
  "lang": "hi",
  "approved": true,
+ "paint_hold": true,
  "review": "auto",
  "voice_review": true,
  "words_in_edit": true,
@@ -50,7 +51,16 @@
      "more": [
       "A glass jar of cow ghee on a steel kitchen rack in a small Indian kitchen, a television glowing in the next room, crisp blue morning light, clear air, crisp detail, vivid true-to-life colour"
      ],
-     "caption": "TV पर योग सिखाने वाले बाबा, और घर-घर के Dant Kanti वाला भरोसेमंद brand: Patanjali।"
+     "caption": "TV पर योग सिखाने वाले बाबा, और घर-घर के Dant Kanti वाला भरोसेमंद brand: Patanjali।",
+     "label": "PATANJALI · Dant Kanti वाला भरोसेमंद brand",
+     "photo": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/93/Ramesh_Singh_Pal_Presenting_Rudraksh_plant_to_Baba_Ramdev.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "w": 1062,
+      "h": 1156,
+      "credit": "Ramesh Singh Pal Presenting Rudraksh plant to Baba Ramdev.jpg by Apanaram, CC0, Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Ramesh_Singh_Pal_Presenting_Rudraksh_plant_to_Baba_Ramdev.jpg",
+      "card": 0.5
+     }
     },
     {
      "vo": "दो हज़ार चौबीस में उसी पतंजलि को सुप्रीम कोर्ट के सामने अख़बारों में माफ़ी छापनी पड़ी।",
@@ -60,8 +70,16 @@
      "more": [
       "Inside a printing press hall at night, huge newsprint rollers spinning fast under cold fluorescent tubes, an Indian press worker in a blue uniform watching the machine with a tense face, clear air, crisp detail, vivid true-to-life colour"
      ],
-     "title": "*2024*: माफ़ी",
-     "caption": "2024 में उसी Patanjali को Supreme Court के सामने अख़बारों में माफ़ी छापनी पड़ी।"
+     "caption": "2024 में उसी Patanjali को Supreme Court के सामने अख़बारों में माफ़ी छापनी पड़ी।",
+     "date": "2024",
+     "photo": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Supreme_Court_of_India%2C_inside_buildings_01.jpg/1920px-Supreme_Court_of_India%2C_inside_buildings_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 4128,
+      "h": 3096,
+      "credit": "Supreme Court of India, inside buildings 01.jpg by Pinakpani, CC BY-SA 4.0, Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India,_inside_buildings_01.jpg",
+      "card": 0.72
+     }
     },
     {
      "vo": "शायद आपके घर में भी कोई बोलता था: पतंजलि वाला लाना, स्वदेशी है।",
@@ -75,15 +93,21 @@
      "prompt": "An enormous mound of shining gold coins towering over rows of plain green cartons, ghee jars and toothpaste tubes on an Indian factory floor, two workers in white caps looking up in wonder, bright clear daylight, wide shot, clear air, crisp detail, vivid true-to-life colour",
      "move": "pan_left",
      "negative": "text, letters, words, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
-     "title": "11 साल, *₹10,000* करोड़",
-     "caption": "सिर्फ़ 11 साल में पूरा Patanjali group ₹10,000 करोड़ पार कर गया।"
+     "caption": "सिर्फ़ 11 साल में पूरा Patanjali group ₹10,000 करोड़ पार कर गया।",
+     "title": "₹10,000 करोड़ पार"
     },
     {
      "vo": "लेकिन अगले साल मेन कंपनी पतंजलि आयुर्वेद की बिक्री उल्टा गिर गई।",
      "prompt": "A tall stack of plain green product cartons tipping and sliding down on one side in an Indian warehouse, fallen cartons heaped on the floor, a worried worker in a white cap standing beside it, grey stormy light, medium-wide shot, clear air, crisp detail, vivid true-to-life colour",
      "move": "push",
      "negative": "text, letters, words, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
-     "caption": "लेकिन अगले साल main company Patanjali Ayurved की बिक्री उल्टा गिर गई।"
+     "caption": "लेकिन अगले साल main company Patanjali Ayurved की बिक्री उल्टा गिर गई।",
+     "split": {
+      "left": "04",
+      "right": "05",
+      "l": "तेज़ उछाल",
+      "r": "बिक्री गिरी"
+     }
     },
     {
      "vo": "उधर कर्ज़ में डूबी एक तेल कंपनी पतंजलि के हाथ लगी।",
@@ -97,7 +121,6 @@
      "prompt": "A green herbal toothpaste tube standing upright and large on the wooden railing of a witness box, inside an empty wood-panelled Indian courtroom, the high judges' bench behind it, cold daylight from tall windows, sharp medium shot, clear air, crisp detail, vivid true-to-life colour",
      "move": "pull",
      "negative": "text, letters, words, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
-     "title": "*Supreme Court* के कटघरे",
      "caption": "लेकिन फिर भी... यही brand Supreme Court के कटघरे में कैसे पहुँचा?"
     },
     {
@@ -105,7 +128,8 @@
      "prompt": "A plump Indian shopkeeper scratching his head while staring at a half-empty shelf of plain green herbal bottles and cartons, grey moustache, white half-sleeve shirt, narrow Indian grocery with rice sacks, flat overcast street light, medium shot, clear air, crisp detail, vivid true-to-life colour",
      "move": "pan_left",
      "negative": "text, letters, words, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
-     "caption": "GST ने गिराया? Competition ने? Coronil ने?"
+     "caption": "GST ने गिराया? Competition ने? Coronil ने?",
+     "title": "किसने गिराया?"
     },
     {
      "vo": "या बीमारी ठीक करने वाले उसके अपने दावों ने?",
@@ -125,9 +149,8 @@
      "prompt": "A man in saffron robes with long black hair and beard speaking into a bunch of microphones at a front table, seen from the side, face in shadow, rows of Indian journalists raising cameras, bright New Delhi conference hall, medium-wide shot, clear air, crisp detail, vivid true-to-life colour",
      "move": "pull",
      "negative": "text, letters, words, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
-     "label": "NEW DELHI · May 2017",
-     "title": "*₹10,561* करोड़",
-     "caption": "May 2017 में Delhi में बाबा रामदेव ने press के सामने ₹10,561 करोड़ का number रखा, और यहीं से कहानी पलटती है।"
+     "caption": "May 2017 में Delhi में बाबा रामदेव ने press के सामने ₹10,561 करोड़ का number रखा, और यहीं से कहानी पलटती है।",
+     "label": "BABA RAMDEV · Patanjali का चेहरा"
     }
    ]
   },
@@ -143,8 +166,8 @@
      "more": [
       "Close-up of Indian news photographers raising their cameras, flashes firing, faces intent, clear air, crisp detail, vivid true-to-life colour"
      ],
-     "label": "4 MAY 2017 · New Delhi",
-     "caption": "4 May 2017, New Delhi। बाबा रामदेव और आचार्य बालकृष्ण press के सामने साल भर के numbers रखते हैं।"
+     "caption": "4 May 2017, New Delhi। बाबा रामदेव और आचार्य बालकृष्ण press के सामने साल भर के numbers रखते हैं।",
+     "date": "4 MAY 2017"
     },
     {
      "vo": "पूरे पतंजलि ग्रुप की बिक्री दस हज़ार पाँच सौ इकसठ करोड़ रुपये। एक साल पहले के मुकाबले करीब दोगुनी।",
@@ -154,8 +177,14 @@
      "more": [
       "Indian journalists in the press hall turning to each other in surprise, one young woman reporter with her pen frozen mid-note, bright white light, clear air, crisp detail, vivid true-to-life colour"
      ],
-     "title": "₹10,561 *करोड़*",
-     "caption": "पूरे Patanjali group की बिक्री ₹10,561 करोड़। एक साल पहले के मुकाबले करीब दोगुनी।"
+     "caption": "पूरे Patanjali group की बिक्री ₹10,561 करोड़। एक साल पहले के मुकाबले करीब दोगुनी।",
+     "place": {
+      "name": "NEW DELHI",
+      "sub": "PRESS CONFERENCE · 2017",
+      "query": "New Delhi, India",
+      "lat": 28.6139,
+      "lon": 77.209
+     }
     },
     {
      "vo": "और ये एक प्रोडक्ट का कमाल नहीं था। अकेला गाय का घी एक हज़ार चार सौ सड़सठ करोड़ रुपये का बिका, दंत कांति नौ सौ चालीस करोड़ रुपये का।",
@@ -175,7 +204,16 @@
      "more": [
       "The same site years later as a vast modern factory, conveyor belts carrying hundreds of green product boxes, bright white industrial light, clear air, crisp detail, vivid true-to-life colour"
      ],
-     "caption": "सोचिए, 2006 में Haridwar से शुरू हुई company, और 11 साल में HUL और Colgate जैसे नामों को सीधी टक्कर।"
+     "caption": "सोचिए, 2006 में Haridwar से शुरू हुई company, और 11 साल में HUL और Colgate जैसे नामों को सीधी टक्कर।",
+     "date": "2006",
+     "photo": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/c1/IYD_at_patanjali%2C_haridwar_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "w": 1000,
+      "h": 667,
+      "credit": "IYD at patanjali, haridwar 2022.jpg by Ayush20791, CC BY-SA 4.0, Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:IYD_at_patanjali,_haridwar_2022.jpg",
+      "card": 0.5
+     }
     },
     {
      "vo": "ये हुआ कैसे? शुरुआत टी वी से हुई। दो हज़ार के दशक में बाबा रामदेव का योग करोड़ों घरों में रोज़ सुबह चलता था।",
@@ -185,7 +223,14 @@
      "more": [
       "Close-up of her face, eyes closed, breathing deeply, calm expression, clear air, crisp detail, vivid true-to-life colour"
      ],
-     "caption": "ये हुआ कैसे? शुरुआत TV से हुई। 2000s में बाबा रामदेव का योग करोड़ों घरों में रोज़ सुबह चलता था।"
+     "caption": "ये हुआ कैसे? शुरुआत TV से हुई। 2000s में बाबा रामदेव का योग करोड़ों घरों में रोज़ सुबह चलता था।",
+     "place": {
+      "name": "HARIDWAR",
+      "sub": "PATANJALI की शुरुआत",
+      "query": "Haridwar, Uttarakhand",
+      "lat": 29.9384,
+      "lon": 78.1453
+     }
     },
     {
      "vo": "जो इंसान आपको रोज़ योग सिखा रहा था, वही अब टूथपेस्ट, आटा और शैम्पू बेच रहा था।",
@@ -195,14 +240,18 @@
      "more": [
       "Close-up of a green flour packet with the word 'PATANJALI' and its green and orange logo resting on a yoga mat, clear air, crisp detail, vivid true-to-life colour"
      ],
-     "caption": "जो इंसान आपको रोज़ योग सिखा रहा था, वही अब toothpaste, आटा और shampoo बेच रहा था।"
+     "caption": "जो इंसान आपको रोज़ योग सिखा रहा था, वही अब toothpaste, आटा और shampoo बेच रहा था।",
+     "date": "2000s"
     },
     {
      "vo": "बाकी कंपनीज़ को ब्रांड बनाने में सालों लगते हैं। यहाँ ट्रस्ट पहले से तैयार था।",
      "prompt": "A long eager queue of Indian families waiting at a grocery counter stacked high with plain green cartons, toothpaste tubes, flour sacks and shampoo bottles, a shopkeeper handing goods across, busy Indian street, bright daylight, wide shot, clear air, crisp detail, vivid true-to-life colour",
      "move": "pan_right",
      "negative": "text, letters, words, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
-     "caption": "बाकी companies को brand बनाने में सालों लगते हैं। यहाँ trust पहले से तैयार था।"
+     "caption": "बाकी companies को brand बनाने में सालों लगते हैं। यहाँ trust पहले से तैयार था।",
+     "quote": {
+      "text": "यहाँ trust पहले से तैयार था।"
+     }
     },
     {
      "vo": "और ऐड्स की भी कमी नहीं थी। बी ए आर सी के वीकली डेटा में पतंजलि कई हफ़्ते टी वी के सबसे बड़े एडवर्टाइज़र्स में रहा।",
@@ -222,7 +271,8 @@
      "more": [
       "Wide shot of a small-town Indian street on a rainy evening, a shop front with a green signboard reading 'PATANJALI' and its green and orange logo, customers with umbrellas stepping inside, clear air, crisp detail, vivid true-to-life colour"
      ],
-     "caption": "दाम अक्सर बड़ी companies से कम, और ऊपर से एक शब्द: स्वदेशी। दुकानों पर Patanjali की अलग shelf लगने लगी।"
+     "caption": "दाम अक्सर बड़ी companies से कम, और ऊपर से एक शब्द: स्वदेशी। दुकानों पर Patanjali की अलग shelf लगने लगी।",
+     "title": "स्वदेशी"
     },
     {
      "vo": "कंपनी का करीब अट्ठानवे प्रतिशत हिस्सा आचार्य बालकृष्ण के नाम पर था। बाबा रामदेव के पास कोई शेयर नहीं।",
@@ -232,15 +282,16 @@
      "more": [
       "Symbolic shot: a round green pie made of herbs on a dark table, almost all of it one solid piece, only a thin sliver cut away, clear air, crisp detail, vivid true-to-life colour"
      ],
-     "label": "ACHARYA BALKRISHNA · MD, Patanjali Ayurved",
-     "caption": "Company का करीब 98% हिस्सा आचार्य बालकृष्ण के नाम पर था। बाबा रामदेव के पास कोई share नहीं।"
+     "caption": "Company का करीब 98% हिस्सा आचार्य बालकृष्ण के नाम पर था। बाबा रामदेव के पास कोई share नहीं।",
+     "label": "ACHARYA BALKRISHNA · करीब 98% हिस्सा"
     },
     {
      "vo": "उसी प्रेस कॉन्फ़्रेंस में अगला टारगेट भी बोला गया: बीस हज़ार करोड़ रुपये।",
      "prompt": "A man in saffron robes with long black hair and beard raising two fingers high at a press table full of microphones, side view, face in shadow, Indian journalists leaning forward with cameras, bright conference hall, medium shot, clear air, crisp detail, vivid true-to-life colour",
      "move": "pan_right",
      "negative": "text, letters, words, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
-     "caption": "उसी press conference में अगला target भी बोला गया: ₹20,000 करोड़।"
+     "caption": "उसी press conference में अगला target भी बोला गया: ₹20,000 करोड़।",
+     "title": "TARGET ₹20,000 करोड़"
     },
     {
      "vo": "टारगेट बड़ा था। लेकिन अगले साल का नंबर आया, और कहानी उल्टी चल पड़ी।",
@@ -260,15 +311,16 @@
      "prompt": "A young Indian woman analyst with glasses leaning back in shock at her office desk, her male colleague beside her staring wide-eyed at their laptop seen from behind, softly lit Mumbai office at night, cold blue light, medium shot, clear air, crisp detail, vivid true-to-life colour",
      "move": "pan_left",
      "negative": "text, letters, words, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
-     "label": "2018 · CARE Ratings",
-     "caption": "आगे चलकर rating agency CARE Ratings ने Patanjali Ayurved के FY18 numbers सामने रखे।"
+     "caption": "आगे चलकर rating agency CARE Ratings ने Patanjali Ayurved के FY18 numbers सामने रखे।",
+     "date": "FY18"
     },
     {
      "vo": "पहले एक बात ध्यान से सुनिए। दस हज़ार पाँच सौ इकसठ करोड़ रुपये पूरे ग्रुप का नंबर था, अकेली पतंजलि आयुर्वेद का नहीं।",
      "prompt": "A huge warehouse floor seen from above with separate islands of goods: oil tins, biscuit cartons, flour sacks, and one island of green toothpaste cartons and ghee jars standing clearly apart, plain packaging, bright white light, wide overhead shot, clear air, crisp detail, vivid true-to-life colour",
      "move": "push",
      "negative": "text, letters, words, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
-     "caption": "पहले एक बात ध्यान से सुनिए। ₹10,561 करोड़ पूरे group का number था, अकेली Patanjali Ayurved का नहीं।"
+     "caption": "पहले एक बात ध्यान से सुनिए। ₹10,561 करोड़ पूरे group का number था, अकेली Patanjali Ayurved का नहीं।",
+     "title": "GROUP अलग, AYURVED अलग"
     },
     {
      "vo": "पतंजलि आयुर्वेद की बिक्री करीब नौ हज़ार करोड़ रुपये से गिरकर आठ हज़ार एक सौ करोड़ रुपये रह गई, यानी लगभग दस प्रतिशत कम।",
@@ -278,7 +330,6 @@
      "more": [
       "Close-up of the top box of the shorter column sliding off and falling, cold light, clear air, crisp detail, vivid true-to-life colour"
      ],
-     "title": "₹9,030 → *₹8,148* करोड़",
      "caption": "Patanjali Ayurved की बिक्री करीब ₹9,000 करोड़ से गिरकर ₹8,100 करोड़ रह गई, यानी लगभग 10% कम।"
     },
     {
@@ -296,8 +347,8 @@
      "prompt": "Indian traders arguing with raised hands over handcarts piled with plain cartons in a crowded wholesale market lane in India, wet ground, rain, tarpaulin awnings, grey monsoon light, medium-wide shot, clear air, crisp detail, vivid true-to-life colour",
      "move": "pan_left",
      "negative": "text, letters, words, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
-     "label": "JULY 2017 · GST arrives",
-     "caption": "हुआ क्या? पहला झटका: July 2017 में GST आया।"
+     "caption": "हुआ क्या? पहला झटका: July 2017 में GST आया।",
+     "date": "JULY 2017"
     },
     {
      "vo": "डिस्ट्रीब्यूटर्स और दुकानदार नए टैक्स सिस्टम में उलझ गए।",
@@ -327,15 +378,28 @@
      "more": [
       "Indian construction workers in hard hats pouring concrete at the site, clear cool light, clear air, crisp detail, vivid true-to-life colour"
      ],
-     "label": "MIHAN · Nagpur",
-     "caption": "Nagpur के MIHAN में ही करीब 230 acre ज़मीन पर एक बड़ा food park बन रहा था। Assam से Noida तक और projects।"
+     "caption": "Nagpur के MIHAN में ही करीब 230 acre ज़मीन पर एक बड़ा food park बन रहा था। Assam से Noida तक और projects।",
+     "place": {
+      "name": "NAGPUR",
+      "sub": "MIHAN · करीब 230 ACRE",
+      "query": "MIHAN, Nagpur",
+      "lat": 21.0617,
+      "lon": 79.046
+     }
     },
     {
      "vo": "रिपोर्ट्स के मुताबिक इस भागदौड़ में कई जगह माल वक़्त पर दुकान तक नहीं पहुँचता था।",
      "prompt": "A delivery truck loaded with plain green cartons stuck in a long traffic jam on an Indian highway at night, seen from behind at a three-quarter angle, red tail lights stretching ahead, the tired driver leaning out of his window, wide shot, clear air, crisp detail, vivid true-to-life colour",
      "move": "pan_left",
      "negative": "text, letters, words, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
-     "caption": "Reports के मुताबिक इस भागदौड़ में कई जगह माल वक़्त पर दुकान तक नहीं पहुँचता था।"
+     "caption": "Reports के मुताबिक इस भागदौड़ में कई जगह माल वक़्त पर दुकान तक नहीं पहुँचता था।",
+     "place": {
+      "name": "ASSAM",
+      "sub": "नए PROJECTS",
+      "query": "Assam, India",
+      "lat": 26.4074,
+      "lon": 93.2551
+     }
     },
     {
      "vo": "आपने भी देखा होगा: स्टोर पर जाओ, और जो चाहिए वही ख़त्म।",
@@ -355,14 +419,16 @@
      "more": [
       "Close-up of neem twigs and cloves being poured into a glass bowl in a laboratory, cool white light, clear air, crisp detail, vivid true-to-life colour"
      ],
-     "caption": "और competition पहले से तैयार था। 2016 से ही Colgate का Vedshakti और HUL का दोबारा launch हुआ Ayush shelves पर थे।"
+     "caption": "और competition पहले से तैयार था। 2016 से ही Colgate का Vedshakti और HUL का दोबारा launch हुआ Ayush shelves पर थे।",
+     "date": "2016"
     },
     {
      "vo": "ग्राफ़ नीचे था। और तब पतंजलि ने एक ऐसा दांव खेला जो टूथपेस्ट से बिल्कुल अलग था।",
      "prompt": "An Indian businessman in a dark suit pushing a tall pile of rupee note bundles across a wooden table toward a large bottle of golden cooking oil, side view, face in shadow, single cool overhead light, medium shot, clear air, crisp detail, vivid true-to-life colour",
      "move": "pull",
      "negative": "text, letters, words, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
-     "caption": "Graph नीचे था। और तब Patanjali ने एक ऐसा दांव खेला जो toothpaste से बिल्कुल अलग था।"
+     "caption": "Graph नीचे था। और तब Patanjali ने एक ऐसा दांव खेला जो toothpaste से बिल्कुल अलग था।",
+     "drop": true
     }
    ]
   },
@@ -378,8 +444,14 @@
      "more": [
       "Close-up of a pack of soya chunks with the word 'NUTRELA' on it, spilling chunks onto a steel plate, clear air, crisp detail, vivid true-to-life colour"
      ],
-     "label": "INDORE · Madhya Pradesh",
-     "caption": "Indore की एक company थी Ruchi Soya। Nutrela soya chunks और Ruchi Gold तेल वाली।"
+     "caption": "Indore की एक company थी Ruchi Soya। Nutrela soya chunks और Ruchi Gold तेल वाली।",
+     "place": {
+      "name": "INDORE",
+      "sub": "RUCHI SOYA",
+      "query": "Indore, Madhya Pradesh",
+      "lat": 22.7204,
+      "lon": 75.8682
+     }
     },
     {
      "vo": "शायद आपके घर में भी कभी न्यूट्रेला की सब्ज़ी बनी होगी। वही कंपनी कर्ज़ में डूब चुकी थी।",
@@ -389,7 +461,16 @@
      "more": [
       "Symbolic shot: a factory model sinking into dark water on a table, only its chimney still above the surface, clear air, crisp detail, vivid true-to-life colour"
      ],
-     "caption": "शायद आपके घर में भी कभी Nutrela की सब्ज़ी बनी होगी। वही company कर्ज़ में डूब चुकी थी।"
+     "caption": "शायद आपके घर में भी कभी Nutrela की सब्ज़ी बनी होगी। वही company कर्ज़ में डूब चुकी थी।",
+     "label": "RUCHI SOYA · कर्ज़ में डूबी तेल company",
+     "photo": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Another_angle_shoot_of_Soya_Curry_with_Matar_rice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "w": 1440,
+      "h": 1365,
+      "credit": "Another angle shoot of Soya Curry with Matar rice.jpg by Nilofar Kalam, CC BY-SA 4.0, Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Another_angle_shoot_of_Soya_Curry_with_Matar_rice.jpg",
+      "card": 0.5
+     }
     },
     {
      "vo": "बैंकों का करीब बारह हज़ार करोड़ रुपये बकाया था। दो हज़ार सत्रह के आख़िर में मामला इन्सॉल्वेंसी में पहुँच गया।",
@@ -399,15 +480,16 @@
      "more": [
       "Close-up of a heavy chain and padlock on the plant's iron gate in the rain, clear air, crisp detail, vivid true-to-life colour"
      ],
-     "title": "₹12,000 करोड़ *कर्ज़*",
-     "caption": "बैंकों का करीब ₹12,000 करोड़ बकाया था। 2017 के आख़िर में मामला insolvency में पहुँच गया।"
+     "caption": "बैंकों का करीब ₹12,000 करोड़ बकाया था। 2017 के आख़िर में मामला insolvency में पहुँच गया।",
+     "date": "2017"
     },
     {
      "vo": "खरीदने की रेस में अडानी विल्मर सबसे आगे था। फिर देरी के बीच वो पीछे हट गया।",
      "prompt": "Two Indian businessmen near a factory gate, the one on the left in a navy suit turning and walking away, the one on the right in a brown suit stepping forward toward the oil refinery tanks, cool early light, wide shot, clear air, crisp detail, vivid true-to-life colour",
      "move": "pull",
      "negative": "text, letters, words, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
-     "caption": "खरीदने की race में Adani Wilmar सबसे आगे था। फिर देरी के बीच वो पीछे हट गया।"
+     "caption": "खरीदने की race में Adani Wilmar सबसे आगे था। फिर देरी के बीच वो पीछे हट गया।",
+     "label": "ADANI WILMAR · race में सबसे आगे"
     },
     {
      "vo": "दो हज़ार उन्नीस में एन सी एल टी ने पतंजलि का चार हज़ार तीन सौ पचास करोड़ रुपये वाला प्लान मंज़ूर कर दिया। एक पूरी ऑयल कंपनी पतंजलि के नाम।",
@@ -417,16 +499,28 @@
      "more": [
       "Close-up of an old Indian worker's smiling face, wiping his eyes, clear air, crisp detail, vivid true-to-life colour"
      ],
-     "label": "NCLT ORDER · ₹4,350 Cr, 2019",
-     "caption": "2019 में NCLT ने Patanjali का ₹4,350 करोड़ वाला plan मंज़ूर कर दिया। एक पूरी oil company Patanjali के नाम।"
+     "caption": "2019 में NCLT ने Patanjali का ₹4,350 करोड़ वाला plan मंज़ूर कर दिया। एक पूरी oil company Patanjali के नाम।",
+     "news": {
+      "headline": "Ruchi Soya अब Patanjali के नाम",
+      "sub": "NCLT ने ₹4,350 करोड़ का plan मंज़ूर किया",
+      "date": "2019"
+     }
     },
     {
      "vo": "सत्ताईस जनवरी दो हज़ार बीस। रुचि सोया का शेयर फिर से मार्केट में लौटा, करीब सत्रह रुपये पर।",
      "prompt": "Indian stock traders leaning forward at their desks in a busy Mumbai trading office, a young trader in a sweater pointing excitedly at his monitor seen from behind, winter morning light through tall windows, medium shot, clear air, crisp detail, vivid true-to-life colour",
      "move": "push",
      "negative": "text, letters, words, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
-     "label": "27 JAN 2020 · Relisting",
-     "caption": "27 January 2020। Ruchi Soya का share फिर से market में लौटा, करीब ₹17 पर।"
+     "caption": "27 January 2020। Ruchi Soya का share फिर से market में लौटा, करीब ₹17 पर।",
+     "date": "27 JANUARY 2020",
+     "photo": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/BSE_-_Bombay_Stock_Exchange_Building.jpg/1920px-BSE_-_Bombay_Stock_Exchange_Building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 2291,
+      "h": 1917,
+      "credit": "BSE - Bombay Stock Exchange Building.jpg by Niyantha Shekhar, CC BY 2.0, Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:BSE_-_Bombay_Stock_Exchange_Building.jpg",
+      "card": 0.72
+     }
     },
     {
      "vo": "रिपोर्ट्स के मुताबिक कुछ ही महीनों में ये शेयर डेढ़ हज़ार रुपये के पार चला गया।",
@@ -436,7 +530,6 @@
      "more": [
       "Indian traders jumping up from their chairs in disbelief, one with both hands on his head, cool white office light, clear air, crisp detail, vivid true-to-life colour"
      ],
-     "title": "₹17 से *₹1,500*",
      "caption": "Reports के मुताबिक कुछ ही महीनों में ये share ₹1,500 के पार चला गया।"
     },
     {
@@ -444,24 +537,24 @@
      "prompt": "A huge sealed glass jar packed with gold coins with only one tiny thin trickle of coins falling from a small hole, a few Indian hands cupped below to catch them, dark table, cold side light, sharp close-up, clear air, crisp detail, vivid true-to-life colour",
      "move": "pull",
      "negative": "text, letters, words, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
-     "caption": "लेकिन रुको, ये सिर्फ़ business की जीत नहीं थी। Public के हाथ में company का करीब 1% हिस्सा ही था।"
+     "caption": "लेकिन रुको, ये सिर्फ़ business की जीत नहीं थी। Public के हाथ में company का करीब 1% हिस्सा ही था।",
+     "title": "PUBLIC के पास ~1%"
     },
     {
      "vo": "मतलब ट्रेड करने को शेयर्स बहुत कम थे, और थोड़ी सी ख़रीद भी दाम को आसमान पर ले जाती थी।",
-     "prompt": "A large crowd of Indian investors with raised arms and waving rupee notes pressing around one small counter where a tired clerk holds only a few thin certificates, narrow Mumbai broker office, flat overcast light, medium-wide shot, clear air, crisp detail, vivid true-to-life colour",
-     "move": "pan_left",
-     "negative": "text, letters, words, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
-     "more": [
-      "Close-up of the clerk's face, overwhelmed, a pen in his mouth, clear air, crisp detail, vivid true-to-life colour"
-     ],
-     "caption": "मतलब trade करने को shares बहुत कम थे, और थोड़ी सी ख़रीद भी दाम को आसमान पर ले जाती थी।"
+     "clip": {
+      "id": 88697,
+      "tags": "analysis, banking, broker, business, the crisis, cryptography, currency, diagram, economy, fall, finance, financial, investment, market, markets, money, price, the recession, red, report, risk, sale, statistics, stock",
+      "page": "https://pixabay.com/videos/id-88697/"
+     }
     },
     {
      "vo": "दो हज़ार बाईस में चार हज़ार तीन सौ करोड़ रुपये का एफ़ पी ओ आया, और नाम बदलकर हुआ: पतंजलि फ़ूड्स।",
      "prompt": "A factory entrance gate sign reading 'PATANJALI FOODS' with the green and orange logo, giant silver oil storage tanks rising behind it, clean paved road, clear bright morning, blue sky, sharp wide shot, clear air, crisp detail, vivid true-to-life colour",
      "move": "push",
      "negative": "text, letters, words, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
-     "caption": "2022 में ₹4,300 करोड़ का FPO आया, और नाम बदलकर हुआ: Patanjali Foods।"
+     "caption": "2022 में ₹4,300 करोड़ का FPO आया, और नाम बदलकर हुआ: Patanjali Foods।",
+     "date": "2022"
     },
     {
      "vo": "एफ़ वाई चौबीस में रुचि सोया से बनी इसी पतंजलि फ़ूड्स की सालाना बिक्री करीब इकतीस हज़ार सात सौ करोड़ रुपये रही। टूथपेस्ट से नहीं, ज़्यादातर खाने के तेल से।",
@@ -471,14 +564,16 @@
      "more": [
       "Symbolic shot: a small herbal toothpaste tube on one side of a balance scale, a heavy cooking oil can on the other side pulling it far down, cool studio light, clear air, crisp detail, vivid true-to-life colour"
      ],
-     "caption": "FY24 में Ruchi Soya से बनी इसी Patanjali Foods की सालाना बिक्री करीब ₹31,700 करोड़ रही। Toothpaste से नहीं, ज़्यादातर खाने के तेल से।"
+     "caption": "FY24 में Ruchi Soya से बनी इसी Patanjali Foods की सालाना बिक्री करीब ₹31,700 करोड़ रही। Toothpaste से नहीं, ज़्यादातर खाने के तेल से।",
+     "date": "FY24"
     },
     {
      "vo": "ऑयल ने नंबर्स संभाल लिए। लेकिन दो हज़ार बीस में, जब ये शेयर उड़ रहा था, पतंजलि ने एक बहुत बड़ा दावा कर दिया।",
      "prompt": "An empty wide Indian city road during lockdown, yellow metal police barricades across it, one police officer in khaki uniform and face mask standing beside a parked jeep, shuttered buildings, overcast light, wide shot, clear air, crisp detail, vivid true-to-life colour",
      "move": "pull",
      "negative": "text, letters, words, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
-     "caption": "Oil ने numbers संभाल लिए। लेकिन 2020 में, जब ये share उड़ रहा था, Patanjali ने एक बहुत बड़ा दावा कर दिया।"
+     "caption": "Oil ने numbers संभाल लिए। लेकिन 2020 में, जब ये share उड़ रहा था, Patanjali ने एक बहुत बड़ा दावा कर दिया।",
+     "date": "2020"
     }
    ]
   },
@@ -491,8 +586,8 @@
      "prompt": "A frightened Indian family in cloth face masks watching television at night, the mother clutching her young son's arm, the father leaning forward, the television seen from behind, cramped living room, cold blue glow, medium shot, clear air, crisp detail, vivid true-to-life colour",
      "move": "pan_left",
      "negative": "text, letters, words, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
-     "label": "23 JUNE 2020 · Haridwar",
-     "caption": "23 June 2020, Haridwar। Corona तेज़ी से फैल रहा है, पूरा देश डरा हुआ है।"
+     "caption": "23 June 2020, Haridwar। Corona तेज़ी से फैल रहा है, पूरा देश डरा हुआ है।",
+     "date": "23 JUNE 2020"
     },
     {
      "vo": "पतंजलि एक किट लॉन्च करता है: कोरोनिल। दाम पाँच सौ पैंतालीस रुपये।",
@@ -502,15 +597,20 @@
      "more": [
       "Close-up of a small medicine box with the word 'CORONIL' on it, next to a vial of tablets and a few rupee notes, cool light, clear air, crisp detail, vivid true-to-life colour"
      ],
-     "caption": "Patanjali एक kit launch करता है: Coronil। दाम ₹545।"
+     "caption": "Patanjali एक kit launch करता है: Coronil। दाम ₹545।",
+     "label": "CORONIL · Patanjali की kit, ₹545"
     },
     {
      "vo": "दावा: ट्रायल में उनहत्तर प्रतिशत मरीज़ तीन दिन में, और सौ प्रतिशत मरीज़ सात दिन में ठीक हुए।",
      "prompt": "Smiling recovered Indian patients in hospital gowns and masks standing up from their beds with small bags packed to go home, a nurse in a white protective suit waving them off, bright clean hospital ward, white daylight, medium-wide shot, clear air, crisp detail, vivid true-to-life colour",
      "move": "pan_right",
      "negative": "text, letters, words, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
-     "title": "7 दिन में *100%*?",
-     "caption": "दावा: trial में 69% मरीज़ 3 दिन में, और 100% मरीज़ 7 दिन में ठीक हुए।"
+     "caption": "दावा: trial में 69% मरीज़ 3 दिन में, और 100% मरीज़ 7 दिन में ठीक हुए।",
+     "news": {
+      "headline": "Patanjali का दावा: 7 दिन में 100% ठीक",
+      "sub": "Coronil trial पर company का दावा",
+      "date": "23 June 2020"
+     }
     },
     {
      "vo": "सोचिए, उस डर के माहौल में ये ख़बर आपके घर में कैसी लगी होगी।",
@@ -526,8 +626,8 @@
      "more": [
       "Close-up of a medicine box being pushed aside across a government table, clear air, crisp detail, vivid true-to-life colour"
      ],
-     "label": "AYUSH STATEMENT · 23 June 2020",
-     "caption": "उसी शाम AYUSH Ministry का statement आया: जाँच पूरी होने तक इसका प्रचार बंद करो।"
+     "caption": "उसी शाम AYUSH Ministry का statement आया: जाँच पूरी होने तक इसका प्रचार बंद करो।",
+     "label": "AYUSH MINISTRY · प्रचार रोकने का आदेश"
     },
     {
      "vo": "कुछ दिन बाद कोरोनिल बिकी, लेकिन 'इम्यूनिटी बूस्टर' बनकर, इलाज के तौर पर नहीं।",
@@ -541,8 +641,8 @@
      "prompt": "Several Indian dignitaries on a stage holding up small plain medicine boxes together, side view, faces in shadow, one man in saffron robes with long black hair and beard, one in a dark formal jacket, journalists with cameras below, bright lights, medium-wide shot, clear air, crisp detail, vivid true-to-life colour",
      "move": "pan_right",
      "negative": "text, letters, words, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
-     "label": "FEB 2021 · Relaunch",
-     "caption": "February 2021, Coronil फिर launch हुई। Stage पर Union Health Minister भी मौजूद थे।"
+     "caption": "February 2021, Coronil फिर launch हुई। Stage पर Union Health Minister भी मौजूद थे।",
+     "date": "FEBRUARY 2021"
     },
     {
      "vo": "बात फैली कि कोरोनिल को डब्ल्यू एच ओ की मंज़ूरी मिल गई है।",
@@ -559,8 +659,8 @@
      "more": [
       "Symbolic shot: a rubber stamp held in mid-air above a medicine box, never coming down, cold side light, clear air, crisp detail, vivid true-to-life colour"
      ],
-     "title": "WHO ने कहा *नहीं*",
-     "caption": "फिर WHO की तरफ़ से साफ़ बात आई: Covid के लिए उसने किसी traditional दवा को certify नहीं किया।"
+     "caption": "फिर WHO की तरफ़ से साफ़ बात आई: Covid के लिए उसने किसी traditional दवा को certify नहीं किया।",
+     "label": "WHO · विश्व स्वास्थ्य संगठन"
     },
     {
      "vo": "डॉक्टर्स के सबसे बड़े एसोसिएशन आई एम ए ने खुलकर सवाल उठाए, स्वास्थ्य मंत्री की मौजूदगी पर भी।",
@@ -570,7 +670,8 @@
      "more": [
       "Close-up of a senior Indian woman doctor with grey hair, arms folded, determined expression, clear air, crisp detail, vivid true-to-life colour"
      ],
-     "caption": "Doctors के सबसे बड़े association IMA ने खुलकर सवाल उठाए, स्वास्थ्य मंत्री की मौजूदगी पर भी।"
+     "caption": "Doctors के सबसे बड़े association IMA ने खुलकर सवाल उठाए, स्वास्थ्य मंत्री की मौजूदगी पर भी।",
+     "label": "IMA · Doctors का सबसे बड़ा association"
     },
     {
      "vo": "मई दो हज़ार इक्कीस में बाबा रामदेव का एलोपैथी पर एक वीडियो वायरल हुआ। स्वास्थ्य मंत्री के लेटर के बाद बयान वापस लिया गया, फिर भी आई एम ए उत्तराखंड ने एक हज़ार करोड़ रुपये का नोटिस भेजा।",
@@ -580,14 +681,24 @@
      "more": [
       "Close-up of a young Indian doctor pulling down her mask, shaking her head, clear air, crisp detail, vivid true-to-life colour"
      ],
-     "caption": "May 2021 में बाबा रामदेव का allopathy पर एक video viral हुआ। स्वास्थ्य मंत्री के letter के बाद बयान वापस लिया गया, फिर भी IMA Uttarakhand ने ₹1,000 करोड़ का notice भेजा।"
+     "caption": "May 2021 में बाबा रामदेव का allopathy पर एक video viral हुआ। स्वास्थ्य मंत्री के letter के बाद बयान वापस लिया गया, फिर भी IMA Uttarakhand ने ₹1,000 करोड़ का notice भेजा।",
+     "date": "MAY 2021"
     },
     {
      "vo": "ये विवाद ठंडा पड़ सकता था। लेकिन दो हज़ार बाईस में आई एम ए सीधा सुप्रीम कोर्ट पहुँच गया।",
      "prompt": "Indian doctors in white coats walking determinedly in a group up the wide stone steps toward a grand red sandstone court building with a large white dome, one carrying a thick brown case file, overcast morning, wide shot, clear air, crisp detail, vivid true-to-life colour",
      "move": "pull",
      "negative": "text, letters, words, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
-     "caption": "ये विवाद ठंडा पड़ सकता था। लेकिन 2022 में IMA सीधा Supreme Court पहुँच गया।"
+     "caption": "ये विवाद ठंडा पड़ सकता था। लेकिन 2022 में IMA सीधा Supreme Court पहुँच गया।",
+     "date": "2022",
+     "photo": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Supreme_Court_of_India_front_view_06.jpg/1920px-Supreme_Court_of_India_front_view_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 4128,
+      "h": 3096,
+      "credit": "Supreme Court of India front view 06.jpg by Pinakpani, CC BY-SA 4.0, Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_front_view_06.jpg",
+      "card": 0.72
+     }
     }
    ]
   },
@@ -603,15 +714,16 @@
      "more": [
       "Close-up of his colleague across the table shaking her head, clear air, crisp detail, vivid true-to-life colour"
      ],
-     "caption": "July 2022 में Patanjali का एक ad छपा। उस ad में कहा गया कि allopathy ग़लतफ़हमियाँ फैला रही है।"
+     "caption": "July 2022 में Patanjali का एक ad छपा। उस ad में कहा गया कि allopathy ग़लतफ़हमियाँ फैला रही है।",
+     "date": "JULY 2022"
     },
     {
      "vo": "अगस्त दो हज़ार बाईस में आई एम ए ने पिटीशन डाली: पतंजलि के ऐड्स लोगों को गुमराह करते हैं।",
      "prompt": "An Indian advocate in a black gown standing and handing a thick tied case file to a court clerk below the high wooden judges' bench, doctors in white coats seated behind him, tall courtroom windows, cold daylight, wide shot, clear air, crisp detail, vivid true-to-life colour",
      "move": "push",
      "negative": "text, letters, words, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
-     "label": "AUG 2022 · IMA goes to court",
-     "caption": "August 2022 में IMA ने petition डाली: Patanjali के ads लोगों को गुमराह करते हैं।"
+     "caption": "August 2022 में IMA ने petition डाली: Patanjali के ads लोगों को गुमराह करते हैं।",
+     "date": "AUGUST 2022"
     },
     {
      "vo": "उन्नीस सौ चौवन का एक कानून है, ड्रग्स एंड मैजिक रेमेडीज़ एक्ट। डायबिटीज़, बी पी जैसी बीमारियाँ ठीक करने के दावे वाले ऐड्स पर ये रोक लगाता है।",
@@ -621,15 +733,16 @@
      "more": [
       "The pharmacist, a thin Indian man with glasses, frowning as he reads a bottle's label, clear air, crisp detail, vivid true-to-life colour"
      ],
-     "caption": "1954 का एक कानून है, Drugs and Magic Remedies Act। Diabetes, BP जैसी बीमारियाँ ठीक करने के दावे वाले ads पर ये रोक लगाता है।"
+     "caption": "1954 का एक कानून है, Drugs and Magic Remedies Act। Diabetes, BP जैसी बीमारियाँ ठीक करने के दावे वाले ads पर ये रोक लगाता है।",
+     "date": "1954"
     },
     {
      "vo": "इक्कीस नवंबर दो हज़ार तेईस। कोर्ट ने पतंजलि को साफ़ चेतावनी दी।",
      "prompt": "Two Indian judges in black robes at a high wooden bench, side view, faces in shadow, one leaning forward with a raised warning finger, lawyers standing below, packed silent courtroom, cold grey light, medium-wide shot, clear air, crisp detail, vivid true-to-life colour",
      "move": "pull",
      "negative": "text, letters, words, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
-     "label": "ORDER · 21 Nov 2023",
-     "caption": "21 November 2023। Court ने Patanjali को साफ़ चेतावनी दी।"
+     "caption": "21 November 2023। Court ने Patanjali को साफ़ चेतावनी दी।",
+     "date": "21 NOVEMBER 2023"
     },
     {
      "vo": "बीमारी ठीक करने के झूठे दावे किए, तो हर प्रोडक्ट पर एक करोड़ रुपये तक का जुर्माना लग सकता है।",
@@ -639,7 +752,6 @@
      "more": [
       "Indian lawyers in black gowns exchanging tense looks in the courtroom, grey daylight, clear air, crisp detail, vivid true-to-life colour"
      ],
-     "title": "हर product पर *₹1 करोड़*",
      "caption": "बीमारी ठीक करने के झूठे दावे किए, तो हर product पर ₹1 करोड़ तक का जुर्माना लग सकता है।"
     },
     {
@@ -647,7 +759,8 @@
      "prompt": "A senior Indian advocate in a black gown and white neck band bowing slightly toward the high bench with his right hand on his chest, serious face, wood-panelled courtroom, cold daylight, medium shot, clear air, crisp detail, vivid true-to-life colour",
      "move": "push",
      "negative": "text, letters, words, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
-     "caption": "Patanjali के वकील ने court में भरोसा दिया: ऐसे ads आगे नहीं आएँगे।"
+     "caption": "Patanjali के वकील ने court में भरोसा दिया: ऐसे ads आगे नहीं आएँगे।",
+     "title": "COURT को भरोसा"
     },
     {
      "vo": "और अगले ही दिन पतंजलि की एक प्रेस कॉन्फ़्रेंस हुई, जिसका ज़िक्र कोर्ट ने बाद में अपने ऑर्डर में किया।",
@@ -671,8 +784,8 @@
      "more": [
       "Close-up of a judge's hand in a black sleeve resting firmly on the bench, clear air, crisp detail, vivid true-to-life colour"
      ],
-     "label": "27 FEB 2024 · Contempt notice",
-     "caption": "27 February 2024। Contempt notice आया, और बीमारी वाले products के ads पर रोक लग गई।"
+     "caption": "27 February 2024। Contempt notice आया, और बीमारी वाले products के ads पर रोक लग गई।",
+     "date": "27 FEBRUARY 2024"
     },
     {
      "vo": "कोर्ट ने सेंटर से भी पूछा कि इतने समय तक कोई कार्रवाई क्यों नहीं हुई।",
@@ -699,37 +812,57 @@
      "prompt": "Two men walking side by side toward a court gate, side view, faces in shadow: one in saffron robes with long black hair and beard, one in white robes with shoulder-length black hair, reporters with cameras around them, clear cool morning, medium-wide shot, clear air, crisp detail, vivid true-to-life colour",
      "move": "pull",
      "negative": "text, letters, words, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
-     "label": "19 MARCH 2024 · Summoned",
-     "caption": "19 March 2024। Order था: बाबा रामदेव और आचार्य बालकृष्ण खुद हाज़िर हों।"
+     "caption": "19 March 2024। Order था: बाबा रामदेव और आचार्य बालकृष्ण खुद हाज़िर हों।",
+     "date": "19 MARCH 2024"
     },
     {
      "vo": "दो अप्रैल दो हज़ार चौबीस। माफ़ी का एफ़िडेविट पहले ही दाखिल था, और कोर्ट ने उस माफ़ी को सिर्फ़ 'लिप सर्विस' कहा।",
      "prompt": "A man in saffron robes and a man in white robes standing with folded hands before the high judges' bench, side view, faces bowed in shadow, a judge's hand waving dismissively, crowded courtroom, cold grey light, medium-wide shot, clear air, crisp detail, vivid true-to-life colour",
      "move": "pan_left",
      "negative": "text, letters, words, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
-     "title": "सिर्फ़ *Lip Service*?",
-     "caption": "2 April 2024। माफ़ी का affidavit पहले ही दाखिल था, और court ने उस माफ़ी को सिर्फ़ 'lip service' कहा।"
+     "caption": "2 April 2024। माफ़ी का affidavit पहले ही दाखिल था, और court ने उस माफ़ी को सिर्फ़ 'lip service' कहा।",
+     "date": "2 APRIL 2024"
     },
     {
      "vo": "दस अप्रैल को नए एफ़िडेविट्स भी ठुकरा दिए गए। बेंच ने कहा: हम अंधे नहीं हैं।",
      "prompt": "A woman judge in a black robe at the high bench pushing a thick tied case file away with one firm hand, face in shadow, an advocate in a black gown standing silent below, wood-panelled courtroom, cold light, medium shot, clear air, crisp detail, vivid true-to-life colour",
      "move": "push",
      "negative": "text, letters, words, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
-     "caption": "10 April को नए affidavits भी ठुकरा दिए गए। Bench ने कहा: हम अंधे नहीं हैं।"
+     "caption": "10 April को नए affidavits भी ठुकरा दिए गए। Bench ने कहा: हम अंधे नहीं हैं।",
+     "date": "10 APRIL 2024",
+     "photo": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Supreme_Court_of_India_front_view_07.jpg/1920px-Supreme_Court_of_India_front_view_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 4128,
+      "h": 3096,
+      "credit": "Supreme Court of India front view 07.jpg by Pinakpani, CC BY-SA 4.0, Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_front_view_07.jpg",
+      "card": 0.72
+     }
     },
     {
      "vo": "कोर्ट ने उत्तराखंड की लाइसेंसिंग अथॉरिटी से भी पूछा कि सालों तक उसने कार्रवाई क्यों नहीं की।",
      "prompt": "Indian state officials in plain brown suits standing uneasily before the high judges' bench, the front one wiping sweat from his forehead with a white handkerchief, wood-panelled courtroom, overcast light from tall windows, medium shot, clear air, crisp detail, vivid true-to-life colour",
      "move": "pan_right",
      "negative": "text, letters, words, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
-     "caption": "Court ने Uttarakhand की licensing authority से भी पूछा कि सालों तक उसने कार्रवाई क्यों नहीं की।"
+     "caption": "Court ने Uttarakhand की licensing authority से भी पूछा कि सालों तक उसने कार्रवाई क्यों नहीं की।",
+     "quote": {
+      "text": "हम अंधे नहीं हैं।",
+      "who": "Supreme Court bench"
+     }
     },
     {
      "vo": "आयुष मिनिस्ट्री के दो हज़ार तेईस के एक लेटर पर भी सवाल उठा, जिसमें स्टेट्स से एक रूल के तहत कार्रवाई न करने को कहा गया था।",
      "prompt": "A worried Indian ministry official in a grey sweater holding a single sealed brown envelope, standing before two officials from different states who look at it, long Delhi government corridor with wooden doors, cold tube light, medium shot, clear air, crisp detail, vivid true-to-life colour",
      "move": "pull",
      "negative": "text, letters, words, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
-     "caption": "AYUSH Ministry के 2023 के एक letter पर भी सवाल उठा, जिसमें states से एक rule के तहत कार्रवाई न करने को कहा गया था।"
+     "caption": "AYUSH Ministry के 2023 के एक letter पर भी सवाल उठा, जिसमें states से एक rule के तहत कार्रवाई न करने को कहा गया था।",
+     "place": {
+      "name": "UTTARAKHAND",
+      "sub": "LICENSING AUTHORITY पर सवाल",
+      "query": "Uttarakhand, India",
+      "lat": 30.0417,
+      "lon": 79.0897
+     }
     },
     {
      "vo": "पंद्रह अप्रैल दो हज़ार चौबीस। उत्तराखंड की अथॉरिटी ने पतंजलि और दिव्य फ़ार्मेसी के चौदह प्रोडक्ट्स के लाइसेंस सस्पेंड कर दिए।",
@@ -739,22 +872,31 @@
      "more": [
       "Close-up of a row of fourteen herbal medicine bottles being pulled off a factory shelf by gloved hands, cold white light, clear air, crisp detail, vivid true-to-life colour"
      ],
-     "label": "APRIL 2024 · 14 licences suspended",
-     "caption": "15 April 2024। Uttarakhand की authority ने Patanjali और Divya Pharmacy के 14 products के licence suspend कर दिए।"
+     "caption": "15 April 2024। Uttarakhand की authority ने Patanjali और Divya Pharmacy के 14 products के licence suspend कर दिए।",
+     "date": "15 APRIL 2024"
     },
     {
      "vo": "लेकिन ध्यान दीजिए: बाद में अथॉरिटी ने इस सस्पेंशन को फ़िलहाल रोक दिया।",
      "prompt": "An Indian inspector in a khaki shirt removing the padlock from a factory storeroom door, workers in white caps waiting with plain medicine cartons ready to move, factory yard in Haridwar, clear bright daylight, medium shot, clear air, crisp detail, vivid true-to-life colour",
      "move": "push",
      "negative": "text, letters, words, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
-     "caption": "लेकिन ध्यान दीजिए: बाद में authority ने इस suspension को फ़िलहाल रोक दिया।"
+     "caption": "लेकिन ध्यान दीजिए: बाद में authority ने इस suspension को फ़िलहाल रोक दिया।",
+     "photo": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/09/Patanjali_center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "w": 1600,
+      "h": 1200,
+      "credit": "Patanjali center.jpg by Alokprasad, CC BY-SA 3.0, Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Patanjali_center.jpg",
+      "card": 0.72
+     }
     },
     {
      "vo": "सोलह अप्रैल को कोर्ट में दोनों ने पब्लिक माफ़ी छापने की बात रखी। कोर्ट ने एक हफ़्ता दिया।",
      "prompt": "A man in saffron robes and a man in white robes standing with palms joined in apology before the high judges' bench, side view, faces bowed in shadow, lawyers watching, packed courtroom, cold grey light, medium-wide shot, clear air, crisp detail, vivid true-to-life colour",
      "move": "pan_right",
      "negative": "text, letters, words, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
-     "caption": "16 April को court में दोनों ने public माफ़ी छापने की बात रखी। Court ने एक हफ़्ता दिया।"
+     "caption": "16 April को court में दोनों ने public माफ़ी छापने की बात रखी। Court ने एक हफ़्ता दिया।",
+     "date": "16 APRIL 2024"
     },
     {
      "vo": "अब नज़र इस बात पर थी: माफ़ी छपेगी कैसी?",
@@ -770,7 +912,8 @@
      "prompt": "Giant rollers of a newspaper printing press spinning at night, Indian press workers in blue uniforms stacking tied bundles of folded newsprint with their plain edges toward the camera, cold fluorescent light, wide shot, clear air, crisp detail, vivid true-to-life colour",
      "move": "pan_left",
      "negative": "text, letters, words, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
-     "caption": "माफ़ी छपी। और जो छपा, उसने court में एक नया सवाल खड़ा कर दिया।"
+     "caption": "माफ़ी छपी। और जो छपा, उसने court में एक नया सवाल खड़ा कर दिया।",
+     "drop": true
     }
    ]
   },
@@ -790,16 +933,20 @@
      "prompt": "A senior Indian advocate in a black gown speaking to the high bench with one open hand raised, side view, face in shadow, tied bundles of folded newspapers stacked on the table beside him, crowded courtroom, cold daylight, medium shot, clear air, crisp detail, vivid true-to-life colour",
      "move": "pan_right",
      "negative": "text, letters, words, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
-     "label": "MUKUL ROHATGI · Patanjali's counsel",
-     "caption": "23 April 2024। वकील मुकुल रोहतगी ने court को बताया: माफ़ी 67 अख़बारों में छपी है।"
+     "caption": "23 April 2024। वकील मुकुल रोहतगी ने court को बताया: माफ़ी 67 अख़बारों में छपी है।",
+     "news": {
+      "headline": "67 अख़बारों में छपी Patanjali की माफ़ी",
+      "sub": "वकील मुकुल रोहतगी ने court को बताया",
+      "date": "23 April 2024"
+     }
     },
     {
      "vo": "ख़र्च? करीब दस लाख रुपये। लेकिन बेंच का ध्यान ख़र्च पर नहीं, किसी और चीज़ पर था।",
      "prompt": "A small bundle of rupee notes in the foreground on a courtroom table, a judge's hand pushing it aside and pointing past it to a tied stack of folded newspapers, plain paper edges visible, cold spotlight, close-up, clear air, crisp detail, vivid true-to-life colour",
      "move": "pull",
      "negative": "text, letters, words, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
-     "label": "APOLOGY · 67 newspapers",
-     "caption": "ख़र्च? करीब ₹10 लाख। लेकिन bench का ध्यान ख़र्च पर नहीं, किसी और चीज़ पर था।"
+     "caption": "ख़र्च? करीब ₹10 लाख। लेकिन bench का ध्यान ख़र्च पर नहीं, किसी और चीज़ पर था।",
+     "label": "MUKUL ROHATGI · वकील"
     },
     {
      "vo": "कोर्ट ने वो असली अख़बार मँगवाए, जिनमें माफ़ी छपी थी।",
@@ -816,15 +963,16 @@
      "more": [
       "The courtroom with Indian lawyers relaxing slightly in their seats, one exhaling with relief, cool daylight, clear air, crisp detail, vivid true-to-life colour"
      ],
-     "caption": "कुछ दिन बाद नई, बड़ी माफ़ी छपी। 30 April को court ने माना कि अब सुधार दिखता है।"
+     "caption": "कुछ दिन बाद नई, बड़ी माफ़ी छपी। 30 April को court ने माना कि अब सुधार दिखता है।",
+     "date": "30 APRIL 2024"
     },
     {
      "vo": "तेरह अगस्त दो हज़ार चौबीस। माफ़ी और आगे के भरोसे को मानकर कोर्ट ने कंटेम्प्ट केस बंद कर दिया।",
      "prompt": "Indian lawyers in black gowns walking out smiling through tall open wooden courtroom doors into a bright corridor, one closing a thick brown case file and tying its ribbon, clear midday light, medium-wide shot, clear air, crisp detail, vivid true-to-life colour",
      "move": "pan_right",
      "negative": "text, letters, words, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
-     "label": "13 AUG 2024 · Case closed",
-     "caption": "13 August 2024। माफ़ी और आगे के भरोसे को मानकर court ने contempt case बंद कर दिया।"
+     "caption": "13 August 2024। माफ़ी और आगे के भरोसे को मानकर court ने contempt case बंद कर दिया।",
+     "date": "13 AUGUST 2024"
     },
     {
      "vo": "और इसी केस के एक ऑर्डर के बाद ऐड वालों के लिए सेल्फ़-डिक्लेरेशन का नियम आया, जो अब खासकर फ़ूड और हेल्थ के ऐड्स पर लागू है।",
@@ -838,7 +986,8 @@
      "prompt": "A woman judge in a black robe leaning forward from the high bench to ask a question, side view, face in shadow, lawyers below frozen and staring up at her, silent packed courtroom, harsh grey light, medium shot, clear air, crisp detail, vivid true-to-life colour",
      "move": "pan_left",
      "negative": "text, letters, words, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
-     "caption": "लेकिन इस case का एक पल ख़ास तौर पर याद रह जाता है। 23 April को Justice Hima Kohli का सवाल।"
+     "caption": "लेकिन इस case का एक पल ख़ास तौर पर याद रह जाता है। 23 April को Justice Hima Kohli का सवाल।",
+     "label": "JUSTICE HIMA KOHLI · 23 April का सवाल"
     },
     {
      "vo": "उन्होंने पूछा कि क्या ये माफ़ी उतनी ही बड़ी है, जितने बड़े आपके फ़ुल-पेज ऐड्स होते हैं।",
@@ -848,8 +997,11 @@
      "more": [
       "Indian lawyers in black gowns trying not to smile, one covering his mouth with his hand, cold courtroom light, clear air, crisp detail, vivid true-to-life colour"
      ],
-     "title": "माफ़ी कितनी *बड़ी*?",
-     "caption": "उन्होंने पूछा कि क्या ये माफ़ी उतनी ही बड़ी है, जितने बड़े आपके full-page ads होते हैं।"
+     "caption": "उन्होंने पूछा कि क्या ये माफ़ी उतनी ही बड़ी है, जितने बड़े आपके full-page ads होते हैं।",
+     "quote": {
+      "text": "क्या ये माफ़ी उतनी ही बड़ी है, जितने बड़े आपके full-page ads?",
+      "who": "Justice Hima Kohli"
+     }
     },
     {
      "vo": "तो घर-घर का भरोसा कोर्ट के कटघरे तक पहुँचा कैसे?",
@@ -866,8 +1018,8 @@
      "more": [
       "Close-up of the young Indian man in his twenties with short black hair and light stubble in a grey t-shirt nodding slowly as it sinks in, cool blue light, clear air, crisp detail, vivid true-to-life colour"
      ],
-     "title": "दावों पर *रोक*",
-     "caption": "जिस भरोसे पर brand खड़ा हुआ, उसी भरोसे पर बीमारी ठीक करने के बड़े दावे किए गए, और court ने उन्हीं पर रोक लगाई।"
+     "caption": "जिस भरोसे पर brand खड़ा हुआ, उसी भरोसे पर बीमारी ठीक करने के बड़े दावे किए गए, और court ने उन्हीं पर रोक लगाई।",
+     "title": "भरोसा बनाम दावे"
     }
    ]
   },
@@ -900,7 +1052,8 @@
      "more": [
       "Close-up of his finger following the small print on the back of the box, clear air, crisp detail, vivid true-to-life colour"
      ],
-     "caption": "आपके लिए सबक सीधा है: ad नहीं, label पढ़िए। Brand स्वदेशी हो या विदेशी।"
+     "caption": "आपके लिए सबक सीधा है: ad नहीं, label पढ़िए। Brand स्वदेशी हो या विदेशी।",
+     "title": "LABEL पढ़िए"
     },
     {
      "vo": "अगर आपको ये वीडियो पसंद आ रही है, तो चैनल को सब्सक्राइब करना न भूलें। इससे हमें ऐसी और वीडियो बनाने की प्रेरणा मिलती है।",
@@ -925,7 +1078,5 @@
    1
   ]
  },
- "framework": "2026-12-08 02:21",
- "released_at": "2026-12-08 02:21",
- "voice_requested": "voice-ll-041-patanjali-trouble-d90c2b36e4"
+ "photos_checked": true
 }
