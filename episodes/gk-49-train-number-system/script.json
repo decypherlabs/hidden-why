@@ -1,0 +1,948 @@
+{
+ "slug": "gk-49-train-number-system",
+ "format": "long",
+ "brand": "hidden-why-hindi",
+ "build": "github",
+ "lang": "hi",
+ "words_in_edit": true,
+ "approved": true,
+ "paint_hold": true,
+ "review": "auto",
+ "voice_review": true,
+ "title": "Train Number कैसे काम करता है: 5 अंकों में पूरी ट्रेन की पहचान कैसे छिपी? 🚆",
+ "thumbnail": {
+  "text": "*शून्य* लगा तो स्पेशल",
+  "plane": "Extreme close-up of the side of a blue Indian Railways LHB coach at a crowded platform, its long route plate beside the door bright and empty, a young Indian passenger in the foreground leaning in and staring at it in surprise, dramatic golden backlight through the station roof, shallow depth of field, photoreal, no text anywhere"
+ },
+ "music": {
+  "intense": [
+   "cold_open",
+   "ch1",
+   "ch5"
+  ],
+  "reflective": [
+   "ch2",
+   "ch3",
+   "ch4",
+   "ch6",
+   "ch7",
+   "outro"
+  ]
+ },
+ "source": "भारतीय रेलवे और रेलवे बोर्ड के ट्रेन नंबरिंग नियम; IRFCA ट्रेन नंबरिंग गाइड; PIB प्रेस विज्ञप्तियाँ (मई 2020, नवंबर 2021)",
+ "journey_score": 7,
+ "sections": [
+  {
+   "id": "cold_open",
+   "card": null,
+   "shots": [
+    {
+     "vo": "सामने से हज़ार टन की ट्रेन आ रही है, और उसका पूरा ट्रेन नंबर बस पाँच अंक। इतने में पूरी ट्रेन की पहचान कैसे छिपी?",
+     "prompt": "An enormous Indian express train of blue coaches with a red electric locomotive rolling toward the camera along a crowded platform, passengers stepping back, shot low from the platform edge, bright morning sun, sharp focus, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "सामने से हज़ार टन की ट्रेन आ रही है, और उसका पूरा Train Number बस पाँच अंक। इतने में पूरी ट्रेन की पहचान कैसे छिपी?"
+    },
+    {
+     "vo": "तेरह हज़ार से ज़्यादा ट्रेनें, और हर एक के लिए बस पाँच अंक?",
+     "prompt": "Aerial view of a huge Indian railway junction yard with dozens of passenger trains on parallel tracks and overhead wires, bright daylight, sharp focus from foreground to background, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "आपके हाथ के टिकट पर लिखा नंबर क्या कहता है? एक अंक का फ़र्क क्यों?",
+     "prompt": "A puzzled young Indian woman in a green kurta standing centre between two identical red and gold Rajdhani Express trains on adjacent platforms, looking from one to the other, bright daylight, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "photo": {
+      "src": "https://pixabay.com/get/g0ce421c7193fbcbcd378895cbdeff456dd8d593dc38290ea1718d70080bdc35242aeb73ca9796d40665c738402115a4c01d4df5e50f8d63c6131cecdc5855283_1280.jpg",
+      "w": 6000,
+      "h": 4000,
+      "credit": "Pixabay (jatocreate)",
+      "page": "https://pixabay.com/photos/train-ticket-train-station-7744562/",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "और ये शून्य कहाँ से आया?",
+     "prompt": "A packed Indian special train with passengers squeezing through the doors, bags on their heads, a large flat coach route plate reading \"04052\" turned toward the camera in the foreground, daylight, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "क्या इसमें ज़ोन और दिशा छिपी है, या ये बस गिनती है?",
+     "prompt": "Two Indian express trains standing side by side at a big junction, pointing in opposite directions, a few passengers walking on the platform between them, bright daylight, sharp focus, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "दो हज़ार दस तक हावड़ा राजधानी थी दो तीन शून्य एक, सिर्फ़ चार अंक।",
+     "prompt": "A red Rajdhani Express standing at a platform in front of a red brick Indian railway terminus building with a large steel bridge behind, bright morning sun, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "photo": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/06/Howrah_Rajdhani_Express_TB.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "w": 1536,
+      "h": 704,
+      "credit": "Howrah Rajdhani Express TB.png by Raju2789, CC0, Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Howrah_Rajdhani_Express_TB.png",
+      "card": 0.5
+     }
+    },
+    {
+     "vo": "और नौ हज़ार नौ सौ निन्यानवे पर नंबर ख़त्म।",
+     "prompt": "An old weathered Indian Railways coach in a siding with faded peeling paint on its side, a half-peeled four-digit number plate large on the door area, low side light, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "बीस दिसंबर, दो हज़ार दस। टिकट खिड़की पर वही ट्रेन, नंबर में एक अंक ज़्यादा।",
+     "prompt": "A busy Indian railway reservation counter, a clerk behind the glass looking at a surprised man in a checked shirt leaning in, a long queue of men and women behind him, warm lamp light, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    }
+   ]
+  },
+  {
+   "id": "ch1",
+   "card": "अंक ख़त्म",
+   "shots": [
+    {
+     "vo": "उस दिन देश की लगभग हर ट्रेन का नंबर एक साथ बदल गया।",
+     "prompt": "Railway workers in blue overalls repainting a large number plate on the side of a blue Indian coach inside a depot at night, bright work lights, paint pots at their feet, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "photo": {
+      "src": "https://pixabay.com/get/g58767dc7073af4288bba34d8eeab019477f512b535af712b3c726d016520de7fb8dca7ac797ff993f29e209760b0caabd05eaec57c50dc43c05f102b1247b554_1280.jpg",
+      "w": 3840,
+      "h": 2160,
+      "credit": "Pixabay (salimpgroad)",
+      "page": "https://pixabay.com/photos/beggers-indian-railway-india-poor-1123694/",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "वजह थी गिनती। चार अंकों में दस हज़ार से भी कम नाम थे।",
+     "prompt": "Rows of Indian passenger trains parked side by side in a large coaching depot, stretching to the horizon, overcast daylight, sharp focus, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "और हर साल नई ट्रेनें जुड़ती गईं। नई राजधानी, नई दुरंतो, नई लोकल।",
+     "prompt": "A brand new yellow and green Duronto Express leaving an Indian platform on its first run, a crowd of men and women waving from the platform, marigold garlands on the engine, bright morning sun, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "ऊपर से हर ट्रेन को दो नंबर चाहिए, एक जाने का, एक लौटने का। जगह सीधी आधी।",
+     "prompt": "Two identical Indian express trains passing each other in opposite directions on a double track, one heading left and one heading right, bright daylight, sharp focus, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "और हर ज़ोन को नंबरों का अपना हिस्सा मिला था। किसी का भर गया, किसी का ख़ाली पड़ा रहा।",
+     "prompt": "Three Indian railway officers in white shirts standing in a corridor, one holding a thick register, talking with concerned faces, bright daylight from a window, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "नंबर ख़त्म होने का मतलब था: नई ट्रेन तैयार, पटरी तैयार, पर उसे देने को नंबर नहीं।",
+     "prompt": "A brand new Indian passenger train standing in a yard with plain blank sides, two workers in blue overalls waiting beside it with their hands on their hips, bright daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "photo": {
+      "src": "https://pixabay.com/get/g9cf84facad3c89f5e2c35930949d81d642826cb3eb2d7dd7664b541278b07e329b06b56000737c2c49536bc07d751c0e00721e9fc23a027d943fcc37132f0935_1280.jpg",
+      "w": 3500,
+      "h": 2333,
+      "credit": "Pixabay (pixifant)",
+      "page": "https://pixabay.com/photos/railway-rocks-sunset-sun-sunlight-1555348/",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "रिज़र्वेशन का कंप्यूटर हर सीट को ट्रेन नंबर से पहचानता है। दो ट्रेनों का एक नंबर, यानी सीटों में गड़बड़।",
+     "prompt": "Two Indian passengers, a man on the left and a woman on the right, both pointing at the same sleeper berth inside a coach, a ticket examiner in a black coat standing between them, warm light, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "photo": {
+      "src": "https://pixabay.com/get/g5b20acef31c56374e6ed3752b062f7c3987d9c0c924010b4a5ec3ce65223e2988ffccbb696fb07bd6e55274f676a934a1363ca55815a7d48d24da25d82d98271_1280.jpg",
+      "w": 4896,
+      "h": 3264,
+      "credit": "Pixabay (mmamontov)",
+      "page": "https://pixabay.com/photos/train-railway-locomotive-station-4971800/",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "तो रेलवे ने फ़ैसला लिया: हर नंबर के आगे एक अंक और जोड़ दो।",
+     "prompt": "Senior Indian railway officials in white shirts sitting around a long wooden table in a wood-panelled meeting room, one man on the right speaking firmly with a raised hand, warm lamp light, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "नया टाइमटेबल, रिज़र्वेशन, स्टेशन की घोषणाएँ, सबको एक ही दिन नए नंबर पर आना था।",
+     "prompt": "A railway announcer in a small cabin speaking into a microphone, a busy Indian platform with crowds and a train visible through the window behind him, bright daylight, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "photo": {
+      "src": "https://pixabay.com/get/g0166875b983029d444f276490cf5034192a3fe94943b87548a4d7912a22ae0e00e7578b6ba8f04a54aa89fd6995eb76f5a069b283504d18adb3ac5214900b15f_1280.jpg",
+      "w": 4896,
+      "h": 3264,
+      "credit": "Pixabay (mmamontov)",
+      "page": "https://pixabay.com/photos/train-railway-locomotive-station-4971800/",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "पुराने चार अंक मिटे नहीं। ज़्यादातर ट्रेनों में बस आगे एक अंक जुड़ा।",
+     "prompt": "A railway worker, seen from the side, painting a new white digit in front of old digits on a blue coach side, brush and paint tin beside him, bright daylight, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "photo": {
+      "src": "https://pixabay.com/get/g9b29d5a7e0bf09f0f17d082c5a9503ea998547653f0e5a24bc65090767bade976d0a0b471f61353f653e54075e664a086614812f044ebafec4bf8fc5092b0091_1280.jpg",
+      "w": 4896,
+      "h": 3264,
+      "credit": "Pixabay (mmamontov)",
+      "page": "https://pixabay.com/photos/train-railway-locomotive-station-4971800/",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "दो तीन शून्य एक बनी एक दो तीन शून्य एक। पुणे से जम्मू की झेलम एक्सप्रेस एक शून्य सात सात से एक एक शून्य सात सात।",
+     "prompt": "The Jhelum Express, a blue train, standing at a platform in Pune, a large flat coach route plate reading \"11077\" turned toward the camera, passengers boarding, bright morning sun, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "photo": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Jhelum_express_at_mathura.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "w": 1140,
+      "h": 676,
+      "credit": "Jhelum express at mathura.jpg by Sid Sharma5911, CC BY 4.0, Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Jhelum_express_at_mathura.jpg",
+      "card": 0.5
+     }
+    },
+    {
+     "vo": "पाँच अंकों में अब लगभग एक लाख नंबर थे। पहले से दस गुना जगह।",
+     "prompt": "A vast Indian railway yard seen from a high bridge, countless tracks fanning out with trains on them, golden hour light, sharp focus, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "लेकिन आगे जुड़ा ये अंक यूँ ही नहीं चुना गया था। हर अंक की एक जगह तय थी, और हर जगह का एक मतलब।",
+     "prompt": "A large fresh five-digit coach route plate with glossy wet paint on a blue Indian coach, a worker's brush beside it, bright daylight, medium close-up, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    }
+   ]
+  },
+  {
+   "id": "ch2",
+   "card": "पहला अंक",
+   "shots": [
+    {
+     "vo": "प्लेटफ़ॉर्म पर खड़ी ट्रेन का पहला अंक देखिए। वो बताता है कि ये किस तरह की ट्रेन है।",
+     "clip": {
+      "id": 32031,
+      "tags": "train, israel, public transport, platform",
+      "page": "https://pixabay.com/videos/id-32031/"
+     }
+    },
+    {
+     "vo": "एक या दो, तो लंबी दूरी की ट्रेन। मेल, एक्सप्रेस, राजधानी, शताब्दी, सब इसी घर में।",
+     "prompt": "A long-distance Indian Mail Express crossing a big river bridge, sleeper coaches with open windows and passengers' arms resting on the bars, bright afternoon sun, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "तीन से शुरू होने वाले नंबर कोलकाता की लोकल ट्रेनों के हैं।",
+     "prompt": "A crowded Kolkata suburban electric train arriving at a platform, office-goers in shirts waiting at the edge, bright daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "चार मतलब बाक़ी बड़े शहरों की लोकल: चेन्नई, दिल्ली, सिकंदराबाद।",
+     "prompt": "A Chennai suburban electric train running past rows of houses beside the line, commuters standing at the open doors, bright sun, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "photo": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Chennai_local_14003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "w": 1600,
+      "h": 907,
+      "credit": "Chennai local 14003.jpg by seeveeaar, CC BY 2.0, Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Chennai_local_14003.jpg",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "पाँच मतलब पुरानी पैसेंजर ट्रेन, जो लगभग हर छोटे स्टेशन पर रुकती है।",
+     "clip": {
+      "id": 127494,
+      "tags": "train, railway, station, arriving, transportation",
+      "page": "https://pixabay.com/videos/id-127494/"
+     }
+    },
+    {
+     "vo": "छह मतलब मेमू, बिजली से चलने वाली ट्रेन, जिसके कई डिब्बों में अपनी मोटर लगी होती है।",
+     "prompt": "An Indian MEMU electric train with its distinctive cab front standing at a small town platform, a few passengers waiting, bright daylight, front three-quarter view, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "सात मतलब डेमू और रेलकार, डीज़ल से चलने वाले छोटे सेट।",
+     "prompt": "A short Indian diesel train of three coaches running through green fields, a puff of diesel exhaust from its roof, seen from its left side, bright daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "नौ से शुरू नंबर मुंबई लोकल के हैं, जो रोज़ लाखों लोगों को ढोती है।",
+     "prompt": "A packed Mumbai local train at a platform with commuters hanging out of its open doors, crowds waiting on the platform, bright daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "आठ बहुत कम इस्तेमाल हुआ है। इससे शुरू होने वाले नंबर कुछ सुविधा स्पेशल ट्रेनों को मिले।",
+     "prompt": "A lone Indian express train standing on a quiet side platform in warm evening light, only a few passengers sitting on benches, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "और बचा शून्य। शून्य से शुरू होने वाली ट्रेन आपकी रोज़ की ट्रेन नहीं, स्पेशल ट्रेन है।",
+     "prompt": "A large flat coach route plate reading \"04052\" turned toward the camera on a crowded Indian special train, passengers at the windows, daylight, close-up, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "होली, दिवाली, छठ, या गर्मी की छुट्टियों की भीड़ आई, तो ऐसी ट्रेनें कुछ हफ़्तों के लिए जुड़ती हैं।",
+     "clip": {
+      "id": 15724,
+      "tags": "yangon, myanmar, burma, train, yangon circular railway, platform, train platform, crowd, people, sellers, produce sellers, food sellers, hawkers, passengers, train passengers, boarding train, travel, asia, culture, rangoon, traditional, burmese, attraction, tourist",
+      "page": "https://pixabay.com/videos/id-15724/"
+     }
+    },
+    {
+     "vo": "कई स्पेशल ट्रेनों का किराया भी आम ट्रेन से ज़्यादा होता है।",
+     "prompt": "An Indian passenger on the left handing a few extra rupee notes through the counter window to a clerk on the right who is counting them, warm lamp light, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "लेकिन लंबी दूरी वाली ट्रेनों में खेल यहीं ख़त्म नहीं होता। उनका दूसरा अंक एक नक्शा छिपाए बैठा है।",
+     "prompt": "A long-distance Indian express train stretching into the distance across a vast plain, bright daylight, sharp focus, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "photo": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Varanasi_-_New_Delhi_Vande_Bharat_Sleeper_Express_Route_map.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "w": 960,
+      "h": 1120,
+      "credit": "Varanasi - New Delhi Vande Bharat Sleeper Express Route map.jpg by DAR.45m, CC BY-SA 4.0, Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Varanasi_-_New_Delhi_Vande_Bharat_Sleeper_Express_Route_map.jpg",
+      "card": 0.5
+     }
+    }
+   ]
+  },
+  {
+   "id": "ch3",
+   "card": "दूसरा अंक: ज़ोन",
+   "shots": [
+    {
+     "vo": "भारतीय रेलवे एक नहीं, कई रेलवे का परिवार है। हर ज़ोन का अपना मुख्यालय, अपनी ट्रेनें।",
+     "prompt": "The gothic stone building of the Mumbai Central Railway headquarters with its domes and arches, bright daylight, a few people walking in front, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "जब पहला अंक एक हो, तो दूसरा अंक बताता है कि ट्रेन किस ज़ोन की है।",
+     "prompt": "A large flat coach route plate reading \"13005\" turned toward the camera, the second digit sharp, on an old express coach, bright daylight, close-up, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "एक एक मतलब सेंट्रल रेलवे और उसके पड़ोसी। झेलम एक्सप्रेस पुणे से चलती है, इसलिए एक एक।",
+     "prompt": "The Jhelum Express departing a platform in Pune, passengers leaning out of the windows, bright morning sun, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "पुणे से जम्मू तवी, दो हज़ार किलोमीटर से ज़्यादा, पर नंबर पुणे वाले ज़ोन का।",
+     "map": {
+      "center": [
+       25.6,
+       74.4
+      ],
+      "span": 18,
+      "from_span": 32,
+      "countries": [
+       {
+        "iso": "IND",
+        "label": "भारत",
+        "color": "teal"
+       }
+      ],
+      "points": [
+       {
+        "lat": 18.5286,
+        "lon": 73.874,
+        "label": "पुणे"
+       },
+       {
+        "lat": 32.705,
+        "lon": 74.882,
+        "label": "जम्मू तवी"
+       }
+      ]
+     }
+    },
+    {
+     "vo": "नंबर उस ज़ोन का होता है जो ट्रेन चलाने का ज़िम्मा रखता है, रास्ता चाहे कितना भी लंबा हो।",
+     "prompt": "Two Indian railway maintenance workers in blue overalls standing in a pit under an express train, inspecting the wheels and undercarriage with torches, work lights, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "एक तीन मतलब ईस्टर्न रेलवे और पूर्व मध्य। हावड़ा अमृतसर मेल का नंबर है एक तीन शून्य शून्य पाँच।",
+     "prompt": "A mail train at a platform in Howrah, porters in red shirts carrying luggage on their heads, passengers boarding, bright morning sun, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "एक चार मतलब नॉर्दर्न रेलवे, दिल्ली से पंजाब और हिमाचल तक का इलाका।",
+     "prompt": "An Indian express train passing golden wheat fields in Punjab, a farmer with a turban on the left watching, bright afternoon sun, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "एक पाँच मतलब पूर्वोत्तर। डिब्रूगढ़ से चलने वाली अवध असम एक्सप्रेस है एक पाँच नौ शून्य नौ।",
+     "prompt": "An Indian express running past green tea gardens in Assam, pluckers with baskets in the rows, bright morning light, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "डिब्रूगढ़ से राजस्थान के लालगढ़ तक, लगभग पूरा देश पार, फिर भी नंबर असम वाले ज़ोन का।",
+     "map": {
+      "center": [
+       27.2,
+       84.1
+      ],
+      "span": 14,
+      "from_span": 30,
+      "countries": [
+       {
+        "iso": "IND",
+        "label": "भारत",
+        "color": "teal"
+       }
+      ],
+      "points": [
+       {
+        "lat": 27.4728,
+        "lon": 94.912,
+        "label": "डिब्रूगढ़"
+       },
+       {
+        "lat": 28.045,
+        "lon": 73.304,
+        "label": "लालगढ़"
+       }
+      ]
+     }
+    },
+    {
+     "vo": "एक छह दक्षिण के ज़ोन, चेन्नई और बेंगलुरु वाले। एक सात मतलब सिकंदराबाद वाला साउथ सेंट्रल रेलवे।",
+     "prompt": "A railway building in Secunderabad with an express train standing at the platform, passengers walking, bright daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "एक आठ मतलब ओडिशा और झारखंड की तरफ़। पुरी से उत्तर भारत जाने वाली कलिंग उत्कल है एक आठ चार सात सात।",
+     "prompt": "An express train at a platform in Puri with a tall stone temple tower visible behind, pilgrims on the platform, bright daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "photo": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d3/%28Puri-Haridwar%29_Kalinga_Utkal_Express_Route_map.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "w": 1519,
+      "h": 1773,
+      "credit": "(Puri-Haridwar) Kalinga Utkal Express Route map.png by Adityamadhav83, CC BY-SA 4.0, Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:(Puri-Haridwar)_Kalinga_Utkal_Express_Route_map.png",
+      "card": 0.5
+     }
+    },
+    {
+     "vo": "एक नौ वेस्टर्न रेलवे, मुंबई और गुजरात। और एक शून्य? कोंकण रेलवे, जैसे मांडवी एक्सप्रेस।",
+     "prompt": "An Indian express crossing a high bridge over deep green valleys in the Konkan during monsoon, mist and heavy rain clouds, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "अंक सिर्फ़ दस हैं, ज़ोन इनसे ज़्यादा। इसलिए कई ज़ोन एक अंक बाँटते हैं, और नया नंबर रेलवे बोर्ड तय करता है।",
+     "prompt": "Indian railway officers in formal clothes walking up the steps of a large government building in New Delhi, clear daylight, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "पर इस लिस्ट में एक अंक ग़ायब है: एक दो। वो किसी ज़ोन का नहीं। वो आपकी जेब का है।",
+     "prompt": "A close-up of an Indian passenger's hands counting rupee notes at a station counter, a ticket beside them, warm light, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    }
+   ]
+  },
+  {
+   "id": "ch4",
+   "card": "बारह का राज़",
+   "shots": [
+    {
+     "vo": "एक दो से शुरू होने वाली ट्रेन ज़्यादातर सुपरफ़ास्ट होती है। राजधानी, शताब्दी, दुरंतो, बहुत सी इसी घर में।",
+     "clip": {
+      "id": 131184,
+      "tags": "transport, underground, metro, england, uk, london, fast, train, railway, railroad, rails, track",
+      "page": "https://pixabay.com/videos/id-131184/"
+     }
+    },
+    {
+     "vo": "चार अंकों के ज़माने में ज़्यादातर सुपरफ़ास्ट नंबर दो से शुरू होते थे। आगे एक जुड़ा, और बनी बारह वाली सीरीज़।",
+     "prompt": "A railway worker, seen from the side, painting the digit \"1\" in front of \"2951\" on a large flat coach plate on a red Rajdhani coach, paint tin beside him, bright daylight, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "हावड़ा राजधानी एक दो तीन शून्य एक। मुंबई राजधानी एक दो नौ पाँच एक।",
+     "prompt": "The Mumbai Rajdhani standing at a platform, a large flat coach route plate reading \"12951\" turned toward the camera, passengers boarding, bright daylight, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "सुपरफ़ास्ट सिर्फ़ नाम नहीं है। ब्रॉड गेज पर औसत रफ़्तार कम से कम पचपन किलोमीटर प्रति घंटा चाहिए।",
+     "prompt": "A superfast Indian express rushing through a small platform without stopping, villagers standing back and watching, bright daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "और इसकी क़ीमत आप चुकाते हैं। सुपरफ़ास्ट ट्रेन के किराए में अलग से सुपरफ़ास्ट चार्ज जुड़ता है।",
+     "prompt": "An Indian passenger on the left handing over money to a clerk on the right who counts it behind a counter window, warm lamp light, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "यानी एक दो देखते ही समझ जाइए: कम स्टॉप, जल्दी पहुँचना, और किराया थोड़ा ज़्यादा।",
+     "prompt": "A small-town Indian platform where a superfast train rushes through while local passengers wait on a bench, bright daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "पर एक दो वाली सीरीज़ में सिर्फ़ एक हज़ार नंबर हैं। एक दो शून्य शून्य शून्य से एक दो नौ नौ नौ तक।",
+     "prompt": "A long line of superfast Indian trains parked side by side in a coaching depot, bright daylight, sharp focus, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "देश भर में नई तेज़ ट्रेनें आती रहीं, और ये हज़ार नंबर भी भर गए।",
+     "prompt": "A new Indian train decorated with marigold garlands at a flag-off ceremony, a crowd cheering on the platform, an official cutting a ribbon, bright daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "तब सुपरफ़ास्ट को नया घर मिला: दो दो। आज वंदे भारत, हमसफ़र, तेजस जैसी बहुत सी नई ट्रेनें दो दो से शुरू होती हैं।",
+     "prompt": "A white and blue Vande Bharat Express gliding into a modern Indian platform, passengers waiting, seen from the front three-quarter view, bright daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "photo": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Vande_Bharat_Express_around_Mumbai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "w": 1200,
+      "h": 737,
+      "credit": "Vande Bharat Express around Mumbai.jpg by Harshul12345, CC BY-SA 4.0, Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Vande_Bharat_Express_around_Mumbai.jpg",
+      "card": 0.5
+     }
+    },
+    {
+     "vo": "देश की पहली वंदे भारत, नई दिल्ली से वाराणसी, उसका नंबर भी दो दो से शुरू होता है।",
+     "prompt": "The white and blue Vande Bharat Express crossing a long bridge over the Ganga river with temple ghats on the bank behind, morning light, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "पर हावड़ा राजधानी के दो नंबर हैं: एक दो तीन शून्य एक और एक दो तीन शून्य दो।",
+     "prompt": "Two Rajdhani trains standing at opposite ends of a long Indian platform, one on the left and one on the right, passengers in between, bright daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "एक ही ट्रेन, दो नंबर। फिर कौन सा किधर जाता है?",
+     "prompt": "A young Indian man in a blue shirt standing centre between two identical Rajdhani trains, looking from one to the other, puzzled, bright daylight, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    }
+   ]
+  },
+  {
+   "id": "ch5",
+   "card": "आख़िरी अंक: दिशा",
+   "shots": [
+    {
+     "vo": "हर लंबी दूरी की ट्रेन असल में एक जोड़ी है। एक जाने वाली, एक लौटने वाली।",
+     "prompt": "Two Indian express trains passing each other on a double track in opposite directions, one heading left and one right, bright daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "जोड़ी में एक ट्रेन विषम नंबर की होती है, दूसरी सम की। दोनों नंबर लगातार।",
+     "prompt": "Two blue coaches standing on parallel tracks, large flat route plates reading \"12301\" on the left and \"12302\" on the right turned toward the camera, bright daylight, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "एक दो तीन शून्य एक हावड़ा से नई दिल्ली जाती है। एक दो तीन शून्य दो वापस हावड़ा।",
+     "prompt": "A Rajdhani Express leaving a large Indian platform in the evening, passengers waving from the doors, warm evening light, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "हावड़ा से नई दिल्ली, लगभग एक हज़ार चार सौ पचास किलोमीटर। दोनों ओर एक ही रास्ता, पर नंबर अलग।",
+     "map": {
+      "center": [
+       25.6,
+       82.8
+      ],
+      "span": 10,
+      "from_span": 24,
+      "countries": [
+       {
+        "iso": "IND",
+        "label": "भारत",
+        "color": "teal"
+       }
+      ],
+      "points": [
+       {
+        "lat": 22.5835,
+        "lon": 88.3426,
+        "label": "हावड़ा"
+       },
+       {
+        "lat": 28.643,
+        "lon": 77.219,
+        "label": "नई दिल्ली"
+       }
+      ]
+     }
+    },
+    {
+     "vo": "इसी आख़िरी अंक की वजह से दोनों दिशाओं की सीटें, टाइमटेबल और टिकट कभी आपस में नहीं मिलते।",
+     "prompt": "Passengers with luggage boarding a Rajdhani on one platform while another Rajdhani stands on the next track, bright daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "एक अंक चूके, और आप उल्टी दिशा वाली ट्रेन के इंतज़ार में खड़े।",
+     "prompt": "A worried young Indian man with a suitcase standing on a platform as a train pulls away on the track opposite, bright daylight, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "photo": {
+      "src": "https://pixabay.com/get/g521b8bf7dcb228d5bd7b06e8249310567b9fe1ec475194634ca3217f0073747fdc51894b46e737ab56056eafbf8e43f52976d1e92f7ee8a353ac9ba60bbf7120_1280.jpg",
+      "w": 4896,
+      "h": 3264,
+      "credit": "Pixabay (mmamontov)",
+      "page": "https://pixabay.com/photos/train-railway-locomotive-station-4971800/",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "और कई जोड़ियों में दोनों एक ही रेक से चलती हैं।",
+     "prompt": "An Indian express train being cleaned by workers with buckets and brooms and filled with water at a terminus platform, bright daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "मुंबई राजधानी में भी यही जोड़ी: एक दो नौ पाँच एक मुंबई से दिल्ली, एक दो नौ पाँच दो वापस।",
+     "prompt": "The Mumbai Rajdhani departing a platform in Mumbai, passengers waving from the doors, bright daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "photo": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/3/3f/%28New_Delhi_-_Mumbai%29_Rajdhani_Express_Route_map.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "w": 1519,
+      "h": 1773,
+      "credit": "(New Delhi - Mumbai) Rajdhani Express Route map.png by Adityamadhav83, CC BY-SA 4.0, Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:(New_Delhi_-_Mumbai)_Rajdhani_Express_Route_map.png",
+      "card": 0.5
+     }
+    },
+    {
+     "vo": "ज़्यादातर बड़ी ट्रेनों में जाने वाली विषम और लौटने वाली सम मिलती है।",
+     "prompt": "An Indian station master in a white shirt and cap standing on a platform with a green flag, watching an express arrive, bright daylight, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "पर यह पक्का नियम नहीं है। कई जोड़ियों में ये उल्टा भी मिलता है।",
+     "prompt": "An Indian express arriving at its last platform, two crew members in uniform stepping down from the locomotive, bright daylight, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "photo": {
+      "src": "https://pixabay.com/get/g81d8d994877e3036cc06a730a93e1232d5f575d7eb216938ce45b1ee11c8f0e3efd2e2966283e8871035d3f18ea29293444f83e8cb577b4d98cb2c83fe6bd523_1280.jpg",
+      "w": 5776,
+      "h": 4000,
+      "credit": "Pixabay (AdiPhotography)",
+      "page": "https://pixabay.com/photos/train-rail-indianrailways-transport-4963206/",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "पर क्या आप इसे बिना ऐप पढ़ सकते हैं?",
+     "prompt": "A young Indian woman on a platform looking closely at a coach's large route plate, her phone in her pocket, bright daylight, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "photo": {
+      "src": "https://pixabay.com/get/gb5730a4ddd840c394ee0dce443caf17188fa98cb19ca49c4178f6fbdcb690e1d36dd0022cba36312783686c8ef5c528a81966c0b21e8361c3418832f2284ab0b_1280.jpg",
+      "w": 4896,
+      "h": 3264,
+      "credit": "Pixabay (mmamontov)",
+      "page": "https://pixabay.com/photos/train-railway-locomotive-station-4971800/",
+      "card": 0.72
+     }
+    }
+   ]
+  },
+  {
+   "id": "ch6",
+   "card": "पूरा नंबर पढ़िए",
+   "shots": [
+    {
+     "vo": "लीजिए एक नंबर: एक पाँच नौ शून्य नौ। कोई ऐप नहीं, बस पाँच अंक।",
+     "prompt": "A large flat coach route plate reading \"15909\" turned toward the camera on a long-distance train, bright daylight, close-up, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "पहला अंक एक: लंबी दूरी की नियमित ट्रेन, कोई स्पेशल नहीं।",
+     "prompt": "A long-distance express crossing a long steel bridge over a wide river in Assam, bright daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "दूसरा अंक पाँच: पूर्वोत्तर वाला ज़ोन। ये अवध असम एक्सप्रेस है, डिब्रूगढ़ की ट्रेन।",
+     "prompt": "A railway building in Dibrugarh with green hills and tea gardens behind it, an express train at the platform, bright daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "आख़िरी अंक नौ, विषम। इसकी जोड़ीदार है एक पाँच नौ एक शून्य, जो लालगढ़ से वापस डिब्रूगढ़ आती है।",
+     "prompt": "An express train crossing the Rajasthan desert with sand dunes on both sides, sunset sky, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "अब एक आठ चार सात सात। एक: लंबी दूरी। आठ: ओडिशा वाला ज़ोन। ये पुरी की कलिंग उत्कल है।",
+     "prompt": "An Indian express running through green paddy fields in Odisha, farmers in the fields, bright daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "photo": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Kalinga_Utkal_Express_%28Puri-Haridwar%29_Route_map.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "w": 1519,
+      "h": 1773,
+      "credit": "Kalinga Utkal Express (Puri-Haridwar) Route map.jpg by Adityamadhav83, CC BY-SA 3.0, Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Kalinga_Utkal_Express_(Puri-Haridwar)_Route_map.jpg",
+      "card": 0.5
+     }
+    },
+    {
+     "vo": "और दो दो चार तीन पाँच? दो दो: नई सुपरफ़ास्ट। ये है नई दिल्ली और वाराणसी के बीच चलने वाली पहली वंदे भारत।",
+     "prompt": "A white and blue Vande Bharat Express speeding through green farmland of the Gangetic plain, bright daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "और शून्य से शुरू कोई नंबर दिखे, जैसे छठ में चलने वाली कोई स्पेशल? पहला अंक ही कह रहा है: ये कुछ दिनों की मेहमान है।",
+     "prompt": "A festival special train packed with passengers hanging at the doors at a big Indian platform, families with bundles on the ground, bright daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "photo": {
+      "src": "https://pixabay.com/get/ga74a52186828404e9c808a3652b5c3d3a52e48c329c413ad14419a25bdb66b493d557f3efe227ce676edb88fc92c538fe9b75547e99af077665c9f47178e0907_1280.jpg",
+      "w": 6000,
+      "h": 4000,
+      "credit": "Pixabay (artosuraj)",
+      "page": "https://pixabay.com/photos/chhath-puja-puja-prayer-ritual-10556488/",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "लेकिन दो हज़ार बीस में ये पूरी पढ़ाई जैसे उलट गई। लगभग हर ट्रेन के आगे शून्य लग गया।",
+     "prompt": "An empty silent Indian railway platform with a train standing still and no passengers, overcast daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "photo": {
+      "src": "https://pixabay.com/get/g34789e257b97e9a630d96bce1e666ad23a2b68d62d5275f71c65bb8a428e733a9b73c29662ce324f49f02dd4e78d82d3ce8822ab3fa01300978edc216b2ddaf6_1280.jpg",
+      "w": 4896,
+      "h": 3264,
+      "credit": "Pixabay (mmamontov)",
+      "page": "https://pixabay.com/photos/train-railway-locomotive-station-4971800/",
+      "card": 0.72
+     }
+    }
+   ]
+  },
+  {
+   "id": "ch7",
+   "card": "जब सब शून्य बने",
+   "shots": [
+    {
+     "vo": "मार्च दो हज़ार बीस। लॉकडाउन लगा और देश की सारी यात्री ट्रेनें थम गईं।",
+     "prompt": "Rows of idle Indian passenger trains standing in a yard, empty platforms beside them, overcast daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "भारतीय रेल में पहली बार इतने लंबे समय के लिए यात्री ट्रेनें रुकीं। यार्ड में हज़ारों डिब्बे खड़े रहे।",
+     "prompt": "A railway worker in a face mask walking alone between parked coaches in a silent yard, overcast daylight, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "मई में पहले बस पंद्रह जोड़ी ट्रेनें लौटीं, सब राजधानी जैसी, सब शून्य वाली।",
+     "prompt": "Passengers in face masks lining up with luggage on an Indian platform beside a Rajdhani train, bright daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "हावड़ा राजधानी अब थी शून्य दो तीन शून्य एक। और जून से सौ जोड़ी और, वो भी शून्य के साथ।",
+     "prompt": "A large flat coach route plate reading \"02301\" turned toward the camera on a red Rajdhani coach, bright daylight, close-up, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "आपकी रोज़ की ट्रेन, नियमों में अब स्पेशल थी। और स्पेशल ट्रेन, तो स्पेशल नियम।",
+     "prompt": "A regular Indian express train standing at a platform, passengers in face masks boarding, bright daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "शुरू में सिर्फ़ कन्फ़र्म टिकट वाले ही सफ़र कर सकते थे। बिना रिज़र्वेशन चढ़ने का रास्ता लगभग बंद।",
+     "prompt": "Railway staff in uniform checking tickets of masked passengers at a station entrance, a queue of men and women, bright daylight, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "ज़्यादातर किराया रियायतें रुक गईं। बुज़ुर्गों की छूट भी गई, और सालों तक नहीं लौटी।",
+     "prompt": "An elderly Indian couple, an old man with white hair on the left and an old woman in a saree on the right, sitting on a station bench with a small suitcase, bright daylight, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "करीब बीस महीने तक, देश की नियमित ट्रेनें स्पेशल बनकर चलती रहीं।",
+     "prompt": "An Indian express train running through a green monsoon landscape under grey clouds, rain falling, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "फिर नवंबर दो हज़ार इक्कीस में रेलवे बोर्ड का आदेश आया: शून्य हटाओ, पुराने नंबर लौटाओ।",
+     "prompt": "Indian railway officers in white shirts sitting in a meeting room, one man at the head of the table nodding a decision, warm lamp light, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "photo": {
+      "src": "https://pixabay.com/get/gf761befeec227544ae8a4d3350bd293d8d39116412c97135db46e471ac20838d69c9132f2f12e141416270acf6a87e643f7b1dbfa9f4a055b5a7e17579a9a1f7_1280.jpg",
+      "w": 4896,
+      "h": 3264,
+      "credit": "Pixabay (mmamontov)",
+      "page": "https://pixabay.com/photos/train-railway-locomotive-station-4971800/",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "बदलाव चरणों में हुआ, और शून्य दो तीन शून्य एक फिर से बन गई एक दो तीन शून्य एक।",
+     "prompt": "A railway worker, seen from the side, fixing a large route plate reading \"12301\" turned toward the camera onto a Rajdhani coach, bright daylight, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "बस एक अंक बदला, और करोड़ों यात्रियों के नियम बदल गए।",
+     "prompt": "A sea of Indian passengers on a busy platform as an express arrives, bright daylight, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "क्योंकि ये पाँच अंक सिर्फ़ नाम नहीं हैं। टिकट, किराया और नियम, सब पहले इसी नंबर को पढ़ते हैं।",
+     "prompt": "A large coach route plate on an Indian express glowing in golden evening light, sharp focus, close-up, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "photo": {
+      "src": "https://pixabay.com/get/ge64491909387bbdd7fd94fa4457a2286f421bb920b27af8c5040c1c0b1f901a6eac9d423f22cb9fd978edcf22840052d78a9958d757b494bd36f1a61504a7441_1280.jpg",
+      "w": 6000,
+      "h": 4000,
+      "credit": "Pixabay (jatocreate)",
+      "page": "https://pixabay.com/photos/train-ticket-train-station-7744562/",
+      "card": 0.72
+     }
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "card": null,
+   "shots": [
+    {
+     "vo": "तो पहला अंक प्रकार, दूसरा ज़ोन, आख़िरी दिशा। पाँच अंकों का ट्रेन नंबर गिनती नहीं, पूरा पता है।",
+     "prompt": "A long Indian express curving across open countryside at golden hour, sharp focus, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "तो पहला अंक प्रकार, दूसरा ज़ोन, आख़िरी दिशा। 5 अंकों का Train Number गिनती नहीं, पूरा पता है।",
+     "photo": {
+      "src": "https://pixabay.com/get/g7034995a4203faff7f96922d1d7b0cbae86577d38c62be0d6bde05451cf3de2b8112ebafcce1c20f50d06fba90c7ad92b4bfac3dbfa2939a4b9d14c86ecf35f9_1280.jpg",
+      "w": 4896,
+      "h": 3264,
+      "credit": "Pixabay (mmamontov)",
+      "page": "https://pixabay.com/photos/train-railway-locomotive-station-4971800/",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "अगली बार ऐप खोलने से पहले, प्लेटफ़ॉर्म पर लगे बोर्ड या टिकट पर लिखा नंबर ख़ुद पढ़कर देखिए।",
+     "prompt": "An Indian boy and his father, a man in a grey shirt, standing on a platform looking at a coach's large route plate, the boy smiling, bright daylight, medium shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "photo": {
+      "src": "https://pixabay.com/get/gc05c98e9eb3021e737335ab6ec944873df031e1c95e4eefce60b29962e9cd7827127cf543284a6b0560bbec2a696ce9f0d9ba0a137ffba37081cc31957975e3f_1280.jpg",
+      "w": 4896,
+      "h": 3264,
+      "credit": "Pixabay (mmamontov)",
+      "page": "https://pixabay.com/photos/train-railway-locomotive-station-4971800/",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "अगली बार: डिब्बे की दीवार पर लिखे वो छोटे अंक, जो बताते हैं डिब्बा कब बना।",
+     "prompt": "A close-up of a coach end wall with small stencilled marks, a passenger glancing at them, bright daylight, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "अगर आपको ये वीडियो पसंद आ रही है, तो चैनल को सब्सक्राइब करना न भूलें। इससे हमें ऐसी और वीडियो बनाने की प्रेरणा मिलती है।",
+     "prompt": "An Indian express train disappearing into the distance on a straight track at dusk, warm sky, wide shot, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "subscribe_ask": true
+    }
+   ]
+  }
+ ],
+ "topic_demand": {
+  "median": 22569,
+  "hits": 2,
+  "outliers": 5,
+  "q": "train number ka matlab",
+  "matched": "4/7"
+ },
+ "late_intro": true,
+ "playbook": {
+  "topic_type": "system",
+  "points": [
+   1,
+   1,
+   0,
+   1,
+   0,
+   1,
+   1
+  ]
+ },
+ "photos_checked": true
+}
