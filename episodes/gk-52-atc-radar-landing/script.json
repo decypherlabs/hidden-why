@@ -1,0 +1,1212 @@
+{
+ "slug": "gk-52-atc-radar-landing",
+ "format": "long",
+ "brand": "hidden-why-hindi",
+ "build": "github",
+ "lang": "hi",
+ "words_in_edit": true,
+ "approved": true,
+ "paint_hold": true,
+ "review": "auto",
+ "voice_review": true,
+ "title": "ATC कैसे काम करता है: एक रनवे पर सवा मिनट के फ़ासले से विमान कैसे उतरते हैं? ✈️",
+ "thumbnail": {
+  "text": "पीछे बस *80* सेकंड",
+  "plane": "Photoreal, big and close: an IndiGo-style Airbus A320 seconds from touchdown over a runway threshold at a busy Indian airport, wheels down, landing lights blazing, and only a short distance behind it a second airliner on the same approach path, its landing lights glaring straight at the camera; long-lens compression makes the two jets look dangerously close; dramatic low golden side light, heat shimmer over the runway, tense mood, no text"
+ },
+ "music": {
+  "intense": [
+   "cold_open",
+   "ch2",
+   "ch4",
+   "ch5",
+   "ch6"
+  ],
+  "reflective": [
+   "ch1",
+   "ch3",
+   "outro"
+  ],
+  "epic": [
+   "ch7"
+  ]
+ },
+ "source": "ICAO Doc 4444 (PANS-ATM); ICAO Annex 14 and Aerodrome Design Manual; Airports Authority of India; CIAIAC (Spain) and Dutch reports on the 1977 Tenerife accident; Japan Transport Safety Board investigation of the 2 January 2024 Haneda runway collision",
+ "journey_score": 8.6,
+ "sections": [
+  {
+   "id": "cold_open",
+   "card": null,
+   "shots": [
+    {
+     "vo": "आपकी फ़्लाइट के पहिए मुंबई के रनवे को छूते हैं, केबिन हिलता है।",
+     "prompt": "An Indian airliner cabin at the instant of touchdown, passengers in rows jolted in their seats, overhead bins shaking, through the window the runway edge rushing past with tyre smoke, bright daylight, medium-wide shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "photo": {
+      "src": "https://pixabay.com/get/gec68812a1005a54252c5f22275d3a825cfcbcfdd5b89f05c892ac1b14d71d0e067d031a6f8f39cffd97f6e3d89afb969b87be09f48c41a5839efc0486073ecad_1280.jpg",
+      "w": 5976,
+      "h": 3616,
+      "credit": "Pixabay (rauschenberger)",
+      "page": "https://pixabay.com/photos/transport-plane-flight-sky-cloud-5207942/",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "और पीछे अगला विमान सवा मिनट दूर है।",
+     "prompt": "A passenger window view looking back along a runway, a second airliner on short final with landing lights on close behind the first, city buildings beyond, bright morning sun, wide shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "photo": {
+      "src": "https://pixabay.com/get/gf6147abc6a1852640038c921d8a3ec3084ec7f664e3f8a54fe73909caf08836b997fee870958a57c2b832bfcea2850b41c59d26291e600d67d4ce5a911b9b535_1280.jpg",
+      "w": 5976,
+      "h": 3616,
+      "credit": "Pixabay (rauschenberger)",
+      "page": "https://pixabay.com/photos/transport-plane-flight-sky-cloud-5207942/",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "ए टी सी यानी एयर ट्रैफ़िक कंट्रोल एक रनवे पर बिना टकराव कैसे उतारता है?",
+     "prompt": "A tall air traffic control tower with a glass cab seen from the apron, an airliner landing on the runway in front of it, clear sunny sky, wide shot, sharp focus, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "ATC यानी Air Traffic Control एक रनवे पर बिना टकराव कैसे उतारता है?",
+     "photo": {
+      "src": "https://pixabay.com/get/g2e467143f05a79920ae82d6b72215dd8d42bdf5f7fd74af1399a3b3b6a9bb595f482756b8c09857bf16924fa6263b9202f1670ee5e94fd0a058935a773c599d0_1280.jpg",
+      "w": 4000,
+      "h": 3000,
+      "credit": "Pixabay (bernswaelz)",
+      "page": "https://pixabay.com/photos/tower-aviation-airport-1379715/",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "भीड़ के घंटों में यहाँ हर कुछ मिनट पर कोई न कोई विमान उतर रहा होता है।",
+     "prompt": "A busy Indian airport seen with a long lens, one airliner lifting off the runway, several airliners queued on the taxiway, two more on approach in the sky with landing lights in a row, afternoon light, wide shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "लेकिन नियम कहता है, रनवे पर एक वक़्त में बस एक विमान।",
+     "prompt": "One airliner alone on a long runway, seen from directly above the centreline, white runway markings sharp, bright daylight, wide shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "पीछे वाले को कैसे पता कि रनवे ख़ाली है? ये फ़ासला कौन नापता है?",
+     "prompt": "An Indian captain with short black hair and moustache and an Indian first officer, clean-shaven, both in white shirts with epaulettes, staring ahead through the cockpit windscreen at a runway with another airliner still on it, daylight, medium shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "photo": {
+      "src": "https://pixabay.com/get/g5be2a0ddab5e607345df329e980de00d66e738c5aeea7d56475c2ec1be2d8ecb78991fa32384235e149f73110c22f21d4e22dcd1e2c413e9dc4f6eb1304aea65_1280.jpg",
+      "w": 2000,
+      "h": 1333,
+      "credit": "Pixabay (ThePixelman)",
+      "page": "https://pixabay.com/photos/plane-flight-sunset-sun-sunlight-513641/",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "पायलट और टावर की उस तेज़ अंग्रेज़ी में ऐसा क्या छिपा है?",
+     "prompt": "An Indian captain with short black hair and moustache, white shirt with gold-striped epaulettes, speaking into his headset microphone in a cockpit, runway visible through the windscreen, soft daylight, medium close-up, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "photo": {
+      "src": "https://pixabay.com/get/gcfc22e80f776c7559a5cf14a064fe74252c7d28c14c39862a045087ea502467bb66e835e8654f09542484acd4a501a174b7e077da72fa5142c931f604f544c7c_1280.jpg",
+      "w": 4000,
+      "h": 3000,
+      "credit": "Pixabay (bernswaelz)",
+      "page": "https://pixabay.com/photos/tower-aviation-airport-1379715/",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "क्योंकि एक ग़लत समझे शब्द ने कभी रनवे पर सैकड़ों जानें ली थीं।",
+     "prompt": "The burnt tail of a wrecked Boeing 747 lying on a runway, fire trucks and rescue crews around it, grey smoke drifting, 1970s look, overcast daylight, wide shot, photoreal, sombre, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "photo": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/5a/International_Tenerife_Memorial_March_27%2C_1977.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "w": 927,
+      "h": 743,
+      "credit": "International Tenerife Memorial March 27, 1977.jpg by Jesús Manuel Pérez Triana, CC0, Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:International_Tenerife_Memorial_March_27,_1977.jpg",
+      "card": 0.5
+     }
+    },
+    {
+     "vo": "और ये कतार रनवे पर नहीं, डेढ़ सौ किलोमीटर पहले आसमान में बनना शुरू हो चुकी है।",
+     "prompt": "An airliner high over the Arabian Sea coast with its nose slightly down starting its descent, a long line of more airliners trailing far behind it in the sky, bright sun, wide shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "photo": {
+      "src": "https://pixabay.com/get/g24744907f1951d6d11aa2e39defbbac36a1a17cf7c720c00e252e46c523c1c8d72d259a536dd159d1de2fb6e6dca4ac1ea0d53f6eb250918bcb6186139a6d97e_1280.jpg",
+      "w": 7008,
+      "h": 4672,
+      "credit": "Pixabay (JFK_Photography)",
+      "page": "https://pixabay.com/photos/plane-airport-transportation-engine-7013022/",
+      "card": 0.72
+     }
+    }
+   ]
+  },
+  {
+   "id": "ch1",
+   "card": "आसमान की कतार",
+   "shots": [
+    {
+     "vo": "सीट बेल्ट का निशान जल चुका है। पर आप अकेले नहीं उतर रहे।",
+     "prompt": "A row of Indian passengers buckling their seat belts in an airliner cabin, the lit seat-belt sign glowing above them, wing tilted down outside the window, soft cabin light, medium shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "photo": {
+      "src": "https://pixabay.com/get/g61c1fca31bdfc466b0db9776dffd1639b8868a8a536f5bf0002c2d5a33b13e80f6597bad6109dd58c735fd2d35dcefbca6281fde13f51bfb55b026e14bc1aed7_1280.jpg",
+      "w": 5463,
+      "h": 3447,
+      "credit": "Pixabay (juno1412)",
+      "page": "https://pixabay.com/photos/aircraft-cabin-airplane-cabin-5535467/",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "इसी वक़्त दिल्ली, बेंगलुरु, कोलकाता और दुबई से आए विमान भी मुंबई की तरफ़ बढ़ रहे हैं।",
+     "map": {
+      "center": [
+       20.5,
+       72.0
+      ],
+      "span": 22,
+      "from_span": 34,
+      "countries": [
+       {
+        "iso": "IND",
+        "label": "भारत",
+        "color": "teal"
+       }
+      ],
+      "points": [
+       {
+        "lat": 19.0896,
+        "lon": 72.8656,
+        "label": "मुंबई"
+       },
+       {
+        "lat": 28.5562,
+        "lon": 77.1,
+        "label": "दिल्ली"
+       },
+       {
+        "lat": 13.1986,
+        "lon": 77.7066,
+        "label": "बेंगलुरु"
+       },
+       {
+        "lat": 22.6547,
+        "lon": 88.4467,
+        "label": "कोलकाता"
+       },
+       {
+        "lat": 25.2532,
+        "lon": 55.3657,
+        "label": "दुबई"
+       }
+      ]
+     }
+    },
+    {
+     "vo": "सब अलग दिशाओं से, अलग ऊँचाई पर, अलग रफ़्तार से। और नीचे उतरने का दरवाज़ा सिर्फ़ एक रनवे।",
+     "prompt": "Several airliners at different heights and from different directions all heading toward one coastal city and its single runway, contrails crossing in the sky, bright daylight, wide aerial shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "photo": {
+      "src": "https://pixabay.com/get/g00537db3d6a08381060c1eed02eaa9c0277e9d0c81d1854c41ef117774e9e21ec6269b29ac9367127a9db014a9913cebbf3951fef823719d5e699e2828a5c04e_1280.jpg",
+      "w": 5000,
+      "h": 3333,
+      "credit": "Pixabay (Leonhard_Niederwimmer)",
+      "page": "https://pixabay.com/photos/plane-flying-aviator-travel-8508636/",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "मुंबई में दो रनवे हैं, पर वो एक-दूसरे को काटते हैं। इसलिए ज़्यादातर वक़्त एक ही रनवे चलता है।",
+     "prompt": "An aerial view of an airport with two runways crossing each other in an X shape, one runway with a landing airliner, dense Indian city all around, bright daylight, wide shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "तो इन बिखरे विमानों को एक लाइन में कौन लगाता है? टावर नहीं। टावर तो अभी आपको देख भी नहीं रहा।",
+     "prompt": "The glass cab of an airport control tower seen from outside, two controllers inside looking toward the runway, the sky beyond hazy and empty of planes, daylight, wide shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "ये काम अप्रोच कंट्रोल का है। एक अँधेरे कमरे में रडार के सामने बैठे कंट्रोलर्स, कान पर हेडसेट।",
+     "prompt": "A dim approach control room in India, a row of air traffic controllers in headsets seen from the side, their faces lit by soft glow from consoles, no windows in the walls, medium-wide shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "ये काम Approach control का है। एक अँधेरे कमरे में radar के सामने बैठे controllers, कान पर headset।"
+    },
+    {
+     "vo": "और उस कमरे में एक भी खिड़की नहीं है। यहाँ सब कुछ सिर्फ़ एक स्क्रीन पर बिंदुओं जैसा दिखता है।",
+     "prompt": "An Indian woman controller, black hair in a bun, white shirt, headset, speaking into her microphone in a dim windowless room, a glowing console of dots in front of her, a male colleague listening beside her, medium shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "वो किसी विमान को बाएँ मोड़ते हैं, किसी को दाएँ, किसी को थोड़ा और नीचे। जैसे ट्रैफ़िक पुलिस, पर तीन सौ किलोमीटर प्रति घंटा पर।",
+     "prompt": "Three airliners in the sky over a coast banking in different directions, one turning left, one turning right, one descending, seen from below, bright daylight, wide shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "और इन बिंदुओं को अलग रखने का सबसे बड़ा औज़ार न दिशा है, न ऊँचाई। वो है रफ़्तार। कदम-दर-कदम घटाकर, आख़िर में सबको एक ही आदेश: 'रिड्यूस स्पीड वन सिक्स ज़ीरो नॉट्स'।",
+     "prompt": "An Indian first officer, clean-shaven, white shirt with three stripes, turning the speed knob on the autopilot panel, the captain beside him listening on his headset, cockpit daylight, medium shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "और इन बिंदुओं को अलग रखने का सबसे बड़ा औज़ार न दिशा है, न ऊँचाई। वो है रफ़्तार। कदम-दर-कदम घटाकर, आख़िर में सबको एक ही आदेश: 'reduce speed one six zero knots'।",
+     "photo": {
+      "src": "https://pixabay.com/get/g554c0a0407cff141d7c50c392645ac31d31a247d8bbef1613ca5791fd2042d50de7c1da81983d4bd13c30b73c64b823035a00109af54fa3d94fe0889940cc814_1280.jpg",
+      "w": 6000,
+      "h": 4000,
+      "credit": "Pixabay (AnnaPannaAnna)",
+      "page": "https://pixabay.com/photos/pointer-hour-s-dashboard-3654257/",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "ये आदेश रनवे से करीब बीस-पच्चीस किलोमीटर पहले आता है। एक सौ साठ नॉट्स यानी करीब तीन सौ किलोमीटर प्रति घंटा।",
+     "prompt": "Two airliners one behind the other at the same height over the sea, same angle, flaps partly out, equal gap between them, seen from the side with a long lens, bright daylight, wide shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "ये आदेश रनवे से करीब बीस-पच्चीस किलोमीटर पहले आता है। एक सौ साठ knots यानी करीब तीन सौ किलोमीटर प्रति घंटा।",
+     "photo": {
+      "src": "https://pixabay.com/get/gef3d0b4f56b704e4fb730798edb3c8a0f254aeee51ee4f52dc7a82a7d1d6f8462320d14ea2e535738611705616bc6ad3b9d55b5baef27407acbd61102a2f7d00_1280.jpg",
+      "w": 7008,
+      "h": 4672,
+      "credit": "Pixabay (JFK_Photography)",
+      "page": "https://pixabay.com/photos/plane-airport-transportation-engine-7013022/",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "जब आगे-पीछे सब एक रफ़्तार पर चलें, तो बीच की दूरी न घटती है, न बढ़ती है। कतार मोतियों की माला जैसी सीधी हो जाती है।",
+     "prompt": "A string of airliners evenly spaced in a straight line in the sky approaching a city airport, landing lights on, like pearls on a thread, dusk light, long-lens wide shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "और भीड़ ज़्यादा हो, तो कुछ विमानों से आसमान में गोल चक्कर लगवाए जाते हैं। इसे होल्डिंग कहते हैं।",
+     "prompt": "An airliner in a steady banked circle high above clouds near the Indian coast, another airliner circling at a lower height in the distance, bright sun, wide shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "और भीड़ ज़्यादा हो, तो कुछ विमानों से आसमान में गोल चक्कर लगवाए जाते हैं। इसे holding कहते हैं।"
+    },
+    {
+     "vo": "अगर कभी उतरने से पहले आपका विमान बेवजह घूमता रहा, तो आप इसी कतार में अपनी बारी का इंतज़ार कर रहे थे।",
+     "prompt": "A young Indian woman, long black hair, yellow kurta, at a cabin window seat looking out puzzled at the wing tilting and the city below, soft cabin light, medium close-up, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "पर इस कतार में हर विमान के पीछे बराबर जगह नहीं छोड़ी जाती। कुछ के पीछे कहीं ज़्यादा। आख़िर क्यों?",
+     "prompt": "A huge wide-body jet on approach in front and a small narrow-body jet far behind it, a large empty gap of sky between them, bright daylight, long-lens wide shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    }
+   ]
+  },
+  {
+   "id": "ch2",
+   "card": "पीछे का फ़ासला",
+   "shots": [
+    {
+     "vo": "आख़िरी अप्रोच में दो विमानों के बीच कम से कम तीन नॉटिकल माइल चाहिए।",
+     "prompt": "Two airliners on the same final approach line toward a runway, wheels down, the second clearly a few kilometres behind the first, bright daylight, wide aerial shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "आख़िरी approach में दो विमानों के बीच कम से कम तीन nautical mile चाहिए।",
+     "photo": {
+      "src": "https://pixabay.com/get/g184a072b83f68851180a9298f6c43420c42c839258798558ecf21bcd272806d7a5ade1c05a51a0997d165c1dcd8cc0e7198bb40abb1672ccbb1f43c73485fb13_1280.jpg",
+      "w": 2000,
+      "h": 1333,
+      "credit": "Pixabay (ThePixelman)",
+      "page": "https://pixabay.com/photos/plane-flight-sunset-sun-sunlight-513641/",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "यानी करीब साढ़े पाँच किलोमीटर।",
+     "prompt": "A long straight stretch of an Indian city highway seen from above, cars and buses flowing along it, a clear sense of five kilometres of distance, bright morning sun, wide aerial shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "photo": {
+      "src": "https://pixabay.com/get/g5484d76947c1e3a485c25257b6d2d1174c759ce40ce6fc7c082a38bc4885115e07c520ba8dad1ffebbec2735210aa52ffd5e01d9a6cfe71563566688a7e6fccc_1280.jpg",
+      "w": 2000,
+      "h": 1333,
+      "credit": "Pixabay (ThePixelman)",
+      "page": "https://pixabay.com/photos/plane-flight-sunset-sun-sunlight-513641/",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "पर उतरता हुआ विमान अब भी करीब ढाई सौ किलोमीटर प्रति घंटा की रफ़्तार से चल रहा है।",
+     "prompt": "An airliner on short final flying low over Indian city rooftops, gear down, rooftops sharp below it, bright daylight, wide shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "photo": {
+      "src": "https://pixabay.com/get/g2e65c442ed419cea34013f1f05abd0a541bb93c937f457ae1c6db3ec541ea8cbe9230bda1889edc40bf9487c3484c43d5c3e74323ec996c4f08525c78ae2cd7a_1280.jpg",
+      "w": 6000,
+      "h": 3501,
+      "credit": "Pixabay (2780243)",
+      "page": "https://pixabay.com/photos/airplane-flight-city-landing-river-3702676/",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "इस रफ़्तार पर साढ़े पाँच किलोमीटर करीब अस्सी सेकंड का रास्ता है, यानी मोटे तौर पर सवा मिनट।",
+     "prompt": "An Indian first officer's wrist with a wristwatch, seen as he sits in the cockpit with the captain beside him, runway lights ahead through the windscreen, daylight, medium shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "photo": {
+      "src": "https://pixabay.com/get/gaaf935891b6a78d8d85b63d11ebef0710d4aec91c7d0f412a46c3fb39ddd54647e777eb87b9cdbc9ee8a3a51ea5a69ada60a4836d66fe9cb907250c7e17034b5_1280.jpg",
+      "w": 2000,
+      "h": 1268,
+      "credit": "Pixabay (manolofranco)",
+      "page": "https://pixabay.com/photos/landing-to-land-planes-darling-1161490/",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "अब मान लीजिए आपके ठीक आगे बोइंग सात सौ सतहत्तर जैसा सैकड़ों टन का भारी विमान उतरा है।",
+     "prompt": "A Boeing 777 wide-body jet touching down on a runway with tyre smoke bursting from its wheels, huge engines and long wings, bright daylight, wide shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "अब मान लीजिए आपके ठीक आगे Boeing 777 जैसा सैकड़ों टन का भारी विमान उतरा है।"
+    },
+    {
+     "vo": "तब आपका छोटा ए तीन सौ बीस उसके पीछे तीन नहीं, पाँच नॉटिकल माइल रखा जाता है। यानी करीब सवा दो मिनट।",
+     "prompt": "A small Airbus A320 far behind a large wide-body jet on the same approach path, the gap between them large, bright daylight, long-lens wide shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "तब आपका छोटा A320 उसके पीछे तीन नहीं, पाँच nautical mile रखा जाता है। यानी करीब सवा दो मिनट।"
+    },
+    {
+     "vo": "वजह आँख से दिखती नहीं। भारी विमान के दोनों पंखों के सिरों से हवा के दो घूमते भँवर निकलते हैं।",
+     "prompt": "A heavy jet flying low through light mist, two spiralling vortices of curling vapour streaming from both wingtips, dusk light, wide shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "photo": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Airplane_vortex_edit.jpg/1920px-Airplane_vortex_edit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 2976,
+      "h": 2420,
+      "credit": "Airplane vortex edit.jpg by NASA Langley Research Center (NASA-LaRC), Edited by Fir0002, PUBLIC DOMAIN, Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Airplane_vortex_edit.jpg",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "इसे वेक टर्बुलेंस कहते हैं। जैसे पानी में नाव के पीछे लहरें, बस यहाँ हवा में और अदृश्य।",
+     "prompt": "A speedboat on calm water leaving two strong rolling wakes spreading wide behind it, seen from above, bright sun, wide shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "इसे wake turbulence कहते हैं। जैसे पानी में नाव के पीछे लहरें, बस यहाँ हवा में और अदृश्य।"
+    },
+    {
+     "vo": "ये भँवर कुछ मिनट हवा में टिके रहते हैं और धीरे-धीरे नीचे बैठते हैं, ठीक वहीं, जहाँ अगला विमान आने वाला है।",
+     "prompt": "Curling vortex trails of vapour hanging in hazy air just above a runway approach path, a second airliner approaching with landing lights on through them, dusk light, wide shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "छोटा विमान इनमें घुस जाए, तो ज़मीन से कुछ सौ फ़ुट ऊपर अचानक एक तरफ़ लुढ़कने लगता है। उतनी नीचाई पर सँभलने का वक़्त नहीं होता।",
+     "prompt": "A narrow-body airliner low over the ground rolling sharply to one side, one wing dipped steeply toward the grass beside the runway, bright daylight, wide shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "photo": {
+      "src": "https://pixabay.com/get/gab3ecd6c08bbb41bd5f9592b56655b7a9bc29751e0aff919a3193387159a8d6dc39870ca486051ca06a43a719b4bab659c71120e1b76d70eeaa9fe9d891571f8_1280.jpg",
+      "w": 5729,
+      "h": 4000,
+      "credit": "Pixabay (TheOtherKev)",
+      "page": "https://pixabay.com/photos/small-aircraft-flight-take-off-5568719/",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "इसलिए हर विमान की एक श्रेणी तय है: लाइट, मीडियम, हेवी। अप्रोच कंट्रोलर कतार बनाते वक़्त ये श्रेणी भी गिनता है।",
+     "prompt": "Three aircraft side by side on an Indian airport apron, a small turboprop on the left, an A320 in the middle, a large wide-body jet on the right, showing the size difference, bright daylight, wide shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "इसलिए हर विमान की एक श्रेणी तय है: light, medium, heavy। Approach controller कतार बनाते वक़्त ये श्रेणी भी गिनता है।",
+     "photo": {
+      "src": "https://pixabay.com/get/ge6c610674c560e4bb9c1c689ffca7e645d584258e5526bd1e928c80cb0a35c0709693cae94a313a4ae536aca38a8ab241921a88a2ab5c78aebba7b58f2ee5554_1280.jpg",
+      "w": 4000,
+      "h": 3000,
+      "credit": "Pixabay (bernswaelz)",
+      "page": "https://pixabay.com/photos/tower-aviation-airport-1379715/",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "कोशिश रहती है कि भारी विमान एक के पीछे एक आएँ। भारी के पीछे भारी को चार नॉटिकल माइल चाहिए, पाँच नहीं। इससे कतार में वक़्त बचता है।",
+     "prompt": "Two large wide-body jets one behind the other on final approach over the sea, both with gear down, bright daylight, long-lens wide shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "कोशिश रहती है कि भारी विमान एक के पीछे एक आएँ। भारी के पीछे भारी को चार nautical mile चाहिए, पाँच नहीं। इससे कतार में वक़्त बचता है।",
+     "photo": {
+      "src": "https://pixabay.com/get/g1871be04cd0a6062e25178df949cbcf90f29522c3d097bdbad164eeaafdfbadcbaf7410d164cb8344ce7c3f514d0d6e453e57b9ca0a8cd67152264fe821bfa63_1280.jpg",
+      "w": 3823,
+      "h": 2191,
+      "credit": "Pixabay (valdazf)",
+      "page": "https://pixabay.com/photos/airport-antonov-aircraft-fly-3167879/",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "फ़ासला तय हो गया। पर अभी आप रनवे देख भी नहीं पा रहे। बादल नीचे हों, तो पायलट सीधी लाइन में रनवे तक पहुँचेगा कैसे?",
+     "prompt": "The view from an airliner cockpit descending through thick grey cloud, nothing visible beyond the windscreen, two pilots in white shirts looking ahead, grey light, medium shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "photo": {
+      "src": "https://pixabay.com/get/g1bf3ccaa350557b5b6a316e8f6678cf82fa7638050b8f62d5d854ab548eb7dbf065cbf03fe36aa0cfb792c5c0775ec268c71ccce28e4d5e5161153fb1b5d547b_1280.jpg",
+      "w": 5976,
+      "h": 3616,
+      "credit": "Pixabay (rauschenberger)",
+      "page": "https://pixabay.com/photos/transport-plane-flight-sky-cloud-5207942/",
+      "card": 0.72
+     }
+    }
+   ]
+  },
+  {
+   "id": "ch3",
+   "card": "हवा का अदृश्य रास्ता",
+   "shots": [
+    {
+     "vo": "रनवे के सिरे और बगल में ज़मीन पर ख़ास एंटीना लगे हैं। ये हवा में दो अदृश्य रेडियो किरणें भेजते हैं।",
+     "prompt": "A long row of red-and-white antennas standing on grass beyond the end of a runway, an airliner approaching in the distance, bright daylight, wide shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "रनवे के सिरे और बगल में ज़मीन पर ख़ास antenna लगे हैं। ये हवा में दो अदृश्य radio किरणें भेजते हैं।"
+    },
+    {
+     "vo": "इसे आई एल एस कहते हैं, इंस्ट्रूमेंट लैंडिंग सिस्टम। एक किरण बताती है: आप रनवे की सीध में हैं या थोड़ा बाएँ-दाएँ।",
+     "prompt": "An airliner perfectly lined up with the runway centreline lights on approach, seen from behind and slightly above, dusk light, wide shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "इसे ILS कहते हैं, Instrument Landing System। एक किरण बताती है: आप रनवे की सीध में हैं या थोड़ा बाएँ-दाएँ।"
+    },
+    {
+     "vo": "दूसरी किरण बताती है: आप सही ऊँचाई पर हैं या नहीं। ये रनवे की ओर तीन डिग्री की ढलान बनाती है।",
+     "prompt": "A tall antenna mast standing in grass beside a runway near the touchdown area, an airliner descending in the background, bright daylight, wide shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "तीन डिग्री, यानी हर एक किलोमीटर आगे बढ़ने पर करीब पचास मीटर नीचे।",
+     "prompt": "An airliner descending at a gentle shallow angle over flat green land toward a runway, seen from exactly its left side, nose on the right, bright daylight, long-lens wide shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "इसे समझिए हवा में बनी एक अदृश्य फिसलपट्टी, जो रनवे के पहले सिरे से करीब तीन सौ मीटर आगे ज़मीन से मिलती है।",
+     "prompt": "An airliner gliding down onto the white threshold stripes at the start of a runway, wheels about to touch, seen from the side, bright daylight, wide shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "अप्रोच कंट्रोलर आपको मोड़कर इस फिसलपट्टी पर लाता है, और फिर कहता है: 'क्लियर्ड आई एल एस अप्रोच'।",
+     "prompt": "An airliner in a gentle turn rolling out onto the final approach line toward a runway far ahead, seen from a high side angle, bright daylight, wide shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "Approach controller आपको मोड़कर इस फिसलपट्टी पर लाता है, और फिर कहता है: 'cleared ILS approach'।",
+     "photo": {
+      "src": "https://pixabay.com/get/gfd293baaebd2bf05f38e4a45ad3f556511a50a91f68148d9517aa278f044713248e2f376c14985b5d11d88eb736f0078a91fafa1c5c25d1faece366e0ddda851_1280.jpg",
+      "w": 4000,
+      "h": 3000,
+      "credit": "Pixabay (bernswaelz)",
+      "page": "https://pixabay.com/photos/tower-aviation-airport-1379715/",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "अब पूरी कतार एक ही अदृश्य पट्टी पर है, एक ही ढलान पर, एक के पीछे एक।",
+     "prompt": "Three airliners one behind another on the same descending line toward a runway, landing lights on, evenly spaced, dusk light, long-lens wide shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "photo": {
+      "src": "https://pixabay.com/get/g544a4c8b800843ce9ffd4cc91c0bf7b0c761c571069759c0fd7b4404850ba2591154003e149a692f6add9adb42045917ef02e8c86c2d50f7797b78b2bf7730d4_1280.jpg",
+      "w": 7008,
+      "h": 4672,
+      "credit": "Pixabay (JFK_Photography)",
+      "page": "https://pixabay.com/photos/plane-airport-transportation-engine-7013022/",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "इसका मतलब, आगे वाले की हर देरी पीछे वाले तक पहुँचती है। कोई बीच से निकलकर आगे नहीं जा सकता।",
+     "prompt": "The nose and landing lights of one airliner directly behind the tail of the airliner ahead on approach, close together, compressed long-lens view, dusk light, medium shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "photo": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/05/EC-JTU_%288544702097%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "w": 1024,
+      "h": 683,
+      "credit": "EC-JTU (8544702097).jpg by Mark Harkin, CC BY 2.0, Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:EC-JTU_(8544702097).jpg",
+      "card": 0.5
+     }
+    },
+    {
+     "vo": "और रनवे के बगल में चार बत्तियाँ हैं, जिन्हें खिड़की वाली सीट से आप भी देख सकते हैं। इन्हें पापी कहते हैं।",
+     "prompt": "A row of four glowing approach lights beside a runway seen from a passenger window seat, part of the wing in frame, dusk light, medium shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "और रनवे के बगल में चार बत्तियाँ हैं, जिन्हें खिड़की वाली सीट से आप भी देख सकते हैं। इन्हें PAPI कहते हैं।"
+    },
+    {
+     "vo": "दो सफ़ेद और दो लाल, मतलब आप सही ढलान पर हैं। ज़्यादा सफ़ेद, तो आप ऊँचे हैं। ज़्यादा लाल, तो नीचे।",
+     "prompt": "Four lights in a row beside a runway, the two on the left glowing white and the two on the right glowing red, close-up, dusk light, sharp focus, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "photo": {
+      "src": "https://pixabay.com/get/g019cce7805a5ce69bb45e351b335389b96ec80bc624e8f7cf0a90a0989eab48558ea715c44df3fea25325f2c6b4ba720dac8fb66d6c5aa82b07eb5d6e64911db_1280.jpg",
+      "w": 5184,
+      "h": 3456,
+      "credit": "Pixabay (oberaichwald)",
+      "page": "https://pixabay.com/photos/dus-airport-d%C3%BCsseldorf-airplane-4792509/",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "पर सही ढलान पर होना उतरने की इजाज़त नहीं है। वो इजाज़त सिर्फ़ एक जगह से आती है।",
+     "prompt": "The glass cab of an airport control tower standing tall over the airfield, seen from an approaching aircraft, bright daylight, wide shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "photo": {
+      "src": "https://pixabay.com/get/g8bd82444505a8d36132adf6e101a06708b0872c423addd5d81193e2be9a73d3ce38b048fdfc01ae2fcd54cd4641f5ef914dd70139eba8ae76cf88bde9a8596ab_1280.jpg",
+      "w": 6000,
+      "h": 4000,
+      "credit": "Pixabay (RitaE)",
+      "page": "https://pixabay.com/photos/airport-munich-tower-2384847/",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "रनवे से कुछ किलोमीटर पहले अप्रोच कंट्रोलर आपसे आख़िरी बात कहता है: 'कॉन्टैक्ट मुंबई टावर'। अब आपकी लैंडिंग एक नई आवाज़ के हाथ में है।",
+     "prompt": "An Indian first officer, clean-shaven, white shirt, reaching up to turn the radio frequency knob on the cockpit panel, the captain flying beside him, runway lights ahead, dusk, medium shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "रनवे से कुछ किलोमीटर पहले Approach controller आपसे आख़िरी बात कहता है: 'contact Mumbai Tower'। अब आपकी landing एक नई आवाज़ के हाथ में है।"
+    }
+   ]
+  },
+  {
+   "id": "ch4",
+   "card": "टावर की ज़ुबान",
+   "shots": [
+    {
+     "vo": "टावर एक ऊँचा काँच का कमरा है। यहाँ रडार भी है, पर कंट्रोलर की पहली नज़र खिड़की के बाहर, सीधे रनवे पर रहती है।",
+     "clip": {
+      "id": 204999,
+      "tags": "control tower, transportation, singapore changi airport, asia, travel, landmark, aviation, singapore",
+      "page": "https://pixabay.com/videos/id-204999/"
+     }
+    },
+    {
+     "vo": "आपका पायलट बोलता है: 'मुंबई टावर, आई फ़्लाई टू फ़ोर फ़ाइव, एस्टैब्लिश्ड आई एल एस रनवे टू सेवन'।",
+     "prompt": "An Indian captain, short black hair and moustache, white shirt with gold-striped epaulettes, speaking into his headset microphone, runway lights ahead through the windscreen, dusk, medium close-up, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "आपका पायलट बोलता है: 'Mumbai Tower, IFLY two four five, established ILS runway two seven'।",
+     "photo": {
+      "src": "https://pixabay.com/get/g915793920a4f8d30b30995f2779ecddbbcac908fba1f2902e51b8d822ba00781e7839e2c88d9bc01d9cdeb61b4ae3e2a0282f5e6acb673c8ad2e3fd0aa75f784_1280.jpg",
+      "w": 4592,
+      "h": 3448,
+      "credit": "Pixabay (InsightPhotography)",
+      "page": "https://pixabay.com/photos/cockpit-aircraft-runway-flying-4598188/",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "आई फ़्लाई? हाँ, रेडियो पर इंडिगो ख़ुद को इंडिगो नहीं, आई फ़्लाई बुलाती है। हर एयरलाइन का ऐसा एक कॉल साइन है।",
+     "prompt": "An IndiGo Airbus A320 on final approach seen from the left side, blue livery, fuselage reading \"IndiGo\" large, flat and plainly visible, bright daylight, wide shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "IFLY? हाँ, radio पर IndiGo ख़ुद को IndiGo नहीं, IFLY बुलाती है। हर airline का ऐसा एक call sign है।",
+     "photo": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/IndiGo_Airbus_A320neo_F-WWDG_%28to_VT-ITI%29_%2828915135713%29.jpg/1920px-IndiGo_Airbus_A320neo_F-WWDG_%28to_VT-ITI%29_%2828915135713%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 5215,
+      "h": 3476,
+      "credit": "IndiGo Airbus A320neo F-WWDG (to VT-ITI) (28915135713).jpg by BriYYZ from Toronto, Canada, CC BY-SA 2.0, Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:IndiGo_Airbus_A320neo_F-WWDG_(to_VT-ITI)_(28915135713).jpg",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "एक ही फ़्रीक्वेंसी पर दर्जनों पायलट सुन रहे हैं। कॉल साइन से तय होता है कि बात किससे हो रही है।",
+     "prompt": "A busy Indian airport seen from the tower: airliners parked at gates, one on the taxiway, one in the air on approach, a controller's shoulder in headset in the foreground, bright daylight, wide shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "एक ही frequency पर दर्जनों पायलट सुन रहे हैं। call sign से तय होता है कि बात किससे हो रही है।",
+     "photo": {
+      "src": "https://pixabay.com/get/ge2a5c0d1f7a28bf0bd48247160c6cad6b9cae82f6979e59e7c54b62a7d9217882833b5b0baa82c298f62dfff2d5944d4f8d354d0f584aa5a95be156bfd706c46_1280.jpg",
+      "w": 6000,
+      "h": 4000,
+      "credit": "Pixabay (natatonev)",
+      "page": "https://pixabay.com/photos/transportation-system-technology-3205966/",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "बातचीत अंग्रेज़ी में, गिने-चुने तय शब्दों में होती है। इसे फ़्रेज़ियोलॉजी कहते हैं। हर अंक अलग बोला जाता है: टू फ़ोर फ़ाइव, दो सौ पैंतालीस नहीं।",
+     "prompt": "An Indian man controller, short black hair, blue shirt, headset, speaking carefully into his microphone, mouth mid-word, runway visible through the glass behind him, bright daylight, medium close-up, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "बातचीत अंग्रेज़ी में, गिने-चुने तय शब्दों में होती है। इसे phraseology कहते हैं। हर अंक अलग बोला जाता है: two four five, दो सौ पैंतालीस नहीं।",
+     "photo": {
+      "src": "https://pixabay.com/get/gd6ca367ea56cb775198bfbef575d19309b790ba6d706799161a6b9fac13cc1096abb7ade2c3a1c94721a4ede89cf88d5f4fafeb17d592602b3fa4b2414294b70_1280.jpg",
+      "w": 5906,
+      "h": 3718,
+      "credit": "Pixabay (moinzon)",
+      "page": "https://pixabay.com/photos/cockpit-airplane-jet-aviation-6381367/",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "और नियम है रीडबैक। कंट्रोलर ने रनवे, ऊँचाई या इजाज़त दी, तो पायलट को वही शब्द वापस बोलने पड़ते हैं।",
+     "prompt": "An Indian first officer speaking into the microphone while the Indian captain beside him nods, both looking ahead at the runway through the windscreen, daylight, medium shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "और नियम है readback। Controller ने रनवे, ऊँचाई या इजाज़त दी, तो पायलट को वही शब्द वापस बोलने पड़ते हैं।",
+     "photo": {
+      "src": "https://pixabay.com/get/g95119adf84ea08ab136058b5ed354515e1a311af33f325900d3f4e7b847872ad48575292bd42e0b6edb6eea6837de605356c9cb14204fcc849552acc6eae40e1_1280.jpg",
+      "w": 6000,
+      "h": 4000,
+      "credit": "Pixabay (thomaszbinden)",
+      "page": "https://pixabay.com/photos/travel-vehicle-people-3039899/",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "रीडबैक ग़लत हुआ, तो कंट्रोलर तुरंत टोकता है। सुनने की ग़लती हवा में ही पकड़ी जाती है, रनवे तक नहीं पहुँचती।",
+     "prompt": "An Indian man controller, short black hair, blue shirt, headset, leaning forward sharply and pressing the transmit switch with an alert face, runway with an approaching plane through the window behind, medium shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "Readback ग़लत हुआ, तो controller तुरंत टोकता है। सुनने की ग़लती हवा में ही पकड़ी जाती है, रनवे तक नहीं पहुँचती।"
+    },
+    {
+     "vo": "ये सख़्ती क्यों? सत्ताईस मार्च उन्नीस सौ सतहत्तर, स्पेन का टेनेरीफ़ द्वीप। एक छोटा एयरपोर्ट, और रनवे पर दो बोइंग सात सौ सैंतालीस।",
+     "map": {
+      "center": [
+       28.4827,
+       -16.3415
+      ],
+      "span": 2,
+      "from_span": 30,
+      "countries": [
+       {
+        "iso": "ESP",
+        "label": "स्पेन",
+        "color": "teal"
+       }
+      ],
+      "points": [
+       {
+        "lat": 28.4827,
+        "lon": -16.3415,
+        "label": "Tenerife (Los Rodeos)"
+       }
+      ]
+     },
+     "caption": "ये सख़्ती क्यों? 27 मार्च 1977, स्पेन का Tenerife द्वीप। एक छोटा airport, और रनवे पर दो Boeing 747।"
+    },
+    {
+     "vo": "के एल एम का विमान रनवे के सिरे पर मुड़ा, और उसके को-पायलट ने रेडियो पर कहा: 'वी आर नाउ एट टेक-ऑफ़'।",
+     "prompt": "A 1970s KLM Boeing 747 at the end of a runway turning around in thick white fog, its lights glowing dimly, wide shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "KLM का विमान रनवे के सिरे पर मुड़ा, और उसके co-pilot ने radio पर कहा: 'We are now at take-off'।"
+    },
+    {
+     "vo": "उनका मतलब था, हम उड़ान शुरू कर रहे हैं। टावर ने समझा, विमान बस तैयार खड़ा है।",
+     "prompt": "The interior of a 1970s control tower, a controller holding a microphone and peering through the window into thick white fog, no runway visible, medium shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "टावर ने 'ओके' कहा, फिर 'स्टैंड बाई फ़ॉर टेक-ऑफ़'। पर उसी पल दूसरे विमान की आवाज़ बीच में टकराई, और 'स्टैंड बाई' ठीक से सुनाई नहीं दिया।",
+     "prompt": "The cockpit of a 1970s Boeing 747, the flight crew in headsets leaning forward as the throttle levers are pushed up, thick fog outside the windscreen, medium shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "टावर ने 'OK' कहा, फिर 'stand by for take-off'। पर उसी पल दूसरे विमान की आवाज़ बीच में टकराई, और 'stand by' ठीक से सुनाई नहीं दिया।"
+    },
+    {
+     "vo": "के एल एम कोहरे में दौड़ा, और उसी रनवे पर आगे चल रहे पैन एम के सात सौ सैंतालीस से जा टकराया। पाँच सौ तिरासी लोगों की जान गई।",
+     "prompt": "The burning wreck of a Pan Am Boeing 747 on a foggy runway in 1977, fire crews spraying foam, black smoke rising into the fog, wide shot, photoreal, sombre, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "KLM कोहरे में दौड़ा, और उसी रनवे पर आगे चल रहे Pan Am के 747 से जा टकराया। 583 लोगों की जान गई।"
+    },
+    {
+     "vo": "तब से दुनिया भर में 'टेक-ऑफ़' शब्द सिर्फ़ इजाज़त देते और उसे दोहराते वक़्त बोला जाता है: 'क्लियर्ड फ़ॉर टेक-ऑफ़'। बाक़ी हर वक़्त 'डिपार्चर'।",
+     "prompt": "An Indian woman controller, black hair in a bun, white shirt, headset, speaking firmly in a tower cab, an airliner holding short of the runway outside the window, bright daylight, medium shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "तब से दुनिया भर में 'take-off' शब्द सिर्फ़ इजाज़त देते और उसे दोहराते वक़्त बोला जाता है: 'cleared for take-off'। बाक़ी हर वक़्त 'departure'।"
+    },
+    {
+     "vo": "शब्द तो सँभल गए। पर असली घड़ी अब चलती है: आपके पहिए छूते हैं, और पीछे वाला विमान करीब सवा मिनट दूर है।",
+     "prompt": "An airliner's main wheels touching the runway with a puff of tyre smoke, another airliner's landing lights shining far behind it on approach, dusk, long-lens wide shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    }
+   ]
+  },
+  {
+   "id": "ch5",
+   "card": "रनवे छोड़ने की दौड़",
+   "shots": [
+    {
+     "vo": "पहिए छूते ही आपके विमान का एक ही काम है: रनवे जितनी जल्दी हो सके, ख़ाली करना।",
+     "prompt": "An airliner rolling fast down a runway just after landing, thrust reversers open and spoilers up on the wings, seen from the side, bright daylight, wide shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "पायलट उतरने से पहले ही तय कर चुके होते हैं कि रनवे से किस मोड़ पर बाहर निकलना है।",
+     "prompt": "An Indian captain, short black hair and moustache, pointing ahead through the windscreen toward a taxiway turn-off beside the runway, the first officer beside him, daylight, medium shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "इसीलिए कई बार लैंडिंग के बाद ब्रेक इतने ज़ोर से लगते हैं कि आप सीट से आगे झुक जाते हैं।",
+     "prompt": "Indian passengers in an airliner cabin lurching forward against their seat belts during hard braking, a water bottle sliding down the aisle, bright cabin light, medium-wide shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "इसीलिए कई बार landing के बाद ब्रेक इतने ज़ोर से लगते हैं कि आप सीट से आगे झुक जाते हैं।",
+     "photo": {
+      "src": "https://pixabay.com/get/gbdb38ad9fe2f747b2007d43f028f10eb5be5c02025fa11be63ef4a6381bfdcf47e04e3df728c1f417a1110ff8a2c1f2abd3e18d4067d083f7f13329074168f8a_1280.jpg",
+      "w": 6000,
+      "h": 3501,
+      "credit": "Pixabay (2780243)",
+      "page": "https://pixabay.com/photos/airplane-flight-city-landing-river-3702676/",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "भीड़ वाले एयरपोर्ट्स पर रनवे से हल्के तिरछे कटे ख़ास रास्ते होते हैं। इन्हें रैपिड एग्ज़िट टैक्सीवे कहते हैं।",
+     "prompt": "An aerial view of a runway with an angled exit taxiway branching off at a shallow angle, green centreline lights curving off the runway, dusk, wide shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "भीड़ वाले airports पर रनवे से हल्के तिरछे कटे ख़ास रास्ते होते हैं। इन्हें rapid exit taxiway कहते हैं।",
+     "photo": {
+      "src": "https://pixabay.com/get/ged384ce4bc7e931dfc7b849b3c534b06b77e2e0438b96cdb9f2b64b4b68a2b04a2051b8f4a536bbfd3411d731c7a019d070009a85c5d1aba424f59a3850fd5ab_1280.jpg",
+      "w": 6000,
+      "h": 4000,
+      "credit": "Pixabay (guertzen)",
+      "page": "https://pixabay.com/photos/brazil-rio-landscape-tourism-ocean-4808998/",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "ये सीधा नब्बे डिग्री का मोड़ नहीं है। तिरछा है, ताकि विमान पूरा रुके बिना फिसलकर बाहर निकल जाए।",
+     "prompt": "An airliner still moving briskly as it turns off a runway onto a shallow angled exit taxiway, seen exactly from its left side, bright daylight, wide shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "ऐसे रास्ते पर विमान करीब नब्बे किलोमीटर प्रति घंटा की रफ़्तार पर भी मुड़ सकता है।",
+     "prompt": "A low-angle close view of an airliner's nose wheel turning on a curved taxiway, green taxiway lights streaking past, dusk, sharp focus, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "ऐसे रास्ते पर विमान करीब 90 किलोमीटर प्रति घंटा की रफ़्तार पर भी मुड़ सकता है।",
+     "photo": {
+      "src": "https://pixabay.com/get/g925ebbd2913e033f1c5ecd759871fb015660bcbc7d1f255340733cf5c62f9f92859f06604e00e7dedbc98eba74b741a7f7b1b86c61d12dfe80802df5e9e6fc0c_1280.jpg",
+      "w": 5088,
+      "h": 3088,
+      "credit": "Pixabay (穿着拖鞋一路小跑)",
+      "page": "https://pixabay.com/photos/airplane-wait-apron-aviation-7359232/",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "भीड़ वाले एयरपोर्ट्स की कोशिश रहती है कि हर उतरता विमान एक मिनट से कम रनवे पर रहे।",
+     "prompt": "A busy Indian airport seen with a long lens: one airliner leaving the runway onto a taxiway while the next airliner is already low on final approach, bright daylight, wide shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "भीड़ वाले airports की कोशिश रहती है कि हर उतरता विमान एक मिनट से कम रनवे पर रहे।"
+    },
+    {
+     "vo": "जब आप रनवे पर दौड़ रहे होते हैं, तब पीछे वाले को टावर कहता है: 'कंटिन्यू अप्रोच'।",
+     "prompt": "The view through an airliner windscreen on short final: the runway ahead with another airliner still rolling on it, bright daylight, wide shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "जब आप रनवे पर दौड़ रहे होते हैं, तब पीछे वाले को टावर कहता है: 'continue approach'।"
+    },
+    {
+     "vo": "मतलब: आते रहो, पर उतरने की इजाज़त अभी नहीं।",
+     "prompt": "The captain's hand resting ready on the thrust levers in a cockpit on short final, runway lights ahead through the windscreen, dusk, close-up, sharp focus, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "टावर को यक़ीन हो जाए कि पीछे वाले के पहुँचने से पहले आप रनवे छोड़ देंगे, तो वो बोलता है: 'एयर इंडिया वन थ्री वन, रनवे टू सेवन, क्लियर्ड टू लैंड'।",
+     "prompt": "An airliner slowing on the runway as it heads for an angled exit taxiway, another airliner descending toward the same runway in the background, bright daylight, long-lens wide shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "टावर को यक़ीन हो जाए कि पीछे वाले के पहुँचने से पहले आप रनवे छोड़ देंगे, तो वो बोलता है: 'Air India one three one, runway two seven, cleared to land'।"
+    },
+    {
+     "vo": "और बीच में उड़ानें भी भेजनी हैं। इसलिए अप्रोच कंट्रोल कतार में कुछ गैप जानबूझकर बड़े छोड़ता है।",
+     "prompt": "An aerial view of an approach path with airliners spaced along it, one noticeably larger gap between two of them, the runway below, bright daylight, wide shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "और बीच में उड़ानें भी भेजनी हैं। इसलिए Approach control कतार में कुछ गैप जानबूझकर बड़े छोड़ता है।",
+     "photo": {
+      "src": "https://pixabay.com/get/gd7299df09f59b15f3fba0adb425f16f75ddfac47e824df07f07b1ec381b05d7008be36f7fd71ed3e07801c72e7ac79fa06403b5884deb41340d8a6a46b11b8fe_1280.jpg",
+      "w": 6000,
+      "h": 4000,
+      "credit": "Pixabay (16301694)",
+      "page": "https://pixabay.com/photos/sky-radar-tower-antenna-radio-5120030/",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "उड़ने वाला विमान पहले से रनवे पर खड़ा कर दिया जाता है: 'लाइन अप एंड वेट'। इंजन चालू, पहिए ब्रेक पर।",
+     "prompt": "An airliner lined up on the runway centreline at the start of the runway, engines running with heat haze behind them, waiting, seen from behind, bright daylight, wide shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "उड़ने वाला विमान पहले से रनवे पर खड़ा कर दिया जाता है: 'line up and wait'। इंजन चालू, पहिए ब्रेक पर।"
+    },
+    {
+     "vo": "उतरने वाला बाहर निकला, और तुरंत 'क्लियर्ड फ़ॉर टेक-ऑफ़'। विमान दौड़ता है, उठता है, और पीछे से अगला उसी पट्टी को छूने आ जाता है।",
+     "prompt": "An airliner lifting off the runway while another airliner, landing lights on, is low on approach to the same runway behind it, bright daylight, long-lens wide shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "उतरने वाला बाहर निकला, और तुरंत 'cleared for take-off'। विमान दौड़ता है, उठता है, और पीछे से अगला उसी पट्टी को छूने आ जाता है।",
+     "photo": {
+      "src": "https://pixabay.com/get/g919126ae5c88edc813d3ab836f0b6ae3e8a548cb51f27df7b346b32b21e0af930fe2dc5c52438da2eda75f58a267eb6d63695af22dfbd01f957325d83bd5c058_1280.jpg",
+      "w": 2048,
+      "h": 1367,
+      "credit": "Pixabay (DaniloBueno)",
+      "page": "https://pixabay.com/photos/night-flight-plane-airport-2307018/",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "उतरना, उड़ना, उतरना। ऐसे ही दोनों मिलाकर एक घंटे में छियालीस। पर अगर किसी दिन आगे वाला वक़्त पर रनवे न छोड़ पाए?",
+     "prompt": "An airliner stopped on a runway near a taxiway turn-off while another airliner's landing lights glow close behind it on approach, dusk, long-lens wide shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "उतरना, उड़ना, उतरना। ऐसे ही दोनों मिलाकर एक घंटे में 46। पर अगर किसी दिन आगे वाला वक़्त पर रनवे न छोड़ पाए?"
+    }
+   ]
+  },
+  {
+   "id": "ch6",
+   "card": "दो शब्द: Go Around",
+   "shots": [
+    {
+     "vo": "मान लीजिए आगे वाला विमान धीमा निकला। या कोई विमान रनवे के सिरे पर अटक गया।",
+     "prompt": "The view from a cockpit approaching a runway, an airliner moving slowly on the runway near its far end, bright daylight, wide shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "पीछे वाला अब रनवे से कुछ सौ फ़ुट ऊपर है, और 'क्लियर्ड टू लैंड' अब तक नहीं आया।",
+     "prompt": "An airliner very low over the approach lights just short of the runway, gear down, the runway ahead still holding another plane, bright daylight, wide shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "पीछे वाला अब रनवे से कुछ सौ फ़ुट ऊपर है, और 'cleared to land' अब तक नहीं आया।",
+     "photo": {
+      "src": "https://pixabay.com/get/g252c1a7b75829bba80e567db5368f9f2c3f3c1e3f195c334067a1002f10056e4d92a529423bd063e50b500b2b7921155c0d1b694721fa1f0fb46018c23e74341_1280.jpg",
+      "w": 2000,
+      "h": 1333,
+      "credit": "Pixabay (ThePixelman)",
+      "page": "https://pixabay.com/photos/plane-flight-sunset-sun-sunlight-513641/",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "तब टावर सिर्फ़ दो शब्द बोलता है: 'गो अराउंड'।",
+     "prompt": "An Indian man controller, short black hair, blue shirt, headset, extreme close-up of his calm firm face as he presses the transmit button, runway behind him, daylight, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "तब टावर सिर्फ़ दो शब्द बोलता है: 'Go around'।",
+     "photo": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Air_traffic_controller_Skyguide_at_Airport_Zurich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "w": 1200,
+      "h": 800,
+      "credit": "Air traffic controller Skyguide at Airport Zurich.jpg by Petar Marjanovic, CC BY-SA 3.0, Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Air_traffic_controller_Skyguide_at_Airport_Zurich.jpg",
+      "card": 0.5
+     }
+    },
+    {
+     "vo": "पायलट पूरा थ्रस्ट देता है, नाक ऊपर उठाता है, और विमान दोबारा आसमान में। फिर वो कतार में पीछे जाकर लगता है।",
+     "prompt": "An airliner pitching up and climbing away just above a runway, engines at full power, gear still down, bright daylight, wide shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "पायलट पूरा thrust देता है, नाक ऊपर उठाता है, और विमान दोबारा आसमान में। फिर वो कतार में पीछे जाकर लगता है।",
+     "photo": {
+      "src": "https://pixabay.com/get/gb0b9587c80e37b4d665689913f082c82f70faca9cebca83ad332900c7f8bb56febfca50f1cffac2493dc32284405713c7bc0c8e68565f326c0b9c38d6407b529_1280.jpg",
+      "w": 4000,
+      "h": 2523,
+      "credit": "Pixabay (garten-gg)",
+      "page": "https://pixabay.com/photos/aircraft-sunset-silhouette-clouds-1362586/",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "अंदर इंजन अचानक गरजते हैं और कई यात्री डर जाते हैं। पर ये ख़तरा नहीं, बचाव है, जिसका हर पायलट बार-बार अभ्यास करता है।",
+     "prompt": "Indian passengers in an airliner cabin gripping their armrests and looking at each other as the plane suddenly climbs, the window showing the ground falling away, medium shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "photo": {
+      "src": "https://pixabay.com/get/g24d9606b69d20ec86ba5596f2c2407c9fc6b93a068d7cc5885e2e2ce1759ece9c150841cad97bfb38928b35edd1621f50c2b92be303f1df75b34be1c2858dfe1_1280.jpg",
+      "w": 5616,
+      "h": 3744,
+      "credit": "Pixabay (LittleVisuals)",
+      "page": "https://pixabay.com/photos/jet-engine-jet-airplane-engine-371412/",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "पायलट ख़ुद भी ये फ़ैसला ले सकता है। आई एल एस अप्रोच में अक्सर एक तय ऊँचाई होती है, लगभग दो सौ फ़ुट, यानी करीब साठ मीटर।",
+     "prompt": "The view through a cockpit windscreen at very low height on approach, runway lights emerging through haze ahead, the captain's hand on the thrust levers, dusk, medium shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "पायलट ख़ुद भी ये फ़ैसला ले सकता है। ILS approach में अक्सर एक तय ऊँचाई होती है, लगभग 200 फ़ुट, यानी करीब 60 मीटर।",
+     "photo": {
+      "src": "https://pixabay.com/get/g5adfb383afbac74857a71690df4a71d7f352960177d033cfb3c6f81e72573a650e026b6bd741623be0668f0bbe4ba3f60fb9b44903fddab06f16ece319f1fac2_1280.jpg",
+      "w": 4592,
+      "h": 3448,
+      "credit": "Pixabay (InsightPhotography)",
+      "page": "https://pixabay.com/photos/cockpit-aircraft-runway-flying-4598188/",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "वहाँ तक रनवे न दिखे या इजाज़त न मिले, तो वो किसी से पूछे बिना ऊपर चला जाता है।",
+     "prompt": "An airliner climbing away from a runway into a grey sky, seen from the ground beside the rows of approach lights, overcast daylight, wide shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "photo": {
+      "src": "https://pixabay.com/get/g181589654de496db4680499106fa8699f9861d7be8fef283dede2fbe55195a1dfae6d83c3fd20a25a7193e3bf9e92ee3ad2b74895c398f54d4ab9e837fa70a94_1280.jpg",
+      "w": 4592,
+      "h": 3448,
+      "credit": "Pixabay (InsightPhotography)",
+      "page": "https://pixabay.com/photos/cockpit-aircraft-runway-flying-4598188/",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "ज़मीन पर भी पहरा है। कई बड़े एयरपोर्ट्स पर टैक्सीवे के रनवे से मिलने की जगह लाल बत्तियों की कतार होती है: स्टॉप बार।",
+     "prompt": "A row of glowing red lights set into the taxiway surface at a runway holding point, an airliner's nose wheel stopped just behind them, dusk, low-angle wide shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "ज़मीन पर भी पहरा है। कई बड़े airports पर taxiway के रनवे से मिलने की जगह लाल बत्तियों की कतार होती है: stop bar।"
+    },
+    {
+     "vo": "ख़ासकर कम विज़िबिलिटी में ये जलती है। और जल रही हो, तो उसे पार करना मना है, चाहे रेडियो पर कुछ भी सुनाई दिया हो।",
+     "prompt": "A low-angle close-up of red lights glowing in the pavement through light haze in front of an aircraft's nose wheel on a taxiway, runway beyond, dusk, sharp focus, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "ख़ासकर कम visibility में ये जलती है। और जल रही हो, तो उसे पार करना मना है, चाहे radio पर कुछ भी सुनाई दिया हो।"
+    },
+    {
+     "vo": "ये परतें क्यों ज़रूरी हैं? दो जनवरी दो हज़ार चौबीस, टोक्यो का हानेदा एयरपोर्ट।",
+     "map": {
+      "center": [
+       35.5494,
+       139.7798
+      ],
+      "span": 1.5,
+      "from_span": 25,
+      "countries": [
+       {
+        "iso": "JPN",
+        "label": "जापान",
+        "color": "teal"
+       }
+      ],
+      "points": [
+       {
+        "lat": 35.5494,
+        "lon": 139.7798,
+        "label": "Haneda, Tokyo"
+       }
+      ]
+     },
+     "caption": "ये परतें क्यों ज़रूरी हैं? 2 जनवरी 2024, टोक्यो का Haneda airport।"
+    },
+    {
+     "vo": "कोस्ट गार्ड के छोटे विमान को बस रनवे के पास वाले होल्डिंग पॉइंट तक जाने को कहा गया था। पर क्रू को लगा, उन्हें टेक-ऑफ़ की इजाज़त मिल गई है।",
+     "prompt": "A small white Japan Coast Guard turboprop aircraft taxiing toward a runway at a large airport, seen from its left side, nose on the right, bright daylight, wide shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "Coast Guard के छोटे विमान को बस रनवे के पास वाले holding point तक जाने को कहा गया था। पर crew को लगा, उन्हें take-off की इजाज़त मिल गई है।"
+    },
+    {
+     "vo": "वो रनवे पर जाकर खड़ा हो गया। पीछे से उतरता जापान एयरलाइंस का ए तीन सौ पचास सीधा उससे टकराया।",
+     "prompt": "A Japan Airlines Airbus A350 sliding down a runway engulfed in flames after a collision, a small burning aircraft wreck beside it, fire trucks racing toward it, night, wide shot, photoreal, dramatic, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "वो रनवे पर जाकर खड़ा हो गया। पीछे से उतरता Japan Airlines का A350 सीधा उससे टकराया।",
+     "photo": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/49/2024_Haneda_Airport_runway_collision.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "w": 900,
+      "h": 401,
+      "credit": "2024 Haneda Airport runway collision.png by 「海上保安庁所属ボンバルディア式ＤＨＣ－８－３１５型ＪＡ７２２Ａ及び日本航空株式会社所属エアバス式Ａ３５０－９４１型ＪＡ１３ＸＪの航空事故調査について（経過報告, CC BY 4.0, Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:2024_Haneda_Airport_runway_collision.png",
+      "card": 0.5
+     }
+    },
+    {
+     "vo": "कोस्ट गार्ड के छह में से पाँच लोग मारे गए। ए तीन सौ पचास जलकर ख़ाक हुआ, पर उसके सभी तीन सौ उन्यासी लोग बाहर निकल आए।",
+     "prompt": "Passengers escaping down evacuation slides from a burning Japan Airlines A350 on a runway at night, rescuers guiding them away, flames behind, wide shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "Coast Guard के छह में से पाँच लोग मारे गए। A350 जलकर ख़ाक हुआ, पर उसके सभी 379 लोग बाहर निकल आए।"
+    },
+    {
+     "vo": "परतें थीं, पर सब चालू नहीं थीं: वहाँ उस वक़्त स्टॉप बार जल नहीं रही थी। तो फिर रोज़, जब पीछे वाला बस सवा मिनट दूर हो, रनवे पर टक्कर क्यों नहीं होती?",
+     "prompt": "An airport runway seen from a tower: one airliner landing, another waiting behind a row of glowing red lights on the taxiway, the Indian city skyline beyond, dusk, wide shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "परतें थीं, पर सब चालू नहीं थीं: वहाँ उस वक़्त stop bar जल नहीं रही थी। तो फिर रोज़, जब पीछे वाला बस सवा मिनट दूर हो, रनवे पर टक्कर क्यों नहीं होती?",
+     "photo": {
+      "src": "https://pixabay.com/get/g408f13a44b4a3056a13190206e95830d9939894fad58139f115aa47fd3ce10cb9289c8727783e39feafe1a761a3f26922ab46c481ef5e13ab5a1afc2ec17ffe7_1280.jpg",
+      "w": 4096,
+      "h": 4096,
+      "credit": "Pixabay (CHAS_ARTIST)",
+      "page": "https://pixabay.com/photos/airplane-landing-runway-city-night-10381742/",
+      "card": 0.72
+     }
+    }
+   ]
+  },
+  {
+   "id": "ch7",
+   "card": "असली राज़",
+   "shots": [
+    {
+     "vo": "टेनेरीफ़ और हानेदा को साथ रखिए। दोनों हादसों में विमान बिल्कुल ठीक थे।",
+     "prompt": "Two airliners standing undamaged side by side on a quiet apron under neutral overcast light, still sombre composition, wide shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "Tenerife और Haneda को साथ रखिए। दोनों हादसों में विमान बिल्कुल ठीक थे।"
+    },
+    {
+     "vo": "दोनों में एक ही ग़लती थी: किसी ने ऐसी इजाज़त सुन ली, जो दी ही नहीं गई थी।",
+     "prompt": "A close-up of an Indian captain's ear and headset in a dim cockpit, his face half in shadow, intense and listening, medium close-up, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "और रनवे पर टक्कर रोकने का पूरा सिस्टम इसी एक ग़लती के ख़िलाफ़ बना है।",
+     "prompt": "A wide view of an Indian airport at work: one plane landing, another lined up on the runway, another held behind red lights on the taxiway, the tower overlooking all of it, dusk, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "रीडबैक, ताकि ग़लत सुनी बात पकड़ी जाए। स्टॉप बार, ताकि ग़लत सुनने पर भी कोई रनवे पर न घुसे। गो अराउंड, ताकि बिना इजाज़त कोई न उतरे।",
+     "prompt": "An airliner waiting nose to the red lights glowing at a runway entry while another airliner flies a go-around just above the runway, dusk, wide shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "Readback, ताकि ग़लत सुनी बात पकड़ी जाए। Stop bar, ताकि ग़लत सुनने पर भी कोई रनवे पर न घुसे। Go around, ताकि बिना इजाज़त कोई न उतरे।",
+     "photo": {
+      "src": "https://pixabay.com/get/ga1a685aefe86eb93169b4fcb2828a0364b00450f932f84067155ff664377ac616abd7055ff88b86fb75a28eb181446b6ab6c64dba9355b4945cfa3091aff85df_1280.jpg",
+      "w": 4592,
+      "h": 3448,
+      "credit": "Pixabay (InsightPhotography)",
+      "page": "https://pixabay.com/photos/cockpit-aircraft-runway-flying-4598188/",
+      "card": 0.72
+     }
+    },
+    {
+     "vo": "और सवा मिनट वाला खेल? वो टावर आख़िरी मिनट में नहीं खेलता।",
+     "prompt": "Indian controllers in headsets watching calmly through the glass of a tower cab as an airliner touches down on the runway, relaxed and in control, bright daylight, medium shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "आपकी लैंडिंग डेढ़ सौ किलोमीटर पहले से, रफ़्तार के एक-एक नॉट से बुनी जा रही थी।",
+     "prompt": "A distant line of airliners far out over the sea, descending toward a coastline, tiny and evenly spaced, golden evening light, wide shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "आपकी landing डेढ़ सौ किलोमीटर पहले से, रफ़्तार के एक-एक knot से बुनी जा रही थी।"
+    },
+    {
+     "vo": "उतरता विमान एक मिनट से कम रनवे पर रहे, तो रनवे पीछे वाले के पहुँचने से पहले ख़ाली मिलता है।",
+     "prompt": "An airliner turning off the runway onto an angled exit taxiway while another airliner is still some distance out on final approach behind it, bright daylight, long-lens wide shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "सवा मिनट का फ़ासला इसीलिए चलता है कि आख़िरी सेकंड में भी रनवे ख़ाली न मिले, तो पायलट के पास एक ही जवाब है: गो अराउंड।",
+     "prompt": "An airliner climbing steeply away over a runway in a go-around, another airliner stopped on the runway below, bright daylight, wide shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "सवा मिनट का फ़ासला इसीलिए चलता है कि आख़िरी सेकंड में भी रनवे ख़ाली न मिले, तो पायलट के पास एक ही जवाब है: go around।",
+     "photo": {
+      "src": "https://pixabay.com/get/ge293d0024efd4a88da16350aa689735b1677849e1efc64a0cc56586efc280be5a44a3d99a2d099c137d55e32760b99727e793490a8b80ec36c2a06f84dd61c38_1280.jpg",
+      "w": 5976,
+      "h": 3616,
+      "credit": "Pixabay (rauschenberger)",
+      "page": "https://pixabay.com/photos/transport-plane-flight-sky-cloud-5207942/",
+      "card": 0.72
+     }
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "card": null,
+   "shots": [
+    {
+     "vo": "अगली बार खिड़की वाली सीट मिले, तो रनवे के बगल की चार पापी बत्तियाँ ढूँढिए। दो लाल, दो सफ़ेद, मतलब आपका पायलट बिल्कुल सही ढलान पर है।",
+     "prompt": "A young Indian woman, long black hair, yellow kurta, at a window seat smiling and pointing out of the window at four glowing lights beside the runway, two white and two red, medium shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "अगली बार खिड़की वाली सीट मिले, तो रनवे के बगल की चार PAPI बत्तियाँ ढूँढिए। दो लाल, दो सफ़ेद, मतलब आपका पायलट बिल्कुल सही ढलान पर है।"
+    },
+    {
+     "vo": "अगली बार: सैकड़ों टन का विमान ज़ोर से उतरता है, फिर भी उसके टायर फटते क्यों नहीं?",
+     "prompt": "An extreme close-up of an airliner's main landing gear tyres hitting the runway with a burst of smoke, sharp focus, bright daylight, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "अगर आपको ये वीडियो पसंद आ रही है, तो चैनल को सब्सक्राइब करना न भूलें। इससे हमें ऐसी और वीडियो बनाने की प्रेरणा मिलती है।",
+     "prompt": "An airliner climbing away from an Indian airport over the city and the sea, golden evening light, wide shot, photoreal, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "subscribe_ask": true
+    }
+   ]
+  }
+ ],
+ "topic_demand": {
+  "median": 442719,
+  "hits": 5,
+  "outliers": 4,
+  "q": "एयर ट्रैफिक कंट्रोल कैसे काम करता है",
+  "matched": "6/10"
+ },
+ "late_intro": true,
+ "playbook": {
+  "topic_type": "system",
+  "points": [
+   1,
+   1,
+   0,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ "photos_checked": true
+}
