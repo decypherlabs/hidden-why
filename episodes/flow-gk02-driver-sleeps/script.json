@@ -37,5 +37,50 @@
     }
    ]
   }
- ]
+ ],
+ "flow": {
+  "voice": {
+   "name": "Charon",
+   "alt": [
+    "Orus",
+    "Algenib"
+   ],
+   "style": "Read in Hindi like a friendly, confident Indian YouTuber telling a friend an amazing fact. Deep, warm male voice, natural Hinglish flow, slightly fast pace, real pauses at the dots, a little excitement on the surprising parts. Not a newsreader, not robotic."
+  },
+  "related": "आप सो रहे थे और ट्रेन का ड्राइवर बदल गया! कैसे? 🚆",
+  "refs": [
+   "pilots-ref.png",
+   "cab-ref.png"
+  ],
+  "clips": [
+   {
+    "id": "c1",
+    "lines": [
+     0,
+     1
+    ],
+    "label": "Night driving, heavy blink",
+    "prompt": "Vertical 9:16, photorealistic, cinematic documentary style, natural neutral colour, real night exposure. Inside the cab of an Indian Railways WAP-7 electric locomotive running fast at night, same cab and same loco pilot as the references (Indian man about 30, short dark hair, full trimmed beard, light-blue half-sleeve shirt, ID card on blue lanyard). Side-front angle on his face lit by the dim glow of the gauges; through the windshield the headlight lights twin rails rushing toward the train through dark countryside. He looks tired: his eyelids grow heavy, he blinks slowly once, his head dips slightly. Only one person in the cab. Ambient sound only: motor hum, rhythmic rail clatter. No dialogue, no voice, no music, no on-screen text, no logos."
+   },
+   {
+    "id": "c2",
+    "lines": [
+     2,
+     3
+    ],
+    "label": "Warning lamp + buzzer",
+    "prompt": "Vertical 9:16, photorealistic, close-up. Inside the same night locomotive cab. On the control desk a round amber warning lamp starts flashing and a sharp electronic buzzer beeps repeatedly. The bearded loco pilot's eyes snap open, he leans forward and presses a large round push button on the desk with his right hand; the amber lamp stops flashing and the beeping stops. Camera starts on the flashing lamp, then racks focus to his alert face. Dim gauge light, natural neutral colour. Only one person. Ambient sound: buzzer beeps, then motor hum. No dialogue, no music, no readable text, no logos."
+   },
+   {
+    "id": "c3",
+    "lines": [
+     4,
+     5,
+     6
+    ],
+    "label": "Train brakes by itself",
+    "prompt": "Vertical 9:16, photorealistic, cinematic. Night, low angle at track level beside the rails as an Indian Railways red-and-cream WAP-7 electric locomotive with bright headlight, pulling a long line of blue LHB coaches, comes toward the camera and brakes hard on its own: a loud hiss of air brakes, wheels grinding, the train slowing steadily and coming to a full stop just past the camera, headlight glowing in the mist, overhead electric wires above, dark countryside. Camera static. Natural neutral colour. No people visible. Sound: air-brake hiss, steel wheels grinding to a halt, then silence with motor hum. No dialogue, no music, no on-screen text, no logos."
+   }
+  ]
+ }
 }

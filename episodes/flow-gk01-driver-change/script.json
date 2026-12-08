@@ -40,5 +40,101 @@
     }
    ]
   }
- ]
+ ],
+ "flow": {
+  "voice": {
+   "name": "Charon",
+   "alt": [
+    "Orus",
+    "Algenib"
+   ],
+   "style": "Read in Hindi like a friendly, confident Indian YouTuber telling a friend an amazing fact. Deep, warm male voice, natural Hinglish flow, slightly fast pace, real pauses at the dots, a little excitement on the surprising parts. Not a newsreader, not robotic."
+  },
+  "related": "आप सो रहे थे और ट्रेन का ड्राइवर बदल गया! कैसे? 🚆",
+  "refs": [
+   "pilots-ref.png"
+  ],
+  "clips": [
+   {
+    "id": "s1",
+    "lines": [
+     0,
+     1
+    ],
+    "label": "Passenger asleep",
+    "prompt": "Vertical 9:16, photorealistic, cinematic documentary style, natural neutral colour, real night exposure. A young Indian man sleeps peacefully on a blue lower berth in an Indian Railways sleeper coach under a grey railway blanket, phone beside his pillow; the train slows and stops, yellow platform light slides across his face through the window bars, he doesn't wake. Slow push-in. Exactly one person. Ambient sound only: train brakes, platform hum. No dialogue, no voice, no music, no on-screen text, no logos."
+   },
+   {
+    "id": "s2",
+    "lines": [
+     2,
+     3
+    ],
+    "label": "Platform handover",
+    "prompt": "Vertical 9:16, photorealistic. Night at a busy Indian railway platform. A red-and-cream WAP-7 electric locomotive stands at the platform, overhead wires above, blue coaches behind. Cast: loco pilot A, Indian man about 50, grey hair, moustache, light-blue half-sleeve shirt, navy trousers, black shoulder bag; loco pilot B, Indian man about 30, short dark hair, full trimmed beard, same uniform, ID card on blue lanyard. Pilot A climbs down the cab steps and hands a brown register to pilot B, who nods and climbs up into the cab. Low medium-wide angle, slow push-in. Exactly two people in the foreground, no one else walks into frame. Natural neutral colour. No dialogue, no music, no readable text, no logos."
+   },
+   {
+    "id": "s3",
+    "lines": [
+     4,
+     5
+    ],
+    "label": "Cab checks",
+    "prompt": "Vertical 9:16, photorealistic, cinematic documentary style, natural neutral colour, real night exposure. Inside the cab of an Indian Railways red-and-cream WAP-7 electric locomotive at night. Over-the-shoulder shot from behind loco pilot B (Indian man about 30, short dark hair, full trimmed beard, light-blue half-sleeve shirt, ID card on blue lanyard) at the control desk: he taps a pressure gauge, switches on the headlight, eases the throttle forward; through the windshield a signal turns green and the misty platform starts sliding past. Only one person in the cab. Ambient sound only: motor hum, a short horn. No dialogue, no voice, no music, no on-screen text, no logos."
+   },
+   {
+    "id": "s4",
+    "lines": [
+     7
+    ],
+    "label": "Train leaves",
+    "prompt": "Vertical 9:16, photorealistic. Night, track level behind the train: a long Indian Railways train with blue LHB coaches pulls away from the platform and disappears down the curving track into the dark, the red tail light on the last coach glowing and shrinking, overhead wires above, platform lights fading behind. Sound of wheels fading into the night. No people, no dialogue, no text."
+   }
+  ],
+  "segments": [
+   {
+    "clip": "s1",
+    "start": 0,
+    "lines": [
+     0,
+     1
+    ]
+   },
+   {
+    "clip": "s2",
+    "start": 0,
+    "lines": [
+     2,
+     3
+    ]
+   },
+   {
+    "clip": "s3",
+    "start": 0,
+    "lines": [
+     4,
+     5
+    ]
+   },
+   {
+    "clip": "s4",
+    "start": 0,
+    "dur": 0.8
+   },
+   {
+    "clip": "s1",
+    "start": 6.2,
+    "lines": [
+     6
+    ]
+   },
+   {
+    "clip": "s4",
+    "start": 0.8,
+    "lines": [
+     7
+    ]
+   }
+  ]
+ }
 }
