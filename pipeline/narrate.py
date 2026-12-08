@@ -183,6 +183,8 @@ def parler(script, out, v):
 
 def main(script_path, out_dir):
     script = json.loads(Path(script_path).read_text())
+    if BRAND.get("voice_source") == "studio" and not script.get("voice"):  # owner's AI Studio voice (8 Dec 2026)
+        sys.exit("this brand is voiced by the owner's AI Studio upload (Voiceovers page), not here")
     v = {**BRAND["voice"], **(script.get("voice") or {})}
     if v.get("engine") == "parler":
         out = Path(out_dir)
