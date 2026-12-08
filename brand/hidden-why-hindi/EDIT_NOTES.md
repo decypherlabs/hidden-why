@@ -3,6 +3,8 @@
 Every writer and editor pass reads this file (studio/gk_scripts.py, gk_polish.py). Add each new piece of the owner's
 feedback here, dated, so it is never needed twice. Newest first.
 
+- 8 Dec 2026: HARD RULE: India only. every person in a picture is Indian - South Asian faces and Indian skin tones, Indian names, clothes and uniforms (Indian Railways staff, Indian engineers, Indian passengers) - and every place is in India (Indian stations, trains, roads, buildings, signage style, weather), unless the line is about a named foreign place; even then any person shown is described explicitly. Never leave a person's ethnicity to chance: write 'Indian' for every man, woman, worker, engineer, passenger, crowd. (owner: "GK's video has faces of foreign people").
+
 - 8 Nov 2026: No map, globe, chart, border line, screen, signboard or poster inside a painting (the Bir Tawil repaint still
   had a glowing square on the sand, a relief map and world maps with gibberish lettering). Real maps cover geography.
 
