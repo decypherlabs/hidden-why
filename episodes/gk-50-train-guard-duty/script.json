@@ -631,10 +631,10 @@
     },
     {
      "vo": "उसे हाथ के ब्रेक भी पकड़ते हैं। मालगाड़ी की आख़िरी ब्रेक वैन में भी पहिये जैसा एक हैंडब्रेक होता है।",
-     "prompt": "A guard in white shirt and dark cap standing fully visible in the open end of a plain goods-train brake van, turning a small spoked steel hand wheel on a short post beside him, daylight through the open doorway, medium shot, photorealistic documentary photograph, natural colour, sharp detail",
+     "prompt": "Inside an Indian Railways goods-train brake van, a guard in a white shirt, dark trousers and dark cap standing fully visible on the small open end platform with windows behind him, turning a spoked steel handbrake wheel mounted on a short vertical column bolted to the floor, daylight through the open doorway, medium shot, photorealistic documentary photograph, natural colour, sharp detail",
      "move": "pan_left",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
-     "seed": 24805
+     "seed": 32724
     },
     {
      "vo": "रिपोर्ट्स के मुताबिक, उस दिन इंजन का हैंडब्रेक लगाए बिना ही क्रू उतर गया था।",
@@ -1230,26 +1230,20 @@
  "words_placed": "2026-12-08T13:36:40Z",
  "repaint": {
   "shots": [
-   40,
-   48,
-   81
+   48
   ],
   "thumbs": [],
-  "at": "2026-12-08 18:38",
+  "at": "2026-12-08 19:20",
   "by": "owner"
  },
  "shot_qc": {
   "checked": null,
   "rounds": 1,
   "why": {
-   "40": "The guard stands on the platform looking at the train. The line says he climbs down toward the rear with a red flag and a box of fireworks. The box is a small round tin, the train is a passenger coach rather than a goods train, and he isn't walking back along the track.",
-   "48": "The handbrake wheel is a huge flat black disc fixed to the wall, and it looks like a vault door. The man is half-hidden behind a pole. The brake van of a goods train and its small wheel-style handbrake are not shown clearly.",
-   "81": "The two blue coaches are side by side with a gap between them and no coupling joining them. The brake hoses are a tangle of black pipes with steam. The coach lettering and numbers are gibberish ('AIT', 'JFT', '157'), and the coaches are not an actual goods train being split in the middle."
+   "48": "The handbrake is a free-standing ship-style steering wheel on a thin pedestal in a dark, empty box-like room. It doesn't look like a brake van's handbrake, which is a wheel fixed on a vertical column on the van's platform or in its cabin, and the setting doesn't read as a goods-train guard's brake van. The prompt should specify an Indian Railways goods-train brake van: a small open end platform or cabin with windows, a guard, and a spoked handbrake wheel on a short column bolted to the floor."
   },
   "recheck": [
-   "40",
-   "48",
-   "81"
+   "48"
   ]
  }
 }
