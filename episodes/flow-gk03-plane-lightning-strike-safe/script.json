@@ -113,6 +113,42 @@
      7,
      8
     ]
+   },
+   {
+    "id": "n1",
+    "label": "Sun-hot flash",
+    "lines": [
+     1
+    ],
+    "extra": true,
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic, cinematic documentary style, natural neutral colour, fast dynamic motion, never slow motion. Night thunderstorm. Extreme close-up as a lightning bolt strikes the nose of a plain white twin-engine airliner with no livery, markings or logos: a blinding white-hot flash engulfs the nose like a small sun, glowing plasma crackling over the metal, the camera shaking with the blast. Ambient sound only: deafening thunder crack, electric sizzle, engine roar. No dialogue, no voice, no music, no on-screen text, no logos."
+   },
+   {
+    "id": "n2",
+    "label": "Kilometres-long bolt",
+    "lines": [
+     2
+    ],
+    "extra": true,
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic, cinematic documentary style, natural neutral colour, fast dynamic motion, never slow motion. Night. A gigantic branching lightning bolt several kilometres long splits the whole sky from the clouds to the ground over dark Indian countryside with a few village lights, a tiny plain white airliner far away in the clouds, fast push-in toward the bolt. Ambient sound only: huge rolling thunder, wind. No dialogue, no voice, no music, no on-screen text, no logos."
+   },
+   {
+    "id": "n3",
+    "label": "Routine storm flight",
+    "lines": [
+     3
+    ],
+    "extra": true,
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic, cinematic documentary style, natural neutral colour, fast dynamic motion, never slow motion. Daytime above towering grey monsoon storm clouds over India: a plain white twin-engine airliner with no livery, markings or logos flies steadily through the clouds while small lightning flickers around it, camera tracking fast alongside the wing. Ambient sound only: engine roar, distant thunder, wind. No dialogue, no voice, no music, no on-screen text, no logos."
+   },
+   {
+    "id": "n4",
+    "label": "Calm cabin, safe",
+    "lines": [
+     8
+    ],
+    "extra": true,
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic, cinematic documentary style, natural neutral colour, fast dynamic motion, never slow motion. Night, inside an airliner cabin during a thunderstorm: Indian passengers sit calmly, cabin lights steady; a young Indian woman in her early 20s with shoulder-length straight black hair and a mustard-yellow cotton kurta looks out of the window and smiles with relief as lightning flashes outside and lights up her face, fast push-in toward her. Ambient sound only: muffled thunder, steady cabin hum. No dialogue, no voice, no music, no on-screen text, no logos."
    }
   ],
   "captions": false,
@@ -128,7 +164,103 @@
    "aviation facts hindi"
   ],
   "comment": "कभी आपकी फ़्लाइट तूफ़ान से गुज़री है? हाँ या ना, बताओ 👇",
-  "cta": false
+  "cta": false,
+  "segments": [
+   {
+    "clip": "c1",
+    "start": 0.0,
+    "avail": 4.0,
+    "line": 0
+   },
+   {
+    "clip": "c1",
+    "start": 4.0,
+    "avail": 4.0,
+    "word": "सीधी"
+   },
+   {
+    "clip": "n1",
+    "start": 0.0,
+    "word": "सूरज"
+   },
+   {
+    "clip": "c2",
+    "start": 0.0,
+    "avail": 4.0,
+    "line": 2
+   },
+   {
+    "clip": "n2",
+    "start": 0.0,
+    "word": "मीलों"
+   },
+   {
+    "clip": "c2",
+    "start": 4.0,
+    "avail": 4.0,
+    "line": 3
+   },
+   {
+    "clip": "n3",
+    "start": 0.0,
+    "word": "हर"
+   },
+   {
+    "clip": "c3",
+    "start": 0.0,
+    "avail": 4.0,
+    "word": "पहला"
+   },
+   {
+    "clip": "c3",
+    "start": 4.0,
+    "avail": 4.0,
+    "word": "जैसे"
+   },
+   {
+    "clip": "c4",
+    "start": 0.0,
+    "avail": 4.0,
+    "word": "वैसे"
+   },
+   {
+    "clip": "c4",
+    "start": 4.0,
+    "avail": 4.0,
+    "word": "पूंछ"
+   },
+   {
+    "clip": "c5",
+    "start": 0.0,
+    "avail": 4.0,
+    "word": "लेकिन"
+   },
+   {
+    "clip": "c5",
+    "start": 4.0,
+    "avail": 4.0,
+    "word": "तांबे"
+   },
+   {
+    "clip": "c6",
+    "start": 0.0,
+    "avail": 4.0,
+    "word": "तीसरा"
+   },
+   {
+    "clip": "n4",
+    "start": 0.0,
+    "word": "यानी"
+   },
+   {
+    "clip": "c6",
+    "start": 4.0,
+    "avail": 4.0,
+    "word": "ऐसी"
+   }
+  ],
+  "tail": 1.0
  },
- "_about_trim": "8 Dec 2026: cut from 223 to ~150 words so 6 Flow clips (48 s) carry it at real speed, no slow motion"
+ "_about_trim": "8 Dec 2026: cut from 223 to ~150 words so 6 Flow clips (48 s) carry it at real speed, no slow motion",
+ "_about_segments": "8 Dec 2026 (owner: 'correct stuff during correct words'): cuts on spoken words; 4 extra one-scene clips (n1-n4) for the lines longer than their shot"
 }
