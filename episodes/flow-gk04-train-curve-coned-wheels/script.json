@@ -6,15 +6,15 @@
  "build": "manual",
  "_about": "Flow Short written by studio/flow_writer.py (owner, 8 Dec 2026): the owner makes the clips in Google Flow and the voice in AI Studio, uploads them on the Flow Shorts page, it packages itself",
  "title": "ट्रेन तेज़ मोड़ पर पटरी से उतरती क्यों नहीं? बिना Steering का राज़ 😱",
- "fact": "Train wheels are coned (Indian Railways uses a 1-in-20 tread taper), so on a curve the outer wheel rolls on a larger diameter and steers the train by itself, helped by cant (outer rail raised up to 165 mm on broad gauge) and check rails on sharp curves (Indian Railways Permanent Way Manual; standard railway wheel-rail dynamics).",
- "cast": "an Indian railway engineer: a man in his 40s, short black hair, trimmed black moustache, white hard hat, bright orange hi-vis vest over a light blue full-sleeve shirt, dark grey trousers; the train: a long blue-and-white Indian passenger train with an orange-and-white electric locomotive, no visible numbers or writing",
+ "fact": "Train wheels are coned (Indian Railways uses a 1-in-20 tread taper), so on gentle curves the outer wheel rolls on a larger diameter and steers the wheelset by itself, while on sharp curves the flange presses the outer rail, helped by cant (outer rail raised, typically up to 165 mm on broad gauge) and check rails on very sharp curves and bridges (Indian Railways Permanent Way Manual; standard wheel-rail dynamics).",
+ "cast": "A 35-year-old Indian male railway engineer with medium-brown skin, short black hair, a neat black moustache, an orange hi-vis vest over a light blue full-sleeve shirt, khaki trousers and a plain white hard hat.",
  "check": {
   "ok": true,
   "why": "",
-  "score": 8,
-  "weak": "The middle is dense for one listen: Flange, Conical, Cant and Check Rail come one after another, with several English terms and numbers. The line that the train leans in like a cyclist is also a loose picture, because cant tilts the track to balance the sideways force and the train does not really lean. Check rails are used only on very sharp curves, bridges and crossings, so calling them a third shield of every curve overstates them. Fix: say 'sharp curves par kabhi-kabhi' for the check rail, and trim the narration to cone, cant and one line on the check rail."
+  "score": 7,
+  "weak": "The 'तीन कवच' framing is muddled. Flange is introduced as a separate idea, so listeners hear four things (cone, cant, flange, check rail) while the count says three. The cant explanation (ट्रेन अंदर झुके) is also rushed, and the many English terms (Conical, Flange, Cant, Check Rail) are heavy for one listen. Fix: make it 'तीन कवच: ढलान वाले पहिये, ऊँची बाहरी पटरी (Cant), Flange + Check Rail', or drop the Check Rail as a 'shield' and end with the cone as the payoff. Facts: 1-in-20 taper, cant up to 165 mm on broad gauge, and check rails on sharp curves and bridges are all consistent with Indian Railways practice."
  },
- "written_at": "2026-12-08 07:10",
+ "written_at": "2026-12-08 08:16",
  "voice": {
   "description": "owner's AI Studio take (not Parler)"
  },
@@ -24,34 +24,31 @@
    "card": null,
    "shots": [
     {
-     "vo": "सोचो यार, सौ की स्पीड पर सामने तेज़ मोड़ आया, और ट्रेन में स्टीयरिंग ही नहीं! फिर ये पटरी से उतरती क्यों नहीं?"
+     "vo": "सोचो यार, सौ की स्पीड पर तेज़ मोड़, स्टीयरिंग नहीं! ट्रेन पटरी से उतरती क्यों नहीं?"
     },
     {
-     "vo": "सीधा साइंस तो कहेगा कि ट्रेन सीधी भागती रहे और मोड़ पर बाहर उछलकर गिर जाए।"
+     "vo": "सीधा साइंस कहेगा, यहां का असली विलन Centrifugal Force ट्रेन को बाहर फेंक देगा।"
     },
     {
-     "vo": "बहुत से लोग सोचते हैं कि पहिये का अंदर वाला किनारा, यानी Flange, ट्रेन को पकड़कर रखता है।"
+     "vo": "बहुत से लोग सोचते हैं पहिये का किनारा, Flange, ट्रेन थामता है, पर हर बार नहीं!"
     },
     {
-     "vo": "पर ये गलत है क्योंकि Flange करीब तीन सेंटीमीटर ऊँचा है, और आम चाल में ये पटरी को छूता तक नहीं।"
+     "vo": "इस मौत के जाल से बचाने को इंजीनियरों ने बनाए तीन गुप्त कवच, पहला Conical Wheel।"
     },
     {
-     "vo": "यहां का असली विलन है Centrifugal Force, जो पूरी ट्रेन को मोड़ के बाहर धकेलता है।"
+     "vo": "जानते हो कैसे? पेपर कप लुढ़काओ, खुद मुड़ जाता है, क्योंकि एक सिरा मोटा है।"
     },
     {
-     "vo": "इस मौत के जाल से बचाने के लिए इंजीनियरों ने बनाए तीन गुप्त कवच, और पहला है Conical Wheel।"
+     "vo": "पहिये में यही ढलान है, हल्के मोड़ पर बाहरी पहिया मोटे हिस्से पर चलकर ट्रेन मोड़ता है।"
     },
     {
-     "vo": "ये आखिर काम कैसे करता है जानते हो? पहिया पेपर कप जैसा ढलान वाला है। मोड़ पर बाहर वाला पहिया मोटे हिस्से पर चलता है, अंदर वाला पतले पर, और ट्रेन खुद मुड़ जाती है।"
+     "vo": "दूसरा कवच Cant, बाहरी पटरी एक सौ पैंसठ मिलीमीटर तक ऊँची, ताकि ट्रेन अंदर झुके।"
     },
     {
-     "vo": "दूसरा कवच है Cant, बाहर वाली पटरी एक सौ पैंसठ मिलीमीटर तक ऊँची, ताकि ट्रेन साइकिल वाले की तरह अंदर झुक जाए।"
+     "vo": "लेकिन मान लो अगर मोड़ बहुत तीखा हो? तब Flange पटरी पकड़ता, और तीसरा कवच Check Rail।"
     },
     {
-     "vo": "लेकिन मान लो अगर मोड़ बहुत तीखा हो? तब आता है तीसरा कवच, Check Rail, अंदर की एक्स्ट्रा पटरी जो पहिये को चढ़ने ही नहीं देती।"
-    },
-    {
-     "vo": "यानी ट्रेन को कोई नहीं मोड़ता, उसका पहिया खुद मुड़ना जानता है।"
+     "vo": "यानी हल्के मोड़ पर ढलान, तीखे पर Flange और Check Rail।"
     },
     {
      "vo": "ऐसी और गज़ब बातें जानने के लिए सब्सक्राइब कर लो यार!"
@@ -72,70 +69,97 @@
    {
     "id": "c1",
     "label": "Train hits curve",
-    "prompt": "Vertical 9:16, photorealistic, cinematic documentary style, natural neutral colour, bright midday. Two shots with a hard cut between them.\n[0-4s] FPV drone shot racing low just ahead of a long blue-and-white Indian passenger train with an orange-and-white electric locomotive, no visible numbers or writing, speeding along a ballast track through green fields straight into a sharp curve; the camera swings around the bend with the locomotive leaning into it.\n[4-8s] Hard cut to a fast tracking side shot at wheel height as the train thunders through the curve, steel wheels blurring past on the rails, gravel shaking, sparks of sunlight glinting off the rail top.\nAmbient sound only: roaring train, rhythmic clatter of wheels over rail joints, wind rush, gravel rattling. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic, cinematic documentary style, natural neutral colour, bright late morning. An Indian Railways blue passenger train with plain unlettered coaches races at full speed into a sharp curve through green Western Ghats hills in India, an FPV drone flying low just ahead of the locomotive and banking hard into the bend with it, rails gleaming, gravel ballast blurring past. Ambient sound only: roaring locomotive, rail clatter, rushing wind. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
-     0,
-     1
+     0
     ]
    },
    {
     "id": "c2",
-    "label": "Flange myth close-up",
-    "prompt": "Vertical 9:16, photorealistic, cinematic documentary style, natural neutral colour, morning. Two shots with a hard cut between them.\n[0-4s] Fast push-in on a stationary train wheel in a railway yard; an Indian railway engineer, a man in his 40s, short black hair, trimmed black moustache, white hard hat, bright orange hi-vis vest over a light blue full-sleeve shirt, dark grey trousers, crouches and runs his gloved finger along the raised inner rim (flange) of the steel wheel.\n[4-8s] Hard cut to a macro tracking shot alongside a rolling train wheel on a straight rail, the shiny tread riding on the rail top with a clear gap between the flange and the side of the rail, the camera gliding at the same speed.\nAmbient sound only: distant train horn, steel wheel rumbling on rail, yard machinery hum, birds. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Coaches sway outward",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic, cinematic documentary style, natural neutral colour, afternoon. A long Indian Railways blue passenger train with plain unlettered coaches sweeps fast around a tight curve on an embankment in rural Maharashtra, India, the coaches visibly swaying toward the outside of the bend, dust whipping off the ballast, the camera orbiting fast around the curve from a low aerial angle. Ambient sound only: wheel screech, rattling coaches, wind gusts. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
-     2,
-     3
+     1
     ]
    },
    {
     "id": "c3",
-    "label": "Force pushes outward",
-    "prompt": "Vertical 9:16, photorealistic, cinematic documentary style, natural neutral colour, late afternoon. Two shots with a hard cut between them.\n[0-4s] Fast crane shot rising over a sharp railway curve on a hillside as a long blue-and-white Indian passenger train with an orange-and-white electric locomotive, no visible numbers or writing, sweeps through the bend at speed, the coaches swaying toward the outside of the curve.\n[4-8s] Hard cut to a quick orbit around an Indian railway engineer, a man in his 40s, short black hair, trimmed black moustache, white hard hat, bright orange hi-vis vest over a light blue full-sleeve shirt, dark grey trousers, standing beside the curved track and pointing firmly at the wheels of a parked coach.\nAmbient sound only: train rumble fading, wheel screech on the curve, wind on the hillside, gravel crunch underfoot. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Flange macro gap",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic, cinematic documentary style, natural neutral colour, daylight. Extreme macro tracking shot running alongside a moving steel train wheel on an Indian Railways track, the raised inner rim of the wheel spinning just beside the inner edge of the rail head with a clear thin gap of daylight between them, sparks of sunlight on polished steel, the camera gliding fast at wheel height. Ambient sound only: rolling steel hum, rhythmic rail joints. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
-     4,
-     5
+     2
     ]
    },
    {
     "id": "c4",
-    "label": "Conical wheel cutaway",
-    "prompt": "Vertical 9:16, photorealistic, cinematic documentary style, natural neutral colour, daytime. Two shots with a hard cut between them.\n[0-4s] Fast tracking close-up of a paper cup rolling on a wooden table, curving around in a tight circle on its own because its wide end and narrow end roll at different speeds, the camera whipping around with it.\n[4-8s] Hard cut to a clean cutaway view from the front of a train axle on a curving track: two tapered steel wheels on one axle, the outer wheel shifting to ride on its wider part and the inner wheel on its narrower part, the axle steering smoothly into the curve as the camera pushes in.\nAmbient sound only: cup rolling on wood, then deep steel-on-steel rolling hum and faint rail creak. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Engineer points wheelset",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic, cinematic documentary style, natural neutral colour, daytime inside a bright Indian Railways workshop shed. A 35-year-old Indian male railway engineer with medium-brown skin, short black hair, a neat black moustache, an orange hi-vis vest over a light blue full-sleeve shirt, khaki trousers and a plain white hard hat stands beside a huge bare steel train wheelset on a stand and points firmly at the sloped wheel tread, the camera pushing in fast from wide to the wheel. Ambient sound only: workshop clanks, distant grinder, overhead crane hum. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "lines": [
+     3
+    ]
+   },
+   {
+    "id": "c5",
+    "label": "Paper cup rolls",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic, cinematic documentary style, natural neutral colour, daytime. On a steel workbench in an Indian railway workshop, the brown hands of an Indian man in a light blue full-sleeve shirt cuff give a plain white unprinted paper cup a push on its side, and it rolls in a quick curving arc around its narrow end, the macro camera tracking low and fast beside the rolling cup. Ambient sound only: soft paper rolling on steel, faint workshop hum. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "lines": [
+     4
+    ]
+   },
+   {
+    "id": "c6",
+    "label": "Coned wheels on curve",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic, cinematic documentary style, natural neutral colour, morning. Low close tracking shot moving alongside the bogie of an Indian Railways passenger coach as it rolls through a gentle curve in India, both sloped steel wheels and the axle large in frame, the outer wheel riding on the thick part of its tread near the rim and the whole wheelset smoothly turning into the bend by itself, the camera racing beside it. Ambient sound only: steady wheel rumble, soft rail squeal, rattling bogie springs. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "lines": [
+     5
+    ]
+   },
+   {
+    "id": "c7",
+    "label": "Raised outer rail",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic, cinematic documentary style, natural neutral colour, golden late afternoon. Ground-level shot along a curved Indian Railways broad-gauge track where the outer rail sits visibly higher than the inner rail, an Indian Railways blue passenger train with plain unlettered coaches thundering through the bend leaning inward, the camera craning up fast from the rails to reveal the tilted train. Ambient sound only: thundering wheels, wind blast, ballast crunch. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      6
     ]
    },
    {
-    "id": "c5",
-    "label": "Cant tilts track",
-    "prompt": "Vertical 9:16, photorealistic, cinematic documentary style, natural neutral colour, golden hour. Two shots with a hard cut between them.\n[0-4s] Fast low push-in along a banked railway curve, the outer rail visibly higher than the inner rail; an Indian railway engineer, a man in his 40s, short black hair, trimmed black moustache, white hard hat, bright orange hi-vis vest over a light blue full-sleeve shirt, dark grey trousers, places a long spirit level across both rails and the bubble slides to one side.\n[4-8s] Hard cut to a dynamic head-on tracking shot as a long blue-and-white Indian passenger train with an orange-and-white electric locomotive, no visible numbers or writing, leans inward through the banked curve like a cyclist taking a turn.\nAmbient sound only: metal level clinking on rail, approaching train roar, wheels humming, wind gust. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "id": "c8",
+    "label": "Check rail sharp curve",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic, cinematic documentary style, natural neutral colour, overcast daytime. A very sharp curve of Indian Railways track on a steel girder bridge over a river in India, with an extra guard rail laid close inside the inner running rail, the camera pushing in fast at rail height as heavy steel train wheels roll past at speed, the wheel rim pressing against the outer rail and the extra inner rail holding the wheel in line. Ambient sound only: loud flange squeal, bridge girders booming, river rushing below. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      7
     ]
    },
    {
-    "id": "c6",
-    "label": "Check rail payoff",
-    "prompt": "Vertical 9:16, photorealistic, cinematic documentary style, natural neutral colour, early evening. Two shots with a hard cut between them.\n[0-4s] Fast macro tracking shot along a very sharp railway curve showing an extra steel rail bolted close beside the inner running rail, a train wheel's back edge sliding snugly against it as the wheel rolls past.\n[4-8s] Hard cut to a sweeping FPV drone shot pulling back and up as a long blue-and-white Indian passenger train with an orange-and-white electric locomotive, no visible numbers or writing, glides safely around a tight mountain curve, an Indian railway engineer, a man in his 40s, short black hair, trimmed black moustache, white hard hat, bright orange hi-vis vest over a light blue full-sleeve shirt, dark grey trousers, watching from beside the track as it passes.\nAmbient sound only: steel grinding softly against steel, train horn echoing in the hills, wheels clattering, wind. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "id": "c9",
+    "label": "Train conquers curve",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic, cinematic documentary style, natural neutral colour, early evening. A long Indian Railways blue passenger train with plain unlettered coaches sweeps safely around a big horseshoe curve along a hillside in the Indian Western Ghats, every coach tracking perfectly on the rails, a drone craning up and back fast to reveal the whole curve and green valley. Ambient sound only: rolling train rumble echoing in the valley, birds, wind. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
-     8,
-     9,
-     10
+     8
+    ]
+   },
+   {
+    "id": "c10",
+    "label": "Engineer thumbs up",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic, cinematic documentary style, natural neutral colour, golden sunset. A 35-year-old Indian male railway engineer with medium-brown skin, short black hair, a neat black moustache, an orange hi-vis vest over a light blue full-sleeve shirt, khaki trousers and a plain white hard hat stands safely beside a curved Indian Railways track, smiling and giving a confident thumbs-up as a blue passenger train with plain unlettered coaches rushes past behind him, the camera orbiting fast around him. Ambient sound only: train whoosh, rail clatter, evening wind. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "lines": [
+     9
     ]
    }
   ],
   "captions": false,
   "cta": false,
-  "description": "ट्रेन में कोई स्टीयरिंग नहीं होता, फिर भी वो तेज़ मोड़ पर पटरी से नहीं उतरती। असली राज़ है Conical Wheel: पहिये ढलान वाले होते हैं (भारतीय रेलवे में 1:20 टेपर), इसलिए मोड़ पर बाहर वाला पहिया बड़े घेरे पर और अंदर वाला छोटे घेरे पर चलता है और ट्रेन खुद मुड़ जाती है। साथ में Cant, यानी बाहर वाली पटरी ब्रॉड गेज पर 165 मिलीमीटर तक ऊँची रखी जाती है, और बहुत तीखे मोड़ों पर Check Rail पहिये को चढ़ने से रोकती है। Flange सिर्फ़ आख़िरी सुरक्षा है, असली काम पहिये का आकार करता है।\n#shorts #shortsfeed #indianrailways #gazabkyun #facts",
+  "description": "ट्रेन में स्टीयरिंग नहीं होता, फिर भी वो मोड़ पर कैसे मुड़ती है? राज़ है Conical Wheel: भारतीय रेल के पहियों की सतह पर एक-बटा-बीस का ढलान होता है, तो हल्के मोड़ पर बाहरी पहिया मोटे हिस्से पर चलकर ज़्यादा दूरी तय करता है और ट्रेन खुद मुड़ जाती है। तीखे मोड़ पर पहिये का Flange बाहरी पटरी से सटकर गाइड करता है। साथ में Cant यानी बाहरी पटरी आम तौर पर 165 mm तक ऊँची रखी जाती है, और बहुत तीखे मोड़ों व पुलों पर Check Rail लगती है।\n#shorts #shortsfeed #indianrailways #गज़बक्यों #trainfacts",
   "tags": [
-   "ट्रेन पटरी से क्यों नहीं उतरती",
+   "ट्रेन मोड़ पर कैसे मुड़ती है",
    "ट्रेन का पहिया",
-   "भारतीय रेलवे फैक्ट्स",
-   "रेलवे इंजीनियरिंग",
-   "train wheel science",
-   "conical wheel train",
-   "railway cant curve",
-   "indian railways facts hindi"
+   "भारतीय रेल तथ्य",
+   "पटरी से क्यों नहीं उतरती",
+   "train wheel conical",
+   "how train turns without steering",
+   "railway cant explained",
+   "train facts hindi"
   ],
-  "comment": "आपने कभी ट्रेन के पहिये को ध्यान से देखा था कि वो ढलान वाला है? हाँ या ना 👇"
+  "comment": "आपने कभी ट्रेन के पहिये को पास से देखा है? हाँ या ना? 👇"
  }
 }
