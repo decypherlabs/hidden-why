@@ -1375,6 +1375,29 @@ GRADES = {"cross-process": "eq=contrast=1.1:saturation=1.08,hue=h=-12",
 WORDS = {}  # painting key ("12", "12-2") -> its words (shot "words" in the script, or the "paint_from" episode's)
 
 
+def pixabay_fresh(ph):
+    """A Pixabay photo's download link, asked for again at build time. Its "pixabay.com/get/..." links expire within a
+    day, so a build after that got HTTP 400 for every photo (gk-50, 10 Dec 2026: 32 of 33 photos lost, each shown as a
+    card of its line's first words). The id comes from the pick ("pixabay_id") or the end of its page link."""
+    import re
+    import urllib.parse
+    import urllib.request
+    src = ph.get("src") or ""
+    key = os.environ.get("PIXABAY_KEY", "")
+    if "pixabay.com" not in src or not key:
+        return src
+    pid = ph.get("pixabay_id") or (re.search(r"-(\d+)/?$", ph.get("page") or "") or [None, None])[1]
+    if not pid:
+        return src
+    try:
+        u = "https://pixabay.com/api/?" + urllib.parse.urlencode({"key": key, "id": pid})
+        h = json.loads(urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"}), timeout=30).read())["hits"][0]
+        return h.get("largeImageURL") or h.get("webformatURL") or src
+    except Exception as e:  # noqa: BLE001 - the stored link is tried as it is
+        print(f"  pixabay {pid}: {e}", flush=True)
+        return src
+
+
 def photos_in(script, out):
     """Real photographs (studio/real_pictures.py, 13 Nov 2026) become the shot's picture file before the edit: downloaded,
     composed to 16:9 (a photo far from it sits whole on a blurred, dimmed copy of itself) and saved as shot-NN.png, so
@@ -1396,7 +1419,7 @@ def photos_in(script, out):
                     im = Image.open(Path(__file__).resolve().parent.parent / ph["file"]).convert("RGB")
                 else:
                     data = urllib.request.urlopen(urllib.request.Request(
-                        ph["src"], headers={"User-Agent": "EvolveBetterStudio/1.0 (decypherlabs.io@gmail.com)"}), timeout=60).read()
+                        pixabay_fresh(ph), headers={"User-Agent": "EvolveBetterStudio/1.0 (decypherlabs.io@gmail.com)"}), timeout=60).read()
                     im = Image.open(io.BytesIO(data)).convert("RGB")
                 tw, th = 2400, 1350
                 ar = im.width / im.height
@@ -1420,6 +1443,24 @@ def photos_in(script, out):
             except Exception as e:  # noqa: BLE001
                 print(f"  photo {n}: {e}", flush=True)
 
+
+
+MISSING = []  # shots shown with a neighbour's picture (stand_in)
+
+
+def stand_in(out, n, s):
+    """The nearest real picture for a shot whose own is missing: the shot before, then after, up to 4 away. A card with
+    the line's first five words read as random text on screen (owner, 10 Dec 2026: gk-50 had 32 of them). Too many
+    missing pictures fails the build instead of shipping a video of repeats."""
+    MISSING.append(n)
+    print(f"  shot {n}: own picture missing, a neighbour's stands in", flush=True)
+    for k in (-1, 1, -2, 2, -3, 3, -4, 4):
+        f = Path(out) / f"shot-{n + k:02d}.png"
+        if n + k > 0 and f.exists():
+            img = paint_read(str(f))
+            if img is not None:
+                return img
+    return card(s.get("title") or " ")  # nothing near: the brand's plain card, no words from the line
 
 
 def paint_read(f):
@@ -1670,7 +1711,7 @@ def main(script_path, out_dir):
             d = vo[f"{n:02d}"] + BREATH
             if s.get("clip") and not short:  # a stock clip picked for this line; a failed download shows the line as a card
                 cp = out / "clips" / f"{n:02d}.mp4"
-                vis = Footage(cp, d) if cp.exists() else Still(card(s.get("title") or " ".join(s["vo"].split()[:5])))
+                vis = Footage(cp, d) if cp.exists() else Shot(stand_in(out, n, s), "pull")
             elif s.get("diagram") and s["diagram"] not in DIAGRAMS:  # a diagram this builder doesn't have (old scripts,
                 # 14 Nov 2026: ep 13's "gut_two_doors" failed the build): its line shown as a card instead
                 vis = Still(card(s.get("title") or " ".join(s["vo"].split()[:5])))
@@ -1686,8 +1727,8 @@ def main(script_path, out_dir):
                 src = s.get("from")  # an episode's own painting (Logos & Legends Shorts from a long-form, 8 Nov 2026)
                 img = paint_read(str(out / (f"shot-{int(src.split('-')[0]):02d}{'-' + src.split('-')[1] if '-' in src else ''}.png"
                                             if src else f"shot-{n:02d}.png")))
-                if img is None:  # a painting missing from the release: its line shown as a card, not a failed build
-                    img = card(s.get("title") or " ".join(s["vo"].split()[:5]))
+                if img is None:  # a picture missing (failed photo download, painting not in the release): the nearest
+                    img = stand_in(out, n, s)  # real picture, never a card of the line's first words (owner, 10 Dec 2026)
                 if s.get("overlay"):  # science drawn onto the painting (a crack, a hole) where SDXL can't
                     img = bgr(OVERLAYS[s["overlay"]](Image.fromarray(cv2.cvtColor(img, cv2.COLOR_BGR2RGB))))
                 parts = 3 if d > 5.4 else 2 if d > 2.6 else 1
@@ -1776,6 +1817,8 @@ def main(script_path, out_dir):
                 # 15 Nov 2026; a "late_intro" episode's first minute had none since 13 Nov)
                 caps += Captions.for_shot(s.get("caption") or s["vo"], t + 0.15, vo[f"{n:02d}"], size=7)
             t += d
+    if len(MISSING) > max(4, n // 12):  # a whole batch lost (expired links, a broken release): no video of repeats
+        sys.exit(f"{len(MISSING)} of {n} shots have no picture of their own ({MISSING[:20]}): build stopped")
     if short:  # no end screen: Shorts loop back to the start
         total = t
     elif K.B.get("end_screen_s"):  # a full end screen with spaces for YouTube's elements (LL, 8 Nov 2026)
