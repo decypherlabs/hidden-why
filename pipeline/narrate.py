@@ -7,6 +7,7 @@ Writes vo-NN.wav per shot (24 kHz mono) and vo.json ({"NN": seconds}). English p
 espeak-ng: misaki's default English G2P loads spaCy, which crashes on load on these runners.
 """
 import json
+import re
 import os
 import subprocess
 import sys
@@ -43,6 +44,34 @@ def heard_ok(model, x, text, lang="hi"):
     segs, _ = model.transcribe(a, language=lang, beam_size=1, vad_filter=False)
     got = "".join(x.text for x in segs)
     return difflib.SequenceMatcher(None, norm(text), norm(got)).ratio(), got.strip()
+
+
+def extra_speech(text, got):
+    """Why the take says MORE than the line, or None (owner, 10 Dec 2026, gk-47: Parler said "इंजन में जमा होता रहता है?
+    हवा में निकल जाता है?" twice and "एयर एयर"; the similarity score was 0.76, over the 0.55 floor, so it went out).
+    A phrase of 3+ words heard more often than written, a word said twice in a row that the line doesn't repeat, or
+    a fifth more speech than the line holds."""
+    import re
+    from collections import Counter
+    import unicodedata
+    w = lambda t: [x for x in re.split(r"[\s.,।॥!?…'\"\-–—:;()\[\]]+", unicodedata.normalize("NFC", t).replace("़", "")
+                                       .replace("ँ", "ं")) if x]  # nukta/chandrabindu: Whisper and the script spell them differently
+    a, b = w(text), w(got)
+    if not b:
+        return None
+    for n in (5, 4, 3):
+        ca, cb = Counter(tuple(a[i:i + n]) for i in range(len(a) - n + 1)), Counter(tuple(b[i:i + n]) for i in range(len(b) - n + 1))
+        rep = [g for g, k in cb.items() if k > max(1, ca.get(g, 0))]
+        if rep:
+            return "repeated: " + " ".join(rep[0])
+    pairs = Counter(zip(a, a[1:]))
+    for x, y in zip(b, b[1:]):
+        if x == y and len(x) > 1 and not pairs.get((x, y)):
+            return f"stutter: {x} {x}"
+    letters = lambda t: len(re.sub(r"[\s.,।॥!?…'\"\-–—:;()\[\]0-9]+", "", t))
+    if letters(got) > 1.2 * letters(text) + 8:
+        return f"too long: heard {letters(got)} letters for {letters(text)}"
+    return None
 
 
 def pace_ok(x, text):
@@ -148,20 +177,44 @@ def parler(script, out, v):
                 x = np.concatenate([np.concatenate([say(t, seed, float(conf.get("verse_tempo", 0.85)) if verse else None, cut=True),
                                                     np.zeros(int(pause * SR), np.float32)])
                                     for t, verse, pause in parts]).astype(np.float32)
-            score, got = 1.0, ""
+            score, got, extra = 1.0, "", None
             if ear is not None:
                 try:
                     score, got = heard_ok(ear, x, text)
+                    extra = extra_speech(text, got)
                 except Exception as e:  # noqa: BLE001 - the check never stops the narration
                     print(f"voice check off: {e}", flush=True)
                     ear = None
-            score = score if pace_ok(x, text) else min(score, 0.3)
+            score = score if pace_ok(x, text) and not extra else min(score, 0.3)
             if best is None or score > best[0]:
-                best = (score, x, got, seed)
+                best = (score, x, got, seed, extra)
             if score >= floor:
                 break
-        score, x, got, seed = best
-        check[f"{n:02d}"] = {"score": round(score, 2), "seed": seed, **({"heard": got} if score < floor else {})}
+        if best[0] < floor and ear is not None and len(say_parts := [t for t in re.split(r"(?<=[।?!])\s+", text.strip()) if t.strip()]) > 1:
+            # every whole-line take failed (a long line is where Parler loops): sentence by sentence, each heard back
+            xs, ok = [], True
+            for t in say_parts:
+                pb = None
+                for seed in SEEDS:
+                    y = say(t, seed, cut=True)
+                    sc_, got_ = heard_ok(ear, y, t)
+                    ex_ = extra_speech(t, got_)
+                    sc_ = sc_ if pace_ok(y, t) and not ex_ else min(sc_, 0.3)
+                    if pb is None or sc_ > pb[0]:
+                        pb = (sc_, y)
+                    if sc_ >= floor:
+                        break
+                ok = ok and pb[0] >= floor
+                xs += [pb[1], np.zeros(int(0.18 * SR), np.float32)]
+            y = np.concatenate(xs[:-1]).astype(np.float32)
+            sc_, got_ = heard_ok(ear, y, text)
+            ex_ = extra_speech(text, got_)
+            if ok and not ex_:
+                best = (max(sc_, floor), y, got_, "sentences", None)
+                print(f"  vo {n:02d}: voiced sentence by sentence after {len(SEEDS)} failed takes", flush=True)
+        score, x, got, seed, extra = best
+        check[f"{n:02d}"] = {"score": round(score, 2), "seed": seed, **({"heard": got} if score < floor else {}),
+                             **({"extra": extra} if extra and score < floor else {})}
         if score < floor:
             print(f"  vo {n:02d}: still unclear after {len(SEEDS)} takes ({score:.2f}): heard {got!r}", flush=True)
         sf.write(out / f"vo-{n:02d}.wav", x, SR)
