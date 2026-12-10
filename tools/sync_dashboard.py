@@ -28,6 +28,47 @@ import fetch as F  # noqa: E402
 VIDEOS = RB / "videos" / "hidden-why"
 
 
+
+GK_PLAYLIST = "https://www.youtube.com/playlist?list=PLcFcQJEyr2R4"  # Indian Railways के छिपे राज़ (studio/gk_playlist.py)
+GK_SUB = "https://www.youtube.com/@gazabkyun?sub_confirmation=1"
+_HASHLINE = re.compile(r"^(#\S+\s*)+$")
+
+
+def _keyword_list(block):
+    """A bare list of search phrases ('a | b | c', 'a, b, c, d'): keyword stuffing to YouTube, a low vidIQ score."""
+    t = block.strip()
+    return "\n" not in t and not re.search(r"[।?!]\s*$", t) and (t.count("|") >= 2 or t.count(",") >= 3) and len(t) < 400
+
+
+def gk_description(desc, y):
+    """A Gazab Kyun long-form description in the order vidIQ scored well (owner, 10 Dec 2026: gk-47's ranked 67 with
+    two keyword lists and 14 hashtags, half of them repeats): the story paragraphs, chapters, the series playlist
+    (railway videos) and subscribe links, sources, photo credits, then 3 hashtags. Keywords live in the sentences and
+    the tags, never as a list. Idempotent: run again on its own output it changes nothing."""
+    blocks = [b.strip() for b in desc.replace("\r", "").split("\n\n") if b.strip()]
+    tags, keep = [], []
+    for b in blocks:
+        if all(_HASHLINE.match(ln.strip()) for ln in b.split("\n")):
+            tags += b.split()
+        elif _keyword_list(b) or GK_SUB in b or GK_PLAYLIST in b:
+            continue
+        else:
+            keep.append(b)
+    seen, hashes = set(), []
+    for h in tags:
+        if h.lower() not in seen and h.lower() != "#gazabkyun":
+            seen.add(h.lower())
+            hashes.append(h)
+    hashes = hashes[:2] + ["#GazabKyun"]
+    head = [b for b in keep if not b.startswith(("⏱️", "स्रोत", "Photos:", "Footage:", "दृश्य AI"))]
+    chap = [b for b in keep if b.startswith("⏱️")]
+    tail = [b for b in keep if b.startswith(("स्रोत", "Photos:", "Footage:", "दृश्य AI"))]
+    text = f"{y.get('title', '')} {' '.join(y.get('tags') or [])}".lower()
+    rail = any(w in text for w in ("train", "rail", "ट्रेन", "रेल", "metro", "मेट्रो", "loco"))
+    links = ([f"🚆 Indian Railways के छिपे राज़, पूरी series: {GK_PLAYLIST}"] if rail else []) + \
+        [f"🔔 हर दिन एक नया राज़, subscribe करें: {GK_SUB}"]
+    return "\n\n".join(head + chap + ["\n".join(links)] + tail + [" ".join(hashes)])
+
 def niche(slug):
     """Hindi editions (episodes/<slug>-hi) belong to The Hidden Why Hindi's category, dk-* to Devlok Katha's
     (owner, 31 Oct 2026)."""
@@ -259,6 +300,8 @@ def import_episode(slug, src, day, status="done"):
         block = f"⏱️ CHAPTERS\n{chap}"
         meta["youtube"]["description"] = d.replace("{CHAPTERS}", chap) if "{CHAPTERS}" in d else \
             (d if "\n00:00 " in d else f"{d.rstrip()}\n\n{block}")
+    if not short and slug.startswith("gk-"):
+        meta["youtube"]["description"] = gk_description(meta["youtube"].get("description", ""), meta["youtube"])
     if (src / "thumb.jpg").exists():  # Shorts come without a cover
         (pdir / sub / f"{stem}.thumb.jpg").write_bytes((src / "thumb.jpg").read_bytes())
         meta.setdefault("selected", {})["thumbnail"] = 1
