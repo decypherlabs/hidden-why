@@ -1170,10 +1170,14 @@ def clips_in(script, out):
             n += 1
             cid = (s.get("clip") or {}).get("id")
             dest = Path(out) / "clips" / f"{n:02d}.mp4"
-            if not cid or dest.exists() or not key:
+            pfile = (s.get("clip") or {}).get("file")  # Pexels (primary since 10 Dec 2026): a direct, stable link
+            if not cid or dest.exists() or not (key or pfile):
                 continue
             dest.parent.mkdir(parents=True, exist_ok=True)
             try:
+                if pfile:
+                    dest.write_bytes(urllib.request.urlopen(urllib.request.Request(pfile, headers={"User-Agent": "Mozilla/5.0"}), timeout=180).read())
+                    continue
                 u = "https://pixabay.com/api/videos/?" + urllib.parse.urlencode({"key": key, "id": cid})
                 h = json.loads(urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"}), timeout=30).read())["hits"][0]
                 v = h["videos"].get("large") if (h["videos"].get("large") or {}).get("url") else h["videos"].get("medium")

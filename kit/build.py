@@ -134,6 +134,13 @@ def stock(shots, out):
             continue
         if x.get("clip"):  # the clip Claude picked for this line on the Mac (studio/kit_visuals.py): exactly that one
             try:
+                if x["clip"].get("file"):  # Pexels (primary since 10 Dec 2026): its direct HD link, no key needed
+                    with urllib.request.urlopen(urllib.request.Request(x["clip"]["file"], headers=UA), timeout=300) as r:
+                        dest.write_bytes(r.read())
+                    log[str(x["n"])] = {"source": "Pexels", "id": x["clip"]["id"], "page": x["clip"].get("page"),
+                                        "user": x["clip"].get("user", ""), "licence": "Pexels License", "query": "picked",
+                                        "tags": x["clip"].get("tags", "")}
+                    continue
                 u = "https://pixabay.com/api/videos/?" + urllib.parse.urlencode({"key": os.environ.get("PIXABAY_KEY", ""), "id": x["clip"]["id"]})
                 h = json.loads(urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=30).read())["hits"][0]
                 log[str(x["n"])] = {**fetch(h, dest), "query": "picked", "tags": h.get("tags", "")}
