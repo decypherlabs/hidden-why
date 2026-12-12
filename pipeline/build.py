@@ -2112,6 +2112,8 @@ def main(script_path, out_dir):
         amb = np.zeros_like(mix)
         for t0, p, off, secs, sp in flow_snd:
             a = clip_audio(p)
+            if Path(p).with_suffix(".speech").exists():  # the clip's sound has talk in it: kept for its effects, lower
+                a = a * 10 ** (float(K.B.get("flow_speech_db", -10)) / 20)
             seg = a[int(off * SR):int((off + secs) * SR)]
             if len(seg) < 2:
                 continue

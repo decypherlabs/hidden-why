@@ -67,7 +67,7 @@
  },
  "_about_logo_long": "owner, 12 Dec 2026: the logo on the whole long-form, over the Gemini/Veo mark of Flow clips (bottom right; same place as the Flow Shorts' logo at the same 1.5x scale). Move with right/bottom/size.",
  "flow_sound_db": -20,
- "_about_flow_sound_db": "the Flow clips' own sound under the narration, dB below the voice (12 Dec 2026). Lower to mute.",
+ "_about_flow_sound_db": "the Flow clips' own sound under the narration, dB below the voice (12 Dec 2026). Never muted: a clip with speech goes flow_speech_db lower still.",
  "narration": {
   "check_floor": 0.65
  },
@@ -75,5 +75,7 @@
  "chapter_style": "cinema",
  "_about_chapter_style": "owner, 12 Dec 2026: animated documentary chapter card (Ken Burns zoom over chapter's real first frame with bokeh + vignette, ghost numeral, gold CHAPTER eyebrow, ease-out Devanagari title, expanding gold rule) replacing flat static color background.",
  "crf": 17,
- "_about_crf": "owner, 12 Dec 2026: 2K Flow images must not lose detail: the final x264 encode at CRF 17 (was 20; lower = higher quality, bigger file)."
+ "_about_crf": "owner, 12 Dec 2026: 2K Flow images must not lose detail: the final x264 encode at CRF 17 (was 20; lower = higher quality, bigger file).",
+ "flow_speech_db": -10,
+ "_about_flow_speech_db": "owner, 12 Dec 2026: Flow clips are never muted (\"they've good sound effects\"); a clip whose sound has speech plays this many dB lower than the other clips."
 }
