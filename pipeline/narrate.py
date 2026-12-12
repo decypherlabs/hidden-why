@@ -68,7 +68,7 @@ def extra_speech(text, got):
             return "repeated: " + " ".join(rep[0])
     pairs = Counter(zip(a, a[1:]))
     for x, y in zip(b, b[1:]):
-        if x == y and len(x) > 1 and not pairs.get((x, y)):
+        if x == y and len(x) > 1 and not pairs.get((x, y)) and not x.isdigit():  # "10-10 मीटर" is said twice (gk-50)
             return f"stutter: {x} {x}"
     letters = lambda t: len(re.sub(r"[\s.,।॥!?…'\"\-–—:;()\[\]0-9]+", "", t))
     if letters(got) > 1.2 * letters(text) + 8:
