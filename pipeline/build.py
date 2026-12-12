@@ -583,6 +583,109 @@ def paper(sec=0.6, seed=17):
     return (x * np.sin(np.pi * np.linspace(0, 1, n)) ** 0.7).astype(np.float32)
 
 
+class CinemaCard:
+    """Broadcast-grade animated documentary chapter card (brand 'chapter_style': 'cinema', owner 12 Dec 2026):
+    slow Ken Burns zoom on the chapter's real first frame (Flow clip or painting) with soft bokeh + radial vignette,
+    ghosted chapter numeral, spaced gold eyebrow 'CHAPTER 02', smooth ease-out Devanagari title with drop shadow,
+    and an expanding gold accent rule."""
+
+    def __init__(self, title, num, bg_bgr=None):
+        from PIL import ImageFilter
+        self.title = title
+        self.num = num
+        if bg_bgr is not None:
+            base = Image.fromarray(cv2.cvtColor(bg_bgr, cv2.COLOR_BGR2RGB)).resize((W, H), Image.LANCZOS)
+            base = base.filter(ImageFilter.GaussianBlur(8))
+            # Darken smoothly with rich cinematic contrast so the real scene glows through
+            base = Image.blend(base, Image.new("RGB", (W, H), (8, 12, 20)), 0.56)
+        else:
+            base = Image.new("RGB", (W, H), (10, 16, 28))
+            g = Image.new("L", (W, H), 0)
+            ImageDraw.Draw(g).ellipse((W * 0.15, H * 0.05, W * 0.85, H * 0.95), fill=95)
+            base = Image.composite(Image.new("RGB", (W, H), (26, 42, 66)), base, g.filter(ImageFilter.GaussianBlur(180)))
+        # Subtle radial vignette
+        yy, xx = np.ogrid[:H, :W]
+        r2 = ((xx - W / 2) / (W * 0.58)) ** 2 + ((yy - H / 2) / (H * 0.58)) ** 2
+        vig = np.clip(1.0 - 0.52 * r2, 0.35, 1.0)[..., None].astype(np.float32)
+        arr = (np.asarray(base, dtype=np.float32) * vig).astype(np.uint8)
+        self.bg = cv2.cvtColor(arr, cv2.COLOR_RGB2BGR)
+
+        # Pre-render ghost numeral, eyebrow, and title layers with crisp Devanagari shaping + drop shadow
+        self.ghost = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        ImageDraw.Draw(self.ghost).text((W / 2, H / 2 - 10), f"{num:02d}", font=K.display(440), anchor="mm", fill=(255, 255, 255, 18))
+
+        self.eyebrow = Image.new("RGBA", (W, 90), (0, 0, 0, 0))
+        eb_txt = "  ".join(f"CHAPTER {num:02d}")
+        ImageDraw.Draw(self.eyebrow).text((W / 2, 45), eb_txt, font=K.body(26, "Bold"), anchor="mm", fill=K.YEL + (255,))
+
+        f = K.display(122)
+        d0 = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
+        while d0.textlength(title, font=f) > W * 0.78 and f.size > 54:
+            f = K.display(f.size - 4)
+        self.tw = d0.textlength(title, font=f)
+        self.t_layer = Image.new("RGBA", (W, 260), (0, 0, 0, 0))
+        sh = Image.new("L", (W, 260), 0)
+        ImageDraw.Draw(sh).text((W / 2, 134), title, font=f, anchor="mm", fill=220, stroke_width=3, stroke_fill=220)
+        self.t_layer.paste(Image.new("RGBA", (W, 260), (0, 0, 0, 255)), mask=sh.filter(ImageFilter.GaussianBlur(12)))
+        ImageDraw.Draw(self.t_layer).text((W / 2, 130), title, font=f, anchor="mm", fill=(250, 246, 238, 255))
+
+    def frame(self, u):
+        ease = lambda x: 1 - (1 - min(1.0, max(0.0, x))) ** 3
+        # Smooth Ken Burns zoom 1.00 -> 1.07
+        z = 1.0 + 0.07 * u
+        nw, nh = int(W * z), int(H * z)
+        x0, y0 = (nw - W) // 2, (nh - H) // 2
+        fr = cv2.resize(self.bg, (nw, nh), interpolation=cv2.INTER_LINEAR)[y0:y0 + H, x0:x0 + W].copy()
+
+        # Subtle ghost numeral
+        a_g = ease(u / 0.35)
+        if a_g > 0.01:
+            fr = _paste(fr, self.ghost, 0, 0, alpha=a_g)
+
+        # Eyebrow rises smoothly
+        a_eb = ease((u - 0.05) / 0.30)
+        if a_eb > 0.01:
+            y_eb = int(H / 2 - 140 + 18 * (1 - a_eb))
+            fr = _paste(fr, self.eyebrow, 0, y_eb, alpha=a_eb)
+
+        # Main Devanagari title rises smoothly
+        a_t = ease((u - 0.12) / 0.32)
+        if a_t > 0.01:
+            y_t = int(H / 2 - 110 + 28 * (1 - a_t))
+            fr = _paste(fr, self.t_layer, 0, y_t, alpha=a_t)
+
+        # Expanding sleek gold accent line
+        a_r = ease((u - 0.22) / 0.32)
+        if a_r > 0.01:
+            half = int(min(max(self.tw * 0.32, 140), 340) * a_r)
+            ry = H // 2 + 102
+            col = (K.YEL[2], K.YEL[1], K.YEL[0])  # RGB -> BGR
+            cv2.rectangle(fr, (W // 2 - half, ry), (W // 2 + half, ry + 4), col, -1)
+
+        # Clean fade in (first 8%) and fade out (last 10%)
+        fade = min(1.0, u / 0.08) * min(1.0, (1.0 - u) / 0.10)
+        if fade < 0.999:
+            fr = (fr.astype(np.float32) * max(0.0, fade)).astype(np.uint8)
+        return fr
+
+
+def _chapter_bg(out, n_next, flow_map):
+    """Grab the chapter's first real visual frame (Flow clip frame if uploaded, else shot painting/photo)."""
+    fl = flow_map.get(n_next)
+    if fl and Path(fl[1]).exists():
+        cap = cv2.VideoCapture(str(fl[1]))
+        ok, fr = cap.read()
+        cap.release()
+        if ok and fr is not None:
+            return fr
+    p = out / f"shot-{n_next:02d}.png"
+    if p.exists():
+        im = cv2.imread(str(p))
+        if im is not None:
+            return im
+    return None
+
+
 def film_card(title, num, first_shot):
     """A documentary chapter card (Logos & Legends, after The Quiet Story; brand "chapter_style": "film"): the
     chapter's first picture darkened and softened, "CHAPTER N" in small spaced gold capitals, the title large,
@@ -1768,6 +1871,12 @@ def main(script_path, out_dir):
                 num = len(chapters) - (1 if chapters[0][1] == "Intro" else 0)
                 items.append((t, 3.0, Shot(numbered_card(sec["card"], num), "push"), None, sec["id"]))
                 t += 3.0
+            elif K.B.get("chapter_style") == "cinema" and not short:
+                cards_at.append(t)
+                num = len(chapters) - (1 if chapters[0][1] == "Intro" else 0)
+                bg = _chapter_bg(out, n + 1, FLOW)
+                items.append((t, 2.4, CinemaCard(sec["card"], num, bg), None, sec["id"]))
+                t += 2.4
             elif K.B.get("chapter_style") == "film" and not short:
                 first = next((x for x in [out / f"shot-{n + 1:02d}.png"] if x.exists()), None)
                 cards_at.append(t)
@@ -2133,7 +2242,7 @@ def main(script_path, out_dir):
     ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}",
                            "-r", str(FPS), "-i", "-", "-i", str(out / "mix.wav"), "-map", "0:v", "-map", "1:a",
                            *(["-vf", GRADES[script["grade"]]] if script.get("grade") in GRADES else []),
-                           "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-tune", "film", "-pix_fmt", "yuv420p",
+                           "-c:v", "libx264", "-preset", "medium", "-crf", str(K.B.get("crf", 20)), "-tune", "film", "-pix_fmt", "yuv420p",
                            "-af", "loudnorm=I=-14:TP=-1.5:LRA=11",
                            "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(out / "video.mp4")],
                           stdin=subprocess.PIPE)

@@ -71,5 +71,9 @@
  "narration": {
   "check_floor": 0.65
  },
- "_about_narration_floor": "owner, 12 Dec 2026: \"narration super solid\": a take must be heard 65% like the line (was 0.55) or it is re-taken (pipeline/narrate.py); outside \"voice\", so approved narrations keep their hash."
+ "_about_narration_floor": "owner, 12 Dec 2026: \"narration super solid\": a take must be heard 65% like the line (was 0.55) or it is re-taken (pipeline/narrate.py); outside \"voice\", so approved narrations keep their hash.",
+ "chapter_style": "cinema",
+ "_about_chapter_style": "owner, 12 Dec 2026: animated documentary chapter card (Ken Burns zoom over chapter's real first frame with bokeh + vignette, ghost numeral, gold CHAPTER eyebrow, ease-out Devanagari title, expanding gold rule) replacing flat static color background.",
+ "crf": 17,
+ "_about_crf": "owner, 12 Dec 2026: 2K Flow images must not lose detail: the final x264 encode at CRF 17 (was 20; lower = higher quality, bigger file)."
 }
