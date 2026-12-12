@@ -1,0 +1,931 @@
+{
+ "slug": "gk-54-kavach-train-safety-system",
+ "format": "long",
+ "brand": "hidden-why-hindi",
+ "build": "github",
+ "lang": "hi",
+ "words_in_edit": true,
+ "approved": true,
+ "paint_hold": true,
+ "review": "auto",
+ "voice_review": true,
+ "title": "Kavach System कैसे काम करता है: एक ही पटरी पर दो ट्रेनें खुद कैसे रुक जाती हैं? 🚆",
+ "thumbnail": {
+  "text": "बिना ड्राइवर *ब्रेक*",
+  "plane": "Extreme low-angle dramatic daytime documentary photograph on a straight Indian Railways broad-gauge track: two gleaming Indian passenger trains facing each other head-on separated by a bright sunlit stretch of steel track, faint glowing red signal mast beside the rails, crisp white dust rising under braking wheels, neutral white balance, natural true-to-life colour, wide 16:9 composition, no text"
+ },
+ "music": {
+  "intense": [
+   "cold_open",
+   "ch4",
+   "ch5"
+  ],
+  "reflective": [
+   "ch1",
+   "ch2",
+   "outro"
+  ],
+  "epic": [
+   "ch3",
+   "ch6"
+  ]
+ },
+ "source": "Indian Railways (RDSO Specification RDSO/SPN/196/2020 Kavach 4.0), Ministry of Railways PIB releases, South Central Railway Kavach trial reports",
+ "journey_score": 9.2,
+ "sections": [
+  {
+   "id": "cold_open",
+   "card": null,
+   "shots": [
+    {
+     "vo": "आपकी एक्सप्रेस ट्रेन घने कोहरे में एक सौ तीस की रफ़्तार से दौड़ रही है।",
+     "prompt": "An Indian Railways red express train racing forward through thick morning mist on a broad-gauge mainline track in northern India, twin headlights cutting through pale white fog, steel overhead masts blurring past, cool natural daylight, wide shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "सामने लाल सिग्नल है, लेकिन कोहरे में इंजन के अंदर कुछ भी साफ़ नहीं दिखता।",
+     "prompt": "View from inside an Indian electric locomotive cab looking straight out through the wide windshield into dense white fog over wet steel tracks, a red trackside railway signal lamp barely glowing ahead in the mist, neutral overcast daylight, medium-wide shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "उसी पटरी पर कुछ किलोमीटर आगे दूसरी ट्रेन भी तेज़ी से आपकी तरफ़ आ रही है।",
+     "prompt": "A second Indian Railways electric locomotive hauling blue and red passenger coaches heading straight toward the camera on the exact same single steel track through misty Indian plains, bright headlights shining forward, cool natural daylight, telephoto compression wide shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "ड्राइवर ब्रेक तक नहीं छूता, फिर भी दोनों ट्रेनें सैकड़ों मीटर पहले अपने आप रुक जाती हैं।",
+     "prompt": "Two Indian Railways express trains stopped safely facing each other on the same straight broad-gauge track with a wide clear stretch of empty steel rails and crushed stone ballast between their front locomotives, crisp pale daylight, high aerial wide shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "कवच सिस्टम कैसे काम करता है कि एक ही पटरी पर दो ट्रेनें टकराती ही नहीं?",
+     "caption": "Kavach System कैसे काम करता है कि एक ही पटरी पर दो ट्रेनें टकराती ही नहीं?",
+     "prompt": "An Indian Railways locomotive nose stopped dead on steel rails beside a tall white steel railway communication tower under clear daylight sky, an Indian railway engineer in an orange hi-vis vest and white hard hat inspecting the tracks nearby, wide shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "बिना जीपीएस के ट्रेन को अपनी सटीक जगह मीटर तक कैसे पता चलती है?",
+     "caption": "बिना GPS के ट्रेन को अपनी सटीक जगह मीटर तक कैसे पता चलती है?",
+     "prompt": "Low macro view of a small rugged rectangular grey electronic RFID tag bolted directly onto the centre of a concrete railway sleeper between two gleaming steel rails on an Indian mainline, crushed granite ballast around it, crisp daylight, close-up, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "चार हज़ार टन की ट्रेन को खुद रोकने का फ़ैसला कौन सा कंप्यूटर लेता है?",
+     "prompt": "Inside a clean modern Indian railway equipment room, racks of industrial grey electronic safety computer cabinets with tiny green indicator lights and neat bundles of cables, an Indian male railway signal engineer in a light blue shirt checking connections, neutral bright fluorescent light, medium shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "और इस पूरे सिस्टम को भारत की हर पटरी पर लगाने में बरसों क्यों लग रहे हैं?",
+     "prompt": "A vast multi-track Indian railway junction yard seen from an elevated overbridge with dozens of curving steel tracks, overhead electric portals, and passenger trains crossing in bright midday daylight, wide shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "इसका पहला राज़ ट्रेन के ऊपर नहीं, बल्कि सीधे पटरी के नीचे छिपा है।",
+     "prompt": "Extreme low-angle shot looking right underneath the heavy steel undercarriage of an Indian electric locomotive parked over concrete sleepers, showing a flat metal antenna plate mounted between the steel wheels pointing down toward the centre of the track, crisp daylight, close-up, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    }
+   ]
+  },
+  {
+   "id": "ch1",
+   "card": "पटरी में छिपे टैग",
+   "shots": [
+    {
+     "vo": "अगर आप कवच वाली पटरी के बीच ध्यान से देखें, तो हर एक किलोमीटर पर एक छोटा डिब्बा लगा मिलेगा।",
+     "prompt": "An Indian railway track technician in an orange hi-vis vest and khaki trousers kneeling beside a broad-gauge track in India, bolting a compact grey weatherproof RFID tag onto the middle of a concrete sleeper between the rails, bright midday daylight, medium-wide shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "इसे आरएफ़आईडी टैग कहते हैं, और इसमें न कोई बैटरी होती है, न कोई बिजली का तार।",
+     "caption": "इसे RFID Tag कहते हैं, और इसमें न कोई बैटरी होती है, न कोई बिजली का तार।",
+     "prompt": "Clean close-up of a rugged sealed grey plastic-and-steel rectangular railway RFID transponder mounted flush on a grey concrete sleeper amidst sharp grey ballast stones, zero wires attached, bright natural daylight, macro shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "फिर ये बिना बिजली के काम कैसे करता है? ठीक वैसे ही जैसे टोल प्लाज़ा पर आपकी गाड़ी का फ़ास्टैग।",
+     "caption": "फिर ये बिना बिजली के काम कैसे करता है? ठीक वैसे ही जैसे टोल प्लाज़ा पर आपकी गाड़ी का FASTag।",
+     "prompt": "An Indian hatchback car passing briskly through a sunlit Indian highway toll lane as the white toll barrier lifts automatically, an overhead white electronic scanner box aimed at the car windshield, bright daylight, wide shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "इंजन के निचले हिस्से में एक रीडर लगा होता है जो लगातार नीचे रेडियो तरंगें भेजता रहता है।",
+     "prompt": "Low trackside view of a speeding Indian Railways electric locomotive bogie passing directly over a sleeper-mounted grey RFID tag, the flat metallic underframe reader antenna positioned centimetres above the sleeper centre, crisp daylight, close-up, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "जैसे ही इंजन एक सौ तीस की रफ़्तार पर टैग के ऊपर से गुज़रता है, टैग जागकर अपना पता बता देता है।",
+     "prompt": "A red-and-white Indian electric locomotive roaring over a concrete sleeper track at high speed, tiny gravel dust stirred up under the wheels, crisp midday sunlight, low tracking angle, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "टैग बताता है कि ये कौन सा किलोमीटर है, कौन सी पटरी है, और आगे सिग्नल कितनी दूर है।",
+     "prompt": "Long straight Indian broad-gauge railway line disappearing into the horizon with parallel tracks, overhead electric masts, and a distant three-aspect railway signal pole ahead, bright clear daylight, wide shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "अब सवाल उठता है, रेलवे ने इसके लिए आसान जीपीएस क्यों नहीं इस्तेमाल किया?",
+     "caption": "अब सवाल उठता है, रेलवे ने इसके लिए आसान GPS क्यों नहीं इस्तेमाल किया?",
+     "prompt": "Two parallel Indian broad-gauge railway tracks running side by side just a few metres apart across an open steel bridge over a river, two passenger trains passing close to each other in opposite directions, bright daylight, high wide shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "क्योंकि जीपीएस तीन से पाँच मीटर की ग़लती कर सकता है, और दो पटरियों के बीच फ़ासला ही पाँच मीटर होता है।",
+     "prompt": "Top-down vertical view from a foot overbridge showing two parallel Indian railway tracks running tightly side by side with steel sleepers and gravel between them, showing how narrow the spacing is between adjacent lines, crisp daylight, wide shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "इतना ही नहीं, सुरंग या घने स्टेशन की छत के नीचे जीपीएस सिग्नल गायब हो जाता है, पर टैग कभी नहीं चूकता।",
+     "prompt": "An Indian Railways passenger train entering a dark concrete hillside railway tunnel mouth in Maharashtra with steel tracks disappearing cleanly into the shadow, bright overcast daylight outside, wide shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "दो टैग के बीच की दूरी इंजन के पहिये पर लगे टैकोमीटर गिनते रहते हैं, जिससे हर मीटर का हिसाब सटीक रहता है।",
+     "prompt": "Close-up of a heavy steel locomotive axle end-cap fitted with a circular metallic speed-sensor tachometer housing and armoured conduit cable on an Indian Railways electric locomotive bogie, bright workshop daylight, close-up, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "लेकिन सिर्फ़ अपनी जगह जान लेना काफ़ी नहीं है, ट्रेन को ये भी पता होना चाहिए कि आगे रास्ता ख़ाली है या नहीं।",
+     "prompt": "An Indian Railways express train approaching a tall metal trackside signal gantry at a busy rural Indian station with tracks curving out of sight behind trees, crisp daylight, wide shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    }
+   ]
+  },
+  {
+   "id": "ch2",
+   "card": "स्टेशन का दिमाग़",
+   "shots": [
+    {
+     "vo": "इसके लिए हर रेलवे स्टेशन पर कवच का एक केंद्रीय कंप्यूटर लगाया जाता है, जिसे स्टेशन कवच कहते हैं।",
+     "prompt": "Inside a modern Indian Railways station relay and signalling room, neat rows of tall industrial steel computer racks with blinking green status LEDs, an Indian female railway signalling engineer in a light-blue formal shirt and ID lanyard inspecting a rack, bright neutral indoor lighting, medium shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "ये कंप्यूटर सीधे स्टेशन के इलेक्ट्रॉनिक इंटरलॉकिंग सिस्टम से जुड़ा होता है, जो हर सिग्नल और पटरी के काँटे चलाता है।",
+     "prompt": "An Indian station master in a crisp white Indian Railways uniform shirt seated at a clean modern signalling control desk inside a glass-walled cabin overlooking the railway tracks outside, neutral daylight coming through the windows, medium shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "स्टेशन की छत पर चालीस मीटर ऊँचा एक अलग रेडियो टावर खड़ा किया जाता है।",
+     "prompt": "A tall forty-metre galvanized steel lattice communication tower with white vertical UHF radio antennas mounted at its peak standing directly beside a clean Indian railway station building under a bright blue sky, wide upward angle, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "ये आम मोबाइल नेटवर्क नहीं, बल्कि रेलवे की अपनी सुरक्षित रेडियो फ्रीक्वेंसी होती है जो कभी जाम नहीं होती।",
+     "prompt": "Close-up of white vertical dipole radio antennas and shielded coaxial feeder cables clamped cleanly to the top steel lattice of a railway communication tower against crisp blue Indian sky, medium close-up, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "जैसे ही कोई ट्रेन स्टेशन के दायरे में आती है, इंजन का कंप्यूटर हर दो सेकंड में अपनी रिपोर्ट टावर को भेजता है।",
+     "prompt": "An Indian Railways electric locomotive speeding past a trackside steel communication tower on open Indian plains, dual short white whip antennas mounted cleanly on the locomotive's roof near the cab, bright daylight, wide tracking shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "रिपोर्ट में चार चीज़ें होती हैं: ट्रेन की सटीक जगह, उसकी रफ़्तार, उसकी दिशा, और उसके ब्रेक की हालत।",
+     "prompt": "Inside a modern Indian electric locomotive cab, a 36-year-old Indian loco pilot in a light-blue Indian Railways uniform shirt with his hand resting steadily on the throttle control desk, clean blank-faced digital display panel beside him, bright daylight through the front glass, medium shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "बदले में स्टेशन का कंप्यूटर ट्रेन को एक अनुमति भेजता है, जिसे मूवमेंट अथॉरिटी कहते हैं।",
+     "caption": "बदले में स्टेशन का कंप्यूटर ट्रेन को एक अनुमति भेजता है, जिसे Movement Authority कहते हैं।",
+     "prompt": "Wide view of a long straight Indian mainline railway corridor with green distant signals shining clearly ahead along empty steel tracks stretching between lush green fields, bright clear daylight, wide shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "इसका सीधा मतलब है कि आगे कितने किलोमीटर तक पटरी बिल्कुल सुरक्षित और ख़ाली है।",
+     "prompt": "Looking forward down an empty broad-gauge Indian railway track from an elevated bridge: steel rails gleaming in bright daylight, concrete sleepers neat in ballast, a glowing green signal aspect clear in the distance, wide shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "और यही जानकारी सीधे लोको पायलट के सामने लगी केबिन स्क्रीन पर चमकती रहती है।",
+     "prompt": "Over-the-shoulder view inside an Indian locomotive cab showing a 36-year-old Indian loco pilot in a light-blue uniform shirt looking ahead past a compact rugged dark metallic Driver Machine Interface console mounted beside the windshield, soft green indicator glow on its bezel, crisp daylight outside, medium close-up, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "यानी बाहर कितना भी घना कोहरा क्यों न हो, पायलट को अंदर ही पता चल जाता है कि अगला सिग्नल हरा है या लाल।",
+     "prompt": "Front view of a white-and-blue Indian electric locomotive pushing smoothly through heavy winter fog in Uttar Pradesh, bright twin beams lighting the misty tracks while the interior cab glows steadily behind the windshield, cool winter morning daylight, wide shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "लेकिन अगर पायलट केबिन की चेतावनी भी अनदेखी कर दे, तब असली जादू शुरू होता है।",
+     "prompt": "Tight close-up on the heavy brass pneumatic brake lever inside an Indian electric locomotive cab sitting untouched in its running position while misty steel tracks rush rapidly past the front windshield, cool overcast daylight, close-up, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    }
+   ]
+  },
+  {
+   "id": "ch3",
+   "card": "अदृश्य ब्रेकिंग ग्राफ़",
+   "shots": [
+    {
+     "vo": "चार हज़ार टन की ट्रेन कोई कार नहीं है जो पचास मीटर में रुक जाए।",
+     "prompt": "A massive twenty-four-coach Indian Railways red LHB express train speeding across open flat plains of central India, the entire half-kilometre length of heavy steel coaches visible in bright midday daylight, wide aerial shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "एक सौ तीस की रफ़्तार पर पूरी ट्रेन को रुकने के लिए लगभग एक किलोमीटर की दूरी चाहिए।",
+     "prompt": "Long perspective shot along a dead-straight Indian mainline track stretching a full kilometre ahead with an express train speeding far down the line, overhead electric portals repeating into the distance, crisp daylight, wide shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "इसलिए कवच सिर्फ़ सिग्नल नहीं देखता, वो हर सेकंड एक अदृश्य ब्रेकिंग कर्व बनाता रहता है।",
+     "caption": "इसलिए Kavach सिर्फ़ सिग्नल नहीं देखता, वो हर सेकंड एक अदृश्य Braking Curve बनाता रहता है।",
+     "prompt": "Low side-profile shot of an Indian Railways electric locomotive and first coaches racing briskly along a straight steel track, steel wheels turning swiftly over concrete sleepers in crisp daylight, wide tracking shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "इंजन का कंप्यूटर जानता है कि पीछे कितने डिब्बे जुड़े हैं, ट्रेन का वज़न कितना है, और पटरी पर ढलान कितनी है।",
+     "prompt": "A heavy Indian freight train loaded with steel coils climbing a gentle curving railway embankment through green hills in Maharashtra, long line of dark iron wagons stretching behind the blue electric locomotive, crisp daylight, wide shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "उसी हिसाब से वो तय करता है कि लाल सिग्नल से एक किलोमीटर पहले स्पीड कितनी होनी चाहिए।",
+     "prompt": "An Indian Railways red passenger train slowing steadily as it approaches a tall yellow caution signal ahead of a distant red home signal on a sunlit mainline, bright natural daylight, wide shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "इतना ही नहीं, अगर आगे कोई तेज़ मोड़ या कमज़ोर पुल है जहाँ स्पीड लिमिट साठ किलोमीटर है।",
+     "prompt": "A long steel girder Indian railway bridge crossing a wide river on a gentle curve, an Indian express train reducing speed as it enters the steel truss span, bright natural daylight, wide shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "तो स्टेशन कवच वो स्पीड लिमिट भी पहले से ही ट्रेन के कंप्यूटर में भेज देता है।",
+     "prompt": "An Indian Railways signal engineer in an orange hi-vis vest standing beside a trackside grey metallic signal equipment cabinet near a railway curve in India, checking rugged weatherproof wiring harnesses, bright daylight, medium shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "अगर ट्रेन तय सीमा से दो किलोमीटर भी तेज़ चली, तो केबिन में तुरंत चेतावनी बजने लगती है।",
+     "prompt": "Close-up inside a modern Indian locomotive cab: a small bright amber warning indicator lamp lighting up sharply on the rugged dark control desk while steel tracks speed past outside the windshield, neutral daylight, close-up, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "और मान लीजिए ड्राइवर उस चेतावनी के बाद भी रफ़्तार कम नहीं करता, तो अब नियंत्रण इंसान के हाथ से निकल जाता है।",
+     "prompt": "Medium close-up inside an Indian electric locomotive cab showing the heavy brake valves and steel control panel while the front windshield frames a red railway signal growing rapidly larger ahead on the track, crisp daylight, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    }
+   ]
+  },
+  {
+   "id": "ch4",
+   "card": "जब सिग्नल छूटे",
+   "shots": [
+    {
+     "vo": "रेलवे की भाषा में लाल सिग्नल पार कर जाने को स्पैड कहते हैं, जो सबसे ख़तरनाक चूक मानी जाती है।",
+     "caption": "रेलवे की भाषा में लाल सिग्नल पार कर जाने को SPAD कहते हैं, जो सबसे ख़तरनाक चूक मानी जाती है।",
+     "prompt": "A tall black-and-white painted Indian railway signal post beside a mainline track with its bright crimson-red lamp glowing vividly in overcast daylight as a speeding train approaches in the background, dramatic low angle, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "कवच वाले इंजन में ब्रेक पाइप सीधे कवच के इलेक्ट्रॉनिक वाल्व से जुड़ा होता है।",
+     "prompt": "Close-up inside the clean steel machinery corridor of an Indian electric locomotive showing heavy red and black pneumatic brake pipes connected to an industrial grey metallic electronic solenoid valve assembly, crisp workshop lighting, close-up, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "जैसे ही कंप्यूटर देखता है कि ट्रेन लाल सिग्नल से पहले नहीं रुक पाएगी, वो पहले हल्का सर्विस ब्रेक लगाता है।",
+     "prompt": "Low trackside close-up of the steel wheels and brake discs of a moving Indian passenger train as brake pads press smoothly against the spinning discs, fine puffs of compressed air venting beneath the bogie, bright daylight, close-up, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "अगर उससे भी स्पीड तेज़ी से न गिरे, तो दो सेकंड के भीतर वो फुल इमरजेंसी ब्रेक झोंक देता है।",
+     "prompt": "Dramatic low-angle close-up beneath a heavy Indian Railways locomotive bogie: a sharp white cloud of high-pressure compressed air blasts straight out of the underframe brake pipe valve onto the grey gravel ballast as brake shoes clamp hard onto every steel wheel, crisp daylight, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "साथ ही कवच इंजन की बिजली सप्लाई भी काट देता है, ताकि ड्राइवर का हाथ थ्रॉटल पर हो तब भी ट्रेन आगे न बढ़े।",
+     "prompt": "Close-up of an Indian electric locomotive's roof-mounted high-voltage vacuum circuit breaker and white ceramic insulators with the heavy power contact snapping cleanly open under a clear daylight sky, crisp detail, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "इस तरह ट्रेन लाल सिग्नल के ठीक पहले आकर पूरी तरह खड़ी हो जाती है, बिना एक इंच आगे बढ़े।",
+     "prompt": "An Indian Railways electric locomotive standing completely halted on sunlit broad-gauge steel rails just twenty metres short of a glowing red trackside railway signal post, bright clear daylight, wide side angle, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "इतना ही नहीं, रेलवे फाटक के पास पहुँचते ही कवच अपने आप इंजन का हॉर्न भी बजा देता है।",
+     "prompt": "An Indian Railways express train approaching a closed yellow-and-black railway level crossing gate in rural India while villagers on bicycles and motorcycles wait safely behind the lowered barrier, bright daylight, wide shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "ताकि अगर पायलट का ध्यान भटक भी जाए, तब भी फाटक पर खड़े लोगों को समय पर चेतावनी मिल जाए।",
+     "prompt": "Close-up of the twin metallic trumpet air horns mounted on the front roof of a speeding Indian Railways electric locomotive against a bright daylight sky, sharp metallic detail, close-up, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "लेकिन सबसे बड़ा इम्तिहान तब होता है जब एक ही पटरी पर दो ट्रेनें सचमुच आमने-सामने आ जाएँ।",
+     "prompt": "Wide high-angle view of a long straight single Indian railway line slicing through open plains with two trains far apart at opposite ends of the same steel track heading straight toward each other, crisp daylight, wide shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    }
+   ]
+  },
+  {
+   "id": "ch5",
+   "card": "आमने-सामने की टक्कर",
+   "shots": [
+    {
+     "vo": "चार मार्च दो हज़ार बाईस को सिकंदराबाद के पास भारतीय रेलवे ने इसका ज़िंदा परीक्षण किया था।",
+     "prompt": "Two gleaming Indian Railways electric locomotives positioned on a long straight single broad-gauge test track in Telangana under bright midday sun, Indian railway engineers in orange hi-vis vests standing safely far back beside the embankment observing, wide documentary shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "एक ही पटरी पर दो इंजन एक-दूसरे की तरफ़ पूरी रफ़्तार से दौड़ाए गए, और एक में खुद रेल मंत्री बैठे थे।",
+     "prompt": "Two Indian Railways electric locomotives speeding head-on toward each other along a straight single steel track across dry sunlit Deccan plains, headlights blazing against crisp blue sky, wide telephoto side angle, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "कवच में दोनों इंजन सिर्फ़ स्टेशन से ही नहीं, बल्कि सीधे एक-दूसरे के रेडियो से भी बात कर सकते हैं।",
+     "prompt": "Close-up of the rooftop UHF communication antennas on two Indian electric locomotives facing each other down a sunlit straight rail corridor, steel catenary wires stretching cleanly overhead, bright daylight, medium-wide shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "जैसे ही सिस्टम ने पकड़ा कि दोनों इंजन एक ही ट्रैक आईडी पर उल्टी दिशा में आ रहे हैं, दोनों में ऑटो-ब्रेक लग गए।",
+     "prompt": "Low side tracking shot of an Indian electric locomotive's six heavy steel wheels braking forcefully on straight tracks, puffs of white compressed air venting beneath the chassis and light dust rising from the gravel ballast, bright midday sun, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "और दोनों इंजन आपस में टकराने से तीन सौ अस्सी मीटर पहले ही सुरक्षित रुक गए।",
+     "prompt": "High wide aerial photograph of two Indian Railways locomotives stopped completely still facing each other on a single broad-gauge track with roughly three hundred eighty metres of empty gleaming steel rails separating them across open sunlit fields, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "यही सुरक्षा पीछे से आने वाली टक्कर यानी रियर-एंड कोलिज़न में भी काम करती है।",
+     "caption": "यही सुरक्षा पीछे से आने वाली टक्कर यानी Rear-End Collision में भी काम करती है।",
+     "prompt": "An Indian Railways red passenger train halted safely on a mainline track with a second following express train stopped hundreds of metres behind it on the same steel line in bright daylight, wide aerial view, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "अगर आगे कोई ट्रेन ख़राब होकर खड़ी है, तो पीछे से आती ट्रेन अपने आप सुरक्षित दूरी पर रुक जाएगी।",
+     "prompt": "Rear view of a stationary Indian passenger train on a straight track with a distant oncoming locomotive's twin headlights slowing to a stop far down the steel rails behind it, crisp daylight, wide shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "और अगर किसी ट्रेन में बड़ा हादसा या पटरी से उतरने का ख़तरा हो, तो पायलट सिर्फ़ एक एसओएस बटन दबाता है।",
+     "caption": "और अगर किसी ट्रेन में बड़ा हादसा या पटरी से उतरने का ख़तरा हो, तो पायलट सिर्फ़ एक SOS बटन दबाता है।",
+     "prompt": "Close-up inside an Indian locomotive cab of the brown hand of a 36-year-old Indian loco pilot in a light-blue uniform shirt pressing a guarded red emergency push-button on the clean metallic safety console, bright daylight, close-up, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "उस एक बटन से तीन किलोमीटर के दायरे में चल रही सभी ट्रेनों को तुरंत रुकने का संदेश चला जाता है।",
+     "prompt": "Wide aerial panorama over a busy multi-track Indian railway corridor showing three different passenger and freight trains on neighbouring tracks slowing down together across green plains under a clear blue sky, wide shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "इतना शानदार स्वदेशी सिस्टम होने के बावजूद ये अभी पूरे भारत में हर जगह क्यों नहीं लगा है?",
+     "prompt": "A vast map-like high aerial view of a sprawling Indian railway junction with dozens of diverging steel tracks stretching out toward distant cities under bright midday sun, wide shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    }
+   ]
+  },
+  {
+   "id": "ch6",
+   "card": "असली चुनौती",
+   "shots": [
+    {
+     "vo": "क्योंकि कवच कोई एक मोबाइल ऐप नहीं है जिसे रातों-रात हर ट्रेन में डाउनलोड कर दिया जाए।",
+     "prompt": "An Indian Railways technical team of four engineers in orange hi-vis vests and white hard hats installing optical fibre cables and heavy trackside equipment along a busy broad-gauge mainline in India, bright daylight, wide shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "इसके लिए हर पटरी पर ऑप्टिकल फ़ाइबर बिछाना, हर स्टेशन पर टावर खड़ा करना और हर एक किलोमीटर पर टैग लगाना पड़ता है।",
+     "prompt": "Indian railway workers in safety vests laying thick orange-sheathed optical fibre cable ducts neatly inside a narrow trench running parallel to steel broad-gauge railway tracks in northern India, crisp daylight, medium-wide shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "साथ ही भारत के पंद्रह हज़ार से ज़्यादा रेल इंजनों में एक-एक करके कवच यूनिट और ब्रेक सिस्टम फिट करना होता है।",
+     "prompt": "Inside a huge sunlit Indian Railways electric locomotive shed with six gleaming locomotives lined up in parallel bays while Indian railway technicians in blue overalls and white hard hats fit electronic cabinets inside an open engine bay, wide shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "और इस पूरे काम के लिए यूरोपीय सिस्टम की तुलना में भारत में खर्च लगभग एक-चौथाई ही आता है।",
+     "prompt": "Clean close-up inside an Indian railway electronics manufacturing plant showing Indian engineers in crisp white ESD coats assembling rugged metallic green-circuit-board safety modules on a modern bright workbench, neutral indoor light, medium shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "कवच को दुनिया के सबसे ऊँचे सुरक्षा स्तर एसआईएल-फ़ोर पर प्रमाणित किया गया है।",
+     "caption": "Kavach को दुनिया के सबसे ऊँचे सुरक्षा स्तर SIL-4 पर प्रमाणित किया गया है।",
+     "prompt": "Two Indian railway safety engineers in white hard hats and orange hi-vis vests standing beside a modern Indian electric locomotive testing a rugged diagnostic tablet with green status lights inside a clean depot, neutral daylight, medium shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "इसका मतलब है कि दस हज़ार साल में एक बार भी इसके ग़लती करने की गुंजाइश नहीं मानी जाती।",
+     "prompt": "Close-up of triple-redundant industrial microprocessor boards housed inside a sealed brushed-aluminium railway safety rack with crisp green indicator LEDs glowing steadily, clean neutral lighting, macro shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "अब दिल्ली-मुंबई और दिल्ली-हावड़ा जैसे सबसे व्यस्त रूटों पर कवच फ़ोर पॉइंट ज़ीरो तेज़ी से लग रहा है।",
+     "caption": "अब दिल्ली-मुंबई और दिल्ली-हावड़ा जैसे सबसे व्यस्त रूटों पर Kavach 4.0 तेज़ी से लग रहा है।",
+     "map": {
+      "center": [
+       24.5,
+       79.5
+      ],
+      "span": 16,
+      "from_span": 26,
+      "countries": [
+       {
+        "iso": "IND",
+        "label": "भारत",
+        "color": "teal"
+       }
+      ],
+      "points": [
+       {
+        "lat": 28.61,
+        "lon": 77.21,
+        "label": "दिल्ली"
+       },
+       {
+        "lat": 19.08,
+        "lon": 72.88,
+        "label": "मुंबई"
+       },
+       {
+        "lat": 22.58,
+        "lon": 88.34,
+        "label": "हावड़ा"
+       }
+      ]
+     }
+    },
+    {
+     "vo": "ताकि आने वाले सालों में घने कोहरे या इंसानी चूक के बाद भी हर सफ़र के पीछे एक अदृश्य रक्षक हमेशा जागता रहे।",
+     "prompt": "A gleaming Indian Railways red LHB express train speeding smoothly down a long modern electrified mainline beside a tall white railway communication tower under a crisp clear sky, wide tracking shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "card": null,
+   "shots": [
+    {
+     "vo": "यानी पटरी के टैग, स्टेशन का टावर और इंजन का कंप्यूटर मिलकर हर सेकंड करोड़ों यात्रियों की ढाल बनते हैं।",
+     "prompt": "Aerial wide shot of a sleek Indian Railways express train gliding steadily across lush green Indian plains along a gleaming dual electrified track, bright crisp daylight, wide shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "अगली बार जानेंगे: अड़तालीस डिग्री की तपती गर्मी में भी ट्रेन के बीस एसी डिब्बे बिना अलग इंजन ठंडे कैसे रहते हैं?",
+     "prompt": "A gleaming Indian Railways red AC express train speeding across dry sunlit plains of Rajasthan with shining metal roof AC vents visible along every coach under a bright blue sky, wide shot, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "अगर आपको ये वीडियो पसंद आ रही है, तो चैनल को सब्सक्राइब करना न भूलें। इससे हमें ऐसी और वीडियो बनाने की प्रेरणा मिलती है।",
+     "prompt": "Wide documentary shot of a long Indian Railways passenger train curving steadily across an open sunlit Indian railway corridor with overhead electric portals stretching into the horizon, bright daylight, sharp focus, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "subscribe_ask": true
+    }
+   ]
+  }
+ ],
+ "late_intro": true,
+ "playbook": {
+  "topic_type": "system",
+  "points": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ "flow": {
+  "planned": "2026-12-12 15:25",
+  "clips": [
+   {
+    "id": "f01",
+    "label": "Foggy express vs red signal",
+    "shots": [
+     1,
+     2,
+     3
+    ],
+    "hook": true,
+    "secs": 15.2,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Low dynamic tracking shot racing right beside an Indian Railways red LHB express train tearing at 130 km/h through dense white winter fog on a broad-gauge Indian mainline, twin bright headlights piercing the mist, then whipping forward to a dimly glowing red railway signal mast ahead in the fog, cool overcast winter morning daylight, photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music"
+     },
+     {
+      "secs": 7,
+      "prompt": "Telephoto forward tracking shot straight down the same misty broad-gauge Indian railway track as a second Indian Railways electric locomotive hauling passenger coaches charges out of the thick white fog directly toward the lens on the exact same single steel track, twin headlights glaring through mist, cool overcast winter morning daylight, photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music"
+     }
+    ]
+   },
+   {
+    "id": "f02",
+    "label": "Both trains auto-halt safely",
+    "shots": [
+     4,
+     5
+    ],
+    "hook": true,
+    "secs": 10.6,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "High crane aerial shot sweeping down over a straight Indian Railways broad-gauge single track in crisp morning daylight: two Indian electric passenger trains decelerate sharply with puffs of white compressed air venting beneath their bogies and come to a complete dead halt facing each other with a wide empty stretch of gleaming steel rails between their front noses, photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music"
+     },
+     {
+      "secs": 7,
+      "prompt": "Fast low push-in along the same sunlit Indian Railways broad-gauge track toward the halted front nose of the red-and-white Indian electric locomotive sitting rock-solid on the rails beside a tall white steel railway radio tower, an Indian railway engineer in an orange hi-vis vest and white hard hat walking briskly alongside the ballast inspecting the track, crisp daylight, photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music"
+     }
+    ]
+   },
+   {
+    "id": "f03",
+    "label": "Hidden track RFID and junction",
+    "shots": [
+     6,
+     7,
+     8,
+     9
+    ],
+    "hook": true,
+    "secs": 18.8,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Fast macro push-in low between two gleaming steel rails of an Indian Railways mainline onto a compact sealed grey rectangular RFID tag bolted dead-centre onto a concrete sleeper amidst crushed granite ballast, crisp midday daylight, photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music"
+     },
+     {
+      "secs": 7,
+      "prompt": "Dynamic aerial crane shot pulling wide over a massive busy Indian railway junction yard with dozens of intersecting steel tracks, overhead electric portals, and passenger trains crossing smoothly in bright midday daylight, photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music"
+     },
+     {
+      "secs": 7,
+      "prompt": "Extreme low track-level push-in sliding right underneath the steel undercarriage of a stationary Indian electric locomotive parked over concrete sleepers, revealing the flat metal underframe RFID reader antenna plate mounted cleanly between the steel wheels pointing down at the sleeper centre, crisp daylight, photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music"
+     }
+    ]
+   },
+   {
+    "id": "f04",
+    "label": "Bolting sleeper RFID tag",
+    "shots": [
+     10,
+     11
+    ],
+    "hook": false,
+    "secs": 11.4,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Handheld documentary follow shot beside an Indian broad-gauge railway track in bright midday daylight: a 34-year-old Indian railway track technician in an orange hi-vis vest, white hard hat, and khaki trousers kneels between the rails and tightens the steel bolts of a compact grey wireless RFID transponder onto a concrete sleeper with a wrench, zero wires attached, photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music"
+     },
+     {
+      "secs": 7,
+      "prompt": "Tight macro orbit around the freshly bolted rugged grey rectangular railway RFID tag sitting completely wireless on the concrete sleeper surrounded by sharp grey ballast stones under bright midday sun in India, photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music"
+     }
+    ]
+   },
+   {
+    "id": "f05",
+    "label": "Locomotive reading sleeper tag",
+    "shots": [
+     13,
+     14
+    ],
+    "hook": false,
+    "secs": 11.2,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Low trackside high-speed tracking shot inches above an Indian broad-gauge railway track as a red-and-white Indian electric locomotive roars directly over a concrete sleeper bolted with a grey RFID tag at 130 km/h, the locomotive's flat underframe antenna passing centimetres above the tag while tiny gravel dust whips up in crisp midday daylight, photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music"
+     },
+     {
+      "secs": 7,
+      "prompt": "Fast dynamic side tracking shot racing alongside the massive spinning steel wheels and bogie of the same speeding Indian electric locomotive on a straight Indian mainline, concrete sleepers and overhead steel masts blurring rapidly in bright midday daylight, photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music"
+     }
+    ]
+   },
+   {
+    "id": "f06",
+    "label": "Train entering dark tunnel",
+    "shots": [
+     18,
+     19
+    ],
+    "hook": false,
+    "secs": 12.1,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Sweeping aerial tracking shot over green Maharashtra hills following an Indian Railways red express train speeding straight into a dark concrete hillside railway tunnel mouth as overhead wires disappear into the tunnel shadow, overcast natural daylight, photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music"
+     },
+     {
+      "secs": 7,
+      "prompt": "Tight macro tracking shot beside a moving Indian electric locomotive axle end-cap fitted with a circular metallic tachometer speed-sensor housing spinning steadily above the gleaming steel rail in bright daylight, photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music"
+     }
+    ]
+   },
+   {
+    "id": "f07",
+    "label": "Station Kavach room and tower",
+    "shots": [
+     21,
+     22,
+     23
+    ],
+    "hook": false,
+    "secs": 16.2,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Slow push-in inside a modern Indian Railways station signalling equipment room: a 32-year-old Indian female railway signalling engineer in a light-blue formal shirt walks briskly beside tall industrial steel computer cabinets with steady green indicator lights, bright neutral indoor fluorescent lighting, photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music"
+     },
+     {
+      "secs": 7,
+      "prompt": "Fast upward crane shot rising beside a clean Indian railway station building straight up a tall forty-metre galvanized steel lattice communication tower crowned with white vertical UHF radio antennas against a bright clear blue sky, photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music"
+     }
+    ]
+   },
+   {
+    "id": "f08",
+    "label": "Train passing radio tower",
+    "shots": [
+     25,
+     26
+    ],
+    "hook": false,
+    "secs": 11.8,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Wide aerial tracking shot racing alongside a gleaming Indian electric locomotive hauling red LHB coaches past a tall white steel railway communication tower on open sunlit Indian plains, compact white roof antennas visible on top of the locomotive cab, bright midday daylight, photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music"
+     },
+     {
+      "secs": 7,
+      "prompt": "Medium handheld documentary shot inside the clean cab of the same Indian electric locomotive: a 36-year-old Indian loco pilot in a light-blue Indian Railways uniform shirt keeps his hand steady on the throttle lever looking intently down the sunlit steel track ahead through the wide front windshield, photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music"
+     }
+    ]
+   },
+   {
+    "id": "f09",
+    "label": "Foggy cab indicator safety",
+    "shots": [
+     29,
+     30
+    ],
+    "hook": false,
+    "secs": 11.6,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Over-the-shoulder documentary shot inside an Indian electric locomotive cab pushing through dense white winter fog in northern India: a 36-year-old Indian loco pilot in a light-blue uniform shirt watches ahead past a compact rugged dark metallic cab console with a clean green bezel indicator lamp glowing steadily beside the windshield, cool winter daylight, photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music"
+     },
+     {
+      "secs": 7,
+      "prompt": "External front three-quarter tracking shot of the same Indian electric locomotive slicing steadily through thick pale winter fog on broad-gauge tracks, twin headlights beaming forward into the mist, cool winter morning daylight, photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music"
+     }
+    ]
+   },
+   {
+    "id": "f10",
+    "label": "4,000-ton braking distance scale",
+    "shots": [
+     32,
+     33,
+     34
+    ],
+    "hook": false,
+    "secs": 14.9,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "High sweeping aerial drone shot flying backward ahead of a massive twenty-four-coach Indian Railways red LHB express train thundering at 130 km/h down a dead-straight kilometre-long mainline track across sunlit central Indian plains, bright clear midday daylight, photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music"
+     },
+     {
+      "secs": 7,
+      "prompt": "Low side-tracking shot racing right beside the massive steel bogies and rapidly spinning wheels of the same speeding Indian express train gliding smoothly over concrete sleepers and crushed stone ballast in bright midday daylight, photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music"
+     }
+    ]
+   },
+   {
+    "id": "f11",
+    "label": "Train slowing for bridge curve",
+    "shots": [
+     37,
+     38
+    ],
+    "hook": false,
+    "secs": 10.6,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Aerial tracking shot sweeping along a curved steel truss Indian railway bridge spanning a wide sunlit river: a long red Indian Railways passenger train visibly eases its speed as it enters the curved steel bridge girders, bright natural daylight, photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music"
+     },
+     {
+      "secs": 7,
+      "prompt": "Handheld documentary shot beside the curved track approach: an Indian railway signal engineer in an orange hi-vis vest and white hard hat inspects a clean grey metallic trackside equipment cabinet beside the steel rails as the train rolls steadily past in bright daylight, photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music"
+     }
+    ]
+   },
+   {
+    "id": "f12",
+    "label": "Emergency brake air blast",
+    "shots": [
+     43,
+     44,
+     45
+    ],
+    "hook": false,
+    "secs": 17.5,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Extreme low-angle tracking shot right beneath the heavy steel bogies of a speeding Indian Railways express train: brake calipers press tightly against the spinning axle discs and a fierce white jet of compressed air blasts violently downward out of the brake pipe exhaust valve onto the grey gravel ballast, kicking up dust in crisp daylight, photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music"
+     },
+     {
+      "secs": 7,
+      "prompt": "Tight roof-level close-up on the top of the same Indian electric locomotive: the heavy high-voltage vacuum circuit breaker surrounded by white ceramic insulators snaps cleanly open, cutting traction power cleanly under a bright clear daylight sky, photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music"
+     },
+     {
+      "secs": 7,
+      "prompt": "Wide side-angle shot on the sunlit Indian mainline as the entire red Indian Railways express train decelerates steadily and comes to a smooth dead stop just twenty metres short of a glowing red trackside signal post, crisp midday daylight, photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music"
+     }
+    ]
+   },
+   {
+    "id": "f13",
+    "label": "Auto-horn at railway crossing",
+    "shots": [
+     47,
+     48
+    ],
+    "hook": false,
+    "secs": 11.4,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Wide documentary tracking shot at a sunlit rural Indian railway level crossing: yellow-and-black barriers stand lowered while Indian villagers on motorcycles and bicycles wait safely behind the gate as a gleaming red Indian Railways express train thunders cleanly across the crossing, bright daylight, photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music"
+     },
+     {
+      "secs": 7,
+      "prompt": "Fast push-in on the front roof of the speeding Indian electric locomotive focusing tightly on the twin polished metallic trumpet air horns cutting through clear midday air as the train speeds past green fields, photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music"
+     }
+    ]
+   },
+   {
+    "id": "f14",
+    "label": "Head-on Kavach live trial",
+    "shots": [
+     50,
+     51,
+     52,
+     53,
+     54
+    ],
+    "hook": false,
+    "secs": 26.8,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Wide aerial shot over dry sunlit Telangana plains on a long straight single Indian broad-gauge test track: two Indian Railways electric locomotives accelerate head-on toward each other from opposite ends of the same steel line while Indian railway engineers in orange hi-vis vests watch safely from far outside the embankment, bright midday daylight, photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music"
+     },
+     {
+      "secs": 7,
+      "prompt": "Low dynamic side-tracking shot racing alongside one of the test Indian electric locomotives as its automatic brakes kick in sharply—white compressed air vents beneath the heavy steel bogies and the locomotive decelerates hard on the sunlit single steel track, bright midday daylight, photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music"
+     },
+     {
+      "secs": 7,
+      "prompt": "High crane aerial shot rising steadily above the sunlit single broad-gauge track revealing both Indian electric locomotives completely halted facing each other with a vast clear three-hundred-eighty-metre gap of empty steel rails safely separating them, bright midday daylight, photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music"
+     },
+     {
+      "secs": 7,
+      "prompt": "Slow orbiting aerial shot over the two safely stopped Indian locomotives standing motionless on the straight single track across the open Telangana plains, Indian railway engineers in orange hi-vis vests walking calmly toward the track far in the foreground, crisp midday daylight, photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music"
+     }
+    ]
+   },
+   {
+    "id": "f15",
+    "label": "SOS button halts nearby trains",
+    "shots": [
+     57,
+     58
+    ],
+    "hook": false,
+    "secs": 12.1,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Tight close-up inside an Indian electric locomotive cab: the brown hand of a 36-year-old Indian loco pilot in a light-blue Indian Railways uniform shirt flips open a clear guard cover and presses a round red emergency push-button firmly on the clean dark metallic safety console, neutral daylight, photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music"
+     },
+     {
+      "secs": 7,
+      "prompt": "Sweeping high aerial shot over a multi-track Indian railway mainline across lush green plains: three separate Indian passenger and freight trains running on adjacent tracks simultaneously decelerate smoothly to a safe controlled halt under bright clear midday daylight, photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music"
+     }
+    ]
+   },
+   {
+    "id": "f16",
+    "label": "Fibre cables and locomotive shed",
+    "shots": [
+     61,
+     62
+    ],
+    "hook": false,
+    "secs": 12.6,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Handheld documentary tracking shot along a sunlit Indian broad-gauge railway corridor: four Indian railway workers in orange hi-vis vests and white hard hats lay thick orange optical fibre cable ducts neatly into a trench parallel to the steel tracks, crisp midday daylight, photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music"
+     },
+     {
+      "secs": 7,
+      "prompt": "Wide crane shot moving through a massive bright Indian Railways electric locomotive maintenance shed with six gleaming locomotives lined up in parallel bays while Indian railway technicians in blue overalls and white hard hats install compact electronic safety units inside an engine bay, neutral daylight streaming through high clerestory windows, photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music"
+     }
+    ]
+   },
+   {
+    "id": "f17",
+    "label": "Express speeding under clear sky",
+    "shots": [
+     67,
+     68
+    ],
+    "hook": false,
+    "secs": 12.3,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Exhilarating aerial tracking shot flying smoothly alongside a gleaming twenty-four-coach Indian Railways red LHB express train speeding cleanly down a modern electrified dual-track mainline past a tall white steel railway communication tower across lush green Indian plains, crisp natural daylight, photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music"
+     },
+     {
+      "secs": 7,
+      "prompt": "Wide aerial pull-back rising high above the same gleaming Indian express train curving gracefully through green farmlands beneath overhead electric catenary lines under a clear blue sky, natural midday daylight, photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music"
+     }
+    ]
+   }
+  ]
+ },
+ "framework": "2026-12-12 15:19"
+}
