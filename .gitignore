@@ -3,3 +3,5 @@ final/
 __pycache__/
 # local research dossiers (studio/research.py); the dashboard reads them, Kaggle never needs them
 episodes/*/research.json
+# Google Flow clips the owner uploads for GK long-forms (studio/gk_flow.py): local only, built at night on the Mac
+episodes/*/flow/

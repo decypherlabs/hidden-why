@@ -51,11 +51,25 @@
  "music_long": {
   "talk": -27,
   "pause": -17,
-  "read": -21
+  "read": -21,
+  "mode": "none"
  },
  "breath": 0.45,
- "_about_music_long": "13 Nov 2026 voice review (analysis/voice-review.md): music under narration matched to the niche's winners",
+ "_about_music_long": "13 Nov 2026 voice review (analysis/voice-review.md): music under narration matched to the niche's winners | owner, 12 Dec 2026: \"Remove the background music behind long-form\": mode none (pipeline/build.py adds no bed; the levels stay for a rollback: drop mode).",
  "thumbnails": "owner",
  "_about_thumbnails": "owner, 15 Nov 2026: \"why thumbnails are still created in pipeline. Stop that\": the owner makes every thumbnail in ChatGPT; nothing is painted or drawn for it",
- "_about_india": "owner, 8 Dec 2026: 'GK's video has faces of foreign people ... hard rule to show India conditions, indian people'"
+ "_about_india": "owner, 8 Dec 2026: 'GK's video has faces of foreign people ... hard rule to show India conditions, indian people'",
+ "logo_long": {
+  "size": 130,
+  "right": 115,
+  "bottom": 118,
+  "opacity": 1.0
+ },
+ "_about_logo_long": "owner, 12 Dec 2026: the logo on the whole long-form, over the Gemini/Veo mark of Flow clips (bottom right; same place as the Flow Shorts' logo at the same 1.5x scale). Move with right/bottom/size.",
+ "flow_sound_db": -20,
+ "_about_flow_sound_db": "the Flow clips' own sound under the narration, dB below the voice (12 Dec 2026). Lower to mute.",
+ "narration": {
+  "check_floor": 0.65
+ },
+ "_about_narration_floor": "owner, 12 Dec 2026: \"narration super solid\": a take must be heard 65% like the line (was 0.55) or it is re-taken (pipeline/narrate.py); outside \"voice\", so approved narrations keep their hash."
 }

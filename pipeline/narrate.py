@@ -20,7 +20,9 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "brand"))
 from brandcfg import B as BRAND  # noqa: E402  (HW_BRAND: another channel's voice)
 SR = 24000
-SEEDS = (7, 11, 23)  # the first is the narrator's usual take; the others only for a line that failed the check
+SEEDS = (7, 11, 23, 41, 59)  # the first is the narrator's usual take; the others only for a line that failed the check
+# (two more 12 Dec 2026, owner: "make sure that our narration is super solid - no hickups, double narration": a line
+# that passes on 7 is voiced exactly as before, so approved narrations keep their sound)
 
 
 def checker():
@@ -41,7 +43,7 @@ def heard_ok(model, x, text, lang="hi"):
     import re
     norm = lambda t: re.sub(r"[\s.,।॥!?…'\"\-–—:;()\[\]]+", "", t)  # punctuation and spaces only: \W would drop the matras
     a = np.interp(np.arange(0, len(x), SR / 16000), np.arange(len(x)), x).astype(np.float32)
-    segs, _ = model.transcribe(a, language=lang, beam_size=1, vad_filter=False)
+    segs, _ = model.transcribe(a, language=lang, beam_size=5, vad_filter=False)  # 12 Dec 2026: beam 1 missed doubles
     got = "".join(x.text for x in segs)
     return difflib.SequenceMatcher(None, norm(text), norm(got)).ratio(), got.strip()
 
@@ -71,6 +73,28 @@ def extra_speech(text, got):
     letters = lambda t: len(re.sub(r"[\s.,।॥!?…'\"\-–—:;()\[\]0-9]+", "", t))
     if letters(got) > 1.2 * letters(text) + 8:
         return f"too long: heard {letters(got)} letters for {letters(text)}"
+    return None
+
+
+def hiccup(x, gap=1.0):
+    """Why the take has a glitch Whisper can't hear, or None (owner, 12 Dec 2026: "no hickups"): a silence of 1 s+
+    inside the speech (before the tempo change; a sentence break is ~0.8 s, gk-50 line 67) (Parler stalls mid-line), a click (a jump between neighbouring samples far above the voice's own),
+    or clipping."""
+    if len(x) < SR // 4:
+        return None
+    hop = SR // 100
+    env = np.sqrt(np.convolve(x.astype(np.float64) ** 2, np.ones(hop) / hop, mode="same"))[::hop]
+    on = env > 0.06 * (env.max() + 1e-9)
+    idx = np.flatnonzero(on)
+    if len(idx) > 1:
+        gaps = np.diff(idx)
+        if gaps.max() * hop / SR >= gap:
+            return f"gap of {gaps.max() * hop / SR:.1f}s inside the line"
+    d = np.abs(np.diff(x))
+    if d.max() > max(0.5, 12 * (np.percentile(d, 99.5) + 1e-9)):
+        return "click"
+    if np.mean(np.abs(x) > 0.995) > 0.001:
+        return "clipping"
     return None
 
 
@@ -149,8 +173,8 @@ def parler(script, out, v):
     d = dtok(v["description"], return_tensors="pt")
     durs, check = {}, {}
     ear = checker() if v.get("check", True) else None
-    floor = float(v.get("check_floor", 0.55))
     conf = BRAND.get("narration") or {}  # pauses: outside "voice", so older narrations keep their fingerprint
+    floor = float(conf.get("check_floor", v.get("check_floor", 0.55)))  # brand narration.check_floor: not in the hash
     verses = shlokas(script)
 
     def say(text, seed, slow=None, cut=False):
@@ -185,6 +209,7 @@ def parler(script, out, v):
                 except Exception as e:  # noqa: BLE001 - the check never stops the narration
                     print(f"voice check off: {e}", flush=True)
                     ear = None
+            extra = extra or hiccup(x)
             score = score if pace_ok(x, text) and not extra else min(score, 0.3)
             if best is None or score > best[0]:
                 best = (score, x, got, seed, extra)
@@ -198,7 +223,7 @@ def parler(script, out, v):
                 for seed in SEEDS:
                     y = say(t, seed, cut=True)
                     sc_, got_ = heard_ok(ear, y, t)
-                    ex_ = extra_speech(t, got_)
+                    ex_ = extra_speech(t, got_) or hiccup(y)
                     sc_ = sc_ if pace_ok(y, t) and not ex_ else min(sc_, 0.3)
                     if pb is None or sc_ > pb[0]:
                         pb = (sc_, y)

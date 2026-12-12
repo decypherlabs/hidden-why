@@ -1159,6 +1159,76 @@ class Footage:
         return r[y0:y0 + H, x0:x0 + W]
 
 
+class FlowShot(Footage):
+    """A Google Flow clip as the picture (Gazab Kyun long-form, owner 12 Dec 2026): one generated clip runs on across
+    the lines it covers, each line taking the next part of it ("offset" s in); played at "speed" (0.8-1.0, slowed a
+    little when the lines run longer than the clip), never looped, no extra push: the clip has its own camera move."""
+
+    def __init__(self, path, offset, dur, speed=1.0):
+        super().__init__(path, dur)
+        self.speed = speed
+        self.start = int(offset * self.fps)
+        self.cap.set(cv2.CAP_PROP_POS_FRAMES, self.start)
+        self.idx = self.start - 1
+
+    def frame(self, u):
+        target = min(self.n - 1, self.start + int(u * self.dur * self.speed * self.fps))
+        while self.idx < target:
+            ok, f = self.cap.read()
+            self.idx += 1
+            if not ok:
+                break
+            self.last = f
+        f = self.last if self.last is not None else np.zeros((H, W, 3), np.uint8)
+        h, w = f.shape[:2]
+        if (w, h) != (W, H):
+            sc = max(W / w, H / h)
+            f = cv2.resize(f, (int(w * sc + 0.5), int(h * sc + 0.5)), interpolation=cv2.INTER_LANCZOS4)
+            y0, x0 = (f.shape[0] - H) // 2, (f.shape[1] - W) // 2
+            f = f[y0:y0 + H, x0:x0 + W]
+        return f
+
+
+def flow_plan(script, out, vo):
+    """{shot number: (clip id, path, length s, speed)} for the Flow clips the owner uploaded (out/flow/<id>.mp4)."""
+    plan = {}
+    for c in (script.get("flow") or {}).get("clips") or []:
+        p = Path(out) / "flow" / f"{c['id']}.mp4"
+        if not p.exists() or not c.get("shots"):
+            continue
+        cap = cv2.VideoCapture(str(p))
+        length = (cap.get(cv2.CAP_PROP_FRAME_COUNT) or 0) / (cap.get(cv2.CAP_PROP_FPS) or 30)
+        cap.release()
+        run = sum(vo.get(f"{n:02d}", 0) + BREATH for n in c["shots"])
+        speed = max(0.8, min(1.0, length / run)) if run else 1.0
+        for n in c["shots"]:
+            plan[n] = (c["id"], p, length, speed)
+    return plan
+
+
+def clip_audio(path, cache={}):
+    """A Flow clip's own sound (mono, SR) for the low ambience under the voice; silence if it has none."""
+    if str(path) not in cache:
+        r = subprocess.run(["ffmpeg", "-v", "error", "-i", str(path), "-vn", "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"],
+                           capture_output=True)
+        cache[str(path)] = np.frombuffer(r.stdout, np.float32).copy() if r.returncode == 0 else np.zeros(1, np.float32)
+    return cache[str(path)]
+
+
+def long_logo():
+    """brand.json "logo_long": the channel logo on every frame of a long-form, over the Gemini/Veo mark of the Flow
+    clips (bottom right; owner, 12 Dec 2026: "we need the logo in full video now")."""
+    m = K.B.get("logo_long")
+    f = K.asset("logo.png") if m else None
+    if not m or not f or not Path(f).exists():
+        return None
+    s = int(m.get("size", 130))
+    img = Image.open(f).convert("RGBA").resize((s, s), Image.LANCZOS)
+    a = np.asarray(img)
+    x, y = W - int(m.get("right", 115)) - s, H - int(m.get("bottom", 118)) - s
+    return cv2.cvtColor(a[..., :3], cv2.COLOR_RGB2BGR).astype(np.float32), a[..., 3:4] / 255.0 * float(m.get("opacity", 1.0)), x, y
+
+
 def clips_in(script, out):
     """The stock clips studio/real_pictures.py picked (Pixabay ids, by eye), downloaded as clips/NN.mp4."""
     import urllib.parse
@@ -1423,7 +1493,7 @@ def photos_in(script, out):
                     im = Image.open(Path(__file__).resolve().parent.parent / ph["file"]).convert("RGB")
                 else:
                     data = urllib.request.urlopen(urllib.request.Request(
-                        pixabay_fresh(ph), headers={"User-Agent": "EvolveBetterStudio/1.0 (decypherlabs.io@gmail.com)"}), timeout=60).read()
+                        pixabay_fresh(ph), headers={"User-Agent": "EvolveBetterStudio/1.0"}), timeout=60).read()
                     im = Image.open(io.BytesIO(data)).convert("RGB")
                 tw, th = 2400, 1350
                 ar = im.width / im.height
@@ -1653,6 +1723,8 @@ def main(script_path, out_dir):
     photos_in(script, out)  # real photographs into their shots' picture files (13 Nov 2026)
     clips_in(script, out)  # stock clips picked by eye (14 Nov 2026)
     vo = json.loads((out / "vo.json").read_text())
+    FLOW = {} if short else flow_plan(script, out, vo)  # Flow clips over their lines (Gazab Kyun, 12 Dec 2026)
+    flow_used, flow_snd = {}, []  # seconds of each clip used so far; (t, path, offset, seconds, speed) for its sound
     items, n = [], 0  # (start, dur, visual, vo_file, section_id)
     cuts = []  # Shorts: every picture change (new shot or new crop), for the whoosh
     explainers = []  # time ranges of the science diagrams: the music sits a little higher under them
@@ -1713,7 +1785,13 @@ def main(script_path, out_dir):
             if s.get("cut"):  # a line taken out after narration (26 Nov 2026: the early subscribe ask); numbers stay
                 continue
             d = vo[f"{n:02d}"] + BREATH
-            if s.get("clip") and not short:  # a stock clip picked for this line; a failed download shows the line as a card
+            fl = FLOW.get(n)
+            if fl and flow_used.get(fl[0], 0.0) + d * fl[3] <= fl[2] + 0.1:  # the clip still has picture for this line
+                off = flow_used.get(fl[0], 0.0)
+                vis = FlowShot(fl[1], off, d, fl[3])
+                flow_used[fl[0]] = off + d * fl[3]
+                flow_snd.append((t, fl[1], off, d * fl[3], fl[3]))
+            elif s.get("clip") and not short:  # a stock clip picked for this line; a failed download shows the line as a card
                 cp = out / "clips" / f"{n:02d}.mp4"
                 vis = Footage(cp, d) if cp.exists() else Shot(stand_in(out, n, s), "pull")
             elif s.get("diagram") and s["diagram"] not in DIAGRAMS:  # a diagram this builder doesn't have (old scripts,
@@ -1761,7 +1839,7 @@ def main(script_path, out_dir):
                     vis = Split(img, parts) if short and parts > 1 else Shot(img, s.get("move", "push"))
                 if short:
                     cuts += [t + d * i / parts for i in range(1, parts)]
-            extras = [] if short or s.get("diagram") or s.get("map") else sorted(
+            extras = [] if short or s.get("diagram") or s.get("map") or isinstance(vis, FlowShot) else sorted(
                 out.glob(f"shot-{n:02d}-*.png"), key=lambda p: int(p.stem.rsplit("-", 1)[1]))
             if isinstance(vis, list):  # TEASER: the line's pictures in turn, the voice on the first
                 hits.append((t, s.get("key") if hits else None))  # line 1 has the hook headline
@@ -1918,7 +1996,28 @@ def main(script_path, out_dir):
             keep[a1:b1] = 1
         keep = np.convolve(keep, np.ones(SR) / SR, mode="same")  # 1 s fades
         fade = fade * keep
+    if ml.get("mode") == "none":  # no music bed at all (Gazab Kyun long-form, owner 12 Dec 2026)
+        fade = fade * 0
     mix = voice + music * level * fade
+    if flow_snd and not short:  # the Flow clips' own sound, low under the voice (their effects, never a music bed)
+        amb = np.zeros_like(mix)
+        for t0, p, off, secs, sp in flow_snd:
+            a = clip_audio(p)
+            seg = a[int(off * SR):int((off + secs) * SR)]
+            if len(seg) < 2:
+                continue
+            if sp < 0.999:  # slowed with the picture
+                seg = np.interp(np.arange(int(len(seg) / sp)) * sp, np.arange(len(seg)), seg).astype(np.float32)
+            i = int(t0 * SR)
+            seg = seg[:max(0, len(amb) - i)]
+            e = min(len(seg) // 2, int(0.05 * SR))
+            if e:
+                seg[:e] *= np.linspace(0, 1, e)
+                seg[-e:] *= np.linspace(1, 0, e)
+            amb[i:i + len(seg)] += seg
+        if np.abs(amb).max() > 0:
+            amb = amb / rms(amb[np.abs(amb) > 1e-4]) * voice_rms * 10 ** (float(K.B.get("flow_sound_db", -20)) / 20)
+            mix = mix + amb
     if short:
         sfx = np.zeros_like(mix)
 
@@ -2046,6 +2145,7 @@ def main(script_path, out_dir):
     CTA_S = 3.0
     HOOK_S = 2.8
     mark = video_mark() if short else None
+    logo = None if short else long_logo()
     k = 0
     for idx, (start, dur, vis, _, _) in enumerate(items):
         nf = int(round((start + dur) * FPS)) - int(round(start * FPS))
@@ -2141,6 +2241,10 @@ def main(script_path, out_dir):
                 y = 40
                 roi = fr[y:y + rgb.shape[0]].astype(np.float32)
                 fr[y:y + rgb.shape[0]] = (rgb * al + roi * (1 - al)).astype(np.uint8)
+            if logo is not None:  # the channel logo on every frame (over the Flow clips' Gemini mark)
+                rgb, al, lx, ly = logo
+                roi = fr[ly:ly + rgb.shape[0], lx:lx + rgb.shape[1]].astype(np.float32)
+                fr[ly:ly + rgb.shape[0], lx:lx + rgb.shape[1]] = (rgb * al + roi * (1 - al)).astype(np.uint8)
             ff.stdin.write(fr.tobytes())
             k += 1
     ff.stdin.close()
