@@ -714,6 +714,10 @@ def title_overlay(frame, text, alpha):
     """A big phrase over the picture (shot "title"; after The Quiet Story's "OR OUR OWN?"): centred, cream with a
     soft shadow, the *starred* word in the brand's gold, fading in and out."""
     from PIL import ImageFilter
+    if K.B.get("label_style") == "panel":  # top-left, in the panel style, never a huge centred phrase (owner, 13 Dec 2026)
+        if text not in _TITLES:
+            _TITLES[text] = _panel_img(text, "", 64, 0, starred=True)
+        return _put(frame, _TITLES[text], 70, 56, alpha)
     if text not in _TITLES:
         f = K.display(118)
         d0 = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
@@ -1710,6 +1714,8 @@ def counter(frame, text, t):
     num = f"{cur:,.1f}" if "." in m.group() else f"{int(round(cur)):,}"
     shown = text[:m.start()] + num + text[m.end():]
     a = min(1.0, t / 0.25, max(0.0, (2.8 - t) / 0.4))
+    if K.B.get("label_style") == "panel":  # top-left, in the panel style (owner, 13 Dec 2026)
+        return _put(frame, _panel_img(shown, "", 72, 0), 70, 56, a)
     f = _bf(shown, 110, "Bold")
     img = Image.new("RGBA", (W, 170), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
@@ -1733,6 +1739,99 @@ def riser(sec=1.4, seed=9):
         lp += a * (x[i] - lp)
         out[i] = lp
     return out * np.linspace(0.05, 1, n, dtype=np.float32) ** 2
+
+
+_PF, _PCM = {}, {}
+
+
+def _panel_img(head, sub="", hs=64, ss=30, maxw=None, starred=False):
+    """Brand "label_style": "panel" (owner, 13 Dec 2026: "They need to have the some background black as in L5 because
+    our video frames are mostly yellowish and golden text looks blemish ... a bit smaller"): The State Maps' panel,
+    a dark box with a gold top bar, the heading in a tall condensed face in the brand's gold (Barlow Condensed for
+    Latin, Khand for Devanagari, Inter for anything else such as an arrow), a short gold rule, the small line in white
+    (Anek Devanagari SemiBold). Never wider than maxw (default 38% of the frame): the text shrinks to fit. A starred
+    heading ("₹5 में ₹14,000 *करोड़*?") is white with the starred words in gold."""
+    lf = K.B.get("label_fonts", {})
+    head_chain = [lf.get("panel_head"), lf.get("panel_head_deva"), lf.get("small_fallback")]
+    sub_chain = [lf.get("small"), lf.get("small_fallback")]
+    maxw = maxw or W * 0.38
+
+    def fnt(rel, size, var=None):
+        key = (rel, size, var)
+        if key not in _PF:
+            f = ImageFont.truetype(str(K.HERE / rel), size, layout_engine=ImageFont.Layout.RAQM if features.check("raqm") else ImageFont.Layout.BASIC)
+            if var:
+                try:
+                    f.set_variation_by_name(var)
+                except Exception:  # noqa: BLE001
+                    pass
+            _PF[key] = f
+        return _PF[key]
+
+    def has(rel, ch):
+        if rel not in _PCM:
+            try:
+                from fontTools.ttLib import TTFont
+                _PCM[rel] = set(TTFont(str(K.HERE / rel)).getBestCmap())
+            except Exception:  # noqa: BLE001
+                _PCM[rel] = None
+        return _PCM[rel] is None or ord(ch) in _PCM[rel]
+
+    def segs(text, chain):  # runs of text with the first font in the chain that has each character
+        out = []
+        for ch in text:
+            rel = next((r for r in chain if r and (ch.isspace() or has(r, ch))), chain[0])
+            if ch.isspace() and out:
+                rel = out[-1][1]
+            if out and out[-1][1] == rel:
+                out[-1][0] += ch
+            else:
+                out.append([ch, rel])
+        return out
+    d0 = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
+    plain = head.replace("*", "")
+    tl = lambda t, ch, sz, v=None: sum(d0.textlength(x, font=fnt(r, sz, v if r == ch[0] else None)) for x, r in segs(t, ch))  # noqa: E731
+    while tl(plain, head_chain, hs) > maxw - 60 and hs > 34:
+        hs -= 2
+    while sub and tl(sub, sub_chain, ss, "SemiBold") > maxw - 60 and ss > 20:
+        ss -= 1
+    px, top = 30, 6
+    w = int(max(tl(plain, head_chain, hs), tl(sub, sub_chain, ss, "SemiBold") if sub else 0)) + 2 * px
+    yb = top + 14 + int(hs * 0.92)
+    ry = yb + max(12, int(hs * 0.24))  # the gold rule clear of the heading
+    h = ry + 4 + (int(ss * 1.55) if sub else 0) + 18
+    img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    d.rectangle((0, 0, w, h), fill=(12, 13, 16, 222))
+    d.rectangle((0, 0, w, top - 1), fill=tuple(K.YEL) + (255,))
+    x = px
+    gold, white = tuple(K.YEL) + (255,), (250, 248, 242, 255)
+    for part in (re.split(r"(\*[^*]+\*)", head) if starred else [head]):
+        if not part:
+            continue
+        col = (gold if part.startswith("*") else white) if starred else gold
+        for t, r in segs(part.strip("*"), head_chain):
+            f = fnt(r, hs)
+            d.text((x, yb), t, font=f, anchor="ls", fill=col)
+            x += d.textlength(t, font=f)
+    d.rectangle((px, ry, px + 46, ry + 3), fill=gold)
+    if sub:
+        x = px
+        for t, r in segs(sub, sub_chain):
+            f = fnt(r, ss, "SemiBold" if r == sub_chain[0] else None)
+            d.text((x, ry + 4 + int(ss * 1.2)), t, font=f, anchor="ls", fill=(226, 226, 226, 255))
+            x += d.textlength(t, font=f)
+    return img
+
+
+def _put(frame, img, x, y, alpha):
+    arr = np.asarray(img)
+    rgb, al = cv2.cvtColor(arr[..., :3], cv2.COLOR_RGB2BGR).astype(np.float32), arr[..., 3:4] / 255.0 * max(0.0, alpha)
+    h, w = rgb.shape[:2]
+    h, w = min(h, H - y), min(w, W - x)
+    roi = frame[y:y + h, x:x + w].astype(np.float32)
+    frame[y:y + h, x:x + w] = (rgb[:h, :w] * al[:h, :w] + roi * (1 - al[:h, :w])).astype(np.uint8)
+    return frame
 
 
 def _stamp_label(text):
@@ -1816,6 +1915,12 @@ def _stamp_label(text):
 def lower_third(frame, text, alpha):
     """A documentary lower-third (after The Quiet Story): the label in spaced capitals with a thin accent line,
     bottom-left above the captions, e.g. "J.C. MAHINDRA · INDIA'S FIRST STEEL CONTROLLER"."""
+    if K.B.get("label_style") == "panel":  # bottom-left, above the subtitles
+        if text not in _LT:
+            main, _, sub = text.partition("·")
+            _LT[text] = _panel_img(main.strip(), sub.strip(), 60, 28)
+        img = _LT[text]
+        return _put(frame, img, 70, max(0, int(H * 0.835) - img.size[1]), alpha)
     stamp = K.B.get("label_style") == "stamp"
     if text not in _LT and stamp:
         arr = np.asarray(_stamp_label(text))

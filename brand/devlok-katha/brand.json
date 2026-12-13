@@ -196,14 +196,16 @@
   "file": "logo-round.png"
  },
  "_about_logo_long": "owner, 13 Dec 2026: \"there's a gemini overlay in the video + shots. We need to put channel logo to hide that\" (DK + LL): GK's placement, centred on Gemini's sparkle (~70 px at (1739, 899) on 1920x1080), every frame. Flow images have the sparkle painted out (studio/gk_flow.unmark).",
- "label_style": "stamp",
+ "label_style": "panel",
  "label_fonts": {
   "big": "devlok-katha/fonts/RozhaOne-Regular.ttf",
   "small": "devlok-katha/fonts/AnekDevanagari.ttf",
   "big_fallback": "devlok-katha/fonts/PlayfairDisplay.ttf",
-  "small_fallback": "devlok-katha/fonts/Inter.ttf"
+  "small_fallback": "devlok-katha/fonts/Inter.ttf",
+  "panel_head": "devlok-katha/fonts/BarlowCondensed-Bold.ttf",
+  "panel_head_deva": "devlok-katha/fonts/Khand-Bold.ttf"
  },
- "_about_label_style": "owner, 13 Dec 2026: picked L1 'Year stamp' for LL and DK: the label's first part big in brand gold (Rozha One), gold rule, the rest in white Anek SemiBold, bottom-left above the subtitles; a soft click as it lands",
+ "_about_label_style": "owner, 13 Dec 2026 (after the L1 render): 'golden text looks blemish' on yellowish frames, names ran past half the screen, the top numbers and the big centre phrase in the old font: everything on the picture is now the L5 panel (dark box, gold bar, Barlow Condensed / Khand gold heading, white Anek line), smaller, max 38% wide: labels bottom-left, counters and title phrases top-left. 'stamp' (L1) kept in code.",
  "sfx_long": true,
  "_about_sfx_long": "owner, 13 Dec 2026: 'they should come with SFX - click and page turn on chapters': DK's long-forms get the sound design (page turn on chapter cards, click on labels, soft whoosh between shots) without motion_fx's visuals; sfx/page.wav + typehit.wav as LL's"
 }
