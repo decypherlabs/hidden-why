@@ -63,12 +63,17 @@ def extra_speech(text, got):
         return None
     for n in (5, 4, 3):
         ca, cb = Counter(tuple(a[i:i + n]) for i in range(len(a) - n + 1)), Counter(tuple(b[i:i + n]) for i in range(len(b) - n + 1))
-        rep = [g for g, k in cb.items() if k > max(1, ca.get(g, 0))]
+        # a phrase with a digit can't be matched: the script writes numbers as words, Whisper as digits (13 Dec 2026,
+        # ll-001 line 2: "पाँच रुपये का" twice in the script, heard "5 रुपए का" twice, flagged as a repeat)
+        rep = [g for g, k in cb.items() if k > max(1, ca.get(g, 0)) and not any(any(c.isdigit() for c in t) for t in g)]
         if rep:
             return "repeated: " + " ".join(rep[0])
     pairs = Counter(zip(a, a[1:]))
+    # "बदलकर कर दिया" is heard "बदल कर कर" (13 Dec 2026, ll-001 line 20): a doubled word the script has right after a
+    # word ending the same way is the script's own
+    joined = {y for x0, y in zip(a, a[1:]) if x0 != y and x0.endswith(y)}
     for x, y in zip(b, b[1:]):
-        if x == y and len(x) > 1 and not pairs.get((x, y)) and not x.isdigit():  # "10-10 मीटर" is said twice (gk-50)
+        if x == y and len(x) > 1 and not pairs.get((x, y)) and not x.isdigit() and x not in joined:  # "10-10 मीटर" is said twice (gk-50)
             return f"stutter: {x} {x}"
     letters = lambda t: len(re.sub(r"[\s.,।॥!?…'\"\-–—:;()\[\]0-9]+", "", t))
     if letters(got) > 1.2 * letters(text) + 8:
