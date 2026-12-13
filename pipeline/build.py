@@ -2050,8 +2050,9 @@ def main(script_path, out_dir):
                 print(f"  music: section {sid} wasn't in the plan, plays {mood_of[sid]}", flush=True)
     # a mood without a track falls back to reflective (31 Oct: "playful" has no track; s29-s31 crashed every run)
     lane_bed = (K.B.get("lane_music") or {}).get(script.get("lane") or "")  # one bed under the whole video (DK Rahasya)
-    if lane_bed:
-        mood_of = {k: lane_bed for k in mood_of}
+    if lane_bed:  # sections the plan marks "reveal" keep the reveal track when the brand has one (DK, 13 Dec 2026)
+        keep = {"reveal"} if K.asset("music/reveal.mp3").exists() else set()
+        mood_of = {k: (v if v in keep else lane_bed) for k, v in mood_of.items()}
     track = lambda m: K.asset(f"music/{m}.mp3") if K.asset(f"music/{m}.mp3").exists() else K.asset("music/reflective.mp3")
     tracks = {m: load_mp3(track(m), total + 1) for m in set(mood_of.values())}
     # each section's track, loudness-matched (RMS, not peak: a soft bed with a few hits would vanish),
