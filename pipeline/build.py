@@ -1733,9 +1733,59 @@ def riser(sec=1.4, seed=9):
     return out * np.linspace(0.05, 1, n, dtype=np.float32) ** 2
 
 
+def _stamp_label(text):
+    """Brand "label_style": "stamp" (owner, 13 Dec 2026, LL + DK picked "L1"): the first part big in the brand's gold
+    (Rozha One: a year, a number, a name), a short gold rule, the rest below in white (Anek Devanagari SemiBold),
+    soft shadows, no box: "1929 · Vile Parle, Bombay"."""
+    main, _, sub = text.partition("·")
+    main, sub = main.strip(), sub.strip()
+    fp = lambda n: str(K.HERE / K.B.get("label_fonts", {}).get(n, ""))  # noqa: E731
+
+    def fnt(name, size, var=None):
+        f = ImageFont.truetype(fp(name), size, layout_engine=ImageFont.Layout.RAQM if features.check("raqm") else ImageFont.Layout.BASIC)
+        if var:
+            f.set_variation_by_name(var)
+        return f
+    d0 = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
+    size = 150
+    while True:  # a year stays huge, a long name fits in 60% of the width
+        fb = fnt("big", size)
+        if d0.textlength(main, font=fb) <= W * 0.6 or size <= 70:
+            break
+        size -= 6
+    ss = 48
+    while True:
+        fs = fnt("small", ss, "SemiBold")
+        if not sub or d0.textlength(sub, font=fs) <= W * 0.6 or ss <= 32:
+            break
+        ss -= 2
+    pad = 30
+    wd = int(max(d0.textlength(main, font=fb), d0.textlength(sub, font=fs) if sub else 0)) + 2 * pad
+    yb = int(size * 1.0) + pad  # the big line's baseline
+    ry = yb + int(size * 0.16) + 6  # the gold rule, clear of the big line's bottom
+    hgt = ry + 18 + (int(ss * 1.5) if sub else 0) + pad
+    img = Image.new("RGBA", (wd, hgt), (0, 0, 0, 0))
+    sh = Image.new("RGBA", (wd, hgt), (0, 0, 0, 0))
+    ds = ImageDraw.Draw(sh)
+    ds.text((pad + 2, yb + 4), main, font=fb, anchor="ls", fill=(0, 0, 0, 210))
+    if sub:
+        ds.text((pad + 2, ry + 18 + ss + 3), sub, font=fs, anchor="ls", fill=(0, 0, 0, 210))
+    img = sh.filter(ImageFilter.GaussianBlur(8))
+    d = ImageDraw.Draw(img)
+    d.text((pad, yb), main, font=fb, anchor="ls", fill=tuple(K.YEL) + (255,))
+    d.rectangle((pad + 4, ry, pad + 4 + min(220, int(d0.textlength(main, font=fb))), ry + 5), fill=tuple(K.YEL) + (255,))
+    if sub:
+        d.text((pad, ry + 18 + ss), sub, font=fs, anchor="ls", fill=(255, 255, 255, 255))
+    return img
+
+
 def lower_third(frame, text, alpha):
     """A documentary lower-third (after The Quiet Story): the label in spaced capitals with a thin accent line,
     bottom-left above the captions, e.g. "J.C. MAHINDRA · INDIA'S FIRST STEEL CONTROLLER"."""
+    stamp = K.B.get("label_style") == "stamp"
+    if text not in _LT and stamp:
+        arr = np.asarray(_stamp_label(text))
+        _LT[text] = (cv2.cvtColor(arr[..., :3], cv2.COLOR_RGB2BGR).astype(np.float32), arr[..., 3:4] / 255.0)
     if text not in _LT:
         main, _, sub = text.partition("·")
         f1, f2 = _bf(main, 34, "Bold"), (_HI(32) if DEV.search(sub) else K.body(22))  # Hindi needs the size to read
@@ -1753,8 +1803,9 @@ def lower_third(frame, text, alpha):
         _LT[text] = (cv2.cvtColor(arr[..., :3], cv2.COLOR_RGB2BGR).astype(np.float32), arr[..., 3:4] / 255.0)
     rgb, al = _LT[text]
     al = al * max(0.0, alpha)
-    x, y = 70, int(H * 0.70)
     h, w = rgb.shape[:2]
+    x, y = (80, max(0, int(H * 0.84) - h)) if stamp else (70, int(H * 0.70))  # the stamp ends above the subtitles
+    h = min(h, H - y)
     w = min(w, W - x)
     roi = frame[y:y + h, x:x + w].astype(np.float32)
     frame[y:y + h, x:x + w] = (rgb[:, :w] * al[:, :w] + roi * (1 - al[:, :w])).astype(np.uint8)
@@ -2175,7 +2226,9 @@ def main(script_path, out_dir):
         if style.get("open"):
             put(load_sfx(style["open"]), 0, -12)
         mix = mix + sfx
-    elif FX:  # sound design (owner, 7 Nov 2026): a soft whoosh on new shots, a swell into chapters, a hit on titles
+    elif FX or (not short and K.B.get("sfx_long")):  # sound design (owner, 7 Nov 2026): a soft whoosh on new shots, a swell into chapters, a hit on titles
+        # ("sfx_long": the sounds without motion_fx's visual effects; owner, 13 Dec 2026: "they should come with SFX -
+        # click and page turn on chapters, etc", DK)
         sfx = np.zeros_like(mix)
 
         def put(x, at, db):
@@ -2192,6 +2245,8 @@ def main(script_path, out_dir):
             else:
                 put(riser(), max(0, c - 1.4), -21)
         hit = K.asset("sfx/typehit.wav").exists()
+        for l0, _, _ in labels:  # a soft click as each label lands (owner, 13 Dec 2026)
+            put(load_sfx("typehit") if hit else tick(), l0 + 0.05, -19)
         for g0, kind, pay in gfx:
             if kind in ("date", "stamp"):
                 put(load_sfx("typehit") if hit else load_sfx("impact"), g0 + (0.0 if kind == "date" else 0.1), -12 if kind == "stamp" else -15)

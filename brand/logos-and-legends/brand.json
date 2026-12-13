@@ -25,23 +25,37 @@
   "_about": "owner, 8 Nov 2026: 'use a bold font family, the text is very light weight' (Mukta ExtraBold, Poppins Bold; OFL)"
  },
  "long_captions": {
-  "font": "logos-and-legends/fonts/Mukta-Bold.ttf",
-  "size": 40,
+  "font": "logos-and-legends/fonts/AnekDevanagari.ttf",
+  "weight": 600,
+  "size": 56,
   "color": [
    255,
    255,
    255
   ],
   "shadow": true,
-  "shade": false,
+  "shade": true,
   "y": 0.9,
-  "_about": "owner, 8 Nov 2026: 'no background - just white, small text' (a faint shadow only, for bright pictures)",
+  "_about": "owner, 13 Dec 2026: picked S1 'Clean documentary' (analysis/samples/ll-dk-text-2026-12-13): Anek Devanagari SemiBold, white, soft shadow over a soft dark fade at the bottom; Hindi + English in one font",
   "_before": {
    "font": "logos-and-legends/fonts/Mukta-Bold.ttf",
-   "size": 50,
-   "style": "pill",
-   "_about": "owner, 7 Nov 2026: picked B, white text in a dark rounded pill",
-   "_bold": "owner, 8 Nov 2026: bold captions"
+   "size": 40,
+   "color": [
+    255,
+    255,
+    255
+   ],
+   "shadow": true,
+   "shade": false,
+   "y": 0.9,
+   "_about": "owner, 8 Nov 2026: 'no background - just white, small text' (a faint shadow only, for bright pictures)",
+   "_before": {
+    "font": "logos-and-legends/fonts/Mukta-Bold.ttf",
+    "size": 50,
+    "style": "pill",
+    "_about": "owner, 7 Nov 2026: picked B, white text in a dark rounded pill",
+    "_bold": "owner, 8 Nov 2026: bold captions"
+   }
   }
  },
  "art_style": "Indian people with South Asian features and skin tones in Indian clothing, Indian cities, streets, factories and homes, modern digital photograph, natural daylight, neutral white balance, clean modern digital photograph, true-to-life colours with clear blues, greens and crisp whites, everyday clothes in varied real colours, shallow depth of field, detailed foreground, documentary cinematography, period-accurate costumes, cars and buildings, plain blank number plates, every other signboard, shop front, banner, poster and package plain and blank without any lettering, only the words the prompt quotes printed crisp and correctly spelled, Indian shops and markets with Indian goods and Indian shoppers, never a Western store, ultra detailed",
@@ -114,5 +128,11 @@
   "bottom": 135,
   "opacity": 1.0
  },
- "_about_logo_long": "owner, 13 Dec 2026: \"there's a gemini overlay in the video + shots. We need to put channel logo to hide that\" (DK + LL): GK's placement, centred on Gemini's sparkle (~70 px at (1739, 899) on 1920x1080), every frame. Flow images have the sparkle painted out (studio/gk_flow.unmark)."
+ "_about_logo_long": "owner, 13 Dec 2026: \"there's a gemini overlay in the video + shots. We need to put channel logo to hide that\" (DK + LL): GK's placement, centred on Gemini's sparkle (~70 px at (1739, 899) on 1920x1080), every frame. Flow images have the sparkle painted out (studio/gk_flow.unmark).",
+ "label_style": "stamp",
+ "label_fonts": {
+  "big": "logos-and-legends/fonts/RozhaOne-Regular.ttf",
+  "small": "logos-and-legends/fonts/AnekDevanagari.ttf"
+ },
+ "_about_label_style": "owner, 13 Dec 2026: picked L1 'Year stamp' for LL and DK: the label's first part big in brand gold (Rozha One), gold rule, the rest in white Anek SemiBold, bottom-left above the subtitles; a soft click as it lands"
 }

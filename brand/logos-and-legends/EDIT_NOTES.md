@@ -3,6 +3,7 @@
 Every writer and editor pass reads this file (studio/ll_longform.py, ll_beats.py, ll_shorts.py). Add each new piece of
 the owner's feedback here, dated, so it is never needed twice. Newest first.
 
+- 13 Dec 2026: For Flow Videos and Flow Images (Nano Banana), always draw real, authentic branded products, packaging, vehicles, and genuine brand logos (never "plain unlettered" generic stand-ins). Keep only unrelated background signs and vehicle number plates blank. Reserve real Wikipedia/Wikimedia Commons photos (with proper credit) strictly for real prominent/named people.
 - 5 Dec 2026: The story brand's real logo is welcome in thumbnails, pictures and paintings (relatable). Only that
   brand's, never ours or another's; no real person's face.
 - 8 Nov 2026: Approved the edit sample (Chetak, v2). Keep improving constantly.

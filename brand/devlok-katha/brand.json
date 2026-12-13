@@ -69,9 +69,23 @@
  "_short_size_about": "1 Nov 2026: 896x1152 is an SDXL training bucket; taller canvases tiled figures on top of each other. The build crops to 9:16.",
  "_engine_note": "owner, 7 Nov 2026: FLUX throughout for every channel ('good, clear pictures, as per the prompt and scene'); 6 Nov had rolled FLUX back for RealVisXL, whose settings stay below as the fallback",
  "long_captions": {
-  "font": "devlok-katha/fonts/TiroDevanagariHindi-Regular.ttf",
-  "size": 46,
-  "_about": "owner, 7 Nov 2026: long-form captions simpler and medium-sized, no box: warm off-white with a soft shadow over a faint bottom gradient (DK picked Tiro Devanagari, sample B)"
+  "font": "devlok-katha/fonts/AnekDevanagari.ttf",
+  "weight": 600,
+  "size": 56,
+  "color": [
+   255,
+   255,
+   255
+  ],
+  "shadow": true,
+  "shade": true,
+  "y": 0.9,
+  "_about": "owner, 13 Dec 2026: picked S1 'Clean documentary' (analysis/samples/ll-dk-text-2026-12-13): Anek Devanagari SemiBold, white, soft shadow over a soft dark fade at the bottom; Hindi + English in one font",
+  "_before": {
+   "font": "devlok-katha/fonts/TiroDevanagariHindi-Regular.ttf",
+   "size": 46,
+   "_about": "owner, 7 Nov 2026: long-form captions simpler and medium-sized, no box: warm off-white with a soft shadow over a faint bottom gradient (DK picked Tiro Devanagari, sample B)"
+  }
  },
  "thumb_style": "epic mythological digital painting, fiery glowing embers and sparks, intense saturated orange and gold against deep blue and black, dramatic rim light, volumetric god rays, divine glow around the hero, ultra detailed, sharp focus, cinematic poster composition, no text",
  "_thumb_style_about": "owner, 7 Nov 2026: like the niche's top long-form thumbnails (Divya Katha, Katha Sagar, Itihaas Raz)",
@@ -181,5 +195,13 @@
   "opacity": 1.0,
   "file": "logo-round.png"
  },
- "_about_logo_long": "owner, 13 Dec 2026: \"there's a gemini overlay in the video + shots. We need to put channel logo to hide that\" (DK + LL): GK's placement, centred on Gemini's sparkle (~70 px at (1739, 899) on 1920x1080), every frame. Flow images have the sparkle painted out (studio/gk_flow.unmark)."
+ "_about_logo_long": "owner, 13 Dec 2026: \"there's a gemini overlay in the video + shots. We need to put channel logo to hide that\" (DK + LL): GK's placement, centred on Gemini's sparkle (~70 px at (1739, 899) on 1920x1080), every frame. Flow images have the sparkle painted out (studio/gk_flow.unmark).",
+ "label_style": "stamp",
+ "label_fonts": {
+  "big": "devlok-katha/fonts/RozhaOne-Regular.ttf",
+  "small": "devlok-katha/fonts/AnekDevanagari.ttf"
+ },
+ "_about_label_style": "owner, 13 Dec 2026: picked L1 'Year stamp' for LL and DK: the label's first part big in brand gold (Rozha One), gold rule, the rest in white Anek SemiBold, bottom-left above the subtitles; a soft click as it lands",
+ "sfx_long": true,
+ "_about_sfx_long": "owner, 13 Dec 2026: 'they should come with SFX - click and page turn on chapters': DK's long-forms get the sound design (page turn on chapter cards, click on labels, soft whoosh between shots) without motion_fx's visuals; sfx/page.wav + typehit.wav as LL's"
 }
