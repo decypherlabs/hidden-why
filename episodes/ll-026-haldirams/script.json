@@ -1738,11 +1738,11 @@
    "shots": [
     {
      "vo": "आगे बढ़ने से पहले एक बात: ऐसी एक वीडियो के पीछे बहुत मेहनत लगती है, पर चैनल को सब्सक्राइब करना बिल्कुल फ़्री है।",
-     "subscribe_ask": true,
      "prompt": "A 1950s Howrah railway platform in heavy monsoon rain, Indian porters carrying trunks on their heads, a man in a white kurta and turban stepping off a steam train with a tin trunk, umbrellas, grey light, wide shot",
      "seed": 1500,
      "negative": "text, letters, words, logo, brand name, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
-     "move": "pan_right"
+     "move": "pan_right",
+     "cut": true
     },
     {
      "vo": "उन्नीस सौ पचास के दशक में, कहा जाता है शादी के लिए, हल्दीराम कोलकाता पहुँचे।",
@@ -5562,11 +5562,11 @@
      }
     },
     {
-     "vo": "अगली बार, एक और ब्रांड की कहानी, जिसे आप रोज़ देखते हैं पर जानते नहीं। सब्सक्राइब कर लीजिए।",
+     "vo": "अगर आपको ये वीडियो पसंद आ रही है, तो चैनल को सब्सक्राइब करना न भूलें। इससे हमें ऐसी और वीडियो बनाने की प्रेरणा मिलती है।",
      "prompt": "A busy Indian market street at night, rows of lit shop fronts with plain blank signboards, Indian crowds walking, one shop shutter half open with warm light spilling out, wide shot",
      "move": "pull",
      "negative": "text, letters, words, logo, brand name, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
-     "caption": "अगली बार, एक और brand की कहानी, जिसे आप रोज़ देखते हैं पर जानते नहीं। Subscribe कर लीजिए।",
+     "caption": "अगर आपको ये वीडियो पसंद आ रही है, तो चैनल को सब्सक्राइब करना न भूलें। इससे हमें ऐसी और वीडियो बनाने की प्रेरणा मिलती है।",
      "photo": {
       "src": "https://pixabay.com/get/g5bae48a536286338fcbff0b30ae6d18de83390b0d60cbc4bf033bebe78880acd65d15595bdc01d716f0bbae706b4300d15c87fb9c667b645185d3ce86f6825db_1280.jpg",
       "w": 6000,
@@ -5574,7 +5574,8 @@
       "credit": "Pixabay (igorovsyannykov)",
       "page": "https://pixabay.com/photos/beverages-bottles-shelf-cans-coke-3105631/",
       "card": 0.72
-     }
+     },
+     "subscribe_ask": true
     }
    ]
   }

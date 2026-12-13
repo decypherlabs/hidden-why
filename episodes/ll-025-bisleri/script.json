@@ -1314,7 +1314,6 @@
    "shots": [
     {
      "vo": "आगे बढ़ने से पहले एक बात: ऐसी एक वीडियो के पीछे बहुत मेहनत लगती है, पर चैनल को सब्सक्राइब करना बिल्कुल फ़्री है।",
-     "subscribe_ask": true,
      "prompt": "Indian workers in dhotis wrapping toffees at long wooden tables in a small 1930s Bombay workshop, a painted board above the door reading \"PARLE\", hazy morning light, wide shot",
      "seed": 1500,
      "negative": "text, letters, words, logo, brand name, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
@@ -1444,7 +1443,8 @@
         }
        ]
       }
-     }
+     },
+     "cut": true
     },
     {
      "vo": "ये कंपनी थी पारले। चौहान परिवार ने उन्नीस सौ उनतीस में विले पार्ले से इसकी शुरुआत की थी, टॉफ़ी और मिठाइयों से।",
@@ -6997,11 +6997,11 @@
      "seed": 8996
     },
     {
-     "vo": "अगली बार, एक और ब्रांड की कहानी। ऐसी कहानियों के लिए सब्सक्राइब कर लीजिए।",
+     "vo": "अगर आपको ये वीडियो पसंद आ रही है, तो चैनल को सब्सक्राइब करना न भूलें। इससे हमें ऐसी और वीडियो बनाने की प्रेरणा मिलती है।",
      "prompt": "A wrapped object under a cloth cover on a dark wooden shelf of old Indian products, lit by a single beam of light, mysterious night atmosphere, close-up",
      "move": "push",
      "negative": "text, letters, words, logo, brand name, watermark, signage text, recognisable real person, celebrity likeness, deformed hands, extra fingers, distorted face, blurry",
-     "caption": "अगली बार, एक और brand की कहानी। ऐसी कहानियों के लिए Subscribe कर लीजिए।",
+     "caption": "अगर आपको ये वीडियो पसंद आ रही है, तो चैनल को सब्सक्राइब करना न भूलें। इससे हमें ऐसी और वीडियो बनाने की प्रेरणा मिलती है।",
      "photo": {
       "src": "https://pixabay.com/get/gb12db3749b9888da0e107153788aee4162ede582ef09f6bdd2a044ab871af1861061d6b5e96f472ac051c28690eda219753dff21199ceedfe3c136731ceaed7e_1280.jpg",
       "w": 2000,
@@ -7009,7 +7009,8 @@
       "credit": "Pixabay (TheDigitalArtist)",
       "page": "https://pixabay.com/photos/you-tube-social-media-icon-internet-2815920/",
       "card": 0.72
-     }
+     },
+     "subscribe_ask": true
     }
    ]
   }
