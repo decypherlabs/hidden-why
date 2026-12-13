@@ -74,9 +74,11 @@ class Intro:
         d = ImageDraw.Draw(img)
         b = ease((u - 0.25) / 0.35)
         if b > 0:
-            f = K.display(104)
+            lf = K.B.get("label_fonts", {}).get("big")  # owner, 13 Dec 2026: the title in the label's Rozha One, not the old heading font
+            mk = (lambda n: ImageFont.truetype(str(K.HERE / lf), n, layout_engine=ImageFont.Layout.RAQM if features.check("raqm") else ImageFont.Layout.BASIC)) if lf else K.display
+            f = mk(104)
             while d.textlength(self.title, font=f) > W * 0.85 and f.size > 40:
-                f = K.display(f.size - 4)
+                f = mk(f.size - 4)
             y = int(H * 0.74 + 30 * (1 - b))
             col = tuple(int(c * b + 10 * (1 - b)) for c in (248, 242, 230))
             d.text((W / 2, y), self.title, font=f, anchor="mm", fill=col)
@@ -1744,38 +1746,70 @@ def _stamp_label(text):
     def fnt(name, size, var=None):
         f = ImageFont.truetype(fp(name), size, layout_engine=ImageFont.Layout.RAQM if features.check("raqm") else ImageFont.Layout.BASIC)
         if var:
-            f.set_variation_by_name(var)
+            try:
+                f.set_variation_by_name(var)
+            except Exception:  # noqa: BLE001 - not a variable font / no such instance
+                pass
         return f
+    _cm = {}
+
+    def has(name, ch):  # does this font have the character (13 Dec 2026: Rozha One drew "100g → 45g" as a box)
+        if name not in _cm:
+            try:
+                from fontTools.ttLib import TTFont
+                _cm[name] = set(TTFont(fp(name)).getBestCmap())
+            except Exception:  # noqa: BLE001 - no fontTools: trust the font
+                _cm[name] = None
+        return _cm[name] is None or ord(ch) in _cm[name] or ch.isspace()
+
+    def segs(text, name):  # runs of text and the font each needs: the brand's, else its fallback
+        out = []
+        for ch in text:
+            use = name if has(name, ch) or not K.B.get("label_fonts", {}).get(name + "_fallback") else name + "_fallback"
+            if out and out[-1][1] == use:
+                out[-1][0] += ch
+            else:
+                out.append([ch, use])
+        return out
+
+    def tlen(text, name, size, var=None):
+        return sum(d0.textlength(t, font=fnt(n, size, var if n == name else None)) for t, n in segs(text, name))
+
+    def put(dr, x, y, text, name, size, var, fill):
+        for t, n in segs(text, name):
+            f = fnt(n, size, var if n == name else ("Black" if n.endswith("_fallback") and name == "big" else None))
+            dr.text((x, y), t, font=f, anchor="ls", fill=fill)
+            x += dr.textlength(t, font=f)
     d0 = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
     size = 150
     while True:  # a year stays huge, a long name fits in 60% of the width
         fb = fnt("big", size)
-        if d0.textlength(main, font=fb) <= W * 0.6 or size <= 70:
+        if tlen(main, "big", size) <= W * 0.6 or size <= 70:
             break
         size -= 6
     ss = 48
     while True:
         fs = fnt("small", ss, "SemiBold")
-        if not sub or d0.textlength(sub, font=fs) <= W * 0.6 or ss <= 32:
+        if not sub or tlen(sub, "small", ss, "SemiBold") <= W * 0.6 or ss <= 32:
             break
         ss -= 2
     pad = 30
-    wd = int(max(d0.textlength(main, font=fb), d0.textlength(sub, font=fs) if sub else 0)) + 2 * pad
+    wd = int(max(tlen(main, "big", size), tlen(sub, "small", ss, "SemiBold") if sub else 0)) + 2 * pad
     yb = int(size * 1.0) + pad  # the big line's baseline
     ry = yb + int(size * 0.16) + 6  # the gold rule, clear of the big line's bottom
     hgt = ry + 18 + (int(ss * 1.5) if sub else 0) + pad
     img = Image.new("RGBA", (wd, hgt), (0, 0, 0, 0))
     sh = Image.new("RGBA", (wd, hgt), (0, 0, 0, 0))
     ds = ImageDraw.Draw(sh)
-    ds.text((pad + 2, yb + 4), main, font=fb, anchor="ls", fill=(0, 0, 0, 210))
+    put(ds, pad + 2, yb + 4, main, "big", size, None, (0, 0, 0, 210))
     if sub:
-        ds.text((pad + 2, ry + 18 + ss + 3), sub, font=fs, anchor="ls", fill=(0, 0, 0, 210))
+        put(ds, pad + 2, ry + 18 + ss + 3, sub, "small", ss, "SemiBold", (0, 0, 0, 210))
     img = sh.filter(ImageFilter.GaussianBlur(8))
     d = ImageDraw.Draw(img)
-    d.text((pad, yb), main, font=fb, anchor="ls", fill=tuple(K.YEL) + (255,))
-    d.rectangle((pad + 4, ry, pad + 4 + min(220, int(d0.textlength(main, font=fb))), ry + 5), fill=tuple(K.YEL) + (255,))
+    put(d, pad, yb, main, "big", size, None, tuple(K.YEL) + (255,))
+    d.rectangle((pad + 4, ry, pad + 4 + min(220, int(tlen(main, "big", size))), ry + 5), fill=tuple(K.YEL) + (255,))
     if sub:
-        d.text((pad, ry + 18 + ss), sub, font=fs, anchor="ls", fill=(255, 255, 255, 255))
+        put(d, pad, ry + 18 + ss, sub, "small", ss, "SemiBold", (255, 255, 255, 255))
     return img
 
 
