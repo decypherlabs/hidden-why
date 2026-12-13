@@ -1322,7 +1322,7 @@ def long_logo():
     """brand.json "logo_long": the channel logo on every frame of a long-form, over the Gemini/Veo mark of the Flow
     clips (bottom right; owner, 12 Dec 2026: "we need the logo in full video now")."""
     m = K.B.get("logo_long")
-    f = K.asset("logo.png") if m else None
+    f = K.asset(m.get("file", "logo.png")) if m else None  # "file": a round cut-out where the logo is a square (DK)
     if not m or not f or not Path(f).exists():
         return None
     s = int(m.get("size", 130))
