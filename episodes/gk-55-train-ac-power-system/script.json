@@ -1,0 +1,884 @@
+{
+ "slug": "gk-55-train-ac-power-system",
+ "format": "long",
+ "brand": "hidden-why-hindi",
+ "build": "github",
+ "lang": "hi",
+ "words_in_edit": true,
+ "approved": true,
+ "paint_hold": true,
+ "review": "auto",
+ "voice_review": true,
+ "title": "Train AC कैसे काम करता है: 48°C की गर्मी में 20 डिब्बे बिना अलग इंजन ठंडे कैसे? ❄️",
+ "thumbnail": {
+  "text": "अलग इंजन नहीं, फिर भी 20 डिब्बे *ठंडे*",
+  "plane": "Kavach-style 16:9 YouTube thumbnail (India only): Left 45% big close-up of an anonymous 38-year-old Indian Railways electrical engineer in an orange hi-vis vest over a light-blue shirt and white hard hat standing beside the gap between a sleek red-and-white electric locomotive and a gleaming stainless-steel red LHB AC coach at a blistering 48°C sunlit Rajasthan station, reacting with awe as he gestures toward the single thick black-and-orange HOG power cable connecting them. Top right 35%: Line 1 huge white with thick black outline 'बाहर 48°C, अलग इंजन भी नहीं', Line 2 on bold yellow band huge black 'फिर भी 20 डिब्बे ठंडे' with 'ठंडे' in bright red. One bold red circle + short red arrow pointing straight at the locked HOG electric coupler cable between locomotive and coach. Natural neutral high-contrast cinematic daylight, all coach sides and surfaces blank with zero extra words or logos."
+ },
+ "music": {
+  "intense": [
+   "cold_open",
+   "ch5"
+  ],
+  "reflective": [
+   "ch1",
+   "ch2",
+   "ch4",
+   "outro"
+  ],
+  "epic": [
+   "ch3",
+   "ch6"
+  ]
+ },
+ "source": "Indian Railways (RDSO Electrical & Coach Maintenance Manuals for LHB RMPU/HOG), Ministry of Railways PIB releases on HOG savings, Rail Coach Factory (RCF) Kapurthala technical specifications",
+ "journey_score": 9.4,
+ "sections": [
+  {
+   "id": "cold_open",
+   "card": null,
+   "shots": [
+    {
+     "vo": "बाहर राजस्थान की अड़तालीस डिग्री तपती लू, और लोहे की ट्रेन की छत पैंसठ डिग्री पर आग जैसी जल रही है।",
+     "prompt": "Blistering midday desert heat shimmering over a straight Indian broad-gauge railway embankment in Rajasthan, intense heat haze rising off dark steel rails and barren golden sand under a harsh bright sky, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "आप थर्ड एसी के दरवाज़े से अंदर क़दम रखते हैं, और दो सेकंड में तेईस डिग्री की बर्फीली हवा चेहरा छू लेती है।",
+     "prompt": "Inside a gleaming clean modern Indian Railways air-conditioned stainless-steel coach corridor, cool crisp indoor lighting, an Indian passenger in a cotton shirt stepping in from the vestibule doorway feeling immediate relief, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "आप 3AC के दरवाज़े से अंदर क़दम रखते हैं, और दो सेकंड में 23°C की बर्फीली हवा चेहरा छू लेती है।"
+    },
+    {
+     "vo": "एक पूरी राजधानी में बीस एसी डिब्बे और चालीस भारी एसी एक साथ दिन-रात चलते हैं।",
+     "prompt": "Long elevated wide view of a gleaming twenty-coach plain unlettered red-and-silver Indian LHB express train crossing sunny dry Indian plains with compact roof AC grilles visible on every coach, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "ट्रेन एसी कैसे काम करता है कि बिना किसी अलग डीज़ल जनरेटर के पूरे बीस डिब्बे ठंडे रहते हैं?",
+     "prompt": "Close-up of thick orange-and-black armoured inter-coach electric power coupler cables locked cleanly between the front electric locomotive and the first red LHB coach at an Indian platform, neutral daylight, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "Train AC कैसे काम करता है कि बिना किसी अलग डीज़ल जनरेटर के पूरे 20 डिब्बे ठंडे रहते हैं?"
+    },
+    {
+     "vo": "इतनी भारी बिजली दो सौ अस्सी टन कूलिंग के लिए आख़िर आती कहाँ से है?",
+     "prompt": "Low upward view toward a 25,000-volt overhead copper railway contact wire shining against a bright blue Indian sky above an unlettered electric locomotive pantograph, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "इतनी भारी बिजली 280 टन कूलिंग के लिए आख़िर आती कहाँ से है?"
+    },
+    {
+     "vo": "ट्रेन के अंदर वाले प्लग में घर जैसी दो सौ बीस वोल्ट बिजली क्यों नहीं दी जाती?",
+     "prompt": "Close-up inside a clean Indian AC train sleeper bay showing a neat blank metal charging socket panel beside a blue berth with a phone charger plugged in, soft cool cabin lighting, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "ट्रेन के अंदर वाले प्लग में घर जैसी 220V बिजली क्यों नहीं दी जाती?"
+    },
+    {
+     "vo": "और जब बड़े जंक्शन पर इंजन आधे घंटे के लिए अलग हो जाए, तब भी लाइट और पंखे चलते क्यों रहते हैं?",
+     "prompt": "An Indian electric locomotive uncoupled and rolling slightly away from a stationary red passenger coach at a sunlit Indian junction platform while interior coach lights stay brightly lit through the tinted windows, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "इस पूरे जादू की शुरुआत आपके सिर के ठीक ऊपर, डिब्बे की पतली छत के भीतर छिपी है।",
+     "prompt": "Clean interior ceiling view of a modern Indian AC railway coach looking up at sleek perforated metallic air-conditioning supply ducts running straight down the centre aisle under cool bright LED strips, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    }
+   ]
+  },
+  {
+   "id": "ch1",
+   "card": "छत का छिपा एसी",
+   "shots": [
+    {
+     "vo": "घर के कमरे में डेढ़ टन का एक एसी लगता है, लेकिन ट्रेन के हर एसी डिब्बे में चौदह टन की ताक़त छिपी होती है।",
+     "prompt": "Detailed architectural cutaway illustration-style photograph of a sleek red Indian LHB AC coach roof inside a bright Indian coach factory bay, exposing two large rectangular industrial stainless-steel air-conditioning units tucked flush into both ends of the roof, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "घर के कमरे में 1.5 टन का एक AC लगता है, लेकिन ट्रेन के हर AC डिब्बे में 14 टन की ताक़त छिपी होती है।"
+    },
+    {
+     "vo": "डिब्बे के दोनों सिरों पर छत के अंदर दो विशाल यूनिट फिट रहते हैं, जिन्हें रूफ़ माउंटेड पैकेज यूनिट यानी आरएमपीयू कहते हैं।",
+     "prompt": "Overhead workshop view from an Indian railway maintenance catwalk showing an Indian technician in an orange hi-vis vest and white hard hat opening the top inspection hatch of a massive rectangular Roof Mounted Package Unit on a coach roof, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "डिब्बे के दोनों सिरों पर छत के अंदर दो विशाल यूनिट फिट रहते हैं, जिन्हें RMPU कहते हैं।"
+    },
+    {
+     "vo": "हर यूनिट सात टन की कूलिंग देता है, यानी एक डिब्बे में दो, और बीस डिब्बों की ट्रेन में पूरे दो सौ अस्सी टन।",
+     "prompt": "Inside a bright Indian railway AC overhaul shop, rows of gleaming silver metallic industrial condenser coils, twin heavy compressor drums, and axial blower fans arranged neatly on clean steel workbenches, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "हर यूनिट 7 टन की कूलिंग देता है, यानी एक डिब्बे में दो, और 20 डिब्बों की ट्रेन में पूरे 280 टन।"
+    },
+    {
+     "vo": "लेकिन सबसे कठिन काम सिर्फ़ हवा ठंडी करना नहीं, बल्कि पैंसठ डिग्री की बाहरी गर्मी को अंदर आने से रोकना है।",
+     "prompt": "Cross-section view inside an Indian coach manufacturing bay at Kapurthala showing thick dense yellow glass-wool thermal insulation blankets packed tightly between the outer corrugated stainless-steel wall and inner cabin panels, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "लेकिन सबसे कठिन काम सिर्फ़ हवा ठंडी करना नहीं, बल्कि 65°C की बाहरी गर्मी को अंदर आने से रोकना है।"
+    },
+    {
+     "vo": "इसलिए हर एलएचबी डिब्बे की बाहरी और भीतरी दीवारों के बीच मोटी ग्लास-वूल की परत भरी जाती है, ठीक थर्मस फ़्लास्क जैसी।",
+     "prompt": "An Indian railway coach-factory worker in blue overalls and protective gloves fitting a thick yellow fibreglass thermal insulation sheet snugly inside the ribbed stainless-steel frame of a coach roof, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "इसलिए हर LHB डिब्बे की बाहरी और भीतरी दीवारों के बीच मोटी Glass-Wool की परत भरी जाती है, ठीक थर्मस फ़्लास्क जैसी।"
+    },
+    {
+     "vo": "खिड़कियों में भी एक नहीं, बल्कि दो मोटे टफ़न्ड शीशे लगे होते हैं जिनके बीच सूखी हवा की परत गर्मी रोकती है।",
+     "prompt": "Crisp macro side-angle close-up of a double-glazed sealed Indian AC train coach window unit resting on a clean workshop stand, showing the distinct air gap trapped between two thick greenish toughened glass panes, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "अब एक ज़रूरी सवाल: जब बहत्तर यात्री आठ घंटे बंद डिब्बे में साँस लेते हैं, तो अंदर दम क्यों नहीं घुटता?",
+     "prompt": "Inside a clean modern Indian Railways three-tier AC coach during daytime, Indian families and young travellers resting comfortably on blue cushioned berths while cool air flows gently from overhead ceiling vents, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "अब एक ज़रूरी सवाल: जब 72 यात्री 8 घंटे बंद डिब्बे में साँस लेते हैं, तो अंदर दम क्यों नहीं घुटता?"
+    },
+    {
+     "vo": "क्योंकि आरएमपीयू हर मिनट पच्चीस फ़ीसदी ताज़ी बाहरी हवा फ़िल्टर से खींचता है और पुरानी हवा बाहर फेंकता है।",
+     "prompt": "Close-up of a clean metallic honeycomb fresh-air intake filter mesh mounted inside a coach roof AC duct housing, Indian railway technician in orange vest sliding out a spotless dust filter cartridge for inspection, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "क्योंकि RMPU हर मिनट 25% ताज़ी बाहरी हवा फ़िल्टर से खींचता है और पुरानी हवा बाहर फेंकता है।"
+    },
+    {
+     "vo": "इसी वजह से अंदर का दबाव बाहर से हल्का ज़्यादा रहता है, जिससे दरवाज़ा खुलने पर भी रेगिस्तान की धूल अंदर नहीं घुसती।",
+     "prompt": "Clean interior vestibule doorway of an Indian AC express train halted at a dusty sunlit Rajasthan station, crisp cool interior light contrasting with bright warm sunlit platform outside, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "पर इतने भारी चालीस एसी चलाने के लिए जितनी बिजली चाहिए, उतनी बिजली एक छोटे गाँव के बराबर होती है।",
+     "prompt": "Wide twilight documentary view of a brightly illuminated modern twenty-coach Indian express train halted at a grand arched Indian railway terminal, every single tinted coach window glowing crisply against the evening sky, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    }
+   ]
+  },
+  {
+   "id": "ch2",
+   "card": "शोर वाले डीज़ल डिब्बे",
+   "shots": [
+    {
+     "vo": "कुछ साल पहले तक हर राजधानी और शताब्दी के आगे और पीछे दो अजीब से लाल डिब्बे लगे होते थे।",
+     "prompt": "Exterior wide documentary view of an unlettered red Indian Railways End-On Generation power car coupled at the rear of an express train on a sunlit Indian track, large louvered metallic exhaust vents visible along its side walls, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "उनमें एक भी यात्री नहीं बैठता था, और उनके पास से गुज़रते वक़्त कान फोड़ने वाली गड़गड़ाहट सुनाई देती थी।",
+     "prompt": "Close-up of the heavy corrugated steel air-intake louvers and tall rooftop exhaust stacks of an Indian Railways power generator car parked at a bright sunlit platform, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "इन्हें एंड-ऑन जनरेशन यानी ईओजी पावर कार कहते हैं, और हर डिब्बे के अंदर दो-दो विशाल डीज़ल जनरेटर चलते थे।",
+     "prompt": "Architectural interior view inside an Indian Railways EOG generator car showing two colossal industrial grey-and-blue V12 diesel alternator sets bolted to the steel floor with heavy insulated exhaust manifolds overhead, crisp workshop light, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "इन्हें End-On Generation यानी EOG पावर कार कहते हैं, और हर डिब्बे के अंदर दो-दो विशाल डीज़ल जनरेटर चलते थे।"
+    },
+    {
+     "vo": "साढ़े सात सौ केवीए के ये जनरेटर हर घंटे लगभग सौ लीटर डीज़ल पीकर साढ़े सात सौ वोल्ट बिजली बनाते थे।",
+     "prompt": "An Indian railway electrical technician in blue overalls wearing ear defenders inspecting the heavy copper busbar switchgear cabinet inside a brightly lit diesel generator coach, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "750 kVA के ये जनरेटर हर घंटे लगभग 100 लीटर डीज़ल पीकर 750V बिजली बनाते थे।"
+    },
+    {
+     "vo": "यानी ऊपर पच्चीस हज़ार वोल्ट की बिजली का तार होने के बावजूद, ट्रेन नीचे डीज़ल जलाकर एसी चलाती थी।",
+     "prompt": "Striking visual contrast at a sunlit Indian station: a gleaming 25,000-volt overhead copper electric catenary wire stretched cleanly above while dark heat shimmer rises from the roof vents of an older diesel generator car below, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "यानी ऊपर 25,000V की बिजली का तार होने के बावजूद, ट्रेन नीचे डीज़ल जलाकर AC चलाती थी।"
+    },
+    {
+     "vo": "इससे हर साल करोड़ों लीटर डीज़ल जलता, भारी धुआँ फैलता, और दो पूरे डिब्बे सिर्फ़ जनरेटर घेरकर बैठ जाते।",
+     "prompt": "Long elevated view of an Indian railway diesel fuel siding where thick rubber fuel hoses pump diesel from trackside storage tanks into the underfloor belly tank of a red EOG power car in bright daylight, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "फिर भारतीय रेलवे के इंजीनियरों ने पूछा: जब इंजन खुद बिजली के तार से जुड़ा है, तो एसी की बिजली वहीं से क्यों न लें?",
+     "prompt": "Low dramatic architectural shot inside Chittaranjan Locomotive Works in India showing a sleek unlettered white-and-red WAP-7 electric locomotive shell standing under high sunlit factory skylights with Indian electrical engineers reviewing blueprints beside it, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "और यहीं से जन्म हुआ उस तकनीक का जिसने भारतीय रेल का पूरा नक़्शा बदल दिया।",
+     "prompt": "Clean macro close-up of gleaming thick multi-pin brass-and-rubber high-voltage inter-vehicle electric coupler sockets mounted neatly on the front buffer beam of a modern Indian electric locomotive, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    }
+   ]
+  },
+  {
+   "id": "ch3",
+   "card": "इंजन से सीधी बिजली",
+   "shots": [
+    {
+     "vo": "इस तकनीक का नाम है हेड-ऑन जनरेशन यानी हॉग सिस्टम, जिसमें बिजली सीधे ऊपर के तार से इंजन के ज़रिये डिब्बों में आती है।",
+     "prompt": "Crisp three-quarter daytime documentary view of a sleek unlettered Indian WAP-7 electric locomotive with raised pantograph pressing cleanly against the overhead copper contact wire, twin thick black-and-orange feeder cables linking it directly to the first red LHB AC coach, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "इस तकनीक का नाम है Head-On Generation यानी HOG सिस्टम, जिसमें बिजली सीधे ऊपर के तार से इंजन के ज़रिये डिब्बों में आती है।"
+    },
+    {
+     "vo": "इलेक्ट्रिक इंजन के मुख्य ट्रांसफ़ॉर्मर में एक खास अलग वाइंडिंग लगाई जाती है, जिसे होटल लोड वाइंडिंग कहते हैं।",
+     "prompt": "High-detail industrial close-up inside an opened locomotive transformer overhaul bay in India showing massive wound gleaming copper coil windings bathed in clean workshop light, zero text, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "इलेक्ट्रिक इंजन के मुख्य ट्रांसफ़ॉर्मर में एक खास अलग वाइंडिंग लगाई जाती है, जिसे Hotel Load Winding कहते हैं।"
+    },
+    {
+     "vo": "ये हिस्सा ऊपर के पच्चीस हज़ार वोल्ट में से करीब नौ सौ पचास वोल्ट बिजली अलग निकालकर होटल लोड कन्वर्टर को देता है।",
+     "prompt": "Clean interior shot of an Indian electric locomotive's narrow steel machine corridor showing gleaming grey-and-blue IGBT power-electronics converter cabinets with thick orange high-voltage insulated bus cables and tiny green status LEDs, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "ये हिस्सा ऊपर के 25,000V में से करीब 950V बिजली अलग निकालकर Hotel Load Converter को देता है।"
+    },
+    {
+     "vo": "यह स्मार्ट इलेक्ट्रॉनिक कन्वर्टर उसे बिल्कुल स्थिर साढ़े सात सौ वोल्ट की थ्री-फ़ेज़ बिजली में बदल देता है।",
+     "prompt": "Macro close-up of gleaming heavy industrial power-semiconductor cooling fins, copper busbars, and clean insulated high-voltage feeder terminals inside an open modern locomotive converter rack, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "यह स्मार्ट इलेक्ट्रॉनिक कन्वर्टर उसे बिल्कुल स्थिर 750V की थ्री-फ़ेज़ बिजली में बदल देता है।"
+    },
+    {
+     "vo": "फिर इंजन के पीछे लगे दो मोटे बख़्तरबंद केबल यह बिजली पहले डिब्बे से होते हुए बीसवें डिब्बे तक पहुँचा देते हैं।",
+     "prompt": "Low clean close-up in the vestibule space between two unlettered red Indian LHB coaches showing twin thick heavy-duty black rubber inter-vehicle power coupler cables locked firmly into heavy aluminium sockets, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "लेकिन रुकिए: जब ट्रेन ऊपर के तार के न्यूट्रल सेक्शन से गुज़रती है, जहाँ पाँच सेकंड बिजली ग़ायब रहती है, तब क्या होता है?",
+     "prompt": "Wide sunlit shot of an Indian electrified mainline overhead catenary portal showing heavy white ceramic section insulators dividing two electric power zones high above the rails, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "उन पाँच सेकंड में भी न एसी बंद होता है, न लाइट झपकती है, क्योंकि हर डिब्बे का स्मार्ट सिस्टम तुरंत बैकअप संभाल लेता है।",
+     "prompt": "Calm bright interior of a speeding Indian AC coach at night with warm steady LED aisle strips and spotless ceiling vents glowing steadily without a flicker while dark countryside blurs past the window, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "और अब आता है वो राज़ जो हर यात्री रोज़ अपनी सीट के बगल में देखता है, पर कभी ध्यान नहीं देता।",
+     "prompt": "Tight macro close-up inside an Indian Railways AC berth showing an Indian traveller's hand plugging a smartphone charging brick into a sleek blank metallic socket strip mounted on the coach wall, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    }
+   ]
+  },
+  {
+   "id": "ch4",
+   "card": "एक सौ दस वोल्ट का राज़",
+   "shots": [
+    {
+     "vo": "डिब्बे के नीचे साढ़े सात सौ वोल्ट की भारी बिजली दौड़ रही है, पर आपके पंखे, लाइट और सॉकेट सिर्फ़ एक सौ दस वोल्ट पर चलते हैं।",
+     "prompt": "Clean low-angle technical view under an unlettered red Indian LHB coach parked on a bright maintenance pit line, showing the sealed grey metallic underfloor 60 kVA step-down transformer box bolted solidly beneath the steel chassis, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "डिब्बे के नीचे 750V की भारी बिजली दौड़ रही है, पर आपके पंखे, लाइट और सॉकेट सिर्फ़ 110V पर चलते हैं।"
+    },
+    {
+     "vo": "हर डिब्बे के पेट के नीचे एक अलग स्टेप-डाउन ट्रांसफ़ॉर्मर लगा होता है जो साढ़े सात सौ वोल्ट को एक सौ दस वोल्ट में उतारता है।",
+     "prompt": "Indian railway electrical engineer in an orange hi-vis vest and white hard hat crouched safely beside a coach underframe inspecting clean copper terminal connections inside a weatherproof underfloor electrical junction cabinet, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "हर डिब्बे के पेट के नीचे एक अलग Step-Down Transformer लगा होता है जो 750V को 110V में उतारता है।"
+    },
+    {
+     "vo": "साढ़े सात सौ वोल्ट से सिर्फ़ छत के बड़े एसी कंप्रेसर चलते हैं, जबकि अंदर के पूरे केबिन को एक सौ दस वोल्ट मिलता है।",
+     "prompt": "Clean interior view of a modern Indian AC coach electrical switchboard cabinet with neatly colour-coded insulated circuit breakers and thick tidy copper wire looms, crisp indoor lighting, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "750V से सिर्फ़ छत के बड़े AC कंप्रेसर चलते हैं, जबकि अंदर के पूरे केबिन को 110V मिलता है।"
+    },
+    {
+     "vo": "अब सोचिए, जब पूरे भारत के घरों में दो सौ बीस वोल्ट एसी चलता है, तो रेलवे ने एक सौ दस वोल्ट डीसी क्यों चुना?",
+     "prompt": "Split visual comparison on a clean bright Indian workshop table: on the left a standard domestic white wall fan and bulb, on the right a rugged stainless-steel Indian Railways ceiling fan and compact LED coach light unit, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "अब सोचिए, जब पूरे भारत के घरों में 220V AC चलता है, तो रेलवे ने 110V DC क्यों चुना?"
+    },
+    {
+     "vo": "पहली वजह है चोरी से सुरक्षा: अगर कोई ट्रेन का पंखा या बल्ब उतारकर घर ले भी जाए, तो दो सौ बीस वोल्ट में लगते ही वो फूँक जाएगा।",
+     "prompt": "Close-up of a classic rugged metallic caged Indian Railways cabin fan mounted neatly on the ceiling panel of a sleeper coach, clean bright daylight, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "पहली वजह है चोरी से सुरक्षा: अगर कोई ट्रेन का पंखा या बल्ब उतारकर घर ले भी जाए, तो 220V में लगते ही वो फूँक जाएगा।"
+    },
+    {
+     "vo": "दूसरी बड़ी वजह है जान की सुरक्षा: पूरी ट्रेन लोहे की बनी है, बारिश में गीले हाथ से एक सौ दस वोल्ट का झटका बहुत कम ख़तरनाक होता है।",
+     "prompt": "Rain droplets streaking down the outside of a modern Indian Railways steel coach window while inside a dry bright cabin Indian passengers sit comfortably reading beside glowing wall lights, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "दूसरी बड़ी वजह है जान की सुरक्षा: पूरी ट्रेन लोहे की बनी है, बारिश में गीले हाथ से 110V का झटका बहुत कम ख़तरनाक होता है।"
+    },
+    {
+     "vo": "मोबाइल चार्जर के लिए एक सौ दस वोल्ट एसी दिया जाता है क्योंकि आज के हर फ़ोन एडॉप्टर सौ से दो सौ चालीस वोल्ट तक आराम से झेल लेते हैं।",
+     "prompt": "Macro close-up of a sleek modern smartphone charging smoothly from a clean metallic train berth socket while green countryside blurs gently outside the tinted double-glass window, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "मोबाइल चार्जर के लिए 110V AC दिया जाता है क्योंकि आज के हर फ़ोन एडॉप्टर 100V से 240V तक आराम से झेल लेते हैं।"
+    },
+    {
+     "vo": "और तीसरी सबसे कमाल वजह: एक सौ दस वोल्ट सीधे डिब्बे के नीचे लगी विशाल बैटरियों से जुड़ सकता है।",
+     "prompt": "Low trackside close-up of a heavy ventilated steel underfloor battery box mounted securely beneath an Indian passenger coach chassis in a sunlit maintenance yard, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "और तीसरी सबसे कमाल वजह: 110V सीधे डिब्बे के नीचे लगी विशाल बैटरियों से जुड़ सकता है।"
+    }
+   ]
+  },
+  {
+   "id": "ch5",
+   "card": "जब इंजन अलग हो जाए",
+   "shots": [
+    {
+     "vo": "मान लीजिए आपकी ट्रेन आधी रात को किसी बड़े जंक्शन पर पहुँची, और इंजन बदलने के लिए लोकोमोटिव को अलग कर दिया गया।",
+     "prompt": "Atmospheric night documentary shot at a grand illuminated Indian railway junction platform: an unlettered electric locomotive uncouples and slowly rolls forward down the track away from a stationary red LHB passenger train under bright platform LED floodlights, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "न ऊपर के तार से बिजली मिल रही है, न कोई डीज़ल जनरेटर चल रहा है — फिर भी पूरे डिब्बे में रोशनी और पंखे चलते रहते हैं।",
+     "prompt": "Interior night view of a stationary Indian Railways passenger coach at a junction platform: every overhead LED light strip and cabin fan continues operating steadily while Indian passengers sit relaxed on their berths, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "यहाँ काम आती है हर डिब्बे के नीचे छिपी एक सौ दस वोल्ट की विशाल बैटरी बैंक, जिसमें छप्पन भारी सेल जुड़े रहते हैं।",
+     "prompt": "Detailed close-up inside an opened stainless-steel underfloor coach battery compartment at an Indian coaching depot showing rows of heavy sealed industrial VRLA battery cells linked by thick braided copper bus strips, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "यहाँ काम आती है हर डिब्बे के नीचे छिपी 110V की विशाल बैटरी बैंक, जिसमें 56 भारी सेल जुड़े रहते हैं।"
+    },
+    {
+     "vo": "जब ट्रेन चल रही होती है, तो हॉग सिस्टम से ये बैटरियाँ अपने आप चार्ज होती रहती हैं।",
+     "prompt": "Clean macro shot of a solid-state electronic regulated battery charger unit housed inside a neat brushed-aluminium underframe enclosure with steady green indicator lights, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "जब ट्रेन चल रही होती है, तो HOG सिस्टम से ये बैटरियाँ अपने आप चार्ज होती रहती हैं।"
+    },
+    {
+     "vo": "इंजन अलग होते ही मिलीसेकंड के भीतर रिले स्विच बैटरियों को जोड़ देता है और अंदर बैठे यात्री को पलक झपकने तक पता नहीं चलता।",
+     "prompt": "Macro close-up inside a coach electrical control panel showing heavy brass-and-copper automatic changeover relays snapping crisply shut inside a tidy clean metal switchgear box, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "लेकिन आपने ग़ौर किया होगा कि इंजन अलग होने पर लाइट और पंखे तो चलते हैं, पर एसी की ठंडी हवा धीमी पड़ जाती है।",
+     "prompt": "Inside a halted Indian AC coach at a sunlit station platform, ceiling blower fans circulating gentle air while the heavy rooftop compressor rests quietly during an engine changeover, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "ऐसा जान-बूझकर किया जाता है: एसी के भारी कंप्रेसर साढ़े सात सौ वोल्ट पर बंद कर दिए जाते हैं ताकि बैटरियाँ पाँच-छह घंटे तक लाइट और पंखे चला सकें।",
+     "prompt": "Wide sunlit architectural view of a long Indian passenger train parked on a clean station platform awaiting locomotive coupling, gleaming stainless-steel coaches glowing under crisp morning daylight, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "ऐसा जान-बूझकर किया जाता है: AC के भारी कंप्रेसर 750V पर बंद कर दिए जाते हैं ताकि बैटरियाँ 5-6 घंटे तक लाइट और पंखे चला सकें।"
+    },
+    {
+     "vo": "और जैसे ही नया इंजन जुड़कर केबल लॉक होता है, तीस सेकंड के भीतर चालीस के चालीस एसी फिर पूरी ताक़त से चालू हो जाते हैं।",
+     "prompt": "An Indian railway electrical technician in an orange hi-vis vest firmly snapping and locking the heavy black inter-vehicle HOG power coupler cable between a freshly attached electric locomotive and the front red LHB coach, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    }
+   ]
+  },
+  {
+   "id": "ch6",
+   "card": "हज़ार करोड़ की बचत",
+   "shots": [
+    {
+     "vo": "हेड-ऑन जनरेशन का असर सिर्फ़ ठंडी हवा तक सीमित नहीं रहा, इसने भारतीय रेल का सबसे बड़ा आर्थिक बदलाव कर दिया।",
+     "prompt": "Wide aerial view of a vast modern Indian electrified railway corridor with three sleek unlettered red LHB express trains gliding across sunlit green plains beneath neat overhead catenary lines, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "पहले एक राजधानी जैसी ट्रेन के दोनों सिरों पर दो भारी डीज़ल पावर कार लगती थीं।",
+     "prompt": "Side-profile documentary view of an older Indian express train parked in a sunlit coaching yard showing heavy dark-vented diesel generator power cars at both ends of the rake, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "हॉग तकनीक आने के बाद एक पावर कार की ज़रूरत ही ख़त्म हो गई, और उसकी जगह एक पूरा नया यात्री डिब्बा जोड़ दिया गया।",
+     "prompt": "Bright sunlit interior of a brand-new modern Indian Railways three-tier AC economy coach with rows of spotless blue ergonomic berths, individual AC louvers, and crisp LED reading lamps stretching down the aisle, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "HOG तकनीक आने के बाद एक पावर कार की ज़रूरत ही ख़त्म हो गई, और उसकी जगह एक पूरा नया यात्री डिब्बा जोड़ दिया गया।"
+    },
+    {
+     "vo": "यानी हर ट्रेन में बिना इंजन बढ़ाए सत्तर से अस्सी नई सीटें और बढ़ गईं।",
+     "prompt": "Busy cheerful Indian railway platform at a modern clean station as Indian families and young travellers board a gleaming red LHB AC express train smoothly in bright daylight, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "आँकड़ों के मुताबिक़ इस एक बदलाव से भारतीय रेलवे हर साल एक हज़ार करोड़ रुपये से ज़्यादा का डीज़ल बचा रहा है।",
+     "prompt": "Sweeping architectural panorama of a massive sunlit Indian Railways electric traction substation and gleaming high-voltage busbars feeding clean grid electricity straight into busy electrified mainlines, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "आँकड़ों के मुताबिक़ इस एक बदलाव से भारतीय रेलवे हर साल ₹1,000 करोड़ से ज़्यादा का डीज़ल बचा रहा है।"
+    },
+    {
+     "vo": "और हर साल लाखों टन कार्बन धुआँ हवा में घुलने से रुक गया, जिससे अब स्टेशन के प्लेटफ़ॉर्म पर भी वो कान फोड़ने वाला शोर नहीं गूँजता।",
+     "prompt": "Clean modern elevated Indian railway station concourse and sunlit platform with a sleek quiet red LHB AC express train gliding in silently under overhead electric wires against a clear blue sky, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore"
+    },
+    {
+     "vo": "आज भारत की नब्बे फ़ीसदी से ज़्यादा लंबी दूरी की एसी ट्रेनें इसी शांत और स्मार्ट हॉग तकनीक पर दौड़ रही हैं।",
+     "map": {
+      "center": [
+       22.5,
+       79.0
+      ],
+      "span": 20,
+      "from_span": 30,
+      "countries": [
+       {
+        "iso": "IND",
+        "label": "भारत",
+        "color": "teal"
+       }
+      ],
+      "points": [
+       {
+        "lat": 28.61,
+        "lon": 77.21,
+        "label": "दिल्ली"
+       },
+       {
+        "lat": 19.08,
+        "lon": 72.88,
+        "label": "मुंबई"
+       },
+       {
+        "lat": 22.58,
+        "lon": 88.34,
+        "label": "कोलकाता"
+       },
+       {
+        "lat": 13.08,
+        "lon": 80.27,
+        "label": "चेन्नई"
+       }
+      ]
+     },
+     "caption": "आज भारत की 90% से ज़्यादा लंबी दूरी की AC ट्रेनें इसी शांत और स्मार्ट HOG तकनीक पर दौड़ रही हैं।"
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "card": null,
+   "shots": [
+    {
+     "vo": "यानी अगली बार जब आप अड़तालीस डिग्री की गर्मी में ठंडे एसी डिब्बे में बैठें, तो याद रखिए ऊपर का पतला तार सिर्फ़ पहिये नहीं, आपका पूरा एसी चला रहा है।",
+     "prompt": "Inside a serene modern Indian AC coach looking out through the spotless double-glazed window at vast sunlit Indian plains gliding past while crisp cool cabin lighting reflects softly inside, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "यानी अगली बार जब आप 48°C की गर्मी में ठंडे AC डिब्बे में बैठें, तो याद रखिए ऊपर का पतला तार सिर्फ़ पहिये नहीं, आपका पूरा AC चला रहा है।"
+    },
+    {
+     "vo": "अगली बार जानेंगे: दो हज़ार किलोमीटर चलकर लौटी चौबीस डिब्बों की ट्रेन सिर्फ़ छह घंटे में फिर नई जैसी कैसे बन जाती है?",
+     "prompt": "Dramatic architectural view of a gleaming floodlit Indian Railways concrete pit line inside a giant coaching yard where engineers in orange vests walk directly beneath a towering red LHB train, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "caption": "अगली बार जानेंगे: 2,000 km चलकर लौटी 24 डिब्बों की ट्रेन सिर्फ़ 6 घंटे में फिर नई जैसी कैसे बन जाती है?"
+    },
+    {
+     "vo": "अगर आपको ये वीडियो पसंद आ रही है, तो चैनल को सब्सक्राइब करना न भूलें। इससे हमें ऐसी और वीडियो बनाने की प्रेरणा मिलती है।",
+     "prompt": "Wide golden-hour-free crisp bright daylight aerial shot of a sleek gleaming red Indian Railways AC express train racing cleanly across sunlit green Indian plains under a vast clear blue sky, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore",
+     "subscribe_ask": true
+    }
+   ]
+  }
+ ],
+ "late_intro": true,
+ "playbook": {
+  "topic_type": "system",
+  "points": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ "flow": {
+  "clips": [
+   {
+    "id": "f01",
+    "label": "48C heat vs icy AC cabin",
+    "shots": [
+     1,
+     2
+    ],
+    "hook": true,
+    "secs": 14.5,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Dramatic thermal-vision architectural X-ray cutaway of a plain unlettered silver-and-red Indian LHB AC coach sliding steadily left to right on ONE single straight level broad-gauge track across sun-scorched Rajasthan desert plains under intense midday sun. Blazing fiery-orange wavy heat shimmer strikes the scorching outer steel roof while inside the cutaway coach body crisp glowing neon-cyan streams of chilled 23-degree air swirl smoothly down from sleek ceiling vents over rows of empty blue berths. Constant left-to-right side-on motion, never reversing, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Smooth push-in inside a spotless modern Indian Railways air-conditioned stainless-steel coach vestibule and cabin aisle: a 28-year-old Indian male passenger in a crisp cotton shirt slides open the automatic inner cabin door and steps into the chilled sunlit corridor as visible cool misty airflow streams cleanly down from the perforated overhead ceiling duct across bright modern berths, natural crisp indoor light. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f02",
+    "label": "20 AC coaches & HOG power cable",
+    "shots": [
+     3,
+     4,
+     5
+    ],
+    "hook": true,
+    "secs": 18.2,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Sweeping high aerial side-tracking shot moving parallel from left to right alongside a gleaming twenty-coach plain unlettered red-and-silver Indian LHB express train speeding smoothly along a straight level electrified mainline across sunlit Indian plains; single electric locomotive permanently leading at the right front end with all twenty coaches trailing strictly behind in one constant direction, never reversing, sleek metallic roof AC units gleaming along every coach, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Tight cinematic push-in with glowing electric-cyan X-ray energy overlay on the raised steel pantograph of a moving plain unlettered Indian electric locomotive pressing cleanly against the overhead copper contact wire: bright pulsing neon-blue arcs of clean electrical energy travel smoothly down the copper busbar into the locomotive roof transformer housing against a crisp blue sky, zero sparks or smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Low close-up macro tracking shot between the rear of the electric locomotive and the first unlettered red LHB coach: twin thick black-and-orange armoured inter-vehicle HOG power coupler cables glow subtly with pulsing neon-cyan electrical currents rushing smoothly from the locomotive straight into the coach underframe electrical box in crisp daylight. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f03",
+    "label": "110V socket & uncoupled lights",
+    "shots": [
+     6,
+     7,
+     8
+    ],
+    "hook": true,
+    "secs": 18.0,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Tight macro push-in inside a clean modern Indian AC train coach berth: the brown hand of an Indian traveller plugs a white smartphone charger smoothly into a sleek blank stainless-steel power socket panel beside a blue seat while subtle glowing blue energy pulses trace through the concealed wall wiring inside a crisp translucent X-ray reveal, soft cool cabin lighting. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static locked-off ground-level side-angle shot at a clean sunlit Indian railway junction platform: on a straight level track running left to right, a plain unlettered white-and-red Indian electric locomotive uncouples cleanly and rolls slowly forward to the right away from a stationary red LHB passenger coach on the left, while every interior cabin LED light inside the stationary coach remains steadily glowing bright without even a flicker, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Smooth architectural upward dolly shot moving down the centre aisle of a gleaming modern Indian AC train coach, tilting upward into a glowing cyan X-ray cutaway of the slim stainless-steel ceiling that reveals twin massive silver Roof Mounted Package Unit air-conditioning ducts and whirring blower fans spinning cleanly above the passenger cabin. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f04",
+    "label": "14-ton roof RMPU cutaway",
+    "shots": [
+     9,
+     10,
+     11
+    ],
+    "hook": false,
+    "secs": 19.5,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Dramatic architectural X-ray cutaway slicing cleanly through the upper roof of a plain unlettered red Indian LHB coach inside a bright sunlit Indian railway maintenance bay: two huge rectangular stainless-steel Roof Mounted Package Units positioned at both ends of the roof illuminate in crisp neon-cyan and ice-blue, revealing gleaming copper condenser coils and heavy twin blower fans spinning rapidly at real-time speed. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp macro push-in directly into the open rooftop condenser housing of an industrial Indian railway RMPU air-conditioning unit: twin large multi-blade metallic axial fans spin forcefully drawing outside air across gleaming silver cooling fins while an Indian railway technician in an orange hi-vis vest and white hard hat inspects the housing safely from the elevated catwalk, bright daylight. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Smooth tracking cutaway along the full length of an unlettered Indian AC coach ceiling showing glowing ice-blue air streams rushing rapidly from the twin roof units down dual parallel insulated aluminium ceiling ducts and fanning evenly downward through sleek linear diffusers into every passenger bay. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f05",
+    "label": "Glass-wool thermos insulation",
+    "shots": [
+     12,
+     13
+    ],
+    "hook": false,
+    "secs": 12.8,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Detailed thermal cross-section X-ray shot of a gleaming Indian LHB stainless-steel coach sidewall: on the outside intense shimmering fiery-orange desert heat waves press hard against the outer fluted metal skin, get completely blocked by a thick bright-yellow glass-wool thermal insulation blanket sandwiched inside the wall, leaving the inner cabin wall cool glowing sky-blue in crisp daylight. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Handheld documentary medium shot inside a bright spacious Indian railway coach factory in Kapurthala: two Indian factory workers in blue overalls and gloves press thick golden-yellow glass-wool insulation rolls neatly into the bare stainless-steel skeleton ribs of a coach wall under high natural factory skylight. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f06",
+    "label": "Fresh air positive pressure",
+    "shots": [
+     16,
+     17
+    ],
+    "hook": false,
+    "secs": 13.0,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp cutaway macro inside an Indian AC coach roof intake duct: streams of dusty warm outside air pass rapidly through a fine pleated metallic honeycomb air filter, emerging instantly as crystal-clear glowing light-blue fresh air mixing smoothly into the main chilled supply duct while tiny dust specks stay trapped on the outer filter mesh. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow push-in at the clean stainless-steel doorway of a stationary Indian AC coach halted at a sunny Rajasthan station: as the sliding vestibule door glides open, subtle visible streams of crisp cool light-blue cabin air push gently outward from inside the coach, deflecting floating sunlit dust motes cleanly away from the doorway. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f07",
+    "label": "Roaring EOG diesel power car",
+    "shots": [
+     21,
+     22
+    ],
+    "hook": false,
+    "secs": 13.5,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Dramatic architectural interior dolly shot moving down the narrow steel engine room of an Indian Railways EOG diesel generator coach: two colossal blue-and-grey V12 industrial diesel alternator sets vibrate powerfully under crisp overhead workshop lamps, heavy steel cooling fans spinning rapidly beside thick insulated exhaust pipes, an Indian electrical technician in blue overalls wearing ear defenders inspecting the steel gauges. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Low external side-angle shot beside a plain unlettered red Indian EOG power car parked on a sunlit straight track: heat shimmer visibly ripples above its large louvered metallic roof exhaust vents while right overhead a gleaming 25,000-volt copper electric catenary wire stretches cleanly across the bright blue sky, highlighting the stark contrast between burning diesel and overhead electricity. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f08",
+    "label": "HOG 25kV to 750V converter",
+    "shots": [
+     27,
+     28,
+     29,
+     30
+    ],
+    "hook": false,
+    "secs": 24.5,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Stunning architectural X-ray cutaway of a sleek plain unlettered Indian WAP-7 electric locomotive sliding steadily left to right on a single level electrified track: blazing neon-cyan 25,000-volt electricity streams down from the overhead copper contact wire through the raised pantograph straight into a glowing copper-wound central main transformer nestled deep inside the locomotive belly, zero smoke, constant left-to-right motion. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Tight macro X-ray cutaway inside the locomotive's massive oil-cooled central transformer and modern grey IGBT Hotel-Load Converter cabinet: glowing electric-cyan current branches smoothly off a dedicated secondary copper coil winding into rows of neon-blue pulsing solid-state power semiconductor modules and cooling fins, transforming into a rock-steady glowing golden-blue 750-volt three-phase stream. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Low dynamic tracking shot racing smoothly alongside the underside of an unlettered red LHB coach train as twin thick armoured black HOG feeder cables between every coach pulse brightly in translucent neon-cyan X-ray vision, carrying seamless power smoothly from coach to coach down the entire twenty-coach train, crisp daylight. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f09",
+    "label": "Neutral section seamless bridge",
+    "shots": [
+     32,
+     33
+    ],
+    "hook": false,
+    "secs": 13.2,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Upward tracking shot along a straight sunlit Indian electrified railway mainline overhead catenary wire showing a stark white ceramic section insulator assembly dividing two overhead power zones cleanly against a clear blue sky as the raised steel pantograph of a plain unlettered locomotive slides smoothly past underneath from left to right, zero sparks, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Smooth dolly shot down the sleek aisle of a modern Indian AC coach interior at dusk: warm overhead LED cabin lights and glowing reading lamps stay 100 percent rock-steady and bright with zero flicker while Indian passengers relax calmly in their berths as evening countryside passes outside the windows. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f10",
+    "label": "Underfloor 750V to 110V transformer",
+    "shots": [
+     35,
+     36
+    ],
+    "hook": false,
+    "secs": 14.0,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Low dramatic X-ray cutaway looking underneath a plain unlettered red Indian LHB coach standing over a brightly lit concrete maintenance pit: bright neon-cyan 750-volt power enters a compact sealed grey underfloor step-down transformer bolted beneath the chassis and exits upward through sleek conduits as gentle warm-gold 110-volt streams feeding the cabin fans and lights above. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Tight documentary shot underneath the same illuminated coaching yard pit: a 36-year-old Indian railway electrical engineer wearing an orange hi-vis vest, white hard hat, and dark trousers inspects the clean weatherproof steel underfloor transformer housing and heavy braided conduit fittings with a bright LED inspection torch. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f11",
+    "label": "110V DC safety & anti-theft",
+    "shots": [
+     38,
+     39,
+     40
+    ],
+    "hook": false,
+    "secs": 19.2,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean macro studio-like documentary shot on a bright Indian railway electrical workshop bench: a rugged brushed-steel Indian Railways ceiling fan spins briskly on clean 110-volt DC test power beside glowing neat LED coach tube strips, crisp neutral indoor lighting, zero text or logos. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Atmospheric close-up inside a spotless modern Indian Railways AC coach during a heavy monsoon rainstorm: thick rain streams down the outside of the dark double-glazed glass window while inside the warm dry stainless-steel cabin an Indian passenger safely switches on a compact metallic berth reading lamp bathed in soft warm light. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Tight macro push-in on a sleek smartphone plugged into a clean blank stainless-steel coach berth charging panel: battery charging indicator glows softly as clean green-tinted electricity traces smoothly through the compact wall adapter inside a subtle translucent cutaway, crisp cabin lighting. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f12",
+    "label": "Night junction engine uncoupling",
+    "shots": [
+     43,
+     44
+    ],
+    "hook": false,
+    "secs": 14.0,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Atmospheric night-time wide shot at a grand modern Indian railway junction platform under crisp cool white LED station floodlights: on a straight level track running left to right, a plain unlettered electric locomotive separates cleanly from a stationary red LHB passenger train and rolls gently right down the illuminated rails, while every single window of the disconnected red coaches stays glowing bright warm white, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Calm steady interior dolly shot inside the stationary Indian AC passenger coach at the same night junction: overhead LED light strips glow steadily and stainless-steel cabin fans spin smoothly while Indian passengers sit comfortably on blue berths completely undisturbed. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f13",
+    "label": "56-cell 110V underfloor battery bank",
+    "shots": [
+     45,
+     46,
+     47
+    ],
+    "hook": false,
+    "secs": 18.8,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Dramatic low-angle X-ray cutaway right beneath a stationary unlettered red Indian LHB coach at night: the heavy steel underfloor battery compartment opens into a glowing warm-amber X-ray revealing fifty-six neatly packed industrial battery cells linked by gleaming thick copper bus strips, pulsing steady golden energy straight upward into the illuminated coach cabin above. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Extreme macro close-up inside a clean brushed-metal coach electrical switchgear cabinet: precision industrial copper-and-brass automatic changeover relay contacts snap cleanly into place with crisp mechanical accuracy as a tiny emerald-green backup status LED lights up steadily, zero sparks or smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Wide smooth push-in along the sunlit platform edge as a 36-year-old Indian railway technician in an orange hi-vis vest and white hard hat firmly locks the heavy black inter-vehicle HOG electric power coupler into the freshly coupled front locomotive socket, restoring full coach power cleanly. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f14",
+    "label": "Extra AC coach & 1000 Cr savings",
+    "shots": [
+     53,
+     55
+    ],
+    "hook": false,
+    "secs": 13.8,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Smooth sweeping architectural dolly shot gliding straight down the long sunlit centre aisle of a brand-new gleaming modern Indian Railways 3AC Economy coach inside a bright Chennai coach factory: rows of crisp blue contoured berths, individual metallic AC vents, and sleek LED reading lamps receding in razor-sharp symmetrical perspective. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Majestic wide aerial crane shot rising smoothly over a modern Indian Railways high-voltage electric traction substation beside a busy sunlit dual-track electrified mainline: gleaming silver busbars, tall white porcelain insulators, and steel gantries feeding clean grid power while a sleek plain unlettered red express train slides cleanly left to right across the level tracks below, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f15",
+    "label": "Quiet modern electrified terminal",
+    "shots": [
+     56,
+     58
+    ],
+    "hook": false,
+    "secs": 13.6,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Cinematic architectural wide shot inside a grand modern sunlit Indian railway terminal with soaring curved steel-and-glass arches: a sleek plain unlettered red-and-silver LHB AC express train glides quietly left to right along the clean level platform track under overhead electric wires as Indian passengers wait neatly behind the yellow safety line, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Serene smooth over-the-shoulder shot inside a moving Indian Railways AC coach looking cleanly out through the spotless tinted double-glazed window across endless golden sunlit Indian farmlands sliding steadily past from right to left while crisp cool interior lighting keeps the cabin calm and spotless. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f16",
+    "label": "Next episode pit-line tease",
+    "shots": [
+     59,
+     60
+    ],
+    "hook": false,
+    "secs": 12.8,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Dramatic architectural low-angle dolly shot moving straight down a 600-metre floodlit concrete Indian Railways maintenance pit-line trench directly underneath a towering stationary red LHB train: crisp cool under-rail floodlights illuminate gleaming steel bogies and axles overhead while Indian engineers in bright orange hi-vis vests walk upright beneath the coaches inspecting the undercarriage. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Exhilarating wide aerial tracking shot moving cleanly parallel from left to right beside a gleaming twenty-coach plain unlettered red Indian Railways AC express train cruising smoothly across lush green sunlit Indian plains beneath clean overhead electric wires under a vast clear blue sky, single locomotive leading at the right front end, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   }
+  ],
+  "planned": "2026-12-13 14:50"
+ },
+ "framework": "2026-12-13 14:40"
+}
