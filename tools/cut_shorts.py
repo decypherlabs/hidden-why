@@ -22,7 +22,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 EPS = ROOT / "episodes"
-CLAUDE_GLOB = "/Users/admin/.vscode/extensions/anthropic.claude-code-*/resources/native-binary/claude"
+CLAUDE_GLOB = "/Users/friday/.vscode/extensions/anthropic.claude-code-*/resources/native-binary/claude"
 NEG = "text, letters, words, numbers, logo, watermark, brand name"
 STYLE = ", vertical composition, dramatic cinematic lighting, highly detailed"
 

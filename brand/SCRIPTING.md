@@ -1,6 +1,6 @@
 # Writing a Hidden Why episode
 
-Benchmarks (2026-10-26, /Users/admin/rb/benchmarks/NOTES.md): The Infographics Show for long-form
+Benchmarks (2026-10-26, /Users/friday/.temp/.cache/rb/benchmarks/NOTES.md): The Infographics Show for long-form
 (median 396K views), Zack D. Films for Shorts (median 10M).
 
 ## Voice

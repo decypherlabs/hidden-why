@@ -6,3 +6,13 @@ episodes/*/research.json
 # Google Flow clips the owner uploads for GK long-forms (studio/gk_flow.py): local only, built at night on the Mac
 episodes/*/flow/
 episodes/*/flow-img/
+# Flow Shorts' working media (studio/flow_short.py): clips the owner downloads, source stills, Gemini/AI Studio voice;
+# 6 GB of mp4/wav/jpg, local only like episodes/*/flow/ (15 Dec 2026: 1,500+ files showed as unstaged)
+episodes/flow-*/clips/
+episodes/flow-*/source/
+episodes/flow-*/vo-gemini/
+episodes-archive/*/clips/
+episodes-archive/*/refs/
+episodes-archive/*/source/
+episodes-archive/*/vo-gemini/
+episodes-archive/*/vo/
