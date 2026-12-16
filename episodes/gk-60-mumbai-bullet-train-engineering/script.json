@@ -1,0 +1,850 @@
+{
+ "slug": "gk-60-mumbai-bullet-train-engineering",
+ "format": "long",
+ "brand": "hidden-why-hindi",
+ "build": "github",
+ "lang": "hi",
+ "words_in_edit": true,
+ "approved": true,
+ "paint_hold": true,
+ "review": "auto",
+ "voice_review": true,
+ "title": "Bullet Train कैसे बनेगी: समंदर के नीचे 7 km सुरंग में 320 km/h कैसे चलेगी? 🚅",
+ "source": "NHSRCL (National High Speed Rail Corporation Limited — MAHSR 508 km Engineering Reports, Full-Span Launching Method, Japanese Shinkansen J-Slab Track System, Thane Creek 7 km Undersea Tunnel TBM Specs, UrEDAS Early Earthquake Detection & DS-ATC Signalling)",
+ "journey_score": 9.5,
+ "late_intro": true,
+ "playbook": {
+  "topic_type": "system",
+  "points": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ "music": {
+  "style": "documentary_curiosity",
+  "volume": 0.14
+ },
+ "thumbnail": {
+  "text": "समंदर के 40m नीचे — *320 पर* एक कंकड़ नहीं!",
+  "plane": "Kavach-style 16:9 YouTube thumbnail (India only): Left 45% dramatic close-up of an anonymous 40-year-old Indian Bullet Train Chief Tunnel Engineer wearing a crisp white safety helmet and orange hi-vis vest over a dark-blue shirt standing inside the gleaming sunlit mouth of the Thane Creek undersea concrete tunnel, while right 55% shows a breathtaking architectural cross-section of deep blue ocean waves above thick dark basalt rock and a spotless unlettered white-and-teal 15-metre long-nose Shinkansen bullet train gliding smoothly out of the dry circular concrete tunnel onto completely stone-free pale-grey Japanese J-Slab track. Top right 35%: Line 1 huge white with thick black outline 'समंदर के 40m नीचे', Line 2 on bold yellow band huge black '320 पर एक कंकड़ नहीं!' with '320 पर' in bright red. One bold red circle + short red arrow pointing straight at the completely stone-free Japanese J-Slab concrete slab track beneath the bullet train nose. Crisp high-contrast cinematic lighting, neutral colour, zero extra words or logos anywhere."
+ },
+ "sections": [
+  {
+   "id": "cold_open",
+   "title": "Cold Open",
+   "card": null,
+   "shots": [
+    {
+     "vo": "तीन सौ बीस किलोमीटर प्रति घंटा की रफ़्तार पर अगर पटरी के नीचे से एक छोटा सा पत्थर भी उछल जाए, तो वह बंदूक की गोली से भी ज़्यादा ख़तरनाक बन जाता है।",
+     "prompt": "Editorial dramatic macro cutaway of a crushed granite track stone lifting off a rail bed in fierce aerodynamic wind vortices beneath a speeding streamlined bogie.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "320 km/h पर एक कंकड़ = बंदूक की गोली!"
+    },
+    {
+     "vo": "इसीलिए भारत की पहली मुंबई-अहमदाबाद बुलेट ट्रेन के पूरे पाँच सौ आठ किलोमीटर रास्ते में एक भी साधारण गिट्टी का पत्थर नहीं बिछाया जा रहा।",
+     "prompt": "Editorial architectural view of a spotless elevated concrete high-speed railway viaduct fitted with smooth prefabricated ballastless slab tracks glistening in bright Gujarat sunlight.",
+     "move": "slow pan right",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "508 km ट्रैक पर एक भी गिट्टी नहीं!"
+    },
+    {
+     "vo": "हैरानी की बात यह है कि यह ट्रेन ज़मीन पर नहीं, बल्कि बानवे प्रतिशत सफ़र ज़मीन से पंद्रह मीटर ऊँचे कंक्रीट के पुल पर हवा में तय करेगी।",
+     "prompt": "Editorial sweeping landscape painting of a massive elevated concrete high-speed rail viaduct cutting straight across green Indian plains with an unlettered sleek white bullet train gliding along the top.",
+     "move": "slow pull back",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "92% सफ़र ज़मीन से 15m ऊपर"
+    },
+    {
+     "vo": "और मुंबई पहुँचते ही यही ट्रेन सीधा समंदर के तल से चालीस मीटर नीचे सात किलोमीटर लंबी अंडरसी सुरंग में उतर जाएगी।",
+     "prompt": "Editorial cross-section architectural illustration showing deep blue Thane Creek ocean water above solid basalt rock layers encasing a glowing circular concrete undersea bullet-train tunnel.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "समंदर के 40m नीचे 7 km सुरंग"
+    },
+    {
+     "vo": "लेकिन सवाल यह है — अगर तीन सौ बीस की स्पीड पर चलते वक्त अचानक भूकंप आ जाए, तो क्या यह ट्रेन पटरी से उतर जाएगी?",
+     "prompt": "Editorial dramatic cutaway of a sleek unlettered streamlined bullet train cruising atop tall seismic viaduct piers as faint underground earth tremors ripple below.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "320 km/h पर भूकंप आया तो क्या होगा?"
+    },
+    {
+     "vo": "जवाब सुनकर आप दंग रह जाएँगे — इसमें लगा जापानी सिस्टम धरती हिलने से तीस सेकंड पहले ही बिजली काटकर इमरजेंसी ब्रेक लगा देता है।",
+     "prompt": "Editorial clean technical diagram of an underground seismic station sending an instant radio alert beam upward to an elevated viaduct traction substation.",
+     "move": "slow pan right",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "भूकंप से 30 सेकंड पहले ऑटो-ब्रेक!"
+    },
+    {
+     "vo": "आज हम अंदर से देखेंगे मुंबई-अहमदाबाद बुलेट ट्रेन की वे छह हैरतअंगेज़ इंजीनियरिंग तकनीकें, जो भारत के रेल सफ़र को हमेशा के लिए बदल देंगी।",
+     "prompt": "Editorial heroic sunlit painting of an unlettered sleek white-and-teal long-nose bullet train emerging gracefully from a crisp concrete tunnel portal onto an elevated viaduct.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "मुंबई-अहमदाबाद बुलेट ट्रेन का विज्ञान"
+    }
+   ]
+  },
+  {
+   "id": "ch1",
+   "title": "ज़मीन से ऊपर पाँच सौ आठ किमी का पुल",
+   "card": "अध्याय १ · ज़मीन से ऊपर पाँच सौ आठ किमी का पुल",
+   "shots": [
+    {
+     "vo": "साधारण भारतीय ट्रेनें ज़मीन पर चलती हैं, जहाँ फाटक, सड़कें, मवेशी और घुमावदार मोड़ रफ़्तार को एक सौ साठ से ऊपर नहीं जाने देते।",
+     "prompt": "Editorial documentary painting of a traditional ground-level railway track curving past a crowded rural level crossing and fields.",
+     "move": "slow pull back",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    },
+    {
+     "vo": "इसीलिए मुंबई से अहमदाबाद तक के पाँच सौ आठ किलोमीटर कॉरिडोर में एक भी रेलवे फाटक नहीं रखा गया है — पूरा रास्ता बंद और सुरक्षित है।",
+     "prompt": "Editorial crisp engineering view of a straight elevated concrete bullet-train viaduct soaring cleanly over highways and rivers with zero level crossings.",
+     "move": "slow pan right",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "पूरे 508 km में 0 रेलवे फाटक"
+    },
+    {
+     "vo": "इसका लगभग चार सौ साठ किलोमीटर हिस्सा दस से पंद्रह मीटर ऊँचे कंक्रीट के खंभों यानी वायाडक्ट पर बनाया जा रहा है।",
+     "prompt": "Editorial architectural perspective looking down an endless geometric row of monumental grey concrete viaduct piers marching cleanly across sunny plains.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "460 km ऊँचे कंक्रीट वायाडक्ट"
+    },
+    {
+     "vo": "आम मेट्रो पुल की तरह इसे छोटे-छोटे टुकड़े जोड़कर नहीं बनाया जाता, क्योंकि उसमें बहुत समय लगता है और हर जोड़ पर कंपन बढ़ता है।",
+     "prompt": "Editorial comparison diagram contrasting fragile small segmented bridge blocks against one colossal seamless single-span box girder.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    },
+    {
+     "vo": "यहाँ भारत ने पहली बार फुल-स्पैन लॉन्चिंग तकनीक अपनाई है — जिसमें चालीस मीटर लंबा और नौ सौ सत्तर टन भारी पूरा पुल एक ही साँचे में ढाला जाता है।",
+     "prompt": "Editorial industrial painting of a massive sunlit casting yard where a gleaming 40-metre monolithic concrete box girder rests ready beside towering yellow gantry cranes.",
+     "move": "slow pan right",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "970 टन का एक-पीस 40m गर्डर!"
+    },
+    {
+     "vo": "इस महाकाय कंक्रीट बीम को एक हज़ार सौ टन क्षमता वाला विशाल पीला स्ट्रैडल कैरियर उठाकर सीधा खंभों के ऊपर रख देता है।",
+     "prompt": "Editorial dramatic engineering view of a colossal bright yellow multi-wheeled Straddle Carrier lifting a 970-ton concrete box girder smoothly onto tall viaduct piers.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "1,100 टन क्षमता का Straddle Carrier"
+    },
+    {
+     "vo": "नतीजा यह है कि एक दिन में सौ से दो सौ मीटर तक पुल तैयार हो रहा है — पुरानी तकनीक से दस गुना ज़्यादा तेज़।",
+     "prompt": "Editorial wide sunlit construction vista of completed high-speed viaduct piers linking smoothly into a continuous gleaming concrete corridor toward the horizon.",
+     "move": "slow pull back",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "पुरानी तकनीक से 10 गुना तेज़ निर्माण"
+    }
+   ]
+  },
+  {
+   "id": "ch2",
+   "title": "गिट्टी रहित जापानी ट्रैक",
+   "card": "अध्याय २ · गिट्टी रहित जापानी ट्रैक",
+   "shots": [
+    {
+     "vo": "ऊँचा पुल तो तैयार हो गया, लेकिन उस पर सामान्य लोहे की पटरी और पत्थर की गिट्टी क्यों नहीं बिछाई जा सकती?",
+     "prompt": "Editorial close-up comparison of coarse grey crushed railway gravel beside a sleek flat prefabricated concrete slab track.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    },
+    {
+     "vo": "जब कोई ट्रेन दो सौ पचास किलोमीटर प्रति घंटा की सीमा पार करती है, तो उसके नीचे हवा का भयानक वैक्यूम खिंचाव पैदा होता है।",
+     "prompt": "Editorial aerodynamic flow diagram showing intense swirling low-pressure suction vortices pulling upward directly beneath a high-speed train underbody.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "250+ km/h पर हवा का वैक्यूम खिंचाव"
+    },
+    {
+     "vo": "इस खिंचाव को बैलास्ट फ़्लाइंग कहते हैं — हवा के थपेड़े से पटरियों के बीच के पत्थर उछलकर नीचे के उपकरणों और शीशों को तोड़ सकते हैं।",
+     "prompt": "Editorial dramatic cutaway diagram of flying granite gravel chips violently rebounding against train bogie casings under hurricane-force air currents.",
+     "move": "slow pull back",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "Ballast Flying का ख़तरा"
+    },
+    {
+     "vo": "इस ख़तरे को जड़ से मिटाने के लिए भारत में पहली बार जापानी शिंकानसेन का जे-स्लैब बैलास्टलेस ट्रैक सिस्टम बिछाया जा रहा है।",
+     "prompt": "Editorial architectural technical cutaway of a Japanese J-Slab ballastless track resting flawlessly atop a concrete viaduct deck.",
+     "move": "slow pan right",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "जापानी Shinkansen J-Slab Track"
+    },
+    {
+     "vo": "इसमें पहले मज़बूत आरसी ट्रैक बेड डाला जाता है, फिर ऊपर फ़ैक्ट्री में बने कंक्रीट स्लैब रखकर बीच में खास सीमेंट-एस्फाल्ट मोर्टार भरा जाता है।",
+     "prompt": "Editorial exploded-layer engineering cutaway showing RC Track Bed, shock-absorbing Cement Asphalt Mortar layer, precast steel-reinforced slab, and elastic rail fasteners.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "4-लेयर शॉक-एब्ज़ॉर्बिंग कंक्रीट स्लैब"
+    },
+    {
+     "vo": "इन स्लैब पर दो सौ मीटर लंबी जापानी हेड-हार्डन्ड स्टील की पटरियाँ फ्लैश-बट वेल्डिंग से जोड़कर एक अखंड लोहे की रिबन बना दी जाती हैं।",
+     "prompt": "Editorial close-up of gleaming continuously welded high-speed steel rails clamped by precision spring fasteners onto smooth pale-grey track slabs.",
+     "move": "slow pan right",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "लगातार वेल्डेड जापानी स्टील पटरी"
+    },
+    {
+     "vo": "यही वजह है कि तीन सौ बीस की रफ़्तार पर भी न तो खट-खट की आवाज़ आती है और न ही टेबल पर रखे पानी के गिलास में हल्की सी लहर उठती है।",
+     "prompt": "Editorial serene interior painting inside a bright modern high-speed coach showing a crystal-clear glass of water resting completely still on a window tray while countryside blurs outside.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "320 km/h पर भी पानी का गिलास स्थिर!"
+    }
+   ]
+  },
+  {
+   "id": "ch3",
+   "title": "समंदर के नीचे सात किलोमीटर सुरंग",
+   "card": "अध्याय ३ · समंदर के नीचे सात किलोमीटर सुरंग",
+   "shots": [
+    {
+     "vo": "पूरे प्रोजेक्ट का सबसे रोमांचक और कठिन हिस्सा मुंबई के बांद्रा-कुर्ला कॉम्प्लेक्स से शिलफाटा के बीच की इक्कीस किलोमीटर लंबी भूमिगत सुरंग है।",
+     "prompt": "Editorial architectural geological cutaway showing an urban skyline above a sweeping 21-kilometre deep underground high-speed rail tunnel curving toward the coast.",
+     "move": "slow pull back",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "21 km भूमिगत सुरंग: BKC से शिलफाटा"
+    },
+    {
+     "vo": "इस सुरंग का सात किलोमीटर हिस्सा सीधा ठाणे क्रीक के खारे समंदर के नीचे से होकर गुज़रता है — यह भारत की पहली अंडरसी रेल टनल है।",
+     "prompt": "Editorial monumental marine cross-section illustration showing deep turquoise Thane Creek sea water, muddy seabed, thick basalt rock, and a glowing circular high-speed train tunnel 40 metres below.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "भारत की पहली 7 km अंडरसी रेल टनल"
+    },
+    {
+     "vo": "यह सुरंग समंदर के तल से पच्चीस से चालीस मीटर नीचे ठोस डेक्कन बेसाल्ट चट्टान के भीतर बनाई जा रही है, ताकि ऊपर के जहाज़ों और ज्वार का कोई असर न पड़े।",
+     "prompt": "Editorial geological strata cutaway labeling deep seawater, clay silt, massive dark volcanic basalt bedrock, and the twin-track tunnel vault safely embedded deep beneath.",
+     "move": "slow pan right",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "समंदर तल से 25–40 मीटर नीचे"
+    },
+    {
+     "vo": "चट्टान को काटने के लिए चार मंज़िला इमारत जितनी ऊँची, तेरह दशमलव छह मीटर व्यास वाली महाकाय टनल बोरिंग मशीनें यानी टीबीएम उतारी गई हैं।",
+     "prompt": "Editorial awe-inspiring industrial painting of a colossal 13.6-metre diameter steel Tunnel Boring Machine cutterhead studded with hardened roller discs inside a vast subterranean shaft.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "13.6m चौड़ी Mega TBM मशीन (4 मंज़िल ऊँची!)"
+    },
+    {
+     "vo": "यह विशाल मशीन आगे से सख़्त चट्टान पीसती जाती है और पीछे से साथ ही साथ कंक्रीट के घुमावदार रिंग सेगमेंट जोड़कर पक्की गोल सुरंग बनाती चलती है।",
+     "prompt": "Editorial cutaway engineering diagram showing a massive TBM rotating shield at the front while robotic erector arms lock curved precast concrete tunnel rings immediately behind.",
+     "move": "slow pan right",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    },
+    {
+     "vo": "समंदर के पानी का भारी दबाव रोकने के लिए हर कंक्रीट रिंग के जोड़ पर खास हाई-प्रेशर रबर गास्केट और वॉटरप्रूफ़ मेम्ब्रेन सील लगाई जाती है।",
+     "prompt": "Editorial precision macro cutaway of interlocking curved concrete tunnel ring joints compressed tightly with double industrial black EPDM waterproof gaskets.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "हाई-प्रेशर वॉटरप्रूफ़ सील"
+    },
+    {
+     "vo": "ताकि ऊपर लाखों टन खारा समंदर लहराता रहे, और नीचे बुलेट ट्रेन ढाई सौ किलोमीटर प्रति घंटा से ज़्यादा रफ़्तार पर बिल्कुल सूखी और सुरक्षित निकल जाए।",
+     "prompt": "Editorial dramatic cross-section painting of a sleek unlettered white bullet train gliding smoothly through a warmly lit dry circular tunnel beneath deep ocean waves above.",
+     "move": "slow pull back",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    }
+   ]
+  },
+  {
+   "id": "ch4",
+   "title": "तीस सेकंड पहले भूकंप अलार्म",
+   "card": "अध्याय ४ · तीस सेकंड पहले भूकंप अलार्म",
+   "shots": [
+    {
+     "vo": "गुजरात और महाराष्ट्र का बड़ा हिस्सा भूकंप संवेदनशील क्षेत्र में आता है — ऐसे में तीन सौ बीस की रफ़्तार पर दौड़ती ट्रेन को भूकंप से कैसे बचाया जाएगा?",
+     "prompt": "Editorial moody geological cutaway of an elevated bullet-train viaduct standing over fractured subterranean tectonic rock layers.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "भूकंप क्षेत्र में 320 km/h की सुरक्षा"
+    },
+    {
+     "vo": "इसके लिए जापान की विश्व-प्रसिद्ध यूरेडास यानी अर्ली अर्थक्वेक डिटेक्शन सिस्टम तकनीक पूरे कॉरिडोर पर लगाई जा रही है।",
+     "prompt": "Editorial architectural diagram of twenty-eight gleaming white seismic sensor domes spaced strategically along a 508-kilometre high-speed rail corridor.",
+     "move": "slow pan right",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "UrEDAS: 28 भूकंप सेंसर स्टेशन"
+    },
+    {
+     "vo": "प्रकृति का एक अद्भुत नियम है — जब भी धरती के नीचे भूकंप जन्म लेता है, तो वह दो अलग-अलग तरंगें भेजता है।",
+     "prompt": "Editorial luminous underground cross-section showing a deep earthquake hypocenter radiating two concentric spherical wave rings upward at different speeds.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    },
+    {
+     "vo": "पहली होती हैं बेहद तेज़ लेकिन हल्की पी-वेव्स, जो छह से सात किलोमीटर प्रति सेकंड की गति से दौड़ती हैं — और इनके कई सेकंड बाद आती हैं विनाशकारी एस-वेव्स।",
+     "prompt": "Editorial clean scientific diagram comparing fast pale-cyan P-waves racing far ahead of slower heavy crimson destructive S-waves toward the surface.",
+     "move": "slow pan right",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "तेज़ P-Waves पहले, ख़तरनाक S-Waves बाद में"
+    },
+    {
+     "vo": "कॉरिडोर के पास गहरे ज़मीन में दबे अट्ठाईस सिस्मोमीटर जैसे ही हल्की पी-वेव की पहली कंपन पकड़ते हैं, वे मिलीसेकंड में ऑपरेशन कंट्रोल सेंटर को अलर्ट भेज देते हैं।",
+     "prompt": "Editorial precision cutaway of a deep stainless-steel borehole seismometer pulsing instant fibre-optic signals straight up to a modern rail control console.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    },
+    {
+     "vo": "विनाशकारी झटका पहुँचने से दस से तीस सेकंड पहले ही सिस्टम ऑटोमैटिक पच्चीस हज़ार वोल्ट की बिजली काट देता है और सभी बुलेट ट्रेनों में इमरजेंसी ब्रेक लग जाते हैं।",
+     "prompt": "Editorial dramatic technical visual showing overhead catenary traction relays tripping cleanly while glowing brake discs clamp smoothly on an elevated high-speed bogie.",
+     "move": "slow pull back",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "झटके से 10–30 सेकंड पहले ऑटो-ब्रेक!"
+    },
+    {
+     "vo": "यानी धरती काँपना शुरू भी नहीं करती और तब तक ट्रेन की रफ़्तार सुरक्षित स्तर पर आ चुकी होती है — यही वह विज्ञान है जिसने जापान में भूकंप के बीच भी जानें बचाईं।",
+     "prompt": "Editorial reassuring sunlit view of an unlettered sleek white bullet train stopped safely and evenly atop massive reinforced concrete seismic piers.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    }
+   ]
+  },
+  {
+   "id": "ch5",
+   "title": "धमाका रोकने वाली लंबी नाक",
+   "card": "अध्याय ५ · धमाका रोकने वाली लंबी नाक",
+   "shots": [
+    {
+     "vo": "आपने जापानी ई-फ़ाइव शिंकानसेन बुलेट ट्रेन की अजीब सी पंद्रह मीटर लंबी, चपटी चोंच जैसी नाक ज़रूर देखी होगी — यह सिर्फ़ स्टाइल के लिए नहीं है।",
+     "prompt": "Editorial sleek side-profile architectural study of an unlettered white-and-teal E5-style bullet train's sculpted 15-metre aerodynamic nose cone inside a bright studio.",
+     "move": "slow pan right",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "15 मीटर लंबी अजीब नाक का असली राज़"
+    },
+    {
+     "vo": "जब कोई सामान्य सपाट चेहरे वाली ट्रेन तीन सौ बीस की रफ़्तार पर किसी सुरंग में घुसती है, तो वह किसी इंजेक्शन के पिस्टन की तरह काम करती है।",
+     "prompt": "Editorial aerodynamic cross-section showing a blunt train nose slamming into a tunnel mouth, compressing air densely ahead like a giant piston inside a cylinder.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "सुरंग में हवा का पिस्टन इफ़ेक्ट"
+    },
+    {
+     "vo": "ट्रेन के आगे दबी हुई हवा की शॉकवेव ध्वनि की रफ़्तार से सुरंग के दूसरे छोर तक दौड़ती है और बाहर निकलते ही तोप के गोले जैसा भयानक धमाका करती है।",
+     "prompt": "Editorial dramatic cutaway of a tunnel portal unleashing visible concentric pressure rings into the sky, rattling nearby hillside foliage.",
+     "move": "slow pull back",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "Tunnel Boom: तोप जैसा धमाका!"
+    },
+    {
+     "vo": "इंजीनियरिंग में इसे टनल बूम या माइक्रो-प्रेशर वेव कहते हैं — इसकी गूँज सुरंग से चार सौ मीटर दूर के घरों की खिड़कियाँ तक हिला सकती है।",
+     "prompt": "Editorial technical pressure-wave contour graphic showing shockwaves radiating 400 metres outward from a tunnel exit toward distant village rooftops.",
+     "move": "slow pan right",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    },
+    {
+     "vo": "इस समस्या को सुलझाने के लिए जापानी इंजीनियर एजी नाकात्सु ने पानी में बिना छींटे उड़ाए गोता लगाने वाले किंगफ़िशर पक्षी की चोंच का अध्ययन किया।",
+     "prompt": "Editorial crisp nature-meets-engineering split artwork comparing a diving blue-and-orange kingfisher bird's streamlined beak slicing water seamlessly beside the bullet train's tapered nose profile.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "Kingfisher पक्षी की चोंच से प्रेरित!"
+    },
+    {
+     "vo": "उसी प्रेरणा से बनी पंद्रह मीटर लंबी एयरोडायनामिक नाक सुरंग की हवा को दबाने की बजाय चीरकर चुपचाप किनारों से निकाल देती है।",
+     "prompt": "Editorial clean wind-tunnel visualization showing silky laminar white airflow ribbons parting effortlessly around the sculpted 15-metre bullet nose with zero turbulence.",
+     "move": "slow pan right",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "जीरो शॉकवेव, 30% कम बिजली खपत"
+    },
+    {
+     "vo": "इससे न सिर्फ़ टनल बूम ख़त्म हो जाता है, बल्कि हवा का घर्षण घटने से बिजली की खपत भी कम होती है और ट्रेन बेहद शांत चलती है।",
+     "prompt": "Editorial serene sunlit exterior painting of an unlettered sleek bullet train slipping silently into a sculpted acoustic tunnel portal with vented hood ribs.",
+     "move": "slow pull back",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    }
+   ]
+  },
+  {
+   "id": "ch6",
+   "title": "तीन सौ बीस पर ज़ीरो एक्सीडेंट",
+   "card": "अध्याय ६ · तीन सौ बीस पर ज़ीरो एक्सीडेंट",
+   "shots": [
+    {
+     "vo": "तीन सौ बीस की रफ़्तार पर एक ट्रेन हर सेकंड नब्बे मीटर आगे निकल जाती है — इतनी तेज़ी में ड्राइवर बाहर लगे लाल-हरे सिग्नल देख ही नहीं सकता।",
+     "prompt": "Editorial thrilling forward cockpit-perspective artwork showing a straight high-speed concrete viaduct flashing rapidly past while trackside lights blur.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "हर सेकंड 90 मीटर की दूरी!"
+    },
+    {
+     "vo": "इसीलिए बुलेट ट्रेन के ट्रैक पर बाहर कोई ट्रैफ़िक सिग्नल नहीं होता — इसकी जगह चलता है डिजिटल ऑटोमैटिक ट्रेन कंट्रोल यानी डीएस-एटीसी सिस्टम।",
+     "prompt": "Editorial crisp technical illustration of a clean minimalist high-speed locomotive glass dashboard displaying a glowing digital safe-speed arc straight inside the cab.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "DS-ATC: पटरी से सीधा केबिन तक सिग्नल"
+    },
+    {
+     "vo": "आगे के हर ट्रैक की सुरक्षित रफ़्तार सीधे लोहे की पटरियों में बहते डिजिटल सिग्नल के ज़रिये ट्रेन के कंप्यूटर तक पहुँचती है, और ज़रा सी ज़्यादा स्पीड पर ब्रेक ख़ुद लग जाते हैं।",
+     "prompt": "Editorial translucent cutaway showing continuous glowing cyan digital pulses traveling through the steel rails straight up into underbody induction coils beneath the nose.",
+     "move": "slow pan right",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "1 km/h भी ज़्यादा स्पीड = ऑटो ब्रेक"
+    },
+    {
+     "vo": "इसके अलावा हर बोगी के नीचे एल-आकार के स्टील एंटी-डिरेलमेंट गार्ड लगे होते हैं, जो बड़े भूकंप में भी पहियों को पुल से फिसलने नहीं देते।",
+     "prompt": "Editorial sharp mechanical macro cutaway of heavy L-shaped forged steel anti-derailment guards flanking the inner edge of a high-speed wheelset just millimetres from the steel rail.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "L-आकार के Anti-Derailment Guards"
+    },
+    {
+     "vo": "यही पूरा सुरक्षा तंत्र मुंबई से ठाणे, वापी, सूरत और वडोदरा होते हुए साबरमती तक पाँच सौ आठ किलोमीटर का सफ़र सिर्फ़ दो घंटे में समेट देगा।",
+     "prompt": "Editorial clean documentary route map of India's western coastline linking Mumbai BKC, Thane, Vapi, Surat, Vadodara, and Sabarmati Ahmedabad.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "मुंबई से अहमदाबाद: सिर्फ़ 2 घंटे 7 मिनट",
+     "map": {
+      "title": "मुंबई–अहमदाबाद बुलेट ट्रेन कॉरिडोर (508 km)",
+      "region": "west_india",
+      "points": [
+       {
+        "label": "मुंबई BKC",
+        "lat": 19.06,
+        "lon": 72.87,
+        "color": "#ef4444"
+       },
+       {
+        "label": "ठाणे (अंडरसी टनल)",
+        "lat": 19.22,
+        "lon": 72.98,
+        "color": "#38bdf8"
+       },
+       {
+        "label": "वापी",
+        "lat": 20.37,
+        "lon": 72.91,
+        "color": "#f59e0b"
+       },
+       {
+        "label": "सूरत",
+        "lat": 21.17,
+        "lon": 72.83,
+        "color": "#eab308"
+       },
+       {
+        "label": "वडोदरा",
+        "lat": 22.31,
+        "lon": 73.18,
+        "color": "#22c55e"
+       },
+       {
+        "label": "अहमदाबाद",
+        "lat": 23.03,
+        "lon": 72.58,
+        "color": "#ef4444"
+       }
+      ],
+      "routes": [
+       {
+        "from": "मुंबई BKC",
+        "to": "ठाणे (अंडरसी टनल)",
+        "color": "#38bdf8"
+       },
+       {
+        "from": "ठाणे (अंडरसी टनल)",
+        "to": "वापी",
+        "color": "#f59e0b"
+       },
+       {
+        "from": "वापी",
+        "to": "सूरत",
+        "color": "#f59e0b"
+       },
+       {
+        "from": "सूरत",
+        "to": "वडोदरा",
+        "color": "#22c55e"
+       },
+       {
+        "from": "वडोदरा",
+        "to": "अहमदाबाद",
+        "color": "#ef4444"
+       }
+      ]
+     }
+    },
+    {
+     "vo": "और इसी जापानी शिंकानसेन सुरक्षा मॉडल ने पिछले साठ साल में करोड़ों यात्रियों को ढोया है — और आज तक टकराव या पटरी से उतरने से एक भी यात्री की जान नहीं गई।",
+     "prompt": "Editorial sunlit wide documentary painting of a spotless futuristic concrete high-speed station in Gujarat as a sleek unlettered bullet train glides smoothly into the glass concourse.",
+     "move": "slow pull back",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "60 साल · 0 पैसेंजर फ़ैटैलिटी रिकॉर्ड"
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "title": "Outro",
+   "card": null,
+   "shots": [
+    {
+     "vo": "यानी बुलेट ट्रेन सिर्फ़ तेज़ दौड़ने वाला एक चमकदार डिब्बा नहीं है — यह कंक्रीट के पुल, बिना गिट्टी के स्लैब, समंदर के नीचे सुरंग और भूकंप सेंसर का एक पूरा जीवित कवच है।",
+     "prompt": "Editorial golden-hour sweeping landscape painting of an unlettered sleek white-and-teal bullet train gliding smoothly across a towering concrete viaduct above green valleys.",
+     "move": "slow pull back",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "सिर्फ़ रफ़्तार नहीं, पूरा इंजीनियरिंग कवच"
+    },
+    {
+     "vo": "जब भारत की पहली बुलेट ट्रेन तीन सौ बीस की रफ़्तार पर मुंबई से अहमदाबाद की तरफ़ निकलेगी, तो आप उसके हर पहिये, हर नाक और हर सुरंग का छुपा विज्ञान जानते होंगे।",
+     "prompt": "Editorial warm sunset close-up of gleaming continuously welded steel high-speed rails reflecting golden twilight light atop a spotless concrete viaduct.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    },
+    {
+     "vo": "अगर आपको ये वीडियो पसंद आ रही है, तो चैनल को सब्सक्राइब करना न भूलें। इससे हमें ऐसी और वीडियो बनाने की प्रेरणा मिलती है।",
+     "prompt": "Editorial majestic twilight panorama of an elevated high-speed rail viaduct curving smoothly over a calm sunlit Indian river.",
+     "move": "slow pull back",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "subscribe_ask": true
+    }
+   ]
+  }
+ ],
+ "flow": {
+  "planned": true,
+  "clips": [
+   {
+    "id": "f01",
+    "label": "Ballast suction vs spotless J-Slab viaduct",
+    "shots": [
+     1,
+     2
+    ],
+    "hook": true,
+    "secs": 15.0,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Razor-sharp dramatic sunlit macro close-up along a gravel railway track bed: fierce invisible wind turbulence sweeps rapidly across crushed grey granite stones, lifting several sharp gravel pebbles visibly into the air like speeding projectiles in crisp slow motion, realistic daylight. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Sweeping sunlit architectural forward glide directly above a spotless elevated Indian high-speed railway viaduct: completely stone-free smooth pale-grey prefabricated concrete J-Slab track panels hold gleaming twin continuous steel rails stretching arrow-straight into bright Gujarat morning light, zero gravel, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f02",
+    "label": "Sky-high 15m viaduct & 40m undersea tunnel",
+    "shots": [
+     3,
+     4
+    ],
+    "hook": true,
+    "secs": 15.0,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Majestic sunlit exterior wide side-on shot of a towering 15-metre elevated concrete high-speed rail viaduct crossing green Indian plains: a sleek unlettered white-and-teal streamlined long-nose bullet train glides steadily left to right across the straight level viaduct deck under crisp blue sky, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Stunning photorealistic architectural cross-section cutaway beneath deep turquoise ocean water: gentle waves roll at the top surface above dark volcanic seabed rock layers, while 40 metres down inside a brightly illuminated circular concrete undersea tunnel a sleek unlettered white bullet train glides steadily left to right on smooth slab tracks, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f03",
+    "label": "30-second quake warning & bullet emergence",
+    "shots": [
+     5,
+     6,
+     7
+    ],
+    "hook": true,
+    "secs": 21.0,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Dramatic low-angle sunlit architectural view looking up at monumental grey reinforced-concrete high-speed viaduct piers standing rock-solid on arid ground as faint dust ripples subtly across the earth at their base while an unlettered sleek white bullet train glides smoothly left to right high overhead, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean illuminated underground technical cutaway inside dark basalt bedrock: a stainless-steel borehole seismometer detects a crisp spreading cyan primary wave ring and instantly flashes a sharp amber warning pulse upward along a vertical fibre conduit to an overhead traction breaker box. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Heroic sunlit exterior ground-level side-angle shot outside a grand sculpted concrete high-speed tunnel portal: a spotless unlettered white-and-teal 15-metre long-nose bullet train glides smoothly left to right out of the dark tunnel mouth onto a bright elevated concrete viaduct, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f04",
+    "label": "Monumental concrete piers & 970-ton full-span girder",
+    "shots": [
+     10,
+     11
+    ],
+    "hook": false,
+    "secs": 14.5,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Sweeping golden-hour architectural dolly glide beside an endless straight line of towering 15-metre grey concrete high-speed rail viaduct piers standing cleanly across sunny western Indian plains under crisp open sky. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp sunlit industrial documentary shot inside a massive concrete pre-casting yard: a colossal single-piece 40-metre monolithic grey concrete box girder sits gleaming in bright morning daylight beneath towering steel gantry formwork as engineers in yellow helmets inspect its smooth concrete flank. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f05",
+    "label": "1,100-ton yellow Straddle Carrier girder launch",
+    "shots": [
+     12,
+     13
+    ],
+    "hook": false,
+    "secs": 15.0,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Awe-inspiring sunlit exterior engineering wide shot atop a high-speed rail construction viaduct: a colossal bright yellow multi-wheeled heavy industrial Straddle Carrier rolls smoothly forward carrying a massive 970-ton monolithic concrete box girder suspended cleanly inside its steel truss belly. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp sunlit documentary close-up atop two towering concrete viaduct piers: hydraulic jacks inside a giant yellow bridge-launching gantry lower a massive 40-metre grey concrete box girder steadily downward millimetre by millimetre onto gleaming steel elastomeric bridge bearings. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f06",
+    "label": "Aerodynamic vacuum & Ballast Flying physics",
+    "shots": [
+     16,
+     17
+    ],
+    "hook": false,
+    "secs": 14.5,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean photorealistic scientific wind-tunnel cutaway beneath a sleek streamlined train underbody: crisp visible luminous white airflow streamlines rush rapidly backward, curling into powerful low-pressure swirling suction eddies directly above the track surface. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Dramatic high-speed slow-motion macro cutaway over a traditional gravel track bed: violent aerodynamic suction lifts sharp dark granite pebbles upward toward sleek metallic bogie skirts in intense swirling air currents, crisp laboratory lighting. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f07",
+    "label": "Japanese J-Slab assembly & still water glass at 320",
+    "shots": [
+     19,
+     20,
+     21
+    ],
+    "hook": false,
+    "secs": 21.0,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Ultra-clean architectural exploded cutaway over a sunlit concrete viaduct deck: four distinct precision layers align smoothly downward into place—reinforced concrete track bed, cushioning cement-asphalt mortar pad, prefabricated steel-reinforced concrete slab, and gleaming steel rail fasteners. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Tight sunlit industrial macro close-up atop a spotless pale-grey precast J-Slab track: a heavy automated mobile flash-butt rail welding head clamps two gleaming steel rail ends tightly together, producing a brief concentrated ring of white-gold sparks as the rails fuse into one seamless ribbon. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Serene bright interior close-up inside a modern minimalist high-speed bullet train passenger cabin: a crystal-clear glass of pure water sits completely flat and ripple-free on a sleek wooden window tray table while sunlit green countryside blurs smoothly past the wide spotless window. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f08",
+    "label": "Thane Creek 7km undersea tunnel cutaway",
+    "shots": [
+     23,
+     24
+    ],
+    "hook": false,
+    "secs": 14.5,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Monumental photorealistic marine geological cutaway of a coastal sea creek in crisp daylight: deep blue-green tidal waters flow calmly across the top above dense silt and dark volcanic basalt rock strata, revealing a brightly lit waterproof circular concrete tunnel vault running smoothly 40 metres beneath the seabed. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Atmospheric wide documentary shot looking straight down a freshly lined gleaming 13-metre circular concrete undersea tunnel vault: crisp curved precast concrete rings recede into vanishing perspective beneath warm evenly spaced industrial LED work lights, completely dry floor. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f09",
+    "label": "13.6m Mega TBM boring & waterproof gasket rings",
+    "shots": [
+     25,
+     26,
+     27
+    ],
+    "hook": false,
+    "secs": 21.0,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Awe-inspiring industrial close-up inside a massive subterranean launch cavern: the colossal four-storey-tall 13.6-metre circular steel cutterhead of a giant Tunnel Boring Machine rotates slowly and powerfully, its gleaming hardened disc cutters gleaming under bright workshop floodlights. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp documentary shot inside the cylindrical steel shield of a giant Tunnel Boring Machine: a heavy articulated hydraulic erector arm smoothly lifts and locks a massive curved grey precast concrete tunnel ring segment tightly into the upper vault arch. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Razor-sharp engineering macro cutaway of two thick curved grey concrete tunnel lining segments pressing tightly together: dual black high-pressure industrial rubber EPDM waterproof gaskets compress cleanly inside precision grooves, blocking shimmering blue seawater pressure completely from the outside. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f10",
+    "label": "P-waves vs destructive S-waves underground",
+    "shots": [
+     31,
+     32
+    ],
+    "hook": false,
+    "secs": 15.0,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean photorealistic subterranean geological cutaway inside dark tectonic bedrock: from a deep glowing focus point, a thin fast luminous cyan primary wave ring races rapidly upward toward the surface well ahead of a thicker slower deep-red secondary wave ring trailing behind. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp technical cutaway showing a slender vertical stainless-steel seismic probe buried deep in solid bedrock: the instant the fast pale-cyan P-wave touches the probe, crisp golden signal pulses race straight upward into a small white surface relay dome beside an elevated rail viaduct. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f11",
+    "label": "Auto-cut 25kV power & emergency disc braking",
+    "shots": [
+     33,
+     34
+    ],
+    "hook": false,
+    "secs": 15.0,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp industrial close-up inside a gleaming modern railway traction substation switchgear hall: heavy automated high-voltage vacuum circuit breakers snap cleanly open in unison as status lamps shift instantly from green to amber, cutting overhead traction power cleanly. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Tight mechanical macro shot beneath a high-speed train bogie gliding smoothly along a spotless concrete slab track: heavy precision brake calipers clamp firmly onto gleaming ventilated steel brake discs as the spinning solid steel wheel decelerates rapidly and smoothly, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f12",
+    "label": "15m sculpted duckbill nose & Tunnel Boom piston",
+    "shots": [
+     36,
+     37
+    ],
+    "hook": false,
+    "secs": 15.0,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Sleek sunlit studio-quality architectural slow glide along the full 15-metre sculpted aerodynamic duckbill nose cone of a spotless unlettered white-and-teal E5-style bullet train parked inside a bright modern depot bay, crisp glossy reflections across smooth curved aluminum panels. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean photorealistic scientific cutaway of a cylindrical rock tunnel: a blunt flat-nosed train silhouette enters the mouth from the left, visibly compressing dense shimmering translucent air-pressure waves directly ahead of it down the confined tube like a giant syringe piston. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f13",
+    "label": "Kingfisher beak biomimicry & laminar airflow",
+    "shots": [
+     40,
+     41
+    ],
+    "hook": false,
+    "secs": 15.0,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Breathtaking ultra-slow-motion nature documentary macro shot: a vivid blue-and-amber kingfisher bird dives straight downward beak-first into crystal-clear calm sunlit water, piercing the glassy mirror surface smoothly with almost zero splash. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Stunning high-precision wind-tunnel aerodynamic visualization inside a dark clean test hall: silky smooth parallel white smoke-streamline ribbons glide effortlessly over and around a sleek unlettered 15-metre streamlined white bullet-train nose cone, parting cleanly with zero turbulent shockwave. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f14",
+    "label": "DS-ATC glass cockpit & rail-to-train digital pulses",
+    "shots": [
+     44,
+     45
+    ],
+    "hook": false,
+    "secs": 15.0,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp futuristic documentary view inside a sleek spotless modern high-speed bullet train driver's cabin: minimal illuminated glass speedometer dials display a steady glowing green safe-speed arc as straight concrete viaduct rails stream cleanly ahead through the wide panoramic windshield. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean translucent engineering cutaway beneath a streamlined bullet train nose gliding straight over concrete slab rails: continuous crisp luminous cyan digital signal pulses flow steadily along the steel rails and couple cleanly upward into underbody induction receiver coils. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f15",
+    "label": "L-shaped steel anti-derailment bogie guards",
+    "shots": [
+     46
+    ],
+    "hook": false,
+    "secs": 8.0,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Razor-sharp mechanical close-up cutaway beneath a modern high-speed bullet train bogie resting on spotless slab track: heavy forged L-shaped steel anti-derailment guards hang securely just millimetres inside both steel rails, clearly illustrating how they hook the rail head to prevent derailment during lateral shaking. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f16",
+    "label": "320 km/h golden-hour viaduct flight",
+    "shots": [
+     49,
+     50,
+     51
+    ],
+    "hook": false,
+    "secs": 20.0,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Breathtaking golden-hour wide exterior side-on shot of a soaring elevated concrete high-speed rail viaduct spanning sunlit green Indian farmland: an unlettered sleek white-and-teal 15-metre long-nose bullet train glides smoothly left to right across the level concrete viaduct at high speed, crisp sunset rim light, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Serene warm-twilight low-angle macro glide directly down twin gleaming continuously welded steel high-speed rails bolted cleanly onto pale-grey Japanese slab track panels atop a sunlit viaduct stretching toward distant golden horizons. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Majestic sunset wide side-on landscape view of a monumental concrete high-speed railway viaduct crossing a calm broad golden Indian river: a sleek unlettered white bullet train glides seamlessly left to right across the straight level viaduct, mirror reflections shimmering on the water below, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   }
+  ]
+ },
+ "framework": "2026-12-16 10:33"
+}
