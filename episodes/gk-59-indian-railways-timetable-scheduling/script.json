@@ -1,847 +1,847 @@
 {
- "slug": "gk-59-indian-railways-timetable-scheduling",
- "format": "long",
- "brand": "hidden-why-hindi",
- "build": "github",
- "lang": "hi",
- "words_in_edit": true,
- "approved": true,
- "review": "auto",
- "voice_review": true,
- "title": "आपकी ट्रेन 40 मिनट लेट, फिर भी टाइम पर कैसे पहुँची? 🚆",
- "source": "Indian Railways (CRIS & IIT Bombay Zero-Based Time Table ZBTT methodology, Indian Railways Operating Manual, Trains at a Glance TAG, Ministry of Railways PIB releases on Corridor Maintenance Blocks & Punctuality)",
- "journey_score": 9.5,
- "late_intro": true,
- "playbook": {
-  "topic_type": "system",
-  "points": [
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1
-  ]
- },
- "music": {
-  "style": "documentary_curiosity",
-  "volume": 0.14
- },
- "thumbnail": {
-  "text": "40 मिनट लेट होकर भी *सही टाइम* पर पहुँची!",
-  "plane": "Kavach-style 16:9 YouTube thumbnail (India only): Left 45% dramatic close-up of an anonymous 42-year-old Indian Railways Chief Traffic Controller in a crisp white railway shirt with lanyard inside a dimly lit modern control centre pointing intensely toward a colossal illuminated dark-slate Master Time-Distance Graph wall on the right 55% where glowing diagonal train trajectories weave cleanly without colliding and a bright golden 35-minute hidden Slack Time cushion stands out before the terminus line, with a glass window behind showing a sleek unlettered red express overtaking a halted freight train on a sunlit loop line. Top right 35%: Line 1 huge white with thick black outline '40 मिनट लेट होकर भी', Line 2 on bold yellow band huge black 'सही टाइम पर पहुँची!' with 'सही टाइम' in bright red. One bold red circle + short red arrow pointing straight at the hidden golden Slack Time cushion gap on the chart. Crisp high-contrast cinematic lighting, neutral colour, zero extra words or logos anywhere."
- },
- "sections": [
-  {
-   "id": "cold_open",
-   "title": "Cold Open",
-   "card": null,
-   "shots": [
-    {
-     "vo": "आपकी ट्रेन पूरे रास्ते चालीस मिनट लेट चलती है, फिर भी आख़िरी स्टेशन पर बिल्कुल सही समय पर पहुँच जाती है — कैसे?",
-     "prompt": "Editorial painting of an Indian railway passenger checking a classic wristwatch beside an unlettered blue train coach window as the train arrives smoothly at a sunlit concrete terminus platform, warm morning light.",
-     "move": "slow push in",
-     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-     "caption": "40 मिनट लेट... फिर भी राइट टाइम!"
-    },
-    {
-     "vo": "उन्हीं पटरियों पर हर दिन तेरह हज़ार यात्री ट्रेनें और नौ हज़ार मालगाड़ियाँ एक साथ दौड़ती हैं।",
-     "prompt": "Editorial painting of a vast Indian railway multi-track trunk corridor from a high vantage, separate straight parallel lines carrying unlettered red express and dark freight trains.",
-     "move": "slow pan right",
-     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-     "caption": "22,000+ ट्रेनें हर रोज़"
-    },
-    {
-     "vo": "एक ही पटरी पर साठ वाली भारी मालगाड़ी भी चलती है और एक सौ साठ वाली वंदे भारत भी।",
-     "prompt": "Editorial split illustration contrasting a heavy dark unlettered freight consist on a loop track beside a sleek aerodynamic white unlettered express on a straight main rail.",
-     "move": "slow push in",
-     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-     "caption": "60 km/h मालगाड़ी vs 160 km/h वंदे भारत"
-    },
-    {
-     "vo": "अगर दिल्ली या हावड़ा से एक भी ट्रेन पाँच मिनट चूक जाए, तो पूरा रेल नेटवर्क जाम क्यों नहीं होता?",
-     "prompt": "Editorial painting of a glowing Indian railway control room time-distance line chart wall with sharp intersecting risk paths highlighted cleanly.",
-     "move": "slow pull back",
-     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-     "caption": "5 मिनट की चूक = पूरा नेटवर्क जाम?"
-    },
-    {
-     "vo": "और कई बार बिल्कुल टाइम पर चलती ट्रेन बड़े स्टेशन से पहले आउटर पर बेवजह क्यों रोक दी जाती है?",
-     "prompt": "Editorial painting of an unlettered crimson LHB passenger train waiting patiently at a red outer signal outside a sprawling city railway yard at dusk.",
-     "move": "slow push in",
-     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-     "caption": "आउटर सिग्नल पर ट्रेन क्यों रुकती है?"
-    },
-    {
-     "vo": "इसके पीछे कोई मामूली शीट नहीं, बल्कि एक गुप्त टाइम-डिस्टेंस ग्राफ़ और कठोर प्राथमिकता सीढ़ी काम करती है।",
-     "prompt": "Editorial cutaway illustration of an engineered master railway timetable wall chart with crisp diagonal speed lines cleanly woven without crossing.",
-     "move": "slow pan right",
-     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-     "caption": "Master Time-Distance Graph"
-    },
-    {
-     "vo": "आज समझेंगे भारतीय रेल का टाइमटेबल कैसे बनता है — और वह छुपा हुआ स्लैक टाइम क्या है।",
-     "prompt": "Editorial painting of an anonymous Indian railway timetable engineer in a crisp white shirt studying a glowing schematic corridor table inside a modern operations hall.",
-     "move": "slow push in",
-     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-     "caption": "भारतीय रेल टाइमटेबल का पूरा विज्ञान"
-    }
-   ]
+  "slug": "gk-59-indian-railways-timetable-scheduling",
+  "format": "long",
+  "brand": "hidden-why-hindi",
+  "build": "github",
+  "lang": "hi",
+  "words_in_edit": true,
+  "approved": true,
+  "review": "auto",
+  "voice_review": true,
+  "title": "आपकी ट्रेन 40 मिनट लेट होकर भी Time पर कैसे पहुँचती है? 'स्लैक टाइम' का राज़! 🚆",
+  "source": "Indian Railways (CRIS & IIT Bombay Zero-Based Time Table ZBTT methodology, Indian Railways Operating Manual, Trains at a Glance TAG, Ministry of Railways PIB releases on Corridor Maintenance Blocks & Punctuality)",
+  "journey_score": 9.5,
+  "late_intro": true,
+  "playbook": {
+    "topic_type": "system",
+    "points": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
   },
-  {
-   "id": "ch1",
-   "title": "समय का महाजाल",
-   "card": "अध्याय १ · समय का महाजाल",
-   "shots": [
-    {
-     "vo": "भारतीय रेल दुनिया का चौथा सबसे बड़ा नेटवर्क है, जहाँ सड़सठ हज़ार किलोमीटर से ज़्यादा रूट पर हर सेकंड हज़ारों ट्रेनें गति में रहती हैं।",
-     "prompt": "Editorial architectural view of a sweeping Indian railway multi-line trunk junction at golden hour, gleaming steel rails stretching cleanly into the horizon.",
-     "move": "slow push in",
-     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-     "caption": "68,000+ km रेल नेटवर्क"
-    },
-    {
-     "vo": "लेकिन असली मुसीबत नेटवर्क की लंबाई नहीं, बल्कि भीड़ का असमान बँटवारा है।",
-     "prompt": "Editorial cutaway diagram showing dense trunk rail lines glowing bright amber compared to quiet branch lines across a stylized relief of India.",
-     "move": "slow pull back",
-     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
-    },
-    {
-     "vo": "दिल्ली, मुंबई, चेन्नई और हावड़ा को जोड़ने वाला गोल्डन क्वाड्रिलेटरल देश के कुल ट्रैक का सिर्फ़ सोलह प्रतिशत है, लेकिन आधी से ज़्यादा ट्रेनें इसी पर दौड़ती हैं।",
-     "prompt": "Editorial engineering graphic of four major rail hubs connected by heavy double-line steel arteries carrying dense traffic waves.",
-     "move": "slow pan right",
-     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-     "caption": "16% ट्रैक पर 50%+ ट्रेन लोड"
-    },
-    {
-     "vo": "इन व्यस्त रूटों पर ट्रैक की क्षमता सौ प्रतिशत से भी ऊपर — कई जगह एक सौ तीस प्रतिशत तक इस्तेमाल होती है।",
-     "prompt": "Editorial painting of a busy sunlit multi-track Indian trunk corridor with overhead catenary masts receding cleanly in tight perspective.",
-     "move": "slow push in",
-     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-     "caption": "130% ट्रैक क्षमता का इस्तेमाल"
-    },
-    {
-     "vo": "सड़क की तरह ट्रेन न तो ओवरटेक करने के लिए लेन बदल सकती है और न ही अचानक यू-टर्न लेकर रास्ता बना सकती है।",
-     "prompt": "Editorial macro illustration of solid steel train wheel flanges locked firmly inside twin parallel rail heads on concrete sleepers.",
-     "move": "slow push in",
-     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
-    },
-    {
-     "vo": "और ऊपर से हर ट्रेन की रफ़्तार अलग है — पचपन किलोमीटर प्रति घंटा वाली मालगाड़ी, अस्सी वाली पैसेंजर, एक सौ तीस वाली राजधानी और एक सौ साठ वाली वंदे भारत।",
-     "prompt": "Editorial horizontal speed-comparison diagram showing four unlettered train silhouettes moving at distinct layered speed bands from 55 to 160.",
-     "move": "slow pan right",
-     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-     "caption": "55 से 160 km/h — एक ही पटरी पर"
-    },
-    {
-     "vo": "इतनी अलग-अलग रफ़्तार वाली बाईस हज़ार ट्रेनों को एक ही लोहे की लाइन पर बिना टकराए चलाने के लिए रेलवे ने टाइमटेबल बनाने का पूरा तरीका ही बदल डाला।",
-     "prompt": "Editorial painting of a high-tech Indian railway scheduling war room with long curved desks and illuminated track-occupancy schematic boards.",
-     "move": "slow push in",
-     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
-    }
-   ]
+  "music": {
+    "style": "documentary_curiosity",
+    "volume": 0.14
   },
-  {
-   "id": "ch2",
-   "title": "जीरो-बेस्ड टाइमटेबल और ग्राफ़",
-   "card": "अध्याय २ · जीरो-बेस्ड टाइमटेबल और ग्राफ़",
-   "shots": [
-    {
-     "vo": "दशकों तक हर साल नई ट्रेन जोड़ने के लिए पुराने टाइमटेबल में ही थोड़े-बहुत बदलाव कर दिए जाते थे, जिससे पूरा शेड्यूल उलझता चला गया।",
-     "prompt": "Editorial painting of thick dusty bound railway timetable ledgers stacked beside tangled overlapping pencil lines on an old wooden drafting desk.",
-     "move": "slow pull back",
-     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
-    },
-    {
-     "vo": "इस गांठ को खोलने के लिए भारतीय रेल ने सेंटर फ़ॉर रेलवे इन्फ़ॉर्मेशन सिस्टम्स यानी क्रिस और आईआईटी बॉम्बे के गणितज्ञों के साथ मिलकर ज़ीरो-बेस्ड टाइमटेबल तैयार किया।",
-     "prompt": "Editorial painting of Indian railway systems engineers collaborating around a sleek wide glass workstation displaying clean mathematical train-path trajectories.",
-     "move": "slow push in",
-     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-     "caption": "CRIS + IIT Bombay: Zero-Based Time Table"
-    },
-    {
-     "vo": "ज़ीरो-बेस्ड का मतलब है — पुराने सारे समय मिटाकर पूरे देश के नक्शे को बिल्कुल खाली स्लेट मानकर शून्य से नई गणित लिखना।",
-     "prompt": "Editorial conceptual artwork of a blank dark-slate coordinate grid lighting up cleanly line by line into synchronized glowing golden trajectories.",
-     "move": "slow push in",
-     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
-    },
-    {
-     "vo": "इस गणित का सबसे बड़ा हथियार है मास्टर टाइम-डिस्टेंस ग्राफ़, जिसे रेलवे के कंट्रोलर चार्ट कहते हैं।",
-     "prompt": "Editorial technical illustration of a crisp Time-Distance Master Chart with horizontal time intervals and vertical station markers connected by sharp diagonal lines.",
-     "move": "slow pan right",
-     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-     "caption": "Master Time-Distance Graph"
-    },
-    {
-     "vo": "इस ग्राफ़ में एक दिशा में चौबीस घंटे का समय होता है और दूसरी दिशा में हर स्टेशन की दूरी — और हर ट्रेन इस पर एक तिरछी लकीर होती है।",
-     "prompt": "Editorial close-up diagram of diagonal train trajectories plotted cleanly across evenly spaced horizontal station grid lines.",
-     "move": "slow push in",
-     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
-    },
-    {
-     "vo": "जो ट्रेन जितनी तेज़ चलती है, उसकी लकीर उतनी ही सीधी खड़ी होती है; और धीमी मालगाड़ी की लकीर ज़्यादा झुकी हुई दिखाई देती है।",
-     "prompt": "Editorial geometric comparison showing a steep crimson line for a fast express beside a gentler amber line for a heavy freight train on a dark blueprint.",
-     "move": "slow push in",
-     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-     "caption": "लकीर का झुकाव = ट्रेन की रफ़्तार"
-    },
-    {
-     "vo": "सबसे बड़ा नियम बिल्कुल साफ़ है — एक ही ट्रैक पर दो तिरछी लकीरें कभी भी स्टेशन के बाहर आपस में नहीं कटनी चाहिए, वरना दोनों ट्रेनें एक ही वक्त एक ही जगह आ जाएँगी।",
-     "prompt": "Editorial dramatic schematic diagram showing two converging diagonal lines narrowly prevented from crossing by a horizontal siding pause step.",
-     "move": "slow pull back",
-     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-     "caption": "दो लकीरें कभी न कटें!"
-    },
-    {
-     "vo": "और जब तेज़ लकीर को धीमी लकीर से आगे निकलना होता है, तब काम आती है रेलवे की सबसे गुप्त प्राथमिकता सूची।",
-     "prompt": "Editorial painting of a sunlit Indian railway junction turnout where a steel switch tongue aligns cleanly onto a side loop track.",
-     "move": "slow push in",
-     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
-    }
-   ]
+  "thumbnail": {
+    "text": "40 मिनट लेट होकर भी *सही टाइम* पर पहुँची!",
+    "plane": "High-CTR 16:9 YouTube thumbnail (India only, PASSENGER-RIGHT composition — breaks the left-uncle template): Right 42% expressive young Indian train passenger (26, casual jacket, backpack) standing on a sunlit concrete platform staring in disbelief at his wristwatch pointing to 07:00 while a spotless unlettered red LHB train glides smoothly behind him. Left 58% clean dark-slate translucent journey-time bar floating in upper-left/mid-left showing a red '40 MIN LATE' stretch turning into a glowing golden 'SLACK TIME' cushion right before the green 'ON TIME' terminus pin — with one bold red circle + short red arrow pointing straight at the golden hidden Slack Time gap. Top-left 55%: Line 1 huge white with thick black outline '40 मिनट लेट होकर भी', Line 2 on bold yellow band huge black 'सही टाइम पर पहुँची!' with 'सही टाइम' in bright red. Crisp high-contrast daylight, zero extra words or logos."
   },
-  {
-   "id": "ch3",
-   "title": "प्राथमिकता की गुप्त सीढ़ी",
-   "card": "अध्याय ३ · प्राथमिकता की गुप्त सीढ़ी",
-   "shots": [
+  "sections": [
     {
-     "vo": "भारतीय रेल की पटरियों पर सभी ट्रेनें बराबर नहीं होतीं — हर ट्रेन को एक तय रैंक या प्राथमिकता क्रम मिला होता है।",
-     "prompt": "Editorial tiered visual pyramid showing sleek high-speed expresses at the top tier, mail expresses in the middle, and heavy freight trains at the wide base.",
-     "move": "slow push in",
-     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-     "caption": "ट्रेनों की गुप्त रैंकिंग"
-    },
-    {
-     "vo": "सबसे ऊपर होती हैं हाई-प्रायोरिटी प्रीमियम ट्रेनें — जैसे वंदे भारत, राजधानी, शताब्दी, दुरंतो और तेज़स एक्सप्रेस।",
-     "prompt": "Editorial painting of a crisp sunlit unlettered white-and-crimson high-speed express gliding straight across a level Indian viaduct.",
-     "move": "slow pan right",
-     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-     "caption": "टॉप रैंक: वंदे भारत, राजधानी, शताब्दी"
-    },
-    {
-     "vo": "इनके नीचे आती हैं सुपरफ़ास्ट और मेल-एक्सप्रेस ट्रेनें, फिर लोकल पैसेंजर और सबसे नीचे रखी जाती हैं भारी मालगाड़ियाँ।",
-     "prompt": "Editorial layered documentary illustration of an unlettered blue sleeper train and a long unlettered coal hopper freight train on separate corridors.",
-     "move": "slow pan right",
-     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
-    },
-    {
-     "vo": "अब सोचिए, आगे एक साठ की रफ़्तार वाली मालगाड़ी चल रही है और पीछे से एक सौ तीस की रफ़्तार पर राजधानी तेज़ी से आ रही है।",
-     "prompt": "Editorial overhead cutaway of a straight double-track railway section showing a fast express approaching a slower freight train miles ahead.",
-     "move": "slow push in",
-     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
-    },
-    {
-     "vo": "इस ओवरटेक को मुमकिन बनाने के लिए भारतीय रेल ने हर आठ से पंद्रह किलोमीटर पर सात सौ पचास मीटर लंबी लूप लाइनें बिछा रखी हैं।",
-     "prompt": "Editorial architectural illustration of a rural Indian wayside station showing twin straight main tracks flanked cleanly on both sides by long 750-metre loop sidings.",
-     "move": "slow pull back",
-     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-     "caption": "हर 8–15 km पर 750m लूप लाइन"
-    },
-    {
-     "vo": "राजधानी के पहुँचने से ठीक पाँच मिनट पहले सेक्शन कंट्रोलर धीमी ट्रेन को मुख्य लाइन से हटाकर साइड की लूप लाइन में खड़ा कर देता है।",
-     "prompt": "Editorial painting of a dark unlettered freight train safely parked inside a gravel loop siding while the gleaming straight main line beside it stands completely clear.",
-     "move": "slow push in",
-     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
-    },
-    {
-     "vo": "मुख्य लाइन का सिग्नल हरा होता है, प्रीमियम ट्रेन बिना रफ़्तार घटाए सीधे पार निकल जाती है, और दो मिनट बाद धीमी ट्रेन फिर मुख्य पटरी पर लौट आती है।",
-     "prompt": "Editorial dramatic shot of a sleek unlettered red LHB express streaking past a stationary freight consist on a sunlit wayside station.",
-     "move": "slow pan right",
-     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-     "caption": "बिना ब्रेक लगाए हाई-स्पीड ओवरटेक"
-    },
-    {
-     "vo": "लेकिन सबसे कठिन पहेली खुले ट्रैक पर नहीं, बल्कि बड़े जंक्शनों के प्लेटफ़ॉर्म पर आकर खड़ी होती है।",
-     "prompt": "Editorial sweeping dusk view of a monumental multi-platform Indian railway junction throat with dozens of illuminated steel turnouts converging.",
-     "move": "slow push in",
-     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
-    }
-   ]
-  },
-  {
-   "id": "ch4",
-   "title": "प्लेटफ़ॉर्म और क्रॉसिंग का गणित",
-   "card": "अध्याय ४ · प्लेटफ़ॉर्म और क्रॉसिंग का गणित",
-   "shots": [
-    {
-     "vo": "नई दिल्ली स्टेशन पर सोलह प्लेटफ़ॉर्म हैं और हावड़ा जंक्शन पर तेईस — लेकिन स्टेशन के बाहर जाकर ये सारी लाइनें सिमटकर सिर्फ़ चार या छह मुख्य पटरियों में बदल जाती हैं।",
-     "prompt": "Editorial architectural schematic view of a huge fan of twenty-three station platform tracks funneling down into four dense mainline tracks at a yard throat.",
-     "move": "slow pull back",
-     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-     "caption": "नई दिल्ली: 16 | हावड़ा: 23 प्लेटफ़ॉर्म"
-    },
-    {
-     "vo": "इस संकरे हिस्से को रेलवे की भाषा में यार्ड थ्रोट कहते हैं — और यही पूरे टाइमटेबल की सबसे बड़ी अड़चन होता है।",
-     "prompt": "Editorial close-up illustration of interlocking steel switches, diamond crossings, and point motors packed densely across a sunlit Indian railway yard throat.",
-     "move": "slow push in",
-     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-     "caption": "Yard Throat: सबसे संकरा गला"
-    },
-    {
-     "vo": "एक ट्रेन जब प्लेटफ़ॉर्म सात से निकलकर मुख्य लाइन पर जाती है, तो वह रास्ते में चार दूसरी पटरियों को काटती हुई गुज़रती है।",
-     "prompt": "Editorial clean technical top-down schematic showing one active illuminated amber route path crossing diagonally across three interlocked parallel rails.",
-     "move": "slow pan right",
-     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
-    },
-    {
-     "vo": "जब तक उस ट्रेन का आख़िरी डिब्बा उन सारे क्रॉसिंग पॉइंट्स को पार न कर ले, तब तक इलेक्ट्रॉनिक इंटरलॉकिंग किसी दूसरी ट्रेन को उस हिस्से में घुसने ही नहीं देती।",
-     "prompt": "Editorial macro artwork of precision industrial steel point-lock bars and green/red relay indicator lamps inside a modern Electronic Interlocking rack.",
-     "move": "slow push in",
-     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-     "caption": "Electronic Interlocking: जीरो टकराव"
-    },
-    {
-     "vo": "इसीलिए टाइमटेबल बनाते वक्त सिर्फ़ ट्रेन के आने का समय नहीं, बल्कि हर प्लेटफ़ॉर्म की सफ़ाई, पानी भरने और इंजन बदलने का पूरा टर्नअराउंड समय भी जोड़ा जाता है।",
-     "prompt": "Editorial documentary painting of railway crew refilling overhead coach water hoses and inspecting couplings along a sunlit terminus platform.",
-     "move": "slow pan right",
-     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-     "caption": "सफ़ाई, पानी और इंजन टर्नअराउंड"
-    },
-    {
-     "vo": "अगर प्लेटफ़ॉर्म पर पहले से खड़ी किसी ट्रेन को रवाना होने में चार मिनट की देरी हो जाए, तो पीछे से आ रही सही समय वाली ट्रेन को बाहर आउटर सिग्नल पर रोकना पड़ता है।",
-     "prompt": "Editorial painting of an unlettered passenger train halted calmly before a glowing red outer signal aspect while dusk settles over the city skyline.",
-     "move": "slow push in",
-     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-     "caption": "आउटर पर रुकने की असली वजह"
-    },
-    {
-     "vo": "यात्रियों को लगता है कि ट्रेन बिना वजह खड़ी है, जबकि असल में पूरा जंक्शन अगले तीन मिनट का सुरक्षित रास्ता खाली कर रहा होता है।",
-     "prompt": "Editorial painting of an Indian railway station master inside a modern glass panel cabin watching glowing white route bars clear on a dark display board.",
-     "move": "slow pull back",
-     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
-    }
-   ]
-  },
-  {
-   "id": "ch5",
-   "title": "छिपा हुआ स्लैक टाइम",
-   "card": "अध्याय ५ · छिपा हुआ स्लैक टाइम",
-   "shots": [
-    {
-     "vo": "अब आते हैं उस सबसे दिलचस्प राज़ पर जो आपने ख़ुद कई बार महसूस किया होगा — लेट चलती ट्रेन आख़िर में राइट टाइम कैसे हो जाती है?",
-     "prompt": "Editorial close-up of a vintage brass railway station clock beside a passenger watching the minute hand align smoothly as a train glides in.",
-     "move": "slow push in",
-     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-     "caption": "लेट ट्रेन अचानक राइट टाइम कैसे?"
-    },
-    {
-     "vo": "इस तकनीक का नाम है स्लैक टाइम या रिकवरी टाइम, जिसे टाइमटेबल बनाने वाले जानबूझकर हर लंबी दूरी की ट्रेन में छुपाकर रखते हैं।",
-     "prompt": "Editorial clean infographic showing a glowing extra twenty-five minute golden cushion block tucked inside the final segment of a long journey bar.",
-     "move": "slow push in",
-     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-     "caption": "Slack Time / Recovery Time"
-    },
-    {
-     "vo": "मान लीजिए दो बड़े स्टेशनों के बीच की दूरी तेज़ रफ़्तार से सिर्फ़ चालीस मिनट में तय की जा सकती है, लेकिन टाइमटेबल में इसके लिए एक घंटा पाँच मिनट लिखा जाता है।",
-     "prompt": "Editorial split timeline artwork contrasting a crisp 40-minute actual running bar against a 65-minute scheduled bar with a glowing 25-minute recovery buffer.",
-     "move": "slow pan right",
-     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-     "caption": "असली सफ़र: 40 मिनट | लिखा समय: 65 मिनट"
-    },
-    {
-     "vo": "यही अतिरिक्त बीस से चालीस मिनट का बफ़र हर बड़े टर्मिनस जैसे नई दिल्ली, मुंबई या हावड़ा से ठीक सौ किलोमीटर पहले डाला जाता है।",
-     "prompt": "Editorial railway corridor cutaway highlighting the final 100-kilometre approach zone before a giant terminus bathed in warm golden light.",
-     "move": "slow push in",
-     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-     "caption": "आख़िरी 100 km का गुप्त बफ़र"
-    },
-    {
-     "vo": "इसके अलावा ट्रैक मरम्मत के लिए इंजीनियरिंग अलाउंस और सिग्नल भीड़ के लिए ट्रैफ़िक अलाउंस के नाम से भी हर सौ किलोमीटर पर कुछ अतिरिक्त मिनट रखे जाते हैं।",
-     "prompt": "Editorial technical breakdown diagram showing three neat interlocking time segments: Running Time, Engineering Allowance, and Traffic Allowance.",
-     "move": "slow pan right",
-     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-     "caption": "Engineering + Traffic Allowance"
-    },
-    {
-     "vo": "तो जब आपकी ट्रेन बीच रास्ते में किसी सिग्नल या कोहरे की वजह से तीस मिनट पिछड़ जाती है, तो लोको पायलट आख़िरी सौ किलोमीटर में पूरी रफ़्तार से वह सारा समय वसूल लेता है।",
-     "prompt": "Editorial dramatic side-angle view inside a clean modern Indian locomotive cab as the loco pilot steadily notches power forward on clear green signals.",
-     "move": "slow push in",
-     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
-    },
-    {
-     "vo": "और अगर ट्रेन बिल्कुल समय पर चल रही हो, तो उसे जानबूझकर धीमा चलाया जाता है — क्योंकि समय से पहले पहुँचने पर उसे स्टेशन पर खाली प्लेटफ़ॉर्म ही नहीं मिलेगा।",
-     "prompt": "Editorial painting of a calm unlettered passenger train cruising smoothly at moderate speed through sunlit fields outside a sprawling city terminus.",
-     "move": "slow pull back",
-     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-     "caption": "जल्दी पहुँची तो प्लेटफ़ॉर्म खाली नहीं!"
-    }
-   ]
-  },
-  {
-   "id": "ch6",
-   "title": "मेगा ब्लॉक और सालाना टाइमटेबल",
-   "card": "अध्याय ६ · मेगा ब्लॉक और सालाना टाइमटेबल",
-   "shots": [
-    {
-     "vo": "बहुत कम लोग जानते हैं कि भारतीय रेल का टाइमटेबल सिर्फ़ ट्रेनें चलाने के लिए नहीं, बल्कि हर दिन ट्रेनें रोकने के लिए भी बनाया जाता है।",
-     "prompt": "Editorial painting of a completely quiet empty sunlit railway double track with gleaming rails awaiting maintenance machinery.",
-     "move": "slow push in",
-     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-     "caption": "सिर्फ़ चलाने नहीं, रोकने का भी शेड्यूल"
-    },
-    {
-     "vo": "ज़ीरो-बेस्ड टाइमटेबल में हर बड़े सेक्शन पर रोज़ तीन से चार घंटे का स्थायी मेंटेनेंस कॉरिडोर ब्लॉक खाली छोड़ा जाता है।",
-     "prompt": "Editorial technical timetable chart showing a crisp clean four-hour empty maintenance corridor band carved horizontally through dense diagonal train lines.",
-     "move": "slow pan right",
-     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-     "caption": "रोज़ 3–4 घंटे का Maintenance Corridor"
-    },
-    {
-     "vo": "ठीक इसी खाली खिड़की में भारी टैम्पिंग मशीनें, रेल ग्राइंडर और बिजली लाइन की गाड़ियाँ उतरकर पटरियों की मरम्मत करती हैं, ताकि तेज़ ट्रेनें सुरक्षित दौड़ सकें।",
-     "prompt": "Editorial painting of bright yellow Indian Railways track tamping and overhead wire inspection vehicles working efficiently on an empty sunlit corridor.",
-     "move": "slow push in",
-     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
-    },
-    {
-     "vo": "इतना ही नहीं, देश के सभी सत्रह रेलवे ज़ोन और अड़सठ डिवीज़न के अधिकारी हर साल मिलकर एक साझा राष्ट्रीय समय-सारणी तय करते हैं।",
-     "prompt": "Editorial documentary map visual of India's dense trunk rail corridors linking Delhi, Mumbai, Chennai, and Howrah across all zones.",
-     "move": "slow push in",
-     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-     "caption": "17 ज़ोन · 68 डिवीज़न · एक साझा घड़ी",
-     "map": {
-      "title": "भारतीय रेल के मुख्य ट्रंक कॉरिडोर",
-      "region": "india",
-      "points": [
-       {
-        "label": "नई दिल्ली",
-        "lat": 28.64,
-        "lon": 77.22,
-        "color": "#ef4444"
-       },
-       {
-        "label": "मुंबई",
-        "lat": 18.94,
-        "lon": 72.83,
-        "color": "#f59e0b"
-       },
-       {
-        "label": "हावड़ा",
-        "lat": 22.58,
-        "lon": 88.34,
-        "color": "#38bdf8"
-       },
-       {
-        "label": "चेन्नई",
-        "lat": 13.08,
-        "lon": 80.27,
-        "color": "#22c55e"
-       },
-       {
-        "label": "नागपुर",
-        "lat": 21.15,
-        "lon": 79.09,
-        "color": "#eab308"
-       }
-      ],
-      "routes": [
-       {
-        "from": "नई दिल्ली",
-        "to": "मुंबई",
-        "color": "#f59e0b"
-       },
-       {
-        "from": "नई दिल्ली",
-        "to": "हावड़ा",
-        "color": "#38bdf8"
-       },
-       {
-        "from": "नई दिल्ली",
-        "to": "चेन्नई",
-        "color": "#22c55e"
-       },
-       {
-        "from": "मुंबई",
-        "to": "हावड़ा",
-        "color": "#ef4444"
-       },
-       {
-        "from": "मुंबई",
-        "to": "चेन्नई",
-        "color": "#eab308"
-       },
-       {
-        "from": "हावड़ा",
-        "to": "चेन्नई",
-        "color": "#38bdf8"
-       }
+      "id": "cold_open",
+      "title": "Cold Open",
+      "card": null,
+      "shots": [
+        {
+          "vo": "आपकी ट्रेन पूरे रास्ते चालीस मिनट लेट चलती है, फिर भी आख़िरी स्टेशन पर बिल्कुल सही समय पर पहुँच जाती है — कैसे?",
+          "prompt": "Editorial painting of an Indian railway passenger checking a classic wristwatch beside an unlettered blue train coach window as the train arrives smoothly at a sunlit concrete terminus platform, warm morning light.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "40 मिनट लेट... फिर भी राइट टाइम!"
+        },
+        {
+          "vo": "उन्हीं पटरियों पर हर दिन तेरह हज़ार यात्री ट्रेनें और नौ हज़ार मालगाड़ियाँ एक साथ दौड़ती हैं।",
+          "prompt": "Editorial painting of a vast Indian railway multi-track trunk corridor from a high vantage, separate straight parallel lines carrying unlettered red express and dark freight trains.",
+          "move": "slow pan right",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "22,000+ ट्रेनें हर रोज़"
+        },
+        {
+          "vo": "एक ही पटरी पर साठ वाली भारी मालगाड़ी भी चलती है और एक सौ साठ वाली वंदे भारत भी।",
+          "prompt": "Editorial split illustration contrasting a heavy dark unlettered freight consist on a loop track beside a sleek aerodynamic white unlettered express on a straight main rail.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "60 km/h मालगाड़ी vs 160 km/h वंदे भारत"
+        },
+        {
+          "vo": "अगर दिल्ली या हावड़ा से एक भी ट्रेन पाँच मिनट चूक जाए, तो पूरा रेल नेटवर्क जाम क्यों नहीं होता?",
+          "prompt": "Editorial painting of a glowing Indian railway control room time-distance line chart wall with sharp intersecting risk paths highlighted cleanly.",
+          "move": "slow pull back",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "5 मिनट की चूक = पूरा नेटवर्क जाम?"
+        },
+        {
+          "vo": "और कई बार बिल्कुल टाइम पर चलती ट्रेन बड़े स्टेशन से पहले आउटर पर बेवजह क्यों रोक दी जाती है?",
+          "prompt": "Editorial painting of an unlettered crimson LHB passenger train waiting patiently at a red outer signal outside a sprawling city railway yard at dusk.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "आउटर सिग्नल पर ट्रेन क्यों रुकती है?"
+        },
+        {
+          "vo": "इसके पीछे कोई मामूली शीट नहीं, बल्कि एक गुप्त टाइम-डिस्टेंस ग्राफ़ और कठोर प्राथमिकता सीढ़ी काम करती है।",
+          "prompt": "Editorial cutaway illustration of an engineered master railway timetable wall chart with crisp diagonal speed lines cleanly woven without crossing.",
+          "move": "slow pan right",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "Master Time-Distance Graph"
+        },
+        {
+          "vo": "आज समझेंगे भारतीय रेल का टाइमटेबल कैसे बनता है — और वह छुपा हुआ स्लैक टाइम क्या है।",
+          "prompt": "Editorial painting of an anonymous Indian railway timetable engineer in a crisp white shirt studying a glowing schematic corridor table inside a modern operations hall.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "भारतीय रेल टाइमटेबल का पूरा विज्ञान"
+        }
       ]
-     }
     },
     {
-     "vo": "क्योंकि एक ट्रेन जब दिल्ली से चेन्नई जाती है, तो वह पाँच अलग-अलग ज़ोन की सीमाएँ पार करती है — और हर सीमा पर उसका इंटरचेंज मिनट तय होता है।",
-     "prompt": "Editorial painting of a glowing railway divisional boundary board at a sunlit concrete bridge where an express crosses cleanly from one zone into the next.",
-     "move": "slow pan right",
-     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-     "caption": "5 ज़ोन पार करने का सटीक मिनट"
+      "id": "ch1",
+      "title": "समय का महाजाल",
+      "card": "अध्याय १ · समय का महाजाल",
+      "shots": [
+        {
+          "vo": "भारतीय रेल दुनिया का चौथा सबसे बड़ा नेटवर्क है, जहाँ सड़सठ हज़ार किलोमीटर से ज़्यादा रूट पर हर सेकंड हज़ारों ट्रेनें गति में रहती हैं।",
+          "prompt": "Editorial architectural view of a sweeping Indian railway multi-line trunk junction at golden hour, gleaming steel rails stretching cleanly into the horizon.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "68,000+ km रेल नेटवर्क"
+        },
+        {
+          "vo": "लेकिन असली मुसीबत नेटवर्क की लंबाई नहीं, बल्कि भीड़ का असमान बँटवारा है।",
+          "prompt": "Editorial cutaway diagram showing dense trunk rail lines glowing bright amber compared to quiet branch lines across a stylized relief of India.",
+          "move": "slow pull back",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        },
+        {
+          "vo": "दिल्ली, मुंबई, चेन्नई और हावड़ा को जोड़ने वाला गोल्डन क्वाड्रिलेटरल देश के कुल ट्रैक का सिर्फ़ सोलह प्रतिशत है, लेकिन आधी से ज़्यादा ट्रेनें इसी पर दौड़ती हैं।",
+          "prompt": "Editorial engineering graphic of four major rail hubs connected by heavy double-line steel arteries carrying dense traffic waves.",
+          "move": "slow pan right",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "16% ट्रैक पर 50%+ ट्रेन लोड"
+        },
+        {
+          "vo": "इन व्यस्त रूटों पर ट्रैक की क्षमता सौ प्रतिशत से भी ऊपर — कई जगह एक सौ तीस प्रतिशत तक इस्तेमाल होती है।",
+          "prompt": "Editorial painting of a busy sunlit multi-track Indian trunk corridor with overhead catenary masts receding cleanly in tight perspective.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "130% ट्रैक क्षमता का इस्तेमाल"
+        },
+        {
+          "vo": "सड़क की तरह ट्रेन न तो ओवरटेक करने के लिए लेन बदल सकती है और न ही अचानक यू-टर्न लेकर रास्ता बना सकती है।",
+          "prompt": "Editorial macro illustration of solid steel train wheel flanges locked firmly inside twin parallel rail heads on concrete sleepers.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        },
+        {
+          "vo": "और ऊपर से हर ट्रेन की रफ़्तार अलग है — पचपन किलोमीटर प्रति घंटा वाली मालगाड़ी, अस्सी वाली पैसेंजर, एक सौ तीस वाली राजधानी और एक सौ साठ वाली वंदे भारत।",
+          "prompt": "Editorial horizontal speed-comparison diagram showing four unlettered train silhouettes moving at distinct layered speed bands from 55 to 160.",
+          "move": "slow pan right",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "55 से 160 km/h — एक ही पटरी पर"
+        },
+        {
+          "vo": "इतनी अलग-अलग रफ़्तार वाली बाईस हज़ार ट्रेनों को एक ही लोहे की लाइन पर बिना टकराए चलाने के लिए रेलवे ने टाइमटेबल बनाने का पूरा तरीका ही बदल डाला।",
+          "prompt": "Editorial painting of a high-tech Indian railway scheduling war room with long curved desks and illuminated track-occupancy schematic boards.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        }
+      ]
     },
     {
-     "vo": "इसी पूरे साल की मेहनत से तैयार होती है भारतीय रेल की आधिकारिक किताब — ट्रेन्स ऐट ए ग्लांस — जो करोड़ों यात्रियों की घड़ी तय करती है।",
-     "prompt": "Editorial painting of a sunlit Indian railway terminal departure hall as commuters glance calmly at glowing golden schedules while trains arrive seamlessly.",
-     "move": "slow pull back",
-     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-     "caption": "Trains at a Glance: हर मिनट का हिसाब"
+      "id": "ch2",
+      "title": "जीरो-बेस्ड टाइमटेबल और ग्राफ़",
+      "card": "अध्याय २ · जीरो-बेस्ड टाइमटेबल और ग्राफ़",
+      "shots": [
+        {
+          "vo": "दशकों तक हर साल नई ट्रेन जोड़ने के लिए पुराने टाइमटेबल में ही थोड़े-बहुत बदलाव कर दिए जाते थे, जिससे पूरा शेड्यूल उलझता चला गया।",
+          "prompt": "Editorial painting of thick dusty bound railway timetable ledgers stacked beside tangled overlapping pencil lines on an old wooden drafting desk.",
+          "move": "slow pull back",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        },
+        {
+          "vo": "इस गांठ को खोलने के लिए भारतीय रेल ने सेंटर फ़ॉर रेलवे इन्फ़ॉर्मेशन सिस्टम्स यानी क्रिस और आईआईटी बॉम्बे के गणितज्ञों के साथ मिलकर ज़ीरो-बेस्ड टाइमटेबल तैयार किया।",
+          "prompt": "Editorial painting of Indian railway systems engineers collaborating around a sleek wide glass workstation displaying clean mathematical train-path trajectories.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "CRIS + IIT Bombay: Zero-Based Time Table"
+        },
+        {
+          "vo": "ज़ीरो-बेस्ड का मतलब है — पुराने सारे समय मिटाकर पूरे देश के नक्शे को बिल्कुल खाली स्लेट मानकर शून्य से नई गणित लिखना।",
+          "prompt": "Editorial conceptual artwork of a blank dark-slate coordinate grid lighting up cleanly line by line into synchronized glowing golden trajectories.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        },
+        {
+          "vo": "इस गणित का सबसे बड़ा हथियार है मास्टर टाइम-डिस्टेंस ग्राफ़, जिसे रेलवे के कंट्रोलर चार्ट कहते हैं।",
+          "prompt": "Editorial technical illustration of a crisp Time-Distance Master Chart with horizontal time intervals and vertical station markers connected by sharp diagonal lines.",
+          "move": "slow pan right",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "Master Time-Distance Graph"
+        },
+        {
+          "vo": "इस ग्राफ़ में एक दिशा में चौबीस घंटे का समय होता है और दूसरी दिशा में हर स्टेशन की दूरी — और हर ट्रेन इस पर एक तिरछी लकीर होती है।",
+          "prompt": "Editorial close-up diagram of diagonal train trajectories plotted cleanly across evenly spaced horizontal station grid lines.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        },
+        {
+          "vo": "जो ट्रेन जितनी तेज़ चलती है, उसकी लकीर उतनी ही सीधी खड़ी होती है; और धीमी मालगाड़ी की लकीर ज़्यादा झुकी हुई दिखाई देती है।",
+          "prompt": "Editorial geometric comparison showing a steep crimson line for a fast express beside a gentler amber line for a heavy freight train on a dark blueprint.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "लकीर का झुकाव = ट्रेन की रफ़्तार"
+        },
+        {
+          "vo": "सबसे बड़ा नियम बिल्कुल साफ़ है — एक ही ट्रैक पर दो तिरछी लकीरें कभी भी स्टेशन के बाहर आपस में नहीं कटनी चाहिए, वरना दोनों ट्रेनें एक ही वक्त एक ही जगह आ जाएँगी।",
+          "prompt": "Editorial dramatic schematic diagram showing two converging diagonal lines narrowly prevented from crossing by a horizontal siding pause step.",
+          "move": "slow pull back",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "दो लकीरें कभी न कटें!"
+        },
+        {
+          "vo": "और जब तेज़ लकीर को धीमी लकीर से आगे निकलना होता है, तब काम आती है रेलवे की सबसे गुप्त प्राथमिकता सूची।",
+          "prompt": "Editorial painting of a sunlit Indian railway junction turnout where a steel switch tongue aligns cleanly onto a side loop track.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        }
+      ]
+    },
+    {
+      "id": "ch3",
+      "title": "प्राथमिकता की गुप्त सीढ़ी",
+      "card": "अध्याय ३ · प्राथमिकता की गुप्त सीढ़ी",
+      "shots": [
+        {
+          "vo": "भारतीय रेल की पटरियों पर सभी ट्रेनें बराबर नहीं होतीं — हर ट्रेन को एक तय रैंक या प्राथमिकता क्रम मिला होता है।",
+          "prompt": "Editorial tiered visual pyramid showing sleek high-speed expresses at the top tier, mail expresses in the middle, and heavy freight trains at the wide base.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "ट्रेनों की गुप्त रैंकिंग"
+        },
+        {
+          "vo": "सबसे ऊपर होती हैं हाई-प्रायोरिटी प्रीमियम ट्रेनें — जैसे वंदे भारत, राजधानी, शताब्दी, दुरंतो और तेज़स एक्सप्रेस।",
+          "prompt": "Editorial painting of a crisp sunlit unlettered white-and-crimson high-speed express gliding straight across a level Indian viaduct.",
+          "move": "slow pan right",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "टॉप रैंक: वंदे भारत, राजधानी, शताब्दी"
+        },
+        {
+          "vo": "इनके नीचे आती हैं सुपरफ़ास्ट और मेल-एक्सप्रेस ट्रेनें, फिर लोकल पैसेंजर और सबसे नीचे रखी जाती हैं भारी मालगाड़ियाँ।",
+          "prompt": "Editorial layered documentary illustration of an unlettered blue sleeper train and a long unlettered coal hopper freight train on separate corridors.",
+          "move": "slow pan right",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        },
+        {
+          "vo": "अब सोचिए, आगे एक साठ की रफ़्तार वाली मालगाड़ी चल रही है और पीछे से एक सौ तीस की रफ़्तार पर राजधानी तेज़ी से आ रही है।",
+          "prompt": "Editorial overhead cutaway of a straight double-track railway section showing a fast express approaching a slower freight train miles ahead.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        },
+        {
+          "vo": "इस ओवरटेक को मुमकिन बनाने के लिए भारतीय रेल ने हर आठ से पंद्रह किलोमीटर पर सात सौ पचास मीटर लंबी लूप लाइनें बिछा रखी हैं।",
+          "prompt": "Editorial architectural illustration of a rural Indian wayside station showing twin straight main tracks flanked cleanly on both sides by long 750-metre loop sidings.",
+          "move": "slow pull back",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "हर 8–15 km पर 750m लूप लाइन"
+        },
+        {
+          "vo": "राजधानी के पहुँचने से ठीक पाँच मिनट पहले सेक्शन कंट्रोलर धीमी ट्रेन को मुख्य लाइन से हटाकर साइड की लूप लाइन में खड़ा कर देता है।",
+          "prompt": "Editorial painting of a dark unlettered freight train safely parked inside a gravel loop siding while the gleaming straight main line beside it stands completely clear.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        },
+        {
+          "vo": "मुख्य लाइन का सिग्नल हरा होता है, प्रीमियम ट्रेन बिना रफ़्तार घटाए सीधे पार निकल जाती है, और दो मिनट बाद धीमी ट्रेन फिर मुख्य पटरी पर लौट आती है।",
+          "prompt": "Editorial dramatic shot of a sleek unlettered red LHB express streaking past a stationary freight consist on a sunlit wayside station.",
+          "move": "slow pan right",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "बिना ब्रेक लगाए हाई-स्पीड ओवरटेक"
+        },
+        {
+          "vo": "लेकिन सबसे कठिन पहेली खुले ट्रैक पर नहीं, बल्कि बड़े जंक्शनों के प्लेटफ़ॉर्म पर आकर खड़ी होती है।",
+          "prompt": "Editorial sweeping dusk view of a monumental multi-platform Indian railway junction throat with dozens of illuminated steel turnouts converging.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        }
+      ]
+    },
+    {
+      "id": "ch4",
+      "title": "प्लेटफ़ॉर्म और क्रॉसिंग का गणित",
+      "card": "अध्याय ४ · प्लेटफ़ॉर्म और क्रॉसिंग का गणित",
+      "shots": [
+        {
+          "vo": "नई दिल्ली स्टेशन पर सोलह प्लेटफ़ॉर्म हैं और हावड़ा जंक्शन पर तेईस — लेकिन स्टेशन के बाहर जाकर ये सारी लाइनें सिमटकर सिर्फ़ चार या छह मुख्य पटरियों में बदल जाती हैं।",
+          "prompt": "Editorial architectural schematic view of a huge fan of twenty-three station platform tracks funneling down into four dense mainline tracks at a yard throat.",
+          "move": "slow pull back",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "नई दिल्ली: 16 | हावड़ा: 23 प्लेटफ़ॉर्म"
+        },
+        {
+          "vo": "इस संकरे हिस्से को रेलवे की भाषा में यार्ड थ्रोट कहते हैं — और यही पूरे टाइमटेबल की सबसे बड़ी अड़चन होता है।",
+          "prompt": "Editorial close-up illustration of interlocking steel switches, diamond crossings, and point motors packed densely across a sunlit Indian railway yard throat.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "Yard Throat: सबसे संकरा गला"
+        },
+        {
+          "vo": "एक ट्रेन जब प्लेटफ़ॉर्म सात से निकलकर मुख्य लाइन पर जाती है, तो वह रास्ते में चार दूसरी पटरियों को काटती हुई गुज़रती है।",
+          "prompt": "Editorial clean technical top-down schematic showing one active illuminated amber route path crossing diagonally across three interlocked parallel rails.",
+          "move": "slow pan right",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        },
+        {
+          "vo": "जब तक उस ट्रेन का आख़िरी डिब्बा उन सारे क्रॉसिंग पॉइंट्स को पार न कर ले, तब तक इलेक्ट्रॉनिक इंटरलॉकिंग किसी दूसरी ट्रेन को उस हिस्से में घुसने ही नहीं देती।",
+          "prompt": "Editorial macro artwork of precision industrial steel point-lock bars and green/red relay indicator lamps inside a modern Electronic Interlocking rack.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "Electronic Interlocking: जीरो टकराव"
+        },
+        {
+          "vo": "इसीलिए टाइमटेबल बनाते वक्त सिर्फ़ ट्रेन के आने का समय नहीं, बल्कि हर प्लेटफ़ॉर्म की सफ़ाई, पानी भरने और इंजन बदलने का पूरा टर्नअराउंड समय भी जोड़ा जाता है।",
+          "prompt": "Editorial documentary painting of railway crew refilling overhead coach water hoses and inspecting couplings along a sunlit terminus platform.",
+          "move": "slow pan right",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "सफ़ाई, पानी और इंजन टर्नअराउंड"
+        },
+        {
+          "vo": "अगर प्लेटफ़ॉर्म पर पहले से खड़ी किसी ट्रेन को रवाना होने में चार मिनट की देरी हो जाए, तो पीछे से आ रही सही समय वाली ट्रेन को बाहर आउटर सिग्नल पर रोकना पड़ता है।",
+          "prompt": "Editorial painting of an unlettered passenger train halted calmly before a glowing red outer signal aspect while dusk settles over the city skyline.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "आउटर पर रुकने की असली वजह"
+        },
+        {
+          "vo": "यात्रियों को लगता है कि ट्रेन बिना वजह खड़ी है, जबकि असल में पूरा जंक्शन अगले तीन मिनट का सुरक्षित रास्ता खाली कर रहा होता है।",
+          "prompt": "Editorial painting of an Indian railway station master inside a modern glass panel cabin watching glowing white route bars clear on a dark display board.",
+          "move": "slow pull back",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        }
+      ]
+    },
+    {
+      "id": "ch5",
+      "title": "छिपा हुआ स्लैक टाइम",
+      "card": "अध्याय ५ · छिपा हुआ स्लैक टाइम",
+      "shots": [
+        {
+          "vo": "अब आते हैं उस सबसे दिलचस्प राज़ पर जो आपने ख़ुद कई बार महसूस किया होगा — लेट चलती ट्रेन आख़िर में राइट टाइम कैसे हो जाती है?",
+          "prompt": "Editorial close-up of a vintage brass railway station clock beside a passenger watching the minute hand align smoothly as a train glides in.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "लेट ट्रेन अचानक राइट टाइम कैसे?"
+        },
+        {
+          "vo": "इस तकनीक का नाम है स्लैक टाइम या रिकवरी टाइम, जिसे टाइमटेबल बनाने वाले जानबूझकर हर लंबी दूरी की ट्रेन में छुपाकर रखते हैं।",
+          "prompt": "Editorial clean infographic showing a glowing extra twenty-five minute golden cushion block tucked inside the final segment of a long journey bar.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "Slack Time / Recovery Time"
+        },
+        {
+          "vo": "मान लीजिए दो बड़े स्टेशनों के बीच की दूरी तेज़ रफ़्तार से सिर्फ़ चालीस मिनट में तय की जा सकती है, लेकिन टाइमटेबल में इसके लिए एक घंटा पाँच मिनट लिखा जाता है।",
+          "prompt": "Editorial split timeline artwork contrasting a crisp 40-minute actual running bar against a 65-minute scheduled bar with a glowing 25-minute recovery buffer.",
+          "move": "slow pan right",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "असली सफ़र: 40 मिनट | लिखा समय: 65 मिनट"
+        },
+        {
+          "vo": "यही अतिरिक्त बीस से चालीस मिनट का बफ़र हर बड़े टर्मिनस जैसे नई दिल्ली, मुंबई या हावड़ा से ठीक सौ किलोमीटर पहले डाला जाता है।",
+          "prompt": "Editorial railway corridor cutaway highlighting the final 100-kilometre approach zone before a giant terminus bathed in warm golden light.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "आख़िरी 100 km का गुप्त बफ़र"
+        },
+        {
+          "vo": "इसके अलावा ट्रैक मरम्मत के लिए इंजीनियरिंग अलाउंस और सिग्नल भीड़ के लिए ट्रैफ़िक अलाउंस के नाम से भी हर सौ किलोमीटर पर कुछ अतिरिक्त मिनट रखे जाते हैं।",
+          "prompt": "Editorial technical breakdown diagram showing three neat interlocking time segments: Running Time, Engineering Allowance, and Traffic Allowance.",
+          "move": "slow pan right",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "Engineering + Traffic Allowance"
+        },
+        {
+          "vo": "तो जब आपकी ट्रेन बीच रास्ते में किसी सिग्नल या कोहरे की वजह से तीस मिनट पिछड़ जाती है, तो लोको पायलट आख़िरी सौ किलोमीटर में पूरी रफ़्तार से वह सारा समय वसूल लेता है।",
+          "prompt": "Editorial dramatic side-angle view inside a clean modern Indian locomotive cab as the loco pilot steadily notches power forward on clear green signals.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        },
+        {
+          "vo": "और अगर ट्रेन बिल्कुल समय पर चल रही हो, तो उसे जानबूझकर धीमा चलाया जाता है — क्योंकि समय से पहले पहुँचने पर उसे स्टेशन पर खाली प्लेटफ़ॉर्म ही नहीं मिलेगा।",
+          "prompt": "Editorial painting of a calm unlettered passenger train cruising smoothly at moderate speed through sunlit fields outside a sprawling city terminus.",
+          "move": "slow pull back",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "जल्दी पहुँची तो प्लेटफ़ॉर्म खाली नहीं!"
+        }
+      ]
+    },
+    {
+      "id": "ch6",
+      "title": "मेगा ब्लॉक और सालाना टाइमटेबल",
+      "card": "अध्याय ६ · मेगा ब्लॉक और सालाना टाइमटेबल",
+      "shots": [
+        {
+          "vo": "बहुत कम लोग जानते हैं कि भारतीय रेल का टाइमटेबल सिर्फ़ ट्रेनें चलाने के लिए नहीं, बल्कि हर दिन ट्रेनें रोकने के लिए भी बनाया जाता है।",
+          "prompt": "Editorial painting of a completely quiet empty sunlit railway double track with gleaming rails awaiting maintenance machinery.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "सिर्फ़ चलाने नहीं, रोकने का भी शेड्यूल"
+        },
+        {
+          "vo": "ज़ीरो-बेस्ड टाइमटेबल में हर बड़े सेक्शन पर रोज़ तीन से चार घंटे का स्थायी मेंटेनेंस कॉरिडोर ब्लॉक खाली छोड़ा जाता है।",
+          "prompt": "Editorial technical timetable chart showing a crisp clean four-hour empty maintenance corridor band carved horizontally through dense diagonal train lines.",
+          "move": "slow pan right",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "रोज़ 3–4 घंटे का Maintenance Corridor"
+        },
+        {
+          "vo": "ठीक इसी खाली खिड़की में भारी टैम्पिंग मशीनें, रेल ग्राइंडर और बिजली लाइन की गाड़ियाँ उतरकर पटरियों की मरम्मत करती हैं, ताकि तेज़ ट्रेनें सुरक्षित दौड़ सकें।",
+          "prompt": "Editorial painting of bright yellow Indian Railways track tamping and overhead wire inspection vehicles working efficiently on an empty sunlit corridor.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        },
+        {
+          "vo": "इतना ही नहीं, देश के सभी सत्रह रेलवे ज़ोन और अड़सठ डिवीज़न के अधिकारी हर साल मिलकर एक साझा राष्ट्रीय समय-सारणी तय करते हैं।",
+          "prompt": "Editorial documentary map visual of India's dense trunk rail corridors linking Delhi, Mumbai, Chennai, and Howrah across all zones.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "17 ज़ोन · 68 डिवीज़न · एक साझा घड़ी",
+          "map": {
+            "title": "भारतीय रेल के मुख्य ट्रंक कॉरिडोर",
+            "region": "india",
+            "points": [
+              {
+                "label": "नई दिल्ली",
+                "lat": 28.64,
+                "lon": 77.22,
+                "color": "#ef4444"
+              },
+              {
+                "label": "मुंबई",
+                "lat": 18.94,
+                "lon": 72.83,
+                "color": "#f59e0b"
+              },
+              {
+                "label": "हावड़ा",
+                "lat": 22.58,
+                "lon": 88.34,
+                "color": "#38bdf8"
+              },
+              {
+                "label": "चेन्नई",
+                "lat": 13.08,
+                "lon": 80.27,
+                "color": "#22c55e"
+              },
+              {
+                "label": "नागपुर",
+                "lat": 21.15,
+                "lon": 79.09,
+                "color": "#eab308"
+              }
+            ],
+            "routes": [
+              {
+                "from": "नई दिल्ली",
+                "to": "मुंबई",
+                "color": "#f59e0b"
+              },
+              {
+                "from": "नई दिल्ली",
+                "to": "हावड़ा",
+                "color": "#38bdf8"
+              },
+              {
+                "from": "नई दिल्ली",
+                "to": "चेन्नई",
+                "color": "#22c55e"
+              },
+              {
+                "from": "मुंबई",
+                "to": "हावड़ा",
+                "color": "#ef4444"
+              },
+              {
+                "from": "मुंबई",
+                "to": "चेन्नई",
+                "color": "#eab308"
+              },
+              {
+                "from": "हावड़ा",
+                "to": "चेन्नई",
+                "color": "#38bdf8"
+              }
+            ]
+          }
+        },
+        {
+          "vo": "क्योंकि एक ट्रेन जब दिल्ली से चेन्नई जाती है, तो वह पाँच अलग-अलग ज़ोन की सीमाएँ पार करती है — और हर सीमा पर उसका इंटरचेंज मिनट तय होता है।",
+          "prompt": "Editorial painting of a glowing railway divisional boundary board at a sunlit concrete bridge where an express crosses cleanly from one zone into the next.",
+          "move": "slow pan right",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "5 ज़ोन पार करने का सटीक मिनट"
+        },
+        {
+          "vo": "इसी पूरे साल की मेहनत से तैयार होती है भारतीय रेल की आधिकारिक किताब — ट्रेन्स ऐट ए ग्लांस — जो करोड़ों यात्रियों की घड़ी तय करती है।",
+          "prompt": "Editorial painting of a sunlit Indian railway terminal departure hall as commuters glance calmly at glowing golden schedules while trains arrive seamlessly.",
+          "move": "slow pull back",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "Trains at a Glance: हर मिनट का हिसाब"
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "title": "Outro",
+      "card": null,
+      "shots": [
+        {
+          "vo": "तो अगली बार जब आपकी लेट चल रही ट्रेन आख़िरी घंटे में अचानक रफ़्तार पकड़कर सही वक्त पर स्टेशन में दाख़िल हो, तो समझ जाइएगा कि आप स्लैक टाइम के जादू में सफ़र कर रहे हैं।",
+          "prompt": "Editorial warm golden-hour painting of a sunlit Indian railway terminus platform as an unlettered crimson express glides gently to a stop right on schedule.",
+          "move": "slow pull back",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "हर मिनट के पीछे इंजीनियरिंग"
+        },
+        {
+          "vo": "और अब आप यह भी जानते हैं कि आउटर पर खड़ा वह दो मिनट का इंतज़ार बेवजह नहीं, बल्कि बाईस हज़ार ट्रेनों को टकराने से बचाने वाली अदृश्य धड़कन है।",
+          "prompt": "Editorial painting of a sprawling Indian railway junction at twilight with parallel gleaming rails and crisp green signals shining smoothly.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        },
+        {
+          "vo": "अगर आपको ये वीडियो पसंद आ रही है, तो चैनल को सब्सक्राइब करना न भूलें। इससे हमें ऐसी और वीडियो बनाने की प्रेरणा मिलती है।",
+          "prompt": "Editorial warm sunset wide painting of an Indian railway steel viaduct with an unlettered express crossing smoothly into the horizon.",
+          "move": "slow pull back",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "subscribe_ask": true
+        }
+      ]
     }
-   ]
+  ],
+  "flow": {
+    "planned": true,
+    "clips": [
+      {
+        "id": "f01",
+        "label": "Right-time arrival & multi-track surge",
+        "shots": [
+          1,
+          2
+        ],
+        "hook": true,
+        "secs": 15.0,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Cinematic close-up inside a quiet sunlit Indian railway platform at golden morning hour: an Indian commuter's wrist with a classic silver analog watch rests in the foreground as a spotless unlettered crimson passenger train glides steadily left to right into the platform bay in the background, crisp warm sunbeams, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Sweeping high-angle architectural documentary view of a wide four-track Indian railway trunk corridor in crisp daylight: on the near straight level track an unlettered sleek white express train with a single leading locomotive glides steadily left to right, while on a completely separate far parallel level track an unlettered dark freight train moves smoothly right to left, clear overhead catenary wires, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f02",
+        "label": "Mixed-speed contrast & live graph wall",
+        "shots": [
+          3,
+          4
+        ],
+        "hook": true,
+        "secs": 15.0,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp ground-level side-on sunlit shot at an Indian wayside railway yard: a heavy unlettered dark coal freight consist sits completely stationary on the foreground loop siding track, while on the straight level main track behind it a sleek unlettered crimson-red passenger express with a single leading locomotive glides steadily left to right at high speed, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Dramatic smooth dolly shot inside a darkened modern Indian railway traffic control centre: a colossal curved architectural video wall displays clean thin glowing golden and blue diagonal time-distance lines weaving across a dark coordinate grid while uniformed controllers monitor quietly from their consoles, crisp realistic lighting. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f03",
+        "label": "Outer signal pause, chart zoom & planner",
+        "shots": [
+          5,
+          6,
+          7
+        ],
+        "hook": true,
+        "secs": 21.0,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Atmospheric dusk ground-level shot outside a large Indian railway junction: a tall steel railway signal mast stands on the left glowing with a crisp bright red aspect, while on the straight level track beside it an unlettered crimson passenger train rests completely stationary with warm interior window light, deep blue twilight sky. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Ultra-clean minimalist macro cutaway visualization on a sleek dark glass planning table: crisp luminous amber and cyan diagonal trajectory lines glide steadily forward across horizontal station grid bars, weaving neatly around horizontal siding steps without a single intersection. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Cinematic medium shot inside a bright glass-walled Indian railway operations planning hall: an anonymous Indian railway timetable engineer in a crisp white shirt leans over an illuminated glass drafting table inspecting synchronized track-slot charts as soft morning light streams through tall windows. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f04",
+        "label": "Vast steel corridor & Golden Quadrilateral pulse",
+        "shots": [
+          8,
+          9
+        ],
+        "hook": false,
+        "secs": 14.0,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Majestic sunlit architectural forward tracking glide just above gleaming double steel railway tracks and concrete sleepers stretching straight into the golden morning horizon beneath crisp overhead catenary portals, shimmering steel rail tops, zero trains, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean high-detail 3D illuminated architectural relief model on a sleek dark slate table inside a design studio: four glowing golden rail-artery corridors link major regional hubs across a dark textured map relief, pulsing softly with steady luminous traffic flow along the dense central trunk lines. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f05",
+        "label": "Four speed tiers on steel rails",
+        "shots": [
+          13
+        ],
+        "hook": false,
+        "secs": 8.0,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean minimalist architectural glass-table cutaway showing four parallel straight miniature steel tracks side by side: four plain unlettered scale train models move steadily left to right at clearly different constant speeds from slow dark freight in front to sleek white high-speed express at the back, crisp studio daylight. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f06",
+        "label": "Zero-Based Time Table clean slate",
+        "shots": [
+          16,
+          17
+        ],
+        "hook": false,
+        "secs": 14.5,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp documentary medium shot inside a bright sunlit modern Indian engineering lab: two railway systems analysts sit before a wide curved transparent display where thin clean mathematical trajectory lines organize smoothly into evenly spaced diagonal ribbons, natural office light. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean minimalist architectural visualization of a dark slate coordinate grid slowly lighting up from completely blank into razor-sharp, evenly spaced glowing white and amber diagonal train-path lines, serene precision, zero clutter. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f07",
+        "label": "Master Time-Distance Graph mechanics",
+        "shots": [
+          18,
+          19,
+          20
+        ],
+        "hook": false,
+        "secs": 21.0,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow steady macro push-in across a colossal backlit glass railway master chart wall: razor-sharp horizontal station grid lines intersect vertical hourly grid bars as crisp red and amber diagonal train paths trace steadily upward across the dark panel. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean geometric cutaway animation on a dark brushed-slate drafting board: a steep glowing crimson line representing a fast express rises sharply alongside a gentler glowing amber line representing a slow freight train, clearly contrasting their slopes. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Tight clean schematic visualization on a dark glass console: two converging glowing diagonal trajectory lines approach a horizontal station bar where the slower amber line steps cleanly sideways onto a short horizontal pause ledge while the steep crimson line passes smoothly straight through without touching. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f08",
+        "label": "Precedence hierarchy & 750m loop line",
+        "shots": [
+          25,
+          26
+        ],
+        "hook": false,
+        "secs": 14.0,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp sunlit exterior ground-level side-on view of a long straight rural Indian railway main line with a parallel gravel loop siding running alongside: an unlettered crimson express with a single leading locomotive glides steadily left to right down the straight main track under clear blue sky, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. High architectural sunlit view of a neat rural Indian wayside railway station flanked symmetrically by two long straight 750-metre outer loop sidings branching smoothly off twin central main tracks via gleaming steel switch points, crisp natural daylight. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f09",
+        "label": "Loop siding overtake in real time",
+        "shots": [
+          28,
+          29
+        ],
+        "hook": false,
+        "secs": 15.0,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Tight sunlit macro close-up of a heavy oiled steel railway switch point motor beside concrete sleepers: the heavy hydraulic steel throw-bar slides smoothly sideways, locking the gleaming tapered steel switch rail firmly tight against the stock rail with metallic precision. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Dramatic ground-level side-on sunlit shot at an Indian wayside station: a long unlettered dark steel coal freight train stands completely stationary on the near loop track while on the parallel straight level main line behind it a sleek unlettered red LHB express with a single leading locomotive streaks smoothly left to right at high speed, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f10",
+        "label": "Monumental 23-platform yard throat",
+        "shots": [
+          31,
+          32
+        ],
+        "hook": false,
+        "secs": 15.0,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Sweeping sunlit elevated architectural view of a massive Indian railway terminal yard throat: sixteen parallel concrete platform tracks fan gracefully together through gleaming steel crossover turnouts into four straight mainlines beneath an intricate web of steel overhead gantry portals, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp low-angle sunlit architectural shot looking down a dense cluster of interlocking steel diamond crossings, double-slip switches, and point motors gleaming in warm afternoon light across a wide Indian railway junction throat. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f11",
+        "label": "Electronic Interlocking & platform turnaround",
+        "shots": [
+          34,
+          35
+        ],
+        "hook": false,
+        "secs": 14.5,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Razor-sharp documentary close-up inside a spotless modern Indian railway Electronic Interlocking relay room: rows of precision glass-encased industrial signal relays click cleanly in sequence as small crisp green and amber indicator LEDs illuminate steadily across steel control racks. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp sunlit documentary shot along a clean concrete Indian railway terminus platform: uniformed railway maintenance workers smoothly connect flexible blue high-pressure water hoses to the underside valves of a stationary unlettered crimson passenger coach during a brisk platform turnaround. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f12",
+        "label": "The secret of Slack Time",
+        "shots": [
+          38,
+          39
+        ],
+        "hook": false,
+        "secs": 14.5,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Atmospheric golden-hour close-up of a large classic round railway station clock hanging under a grand sunlit steel canopy: the dark second hand sweeps smoothly upward toward the twelve mark while soft sunlit mist drifts across the empty platform below. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean minimalist luminous infographic cutaway on a dark brushed-metal display table: a sleek segmented white horizontal journey timeline bar reveals a glowing golden recovery-cushion block expanding smoothly inside the final approach segment before the terminus dot. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f13",
+        "label": "Locomotive pilot recovering 30 minutes",
+        "shots": [
+          43
+        ],
+        "hook": false,
+        "secs": 8.0,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp realistic documentary over-the-shoulder shot inside a clean modern Indian electric locomotive cab: the uniformed loco pilot's gloved hand smoothly pushes the polished steel master throttle lever forward as twin bright green railway signals shine ahead along a straight sunlit level track through the spotless windshield. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f14",
+        "label": "Daily Maintenance Corridor Block",
+        "shots": [
+          46,
+          47
+        ],
+        "hook": false,
+        "secs": 15.0,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean illuminated glass-table schematic showing dense diagonal glowing train-path lines separated smoothly to open a wide calm four-hour empty golden maintenance corridor channel across the chart. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp sunlit ground-level documentary shot along a quiet closed Indian railway track corridor: a massive bright yellow unlettered railway tamping machine lowers its steel vibrating tamping tines smoothly into crushed granite ballast beside concrete sleepers, packing the track bed cleanly. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f15",
+        "label": "Zonal interchange crossing on the minute",
+        "shots": [
+          49
+        ],
+        "hook": false,
+        "secs": 8.0,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Sweeping sunlit exterior side-on shot of a grand modern concrete Indian railway river bridge: an unlettered crimson-red LHB passenger train with a single leading electric locomotive glides smoothly left to right across the level bridge deck under bright golden afternoon light, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f16",
+        "label": "On-time terminus arrival & twilight junction",
+        "shots": [
+          51,
+          52,
+          53
+        ],
+        "hook": false,
+        "secs": 20.0,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Warm golden-hour documentary side-angle shot along a grand sunlit Indian railway terminal platform: a spotless unlettered crimson LHB express with a single leading locomotive glides gently left to right to a smooth calm halt beside waiting passengers, warm rim light, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Serene twilight wide architectural shot overlooking a sprawling multi-track Indian railway junction: gleaming steel rails reflect the deep indigo sky as rows of crisp emerald-green signal aspects shine steadily across the yard. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Majestic sunset wide side-on landscape shot of an elevated straight Indian railway viaduct spanning open green countryside: an unlettered sleek passenger train with a single leading locomotive glides steadily left to right across the level viaduct against a warm amber sky, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      }
+    ]
   },
-  {
-   "id": "outro",
-   "title": "Outro",
-   "card": null,
-   "shots": [
-    {
-     "vo": "तो अगली बार जब आपकी लेट चल रही ट्रेन आख़िरी घंटे में अचानक रफ़्तार पकड़कर सही वक्त पर स्टेशन में दाख़िल हो, तो समझ जाइएगा कि आप स्लैक टाइम के जादू में सफ़र कर रहे हैं।",
-     "prompt": "Editorial warm golden-hour painting of a sunlit Indian railway terminus platform as an unlettered crimson express glides gently to a stop right on schedule.",
-     "move": "slow pull back",
-     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-     "caption": "हर मिनट के पीछे इंजीनियरिंग"
-    },
-    {
-     "vo": "और अब आप यह भी जानते हैं कि आउटर पर खड़ा वह दो मिनट का इंतज़ार बेवजह नहीं, बल्कि बाईस हज़ार ट्रेनों को टकराने से बचाने वाली अदृश्य धड़कन है।",
-     "prompt": "Editorial painting of a sprawling Indian railway junction at twilight with parallel gleaming rails and crisp green signals shining smoothly.",
-     "move": "slow push in",
-     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
-    },
-    {
-     "vo": "अगर आपको ये वीडियो पसंद आ रही है, तो चैनल को सब्सक्राइब करना न भूलें। इससे हमें ऐसी और वीडियो बनाने की प्रेरणा मिलती है।",
-     "prompt": "Editorial warm sunset wide painting of an Indian railway steel viaduct with an unlettered express crossing smoothly into the horizon.",
-     "move": "slow pull back",
-     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-     "subscribe_ask": true
-    }
-   ]
-  }
- ],
- "flow": {
-  "planned": true,
-  "clips": [
-   {
-    "id": "f01",
-    "label": "Right-time arrival & multi-track surge",
-    "shots": [
-     1,
-     2
-    ],
-    "hook": true,
-    "secs": 15.0,
-    "scenes": [
-     {
-      "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Cinematic close-up inside a quiet sunlit Indian railway platform at golden morning hour: an Indian commuter's wrist with a classic silver analog watch rests in the foreground as a spotless unlettered crimson passenger train glides steadily left to right into the platform bay in the background, crisp warm sunbeams, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-     },
-     {
-      "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Sweeping high-angle architectural documentary view of a wide four-track Indian railway trunk corridor in crisp daylight: on the near straight level track an unlettered sleek white express train with a single leading locomotive glides steadily left to right, while on a completely separate far parallel level track an unlettered dark freight train moves smoothly right to left, clear overhead catenary wires, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-     }
-    ]
-   },
-   {
-    "id": "f02",
-    "label": "Mixed-speed contrast & live graph wall",
-    "shots": [
-     3,
-     4
-    ],
-    "hook": true,
-    "secs": 15.0,
-    "scenes": [
-     {
-      "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp ground-level side-on sunlit shot at an Indian wayside railway yard: a heavy unlettered dark coal freight consist sits completely stationary on the foreground loop siding track, while on the straight level main track behind it a sleek unlettered crimson-red passenger express with a single leading locomotive glides steadily left to right at high speed, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-     },
-     {
-      "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Dramatic smooth dolly shot inside a darkened modern Indian railway traffic control centre: a colossal curved architectural video wall displays clean thin glowing golden and blue diagonal time-distance lines weaving across a dark coordinate grid while uniformed controllers monitor quietly from their consoles, crisp realistic lighting. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-     }
-    ]
-   },
-   {
-    "id": "f03",
-    "label": "Outer signal pause, chart zoom & planner",
-    "shots": [
-     5,
-     6,
-     7
-    ],
-    "hook": true,
-    "secs": 21.0,
-    "scenes": [
-     {
-      "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Atmospheric dusk ground-level shot outside a large Indian railway junction: a tall steel railway signal mast stands on the left glowing with a crisp bright red aspect, while on the straight level track beside it an unlettered crimson passenger train rests completely stationary with warm interior window light, deep blue twilight sky. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-     },
-     {
-      "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Ultra-clean minimalist macro cutaway visualization on a sleek dark glass planning table: crisp luminous amber and cyan diagonal trajectory lines glide steadily forward across horizontal station grid bars, weaving neatly around horizontal siding steps without a single intersection. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-     },
-     {
-      "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Cinematic medium shot inside a bright glass-walled Indian railway operations planning hall: an anonymous Indian railway timetable engineer in a crisp white shirt leans over an illuminated glass drafting table inspecting synchronized track-slot charts as soft morning light streams through tall windows. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-     }
-    ]
-   },
-   {
-    "id": "f04",
-    "label": "Vast steel corridor & Golden Quadrilateral pulse",
-    "shots": [
-     8,
-     9
-    ],
-    "hook": false,
-    "secs": 14.0,
-    "scenes": [
-     {
-      "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Majestic sunlit architectural forward tracking glide just above gleaming double steel railway tracks and concrete sleepers stretching straight into the golden morning horizon beneath crisp overhead catenary portals, shimmering steel rail tops, zero trains, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-     },
-     {
-      "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean high-detail 3D illuminated architectural relief model on a sleek dark slate table inside a design studio: four glowing golden rail-artery corridors link major regional hubs across a dark textured map relief, pulsing softly with steady luminous traffic flow along the dense central trunk lines. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-     }
-    ]
-   },
-   {
-    "id": "f05",
-    "label": "Four speed tiers on steel rails",
-    "shots": [
-     13
-    ],
-    "hook": false,
-    "secs": 8.0,
-    "scenes": [
-     {
-      "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean minimalist architectural glass-table cutaway showing four parallel straight miniature steel tracks side by side: four plain unlettered scale train models move steadily left to right at clearly different constant speeds from slow dark freight in front to sleek white high-speed express at the back, crisp studio daylight. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-     }
-    ]
-   },
-   {
-    "id": "f06",
-    "label": "Zero-Based Time Table clean slate",
-    "shots": [
-     16,
-     17
-    ],
-    "hook": false,
-    "secs": 14.5,
-    "scenes": [
-     {
-      "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp documentary medium shot inside a bright sunlit modern Indian engineering lab: two railway systems analysts sit before a wide curved transparent display where thin clean mathematical trajectory lines organize smoothly into evenly spaced diagonal ribbons, natural office light. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-     },
-     {
-      "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean minimalist architectural visualization of a dark slate coordinate grid slowly lighting up from completely blank into razor-sharp, evenly spaced glowing white and amber diagonal train-path lines, serene precision, zero clutter. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-     }
-    ]
-   },
-   {
-    "id": "f07",
-    "label": "Master Time-Distance Graph mechanics",
-    "shots": [
-     18,
-     19,
-     20
-    ],
-    "hook": false,
-    "secs": 21.0,
-    "scenes": [
-     {
-      "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow steady macro push-in across a colossal backlit glass railway master chart wall: razor-sharp horizontal station grid lines intersect vertical hourly grid bars as crisp red and amber diagonal train paths trace steadily upward across the dark panel. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-     },
-     {
-      "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean geometric cutaway animation on a dark brushed-slate drafting board: a steep glowing crimson line representing a fast express rises sharply alongside a gentler glowing amber line representing a slow freight train, clearly contrasting their slopes. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-     },
-     {
-      "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Tight clean schematic visualization on a dark glass console: two converging glowing diagonal trajectory lines approach a horizontal station bar where the slower amber line steps cleanly sideways onto a short horizontal pause ledge while the steep crimson line passes smoothly straight through without touching. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-     }
-    ]
-   },
-   {
-    "id": "f08",
-    "label": "Precedence hierarchy & 750m loop line",
-    "shots": [
-     25,
-     26
-    ],
-    "hook": false,
-    "secs": 14.0,
-    "scenes": [
-     {
-      "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp sunlit exterior ground-level side-on view of a long straight rural Indian railway main line with a parallel gravel loop siding running alongside: an unlettered crimson express with a single leading locomotive glides steadily left to right down the straight main track under clear blue sky, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-     },
-     {
-      "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. High architectural sunlit view of a neat rural Indian wayside railway station flanked symmetrically by two long straight 750-metre outer loop sidings branching smoothly off twin central main tracks via gleaming steel switch points, crisp natural daylight. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-     }
-    ]
-   },
-   {
-    "id": "f09",
-    "label": "Loop siding overtake in real time",
-    "shots": [
-     28,
-     29
-    ],
-    "hook": false,
-    "secs": 15.0,
-    "scenes": [
-     {
-      "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Tight sunlit macro close-up of a heavy oiled steel railway switch point motor beside concrete sleepers: the heavy hydraulic steel throw-bar slides smoothly sideways, locking the gleaming tapered steel switch rail firmly tight against the stock rail with metallic precision. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-     },
-     {
-      "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Dramatic ground-level side-on sunlit shot at an Indian wayside station: a long unlettered dark steel coal freight train stands completely stationary on the near loop track while on the parallel straight level main line behind it a sleek unlettered red LHB express with a single leading locomotive streaks smoothly left to right at high speed, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-     }
-    ]
-   },
-   {
-    "id": "f10",
-    "label": "Monumental 23-platform yard throat",
-    "shots": [
-     31,
-     32
-    ],
-    "hook": false,
-    "secs": 15.0,
-    "scenes": [
-     {
-      "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Sweeping sunlit elevated architectural view of a massive Indian railway terminal yard throat: sixteen parallel concrete platform tracks fan gracefully together through gleaming steel crossover turnouts into four straight mainlines beneath an intricate web of steel overhead gantry portals, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-     },
-     {
-      "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp low-angle sunlit architectural shot looking down a dense cluster of interlocking steel diamond crossings, double-slip switches, and point motors gleaming in warm afternoon light across a wide Indian railway junction throat. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-     }
-    ]
-   },
-   {
-    "id": "f11",
-    "label": "Electronic Interlocking & platform turnaround",
-    "shots": [
-     34,
-     35
-    ],
-    "hook": false,
-    "secs": 14.5,
-    "scenes": [
-     {
-      "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Razor-sharp documentary close-up inside a spotless modern Indian railway Electronic Interlocking relay room: rows of precision glass-encased industrial signal relays click cleanly in sequence as small crisp green and amber indicator LEDs illuminate steadily across steel control racks. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-     },
-     {
-      "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp sunlit documentary shot along a clean concrete Indian railway terminus platform: uniformed railway maintenance workers smoothly connect flexible blue high-pressure water hoses to the underside valves of a stationary unlettered crimson passenger coach during a brisk platform turnaround. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-     }
-    ]
-   },
-   {
-    "id": "f12",
-    "label": "The secret of Slack Time",
-    "shots": [
-     38,
-     39
-    ],
-    "hook": false,
-    "secs": 14.5,
-    "scenes": [
-     {
-      "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Atmospheric golden-hour close-up of a large classic round railway station clock hanging under a grand sunlit steel canopy: the dark second hand sweeps smoothly upward toward the twelve mark while soft sunlit mist drifts across the empty platform below. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-     },
-     {
-      "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean minimalist luminous infographic cutaway on a dark brushed-metal display table: a sleek segmented white horizontal journey timeline bar reveals a glowing golden recovery-cushion block expanding smoothly inside the final approach segment before the terminus dot. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-     }
-    ]
-   },
-   {
-    "id": "f13",
-    "label": "Locomotive pilot recovering 30 minutes",
-    "shots": [
-     43
-    ],
-    "hook": false,
-    "secs": 8.0,
-    "scenes": [
-     {
-      "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp realistic documentary over-the-shoulder shot inside a clean modern Indian electric locomotive cab: the uniformed loco pilot's gloved hand smoothly pushes the polished steel master throttle lever forward as twin bright green railway signals shine ahead along a straight sunlit level track through the spotless windshield. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-     }
-    ]
-   },
-   {
-    "id": "f14",
-    "label": "Daily Maintenance Corridor Block",
-    "shots": [
-     46,
-     47
-    ],
-    "hook": false,
-    "secs": 15.0,
-    "scenes": [
-     {
-      "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean illuminated glass-table schematic showing dense diagonal glowing train-path lines separated smoothly to open a wide calm four-hour empty golden maintenance corridor channel across the chart. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-     },
-     {
-      "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp sunlit ground-level documentary shot along a quiet closed Indian railway track corridor: a massive bright yellow unlettered railway tamping machine lowers its steel vibrating tamping tines smoothly into crushed granite ballast beside concrete sleepers, packing the track bed cleanly. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-     }
-    ]
-   },
-   {
-    "id": "f15",
-    "label": "Zonal interchange crossing on the minute",
-    "shots": [
-     49
-    ],
-    "hook": false,
-    "secs": 8.0,
-    "scenes": [
-     {
-      "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Sweeping sunlit exterior side-on shot of a grand modern concrete Indian railway river bridge: an unlettered crimson-red LHB passenger train with a single leading electric locomotive glides smoothly left to right across the level bridge deck under bright golden afternoon light, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-     }
-    ]
-   },
-   {
-    "id": "f16",
-    "label": "On-time terminus arrival & twilight junction",
-    "shots": [
-     51,
-     52,
-     53
-    ],
-    "hook": false,
-    "secs": 20.0,
-    "scenes": [
-     {
-      "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Warm golden-hour documentary side-angle shot along a grand sunlit Indian railway terminal platform: a spotless unlettered crimson LHB express with a single leading locomotive glides gently left to right to a smooth calm halt beside waiting passengers, warm rim light, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-     },
-     {
-      "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Serene twilight wide architectural shot overlooking a sprawling multi-track Indian railway junction: gleaming steel rails reflect the deep indigo sky as rows of crisp emerald-green signal aspects shine steadily across the yard. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-     },
-     {
-      "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Majestic sunset wide side-on landscape shot of an elevated straight Indian railway viaduct spanning open green countryside: an unlettered sleek passenger train with a single leading locomotive glides steadily left to right across the level viaduct against a warm amber sky, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-     }
-    ]
-   }
-  ]
- },
- "framework": "2026-12-16 10:33",
- "released_at": "2026-12-16 10:33",
- "voice_requested": "voice-gk-59-indian-railways-timetable-scheduling-0cba0cecea",
- "voice_ok": "voice-gk-59-indian-railways-timetable-scheduling-0cba0cecea",
- "voice_approved_at": "2026-12-16 11:07",
- "title_before": "Train Timetable कैसे बनता है: 22,000 ट्रेनों का समय टकराता क्यों नहीं? 🚆"
+  "framework": "2026-12-16 10:33",
+  "released_at": "2026-12-16 10:33",
+  "voice_requested": "voice-gk-59-indian-railways-timetable-scheduling-0cba0cecea",
+  "voice_ok": "voice-gk-59-indian-railways-timetable-scheduling-0cba0cecea",
+  "voice_approved_at": "2026-12-16 11:07",
+  "title_before": "Train Timetable कैसे बनता है: 22,000 ट्रेनों का समय टकराता क्यों नहीं? 🚆"
 }
