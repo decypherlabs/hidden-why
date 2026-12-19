@@ -1,0 +1,1035 @@
+{
+  "slug": "gk-60-tte-hht-empty-seat-secret",
+  "format": "long",
+  "brand": "hidden-why-hindi",
+  "build": "github",
+  "lang": "hi",
+  "words_in_edit": true,
+  "approved": true,
+  "paint_hold": true,
+  "review": "auto",
+  "voice_review": true,
+  "title": "रात 2 बजे TTE को कैसे पता चलता है कि आपकी सीट खाली है? HHT मशीन का राज़! 🚆",
+  "source": "Indian Railways (CRIS Hand Held Terminal HHT Real-Time PRS Integration, Indian Railways Coaching Tariff No-Show & Boarding Point Rules, Auto-Upgradation Scheme, 10 PM-6 AM Quiet Inspection Rule)",
+  "journey_score": 9.6,
+  "late_intro": true,
+  "playbook": {
+    "topic_type": "system",
+    "points": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "music": {
+    "style": "documentary_curiosity",
+    "volume": 0.14
+  },
+  "thumbnail": {
+    "text": "2 स्टेशन नहीं आए — *आपकी सीट बिक गई!*",
+    "plane": "High-CTR 16:9 YouTube thumbnail (India only, SPLIT-SCENE NIGHT BERTH + AUTHORITY-RIGHT HHT — breaks left-uncle cloning): Left 50% moody night sleeper coach lower berth standing completely empty with crumpled sheet and a tiny clock showing 02:00 AM; Right 50% sharp dramatic close-up of an Indian Railways TTE in crisp black blazer looking directly at the viewer while holding up a glowing Handheld Terminal tablet showing a bright red-circled green berth tile switching from 'NO SHOW' to 'SOLD', with a bold red arrow pointing straight at the glowing HHT tablet screen. Top-left 55%: Line 1 huge white with thick black outline '2 स्टेशन नहीं आए', Line 2 on bold yellow band huge black 'आपकी सीट बिक गई!' with 'सीट बिक गई!' in bright red. Crisp cinematic night contrast, zero extra clutter or logos."
+  },
+  "sections": [
+    {
+      "id": "cold_open",
+      "title": "Cold Open",
+      "card": null,
+      "shots": [
+        {
+          "vo": "रात के दो बजे हैं, आपकी ट्रेन छूट गई — और सिर्फ़ दो स्टेशन बाद आपकी कन्फर्म सीट किसी अजनबी को मिल चुकी होती है।",
+          "prompt": "Moody night sleeper coach empty lower berth.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "2 स्टेशन में सीट किसी और की!"
+        },
+        {
+          "vo": "हैरानी की बात यह है कि आज के टीटीई के हाथ में कागज़ का लंबा चार्ट नहीं, बल्कि एक चमकीला ब्लैक टैबलेट होता है।",
+          "prompt": "Indian railway TTE holding glowing black HHT tablet in night corridor.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "कागज़ गया — अब HHT टैबलेट!"
+        },
+        {
+          "vo": "एक बटन दबते ही आपकी खाली सीट का संदेश दो सौ किलोमीटर आगे खड़े वेटिंग यात्री के फ़ोन पर पहुँच जाता है।",
+          "prompt": "Glowing live data link from moving train tablet to distant waiting passenger phone.",
+          "move": "slow pan right",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "1 क्लिक = 200 km आगे सीट!"
+        },
+        {
+          "vo": "कई यात्री अगले स्टेशन से चढ़ने की सोचकर लेट आते हैं और देखते हैं कि उनकी बर्थ पर कोई और सो रहा है।",
+          "prompt": "Surprised late boarder seeing someone else sleeping on his reserved berth.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        },
+        {
+          "vo": "आख़िर रात तीन बजे भी टीटीई को कैसे पता चलता है कि किस डिब्बे की कौन सी सीट खाली है?",
+          "prompt": "Dim AC sleeper aisle at 3 AM with TTE checking glowing berth grid.",
+          "move": "slow pull back",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "3 AM को खाली सीट का पता कैसे?"
+        },
+        {
+          "vo": "और स्लीपर का टिकट बुक करने वाले को बिना एक रुपया ज़्यादा दिए थर्ड एसी की सीट मुफ़्त कैसे मिल जाती है?",
+          "prompt": "Contrast of crowded sleeper bay and cool glowing 3AC coach.",
+          "move": "slow pan right",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "स्लीपर टिकट पर फ्री 3AC कैसे?"
+        },
+        {
+          "vo": "आज खोलेंगे टीटीई की एचएचटी मशीन और भारतीय रेल के उन छिपे सीट नियमों का पूरा सच।",
+          "prompt": "Indian TTE beside red LHB coach at dusk holding tablet.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "TTE की HHT मशीन का पूरा राज़"
+        }
+      ]
+    },
+    {
+      "id": "ch1",
+      "title": "कागज़ी चार्ट से जादुई मशीन तक",
+      "card": "अध्याय १ · कागज़ी चार्ट से जादुई मशीन तक",
+      "shots": [
+        {
+          "vo": "कुछ साल पहले तक हर टीटीई के बगल में तीस से पचास पन्नों का भारी कागज़ी रिज़र्वेशन चार्ट दबा रहता था।",
+          "prompt": "Old thick folded paper reservation charts held under tungsten corridor light.",
+          "move": "slow pull back",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        },
+        {
+          "vo": "उस कागज़ के चार्ट की सबसे बड़ी कमज़ोरी यह थी कि वह ट्रेन छूटने के चार घंटे पहले प्रिंट हो जाता था — उसके बाद उसमें कोई बदलाव संभव नहीं था।",
+          "prompt": "Printed paper sheets locked in clipboards while passengers board outside.",
+          "move": "slow pan right",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        },
+        {
+          "vo": "अगर दिल्ली से चढ़ने वाला कोई यात्री नहीं आया, तो कोटा या रतलाम के बुकिंग काउंटर को इसकी ख़बर घंटों तक लगती ही नहीं थी।",
+          "prompt": "Empty lower berth rushing past dark night countryside.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        },
+        {
+          "vo": "नतीजा यह होता था कि हज़ारों कन्फर्म बर्थें आधी रात को खाली दौड़ती रहती थीं, जबकि प्लेटफ़ॉर्म पर वेटिंग यात्री फ़र्श पर बैठकर सफ़र करते थे।",
+          "prompt": "Empty sleeper berth contrasted with crowded vestibule floor.",
+          "move": "slow pull back",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "खाली सीटें + फ़र्श पर यात्री"
+        },
+        {
+          "vo": "इस पूरे खेल को बदलने के लिए भारतीय रेल और क्रिस ने मिलकर हर टीटीई को हैंड हेल्ड टर्मिनल यानी एचएचटी टैबलेट थमा दिया।",
+          "prompt": "Rugged black Handheld Terminal tablet displaying clean colour-coded berth tiles.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "CRIS का HHT (Hand Held Terminal)"
+        },
+        {
+          "vo": "आज देश की लगभग हर राजधानी, शताब्दी, वंदे भारत और लंबी दूरी की मेल-एक्सप्रेस में यही चार-जी सिम वाला टैबलेट चलता है।",
+          "prompt": "Modern red LHB express gliding across sunlit Indian viaduct.",
+          "move": "slow pan right",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        },
+        {
+          "vo": "यह टैबलेट सीधे भारतीय रेल के पैसेंजर रिज़र्वेशन सिस्टम यानी पीआरएस के केंद्रीय सर्वर से हर सेकंड जुड़ा रहता है।",
+          "prompt": "Illuminated central railway data centre server racks blinking emerald and cyan.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "सीधा PRS सेंट्रल सर्वर से लाइव"
+        },
+        {
+          "vo": "जैसे ही टीटीई आपका नाम देखकर मशीन में प्रेज़ेंट दबाता है, आपकी बर्थ का बॉक्स स्क्रीन पर हरा होकर लॉक हो जाता है — लेकिन अगर आप न मिलें, तो शुरू होता है सबसे सख़्त नियम।",
+          "prompt": "Close-up thumb tapping emerald occupied tile beside one glowing amber vacant tile.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        }
+      ]
+    },
+    {
+      "id": "ch2",
+      "title": "दो स्टेशन वाला गुप्त नियम",
+      "card": "अध्याय २ · दो स्टेशन वाला गुप्त नियम",
+      "shots": [
+        {
+          "vo": "भारत में लाखों यात्री यह ग़लती हर महीने करते हैं — टिकट दिल्ली से बुक करते हैं, लेकिन सोचते हैं कि जाम से बचकर मथुरा या आगरा से चढ़ जाएँगे।",
+          "prompt": "Hurried Indian passenger running across a sunlit station footbridge with backpack.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        },
+        {
+          "vo": "उन्हें लगता है कि पूरा किराया दिया है, तो सीट उनकी ही रहेगी — लेकिन रेलवे के कोचिंग टैरिफ़ का नियम बिल्कुल उल्टा है।",
+          "prompt": "Empty reserved sleeper berth waiting untouched as train pulls out of station.",
+          "move": "slow pull back",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "पूरा किराया ≠ पूरी यात्रा की गारंटी!"
+        },
+        {
+          "vo": "नियम के अनुसार टीटीई को आपकी खाली बर्थ सुरक्षित रखने का अधिकार केवल आपके बोर्डिंग स्टेशन के बाद अगले एक से दो बड़े स्टॉप तक ही होता है।",
+          "prompt": "Clean illuminated route timeline showing boarding station, two checkpoint pins, and red cutoff.",
+          "move": "slow pan right",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "सिर्फ़ 1–2 स्टेशन का इंतज़ार!"
+        },
+        {
+          "vo": "अगर राजधानी या नॉन-स्टॉप ट्रेन हो, तो कई बार पहले मुख्य ठहराव के बाद ही एक घंटे के भीतर सीट खाली घोषित कर दी जाती है।",
+          "prompt": "Sleek red express cruising fast past dusk signals.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        },
+        {
+          "vo": "टीटीई आपकी बर्थ पर जाकर देखता है, आसपास के यात्रियों से पूछता है — और जब आप नहीं मिलते, तो एचएचटी मशीन में आपके नाम के आगे एनटी दबा देता है।",
+          "prompt": "TTE tapping amber Not Turned Up square on glowing dark tablet in quiet corridor.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "NT = Not Turned Up"
+        },
+        {
+          "vo": "एनटी यानी नॉट टर्न्ड अप — और यह बटन दबते ही उस सीट पर आपका कानूनी अधिकार उसी सेकंड समाप्त हो जाता है।",
+          "prompt": "Glowing amber berth tile flipping abruptly to blue vacant status on tablet.",
+          "move": "slow pull back",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        },
+        {
+          "vo": "पहले लोग टीटीई से बहस करते थे कि आपने मेरी सीट किसी को पैसे लेकर बेच दी — लेकिन अब टीटीई ख़ुद चाहकर भी सीट किसी को अपनी मर्ज़ी से नहीं दे सकता।",
+          "prompt": "Calm TTE showing glowing tablet grid inside dimly lit aisle.",
+          "move": "slow pan right",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        },
+        {
+          "vo": "क्योंकि एनटी दबते ही वह खाली सीट टीटीई के टैबलेट से निकलकर सीधे केंद्रीय कंप्यूटर के ऑटोमैटिक पूल में चली जाती है।",
+          "prompt": "Translucent golden seat cube lifting out of moving coach model into central cloud hub.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        }
+      ]
+    },
+    {
+      "id": "ch3",
+      "title": "एक क्लिक में दो सौ किमी दूर सीट",
+      "card": "अध्याय ३ · एक क्लिक में दो सौ किमी दूर सीट",
+      "shots": [
+        {
+          "vo": "अब देखिए वह कमाल जो अगले दस सेकंड के भीतर पटरियों पर दो सौ किलोमीटर दूर घटता है।",
+          "prompt": "Wide dusk view of speeding express headlights piercing dark Indian plains.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        },
+        {
+          "vo": "मान लीजिए दिल्ली से मुंबई जाने वाली एक्सप्रेस में कोटा से चढ़ने वाला एक यात्री नहीं आया और टीटीई ने रात ग्यारह बजे एनटी दबा दिया।",
+          "prompt": "Unlettered crimson LHB train departing a softly lit Indian junction at night.",
+          "move": "slow pan right",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        },
+        {
+          "vo": "उसी सेकंड पीआरएस का मुख्य कंप्यूटर पूरी ट्रेन की डिजिटल सूची खँगालता है कि किस आरएसी यात्री को अभी आधी सीट पर बैठकर सफ़र करना पड़ रहा है।",
+          "prompt": "Two Indian passengers sitting side-by-side on a shared sleeper side-lower RAC berth.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "स्टेप 1: सबसे पहले RAC को पूरी बर्थ"
+        },
+        {
+          "vo": "बिना किसी सिफ़ारिश या लाइन के, सबसे पहले नंबर एक आरएसी यात्री के मोबाइल पर एसएमएस गिरता है — और उसे पूरी की पूरी खाली बर्थ अलॉट हो जाती है।",
+          "prompt": "Smiling Indian passenger checking glowing green confirmation alert on smartphone inside coach.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        },
+        {
+          "vo": "अगर ट्रेन में सारे आरएसी यात्री पहले ही कन्फर्म हो चुके हों, तो कंप्यूटर देखता है कि क्या कोई वेटिंग यात्री आंशिक रूप से कन्फर्म टिकट के साथ बैठा है।",
+          "prompt": "Young traveler checking PNR screen hopefully beside sleeper window.",
+          "move": "slow pan right",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        },
+        {
+          "vo": "और अगर अंदर कोई दावेदार न बचे, तो ठीक वही खाली बर्थ अगले बड़े स्टेशन जैसे वडोदरा या सूरत के करेंट बुकिंग सिस्टम में लाइव दिखने लगती है।",
+          "prompt": "Bright modern Indian railway reservation counter glowing cleanly.",
+          "move": "slow pull back",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "स्टेप 2: अगले स्टेशन की Current Booking"
+        },
+        {
+          "vo": "यानी कोटा में जो सीट रात ग्यारह बजे खाली हुई, उसे वडोदरा में बैठा कोई यात्री दो सौ किलोमीटर आगे खड़े-खड़े अपने फ़ोन से बुक कर सकता है।",
+          "prompt": "India corridor route map from Delhi through Kota to Vadodara and Mumbai.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "कोटा की खाली सीट → वडोदरा में लाइव बुक!",
+          "map": {
+            "title": "चलती ट्रेन में लाइव सीट ट्रांसफ़र (HHT → PRS)",
+            "region": "west_india",
+            "points": [
+              {
+                "label": "नई दिल्ली",
+                "lat": 28.64,
+                "lon": 77.22,
+                "color": "#38bdf8"
+              },
+              {
+                "label": "कोटा (NT दबाया)",
+                "lat": 25.18,
+                "lon": 75.86,
+                "color": "#ef4444"
+              },
+              {
+                "label": "वडोदरा (लाइव सीट मिली)",
+                "lat": 22.31,
+                "lon": 73.18,
+                "color": "#22c55e"
+              },
+              {
+                "label": "मुंबई",
+                "lat": 19.07,
+                "lon": 72.88,
+                "color": "#f59e0b"
+              }
+            ],
+            "routes": [
+              {
+                "from": "नई दिल्ली",
+                "to": "कोटा (NT दबाया)",
+                "color": "#38bdf8"
+              },
+              {
+                "from": "कोटा (NT दबाया)",
+                "to": "वडोदरा (लाइव सीट मिली)",
+                "color": "#22c55e"
+              },
+              {
+                "from": "वडोदरा (लाइव सीट मिली)",
+                "to": "मुंबई",
+                "color": "#f59e0b"
+              }
+            ]
+          }
+        },
+        {
+          "vo": "इसी लाइव सिस्टम की वजह से आज रेलवे हर साल करोड़ों रुपये की बर्बाद होने वाली खाली बर्थों को तुरंत सही यात्रियों तक पहुँचा पा रहा है।",
+          "prompt": "Warm lit passenger train gliding smoothly across a concrete river bridge at twilight.",
+          "move": "slow pull back",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        }
+      ]
+    },
+    {
+      "id": "ch4",
+      "title": "रात तीन बजे जगाकर चेक क्यों?",
+      "card": "अध्याय ४ · रात तीन बजे जगाकर चेक क्यों?",
+      "shots": [
+        {
+          "vo": "लेकिन एक सवाल हर यात्री के मन में चुभता है — जब रेलवे का नियम कहता है कि रात दस बजे से सुबह छह बजे तक टिकट चेक नहीं होगा, तो टीटीई रात तीन बजे क्यों जगाता है?",
+          "prompt": "Sleepy traveler peeking from blanket in dim AC coach as soft light passes down aisle.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "10 PM – 6 AM नियम फिर भी चेकिंग क्यों?"
+        },
+        {
+          "vo": "इसके पीछे तीन पक्के कानूनी कारण हैं जिन्हें ज़्यादातर यात्री जानते ही नहीं।",
+          "prompt": "Quiet dimly lit Indian junction platform at 3 AM under misty overhead lamps.",
+          "move": "slow pan right",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        },
+        {
+          "vo": "पहला कारण — यह शांत नींद वाला नियम केवल उन यात्रियों पर लागू होता है जो रात दस बजे से पहले चढ़ चुके हैं और जिनकी जाँच हो चुकी है।",
+          "prompt": "Calm night sleeper bay with passengers sleeping undisturbed beneath faint blue night lights.",
+          "move": "slow pull back",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        },
+        {
+          "vo": "अगर आपका बोर्डिंग स्टेशन ही रात ढाई बजे इटारसी या नागपुर है, तो टीटीई को एचएचटी मशीन में आपकी लाइव हाज़िरी दर्ज करनी ही पड़ती है।",
+          "prompt": "Polite TTE checking newly boarded traveler's phone softly inside doorway vestibule light.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "कारण 1: रात में चढ़े नए यात्रियों की हाज़िरी"
+        },
+        {
+          "vo": "क्योंकि अगर टीटीई आपको प्रेज़ेंट मार्क न करे, तो आगे के स्टेशन पर सिस्टम आपकी सीट को खाली मानकर किसी और को सौंप सकता है।",
+          "prompt": "Close-up of TTE tapping bright green verified check tile on black tablet.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        },
+        {
+          "vo": "दूसरा कारण है टीटीई की शिफ़्ट ड्यूटी बदलना — जैसे रात में ड्राइवर बदलता है, वैसे ही बड़े जंक्शन पर नए ज़ोन का टीटीई चार्ज लेता है।",
+          "prompt": "Two uniformed railway ticket examiners handing over duties politely on a quiet midnight platform.",
+          "move": "slow pan right",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "कारण 2: बड़े जंक्शन पर TTE शिफ़्ट बदलाव"
+        },
+        {
+          "vo": "और तीसरा कारण है विजिलेंस या बिना टिकट घुसपैठ — अगर किसी खाली बर्थ पर कोई अनधिकृत व्यक्ति सोया हो, तो टीटीई को रात तीन बजे भी उसे हटाने का पूरा अधिकार है।",
+          "prompt": "Uniformed TTE firmly inspecting a suspicious vacant berth with glowing tablet in hand.",
+          "move": "slow pull back",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "कारण 3: बिना टिकट कब्ज़ा रोकना"
+        }
+      ]
+    },
+    {
+      "id": "ch5",
+      "title": "स्लीपर टिकट पर मुफ़्त एसी अपग्रेड!",
+      "card": "अध्याय ५ · स्लीपर टिकट पर मुफ़्त एसी अपग्रेड!",
+      "shots": [
+        {
+          "vo": "अब आइए उस सबसे मज़ेदार रहस्य पर जो चार्ट बनने से ठीक चार घंटे पहले रेलवे के कंप्यूटर के भीतर चुपचाप चलता है।",
+          "prompt": "Illuminated dark glass reservation analytics console pulsing with bright emerald seat allocations.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        },
+        {
+          "vo": "क्या आपने कभी किसी ऐसे यात्री को देखा है जिसने पाँच सौ रुपये का स्लीपर टिकट लिया था, लेकिन सफ़र थर्ड एसी की ठंडी बर्थ में किया?",
+          "prompt": "Delighted young Indian traveler sitting comfortably on a spotless plush blue 3AC berth smiling in surprise.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "₹500 स्लीपर टिकट → फ्री 3AC बर्थ!"
+        },
+        {
+          "vo": "यह कोई सिस्टम की गड़बड़ी नहीं, बल्कि भारतीय रेल की आधिकारिक ऑटो-अपग्रेडेशन स्कीम है — जिसका छोटा सा टिक-बॉक्स बुकिंग के समय स्क्रीन पर आता है।",
+          "prompt": "Clean crisp visual graphic showing an illuminated green check tick unlocking an upward golden tier arrow.",
+          "move": "slow pan right",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "Auto-Upgradation स्कीम का कमाल"
+        },
+        {
+          "vo": "मान लीजिए किसी ट्रेन में स्लीपर की अस्सी सीटें वेटिंग में हैं, लेकिन ऊपर के थर्ड एसी में पंद्रह बर्थें खाली पड़ी हैं।",
+          "prompt": "Split architectural cutaway contrasting a packed sleeper bay beside crisp empty blue berths in an adjacent AC coach.",
+          "move": "slow pull back",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        },
+        {
+          "vo": "अगर रेलवे कुछ न करे, तो एसी की पंद्रह सीटें खाली जाएँगी और स्लीपर के पंद्रह यात्री रिफ़ंड लेकर छूट जाएँगे — यानी रेलवे को सीधा नुकसान।",
+          "prompt": "Clean translucent coach diagram showing wasted empty upper tier spaces while lower queue waits.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        },
+        {
+          "vo": "इसलिए कंप्यूटर पूरे किराये वाले पंद्रह स्लीपर यात्रियों को बिना एक रुपया अतिरिक्त लिए थर्ड एसी में भेज देता है — और उनकी खाली स्लीपर सीटें वेटिंग वालों को दे देता है।",
+          "prompt": "Minimalist glowing glass cutaway showing golden passenger cubes gliding smoothly one tier up into open AC slots.",
+          "move": "slow pan right",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "रेलवे का फ़ायदा + यात्री को फ्री अपग्रेड!"
+        },
+        {
+          "vo": "ठीक इसी तरह वीआईपी और सांसदों के लिए रखे गए इमरजेंसी कोटा यानी ईक्यू की बची हुई सीटें भी चार्ट बनते ही सीधे वेटिंग यात्रियों के खाते में आ जाती हैं।",
+          "prompt": "Golden sealed Emergency Quota block unlocking smoothly and flowing into waiting seats.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "बचा Emergency Quota → आम यात्री को!"
+        },
+        {
+          "vo": "लेकिन ध्यान रखिए — अगर आप सीनियर सिटिज़न या किसी रियायती टिकट पर सफ़र कर रहे हैं, तो ऑटो-अपग्रेड का लाभ सिर्फ़ पूरे किराये वाले टिकटों को मिलता है।",
+          "prompt": "Happy family boarding a gleaming sunlit AC coach smoothly on a clean platform.",
+          "move": "slow pull back",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        }
+      ]
+    },
+    {
+      "id": "ch6",
+      "title": "अपनी सीट बचाने के चार पक्के अधिकार",
+      "card": "अध्याय ६ · अपनी सीट बचाने के चार पक्के अधिकार",
+      "shots": [
+        {
+          "vo": "अब जानिए भारतीय रेल के वे चार ज़रूरी यात्री अधिकार, जिन्हें जानकर आपकी कन्फर्म सीट कभी गलती से किसी और के हाथ नहीं जाएगी।",
+          "prompt": "Confident Indian passenger walking smoothly along a sunlit platform toward his LHB coach.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "अपनी सीट बचाने के 4 पक्के अधिकार"
+        },
+        {
+          "vo": "पहला अधिकार — अगर आपको तय स्टेशन की जगह अगले स्टेशन से ट्रेन पकड़नी है, तो चार्ट बनने से चौबीस घंटे पहले ऑनलाइन बोर्डिंग पॉइंट बदल लीजिए।",
+          "prompt": "Clean close-up of a traveler sliding a glowing blue boarding pin forward from Station A to Station B on his smartphone.",
+          "move": "slow pan right",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "अधिकार 1: Online Boarding Point Change"
+        },
+        {
+          "vo": "बोर्डिंग पॉइंट बदलते ही टीटीई की एचएचटी मशीन में आपकी सीट पहले स्टेशन पर खाली दिखना ही बंद हो जाती है — वह आपके नए स्टेशन तक लॉक रहती है।",
+          "prompt": "Macro shot on black HHT tablet showing a glowing emerald padlock snapping securely onto a berth tile.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        },
+        {
+          "vo": "दूसरा अधिकार — अगर आपकी ट्रेन में मिडिल बर्थ है, तो रात दस बजे से सुबह छह बजे के बीच नीचे वाले यात्री को सीट खाली करनी ही होती है।",
+          "prompt": "Evening sleeper bay as a passenger smoothly unfolds the middle berth cleanly for night rest.",
+          "move": "slow pull back",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "अधिकार 2: 10 PM – 6 AM मिडिल बर्थ का हक़"
+        },
+        {
+          "vo": "तीसरा अधिकार — अगर आपकी ट्रेन छूट जाए और टीटीई आपकी सीट किसी और को दे दे, तो ट्रेन छूटने के एक घंटे के अंदर ऑनलाइन टीडीआर भरकर क्लेम दर्ज कीजिए।",
+          "prompt": "Clean digital refund clock lighting up emerald green on a smartphone beside a sunlit window.",
+          "move": "slow pan right",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "अधिकार 3: 1 घंटे के भीतर TDR क्लेम"
+        },
+        {
+          "vo": "और चौथा अधिकार — अगर टीटीई रात में कोई जुर्माना या अतिरिक्त किराया वसूले, तो हमेशा एचएचटी मशीन से निकली प्रिंटेड ईएफटी रसीद ज़रूर लीजिए।",
+          "prompt": "Uniformed TTE handing a crisp printed receipt politely to a passenger inside a clean coach aisle.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "अधिकार 4: हमेशा Printed EFT रसीद लें"
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "title": "Outro",
+      "card": null,
+      "shots": [
+        {
+          "vo": "तो अगली बार जब रात दो बजे टीटीई चमकता हुआ ब्लैक टैबलेट लेकर आपके डिब्बे से गुज़रे, तो समझ जाइएगा कि वह सिर्फ़ नाम नहीं मिला रहा।",
+          "prompt": "Atmospheric night tracking shot behind a uniformed TTE walking quietly down a warm sleeper corridor holding his glowing HHT tablet.",
+          "move": "slow pull back",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        },
+        {
+          "vo": "उस एक क्लिक के पीछे करोड़ों यात्रियों को जोड़ने वाला एक तेज़, पारदर्शी लाइव नेटवर्क काम कर रहा है — जो किसी खाली सीट को बर्बाद नहीं होने देता।",
+          "prompt": "Majestic golden-hour sunlit red LHB express gliding smoothly across green Indian plains.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        },
+        {
+          "vo": "अगर आपको ये वीडियो पसंद आ रही है, तो चैनल को सब्सक्राइब करना न भूलें। इससे हमें ऐसी और वीडियो बनाने की प्रेरणा मिलती है।",
+          "prompt": "Serene warm sunset landscape of gleaming Indian railway tracks stretching toward amber horizons.",
+          "move": "slow pull back",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "subscribe_ask": true
+        }
+      ]
+    }
+  ],
+  "flow": {
+    "planned": true,
+    "clips": [
+      {
+        "id": "f01",
+        "label": "2 AM empty berth & TTE glowing tablet",
+        "shots": [
+          1,
+          2
+        ],
+        "hook": true,
+        "secs": 19.6,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Atmospheric cinematic night dolly shot down the dimly lit aisle of an Indian sleeper train coach: rows of sleeping passengers rest quietly behind soft blue curtains while one completely empty lower berth sits illuminated by warm amber reading light as gentle train motion vibrates the window. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp over-the-shoulder night documentary close-up inside a softly lit Indian train corridor: an anonymous uniformed Indian railway ticket examiner in a crisp black blazer holds a sleek rugged black handheld tablet glowing with a neat grid of emerald-green and amber berth squares. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f02",
+        "label": "Live 200km seat pulse & shocked late boarder",
+        "shots": [
+          3,
+          4
+        ],
+        "hook": true,
+        "secs": 18.1,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Ultra-clean modern glass-table technical cutaway in a dark studio: a single glowing amber seat cube lifts smoothly out of a translucent moving train model, turns into crisp luminous cyan data pulses, and travels swiftly along an illuminated network arc straight to a distant station beacon. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Realistic atmospheric night documentary shot inside an Indian sleeper coach bay: a hurried young Indian traveler with a shoulder backpack steps into the dim compartment holding a folded slip, pausing in quiet disbelief as another traveler sleeps calmly on the lower berth beneath a quilt. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f03",
+        "label": "3 AM quiet aisle, cool 3AC glow & TTE dusk",
+        "shots": [
+          5,
+          6,
+          7
+        ],
+        "hook": true,
+        "secs": 23.9,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Quiet suspenseful night tracking shot down a cool dim Indian AC 3-tier coach aisle at three in the morning: a uniformed ticket examiner glides silently past drawn curtains glancing briefly at his softly glowing handheld tablet screen, ambient night lighting. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp bright sunlit architectural dolly shot down the spotless gleaming aisle of a modern Indian air-conditioned LHB coach: cool crisp air flows gently from ceiling vents over plush royal-blue cushioned berths and sparkling wide tinted windows. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Cinematic golden-dusk documentary shot along a busy Indian railway platform: an anonymous uniformed ticket examiner in a crisp black jacket stands calmly beside a stationary spotless unlettered crimson LHB coach holding his black handheld tablet under warm evening platform lights. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f04",
+        "label": "Old 50-page paper reservation charts",
+        "shots": [
+          8,
+          9
+        ],
+        "hook": false,
+        "secs": 20.8,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Nostalgic warm-lit documentary close-up inside an old Indian train vestibule at night: a ticket examiner's hands flip steadily through thick folded stacks of crisp white paper chart sheets clipped to a worn wooden clipboard under a warm tungsten corridor lamp. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp evening documentary shot inside a vintage Indian railway reservation print room: heavy perforated paper chart rolls stack neatly on a metal counter while trains wait outside in the misty dusk yard. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f05",
+        "label": "Empty berth speeding past crowded vestibule",
+        "shots": [
+          10,
+          11
+        ],
+        "hook": false,
+        "secs": 20.4,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Moody cinematic night interior shot inside a moving Indian sleeper train bay: a completely empty blue lower berth sits untouched beside a dark barred window reflecting distant passing village lights. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Authentic documentary night medium shot inside a busy Indian sleeper coach doorway vestibule: tired unreserved passengers sit patiently on their small travel bags beside the stainless steel doorway while the corridor sways smoothly. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f06",
+        "label": "Rugged HHT tablet & speeding modern express",
+        "shots": [
+          12,
+          13
+        ],
+        "hook": false,
+        "secs": 18.5,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Tight photorealistic macro shot of a rugged black railway handheld tablet held steadily in a uniformed ticket examiner's hands: a crisp clean geometric matrix of dark seat tiles illuminates steadily with emerald-green occupied blocks and glowing amber vacant blocks, zero readable letters. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp sunlit exterior ground-level side-on shot across wide green Indian plains: a spotless unlettered crimson-red LHB express train with a single leading electric locomotive glides smoothly left to right along a straight level track under clear blue sky, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f07",
+        "label": "Central PRS server racks & green lock tap",
+        "shots": [
+          14,
+          15
+        ],
+        "hook": false,
+        "secs": 22.3,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Sleek cinematic documentary glide down a spotless modern Indian central railway data centre aisle: towering glass-fronted dark server racks blink with crisp synchronized emerald and cyan fibre-optic status lights over polished raised floors. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Tight realistic close-up inside a dim night train corridor: a uniformed ticket examiner's thumb taps cleanly on a dark seat tile on a rugged black handheld tablet, snapping the square instantly bright emerald green beside one pulsing amber vacant tile. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f08",
+        "label": "Hurried passenger missing boarding station",
+        "shots": [
+          16,
+          17
+        ],
+        "hook": false,
+        "secs": 21.6,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Authentic sunlit documentary shot on a bustling Indian railway station footbridge: a hurried young Indian traveler with a backpack rushes briskly down concrete stairs glancing anxiously at his wristwatch as trains sit on platforms below. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Atmospheric twilight interior shot inside a departing Indian sleeper coach: an empty lower berth sits neatly vacant beside an open barred window as sunlit platform pillars slowly glide away outside. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f09",
+        "label": "Two-station cutoff rule & speeding Rajdhani",
+        "shots": [
+          18,
+          19
+        ],
+        "hook": false,
+        "secs": 21.6,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean minimalist illuminated glass-table route timeline in a sleek dark studio: a glowing white train dot departs the first glowing green station pin, passes two bright amber checkpoint station pins, and crosses a sharp glowing crimson cutoff barrier. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Dramatic dusk ground-level side-on shot on a straight Indian trunk line: a sleek unlettered crimson LHB passenger express with a single leading electric locomotive glides swiftly left to right past glowing green trackside signals, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f10",
+        "label": "TTE tapping NT Not Turned Up on tablet",
+        "shots": [
+          20,
+          21
+        ],
+        "hook": false,
+        "secs": 21.6,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Tight suspenseful night documentary medium shot inside a dimly lit sleeper coach bay: an anonymous uniformed Indian ticket examiner looks calmly at an empty lower berth, speaks briefly with a nearby passenger, and looks down at his glowing black handheld tablet. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Razor-sharp macro close-up of a ticket examiner's index finger tapping a glowing amber square on a rugged black tablet screen: the tile flips instantly from amber to bright luminous cyan, releasing the seat cleanly. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f11",
+        "label": "Automated central seat pool release",
+        "shots": [
+          22,
+          23
+        ],
+        "hook": false,
+        "secs": 22.0,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp night documentary shot inside a quiet dimly lit Indian sleeper corridor: a polite uniformed ticket examiner tilts his softly glowing black handheld tablet slightly toward a seated traveler to explain calmly, warm authentic lighting. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean high-precision illuminated glass-table cutaway: a single glowing golden seat cube detaches smoothly from a miniature moving train coach and ascends cleanly along a sharp luminous optical beam into a glowing central reservation hub. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f12",
+        "label": "Night express headlights & junction departure",
+        "shots": [
+          24,
+          25
+        ],
+        "hook": false,
+        "secs": 17.7,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Atmospheric night exterior ground-level side-on view across quiet dark Indian countryside: a brightly lit unlettered crimson passenger train with a single leading electric locomotive glides smoothly left to right on a straight level track, warm interior window glow reflecting softly on steel rails, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp night documentary shot along a calm mist-lit Indian junction platform: a spotless unlettered red LHB passenger train glides smoothly left to right away from the glowing concrete platform under warm sodium overhead lamps, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f13",
+        "label": "RAC side-lower berth instant SMS upgrade",
+        "shots": [
+          26,
+          27
+        ],
+        "hook": false,
+        "secs": 23.1,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Warm authentic documentary shot inside a softly lit Indian sleeper coach: two travelers sit politely facing each other on a shared side-lower RAC seat beside wide barred windows while soft evening light filters inside. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp close-up of a smiling young Indian traveler's hands holding a dark smartphone inside a moving coach: the screen lights up cleanly with a bright emerald confirmation pulse as the traveler breaks into a relieved joyful smile. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f14",
+        "label": "Waiting traveler phone & next station counter",
+        "shots": [
+          28,
+          29
+        ],
+        "hook": false,
+        "secs": 23.1,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Realistic sunlit documentary medium shot inside a moving Indian train bay: a hopeful young passenger looks intently down at his smartphone screen beside a sunny coach window as green fields glide smoothly past. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Bright clean documentary wide shot inside a modern Indian railway computerized reservation hall: uniformed booking clerks work swiftly behind spotless glass counters beneath high sunlit vaulted ceilings. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f15",
+        "label": "Zero wasted berths across twilight bridge",
+        "shots": [
+          31
+        ],
+        "hook": false,
+        "secs": 10.8,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Sweeping twilight exterior ground-level side-on shot of a grand modern concrete Indian railway river bridge: a full brightly lit unlettered red LHB passenger express with a single leading electric locomotive glides steadily left to right across the level bridge deck, warm lights shimmering on calm water below, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f16",
+        "label": "3 AM sleeper check mystery & misty junction",
+        "shots": [
+          32,
+          33
+        ],
+        "hook": false,
+        "secs": 20.4,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Moody atmospheric 3 AM interior shot inside a darkened Indian AC sleeper coach: a sleepy traveler peeks softly out from a neat blanket as a faint warm corridor light glides gently past the drawn curtain. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Atmospheric 3 AM night exterior shot along a quiet mist-kissed Indian junction platform: small groups of sleepy passengers carrying backpacks walk calmly under cool overhead LED floodlights toward a stationary unlettered red passenger train. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f17",
+        "label": "Quiet undisturbed sleep & 3 AM vestibule check",
+        "shots": [
+          34,
+          35,
+          36
+        ],
+        "hook": false,
+        "secs": 32.4,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Serene peaceful night interior shot inside a smooth quiet Indian AC sleeper coach: passengers sleep undisturbed beneath crisp white sheets in calm indigo night-light as distant town lights drift smoothly past the tinted window. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Realistic night documentary medium shot inside a dimly lit train doorway vestibule: a polite uniformed ticket examiner glances calmly at a newly boarded passenger's phone screen and taps a glowing green tile on his black handheld tablet. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Razor-sharp night macro close-up of a rugged black railway handheld tablet held in a uniformed hand: a crisp glowing emerald verification checkmark flashes cleanly over a berth square, locking it safely occupied. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f18",
+        "label": "Midnight TTE shift handover & unauthorized check",
+        "shots": [
+          37,
+          38
+        ],
+        "hook": false,
+        "secs": 23.9,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Authentic night documentary shot on a quiet illuminated Indian junction platform: two anonymous uniformed Indian railway ticket examiners in crisp black blazers exchange a brief polite nod and tablet check beside a stationary unlettered red coach. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Dramatic realistic night documentary shot inside a softly lit sleeper aisle: a vigilant uniformed ticket examiner stands firmly beside an occupied berth checking a glowing colour-coded berth grid on his rugged black tablet. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f19",
+        "label": "Central booking analytics & delighted free 3AC upgrade",
+        "shots": [
+          39,
+          40
+        ],
+        "hook": false,
+        "secs": 20.0,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Sleek minimalist documentary close-up inside a dark modern Indian railway operations data room: wide glass consoles display clean cascading matrices of emerald and golden berth allocation bars shifting smoothly in real time. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Bright joyful interior documentary shot inside a gleaming cool modern Indian 3-tier AC coach: a delighted young Indian traveler sets his backpack neatly under a plush royal-blue berth and looks around the spotless chilled cabin in happy disbelief. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f20",
+        "label": "Auto-Upgradation tick & sleeper vs empty AC contrast",
+        "shots": [
+          41,
+          42
+        ],
+        "hook": false,
+        "secs": 19.6,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean high-contrast minimalist glass-table graphic animation: a crisp glowing green check-box ticks cleanly on a dark glass panel, immediately illuminating a sleek upward golden arrow rising from a lower horizontal tier to a bright cool cyan upper tier. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp architectural split cutaway model on a clean studio table: a dense warmly lit lower sleeper coach sits directly beside a cool gleaming half-empty blue AC coach, visually contrasting overflow demand against open upper seats. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f21",
+        "label": "Upward tier shift animation for full efficiency",
+        "shots": [
+          43,
+          44
+        ],
+        "hook": false,
+        "secs": 23.5,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Ultra-clean illuminated translucent glass cutaway of two adjacent train coaches: a row of glowing golden passenger blocks lifts smoothly upward from the crowded sleeper coach and settles neatly into open blue slots inside the AC coach. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Tight clean technical schematic animation on a dark slate console: empty waiting queue blocks slide effortlessly forward into freshly vacated lower slots until every single berth tile glows uniform emerald green. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f22",
+        "label": "Emergency Quota release & happy boarding families",
+        "shots": [
+          45,
+          46
+        ],
+        "hook": false,
+        "secs": 23.9,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp minimalist cutaway on a sleek dark display table: a sealed golden geometric quota compartment unlocks cleanly with a bright flash, releasing luminous emerald seat cubes smoothly into an awaiting queue grid. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Warm golden-hour documentary wide shot inside a grand sunlit Indian railway terminal concourse: happy smiling families roll suitcases smoothly toward bright departure platforms beneath towering steel arches. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f23",
+        "label": "Confident boarding & online boarding-point shift",
+        "shots": [
+          47,
+          48
+        ],
+        "hook": false,
+        "secs": 20.4,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp sunlit documentary medium shot on a clean Indian railway platform: a confident young Indian traveler wearing a casual jacket steps smoothly up the steel stairs into a spotless unlettered red LHB coach. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean sunlit macro close-up of a traveler's hands on a dark smartphone screen showing a minimalist route line: a glowing blue boarding pin slides smoothly forward from the first station dot to the second station dot and locks green. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f24",
+        "label": "HHT emerald berth lock & middle berth night fold",
+        "shots": [
+          49,
+          50
+        ],
+        "hook": false,
+        "secs": 23.9,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Razor-sharp macro close-up on a dark rugged railway handheld tablet: a bright luminous emerald padlock symbol snaps cleanly over a reserved berth square, holding the tile firmly protected. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Warm realistic evening interior shot inside an Indian sleeper coach bay: a traveler smoothly lifts and chains the cushioned middle sleeper berth cleanly into horizontal night position as fellow passengers settle comfortably. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f25",
+        "label": "TDR refund clock & printed EFT receipt handover",
+        "shots": [
+          51,
+          52
+        ],
+        "hook": false,
+        "secs": 22.3,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean sunlit macro close-up of a dark smartphone resting on a wooden station table: a sleek glowing emerald circular timer ring completes cleanly around a bright green verified shield icon, zero text. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Authentic bright documentary medium shot inside a moving sunlit Indian sleeper coach aisle: a polite uniformed ticket examiner tears a crisp white printed paper receipt neatly from his portable belt printer and hands it courteously to a seated passenger. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f26",
+        "label": "Night TTE aisle walk & golden-hour Indian express finale",
+        "shots": [
+          53,
+          54,
+          55
+        ],
+        "hook": false,
+        "secs": 32.4,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Cinematic night tracking shot down a tranquil warmly lit Indian sleeper coach aisle: an anonymous uniformed ticket examiner walks steadily forward holding his softly glowing black handheld tablet as curtains sway gently with the smooth ride. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Majestic golden-hour exterior ground-level side-on shot across sunlit emerald Indian farmland: a spotless unlettered crimson-red LHB passenger express with a single leading electric locomotive glides smoothly left to right along a straight level track under warm golden sky, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Serene wide golden sunset architectural view of twin gleaming steel Indian railway tracks curving gently toward glowing amber horizon clouds, zero trains, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      }
+    ]
+  }
+}

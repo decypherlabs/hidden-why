@@ -1,0 +1,1017 @@
+{
+  "slug": "gk-61-train-engine-reversal-while-sleeping",
+  "format": "long",
+  "brand": "hidden-why-hindi",
+  "build": "github",
+  "lang": "hi",
+  "words_in_edit": true,
+  "approved": true,
+  "paint_hold": true,
+  "review": "auto",
+  "voice_review": true,
+  "title": "आप सो रहे थे और ट्रेन उल्टी दिशा में चलने लगी! बिना मुड़े इंजन कैसे बदला? 🚆",
+  "source": "Indian Railways (Operating Manual Loco Reversal & Shunting Procedures, Air Brake Continuity Test RDSO G-97, Push-Pull Rajdhani & Vande Bharat Distributed Cab Reversal Specs)",
+  "journey_score": 9.6,
+  "late_intro": true,
+  "playbook": {
+    "topic_type": "system",
+    "points": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "music": {
+    "style": "documentary_curiosity",
+    "volume": 0.14
+  },
+  "thumbnail": {
+    "text": "ट्रेन बिना मुड़े — *उल्टी चल पड़ी!*",
+    "plane": "High-CTR 16:9 YouTube thumbnail (India only, SPLIT-SCENE SEQUEL TO 170K DRIVER CHANGE): Left 45% inside a cozy dimly lit Indian night sleeper coach window showing a waking young passenger peeking out in shock; Right 55% dramatic night platform exterior showing a huge unlettered crimson electric locomotive detached from the front and gliding along a curved glowing escape track around to the REAR of the sleeping train, with a bold curved red arrow tracing the locomotive moving from front to back. Top-left 55%: Line 1 huge white with thick black outline 'ट्रेन बिना मुड़े', Line 2 on bold yellow band huge black 'उल्टी चल पड़ी!' with 'उल्टी चल पड़ी!' in bright red. Crisp cinematic night contrast, zero extra words or logos."
+  },
+  "sections": [
+    {
+      "id": "cold_open",
+      "title": "Cold Open",
+      "card": null,
+      "shots": [
+        {
+          "vo": "रात को आप सोए थे तो ट्रेन दिल्ली की तरफ़ भाग रही थी — लेकिन सुबह आँख खुली तो पूरी ट्रेन उल्टी दिशा में दौड़ रही है।",
+          "prompt": "Waking Indian passenger peeking from sleeper window seeing scenery move backwards.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "सोते-सोते ट्रेन उल्टी चल पड़ी!"
+        },
+        {
+          "vo": "हैरानी की बात यह है कि छह सौ पचास मीटर लंबी यह ट्रेन सड़क की बस की तरह गोल घूमकर यू-टर्न नहीं ले सकती।",
+          "prompt": "Full 24-coach rigid red Indian express straight on steel tracks.",
+          "move": "slow pull back",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "650 मीटर ट्रेन यू-टर्न नहीं ले सकती!"
+        },
+        {
+          "vo": "तो फिर आधी रात को बिना पूरी ट्रेन घुमाए आख़िर यह चौबीस डिब्बों की गाड़ी उल्टी दिशा में कैसे चल पड़ी?",
+          "prompt": "Night junction locomotive detaching quietly from sleeping train.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        },
+        {
+          "vo": "क्योंकि जब आप कंबल तानकर गहरी नींद में थे, तब बाहर प्लैटफ़ॉर्म पर सिर्फ़ बारह मिनट में एक गज़ब का ऑपरेशन हुआ था।",
+          "prompt": "Night shunting crew unlocking steel couplings between loco and first coach.",
+          "move": "slow pan right",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "आधी रात का 12 मिनट वाला ऑपरेशन!"
+        },
+        {
+          "vo": "एक सौ बीस टन भारी इंजन आपके आगे के डिब्बे से खुलकर, चुपचाप बगल वाली पटरी से पीछे जाकर जुड़ गया।",
+          "prompt": "Solo electric loco gliding down parallel escape track past sleeping coaches to the tail.",
+          "move": "slow pan right",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "120 टन इंजन आगे से पीछे कैसे गया?"
+        },
+        {
+          "vo": "और सबसे बड़ा सवाल — जब इंजन पीछे लगता है, तो ट्रेन के ब्रेक पाइप, एसी और आख़िरी गार्ड का डिब्बा कैसे बदलता है?",
+          "prompt": "Braided rubber air brake hoses coupling tightly with pressurized air puff.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        },
+        {
+          "vo": "आज अंदर से देखेंगे भारतीय रेल का लोको रिवर्सल ऑपरेशन — जो हर रात हज़ारों सोते यात्रियों के सामने चुपचाप होता है।",
+          "prompt": "Red electric locomotive coupled freshly to rear of night express ready for green signal.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "आधी रात का Loco Reversal राज़"
+        }
+      ]
+    },
+    {
+      "id": "ch1",
+      "title": "ट्रेन का यू-टर्न असंभव क्यों?",
+      "card": "अध्याय १ · ट्रेन का यू-टर्न असंभव क्यों?",
+      "shots": [
+        {
+          "vo": "अगर कोई कार या भारी ट्रक गलत दिशा में आ जाए, तो ड्राइवर स्टीयरिंग घुमाकर दस सेकंड में गाड़ी मोड़ लेता है।",
+          "prompt": "Overhead contrast between tight road turn and rigid steel railway corridor.",
+          "move": "slow pull back",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        },
+        {
+          "vo": "लेकिन चौबीस डिब्बों वाली भारतीय एक्सप्रेस ट्रेन लगभग छह सौ पचास मीटर लंबी और डेढ़ हज़ार टन भारी होती है।",
+          "prompt": "Sweeping 24-coach unlettered crimson LHB express stretching straight across sunlit yard.",
+          "move": "slow pan right",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "650 मीटर लंबाई · 1,500 टन वज़न"
+        },
+        {
+          "vo": "इसके लोहे के पहिये पटरियों से बंधे होते हैं — और एक डिब्बा दूसरे से भारी लोहे की कपलिंग से जकड़ा रहता है।",
+          "prompt": "Macro shot of steel train wheels and forged steel couplers locked on parallel rails.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        },
+        {
+          "vo": "इतनी लंबी ट्रेन को गोल घुमाने के लिए कम से कम तीन सौ मीटर चौड़ा विशाल गोलाकार लूप ट्रैक चाहिए — यानी कई फ़ुटबॉल मैदानों जितनी खाली ज़मीन।",
+          "prompt": "Architectural 3D blueprint showing giant impossible 300-metre turning loop inside dense city.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "यू-टर्न के लिए चाहिए 300m चौड़ा घेरा!"
+        },
+        {
+          "vo": "दिल्ली, मुंबई या चेन्नई जैसे घनी आबादी वाले शहरों के बीच इतनी ज़मीन मिलना पूरी तरह नामुमकिन है।",
+          "prompt": "Crowded urban Indian railway yard surrounded tightly by dense apartment blocks and bridges.",
+          "move": "slow pull back",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        },
+        {
+          "vo": "भाप के इंजन वाले पुराने ज़माने में छोटे इंजन घुमाने के लिए गोल टर्नटेबल हुआ करते थे — लेकिन आज के इलेक्ट्रिक इंजन दोनों तरफ़ से बराबर दौड़ सकते हैं।",
+          "prompt": "Vintage circular steel locomotive turntable contrasted with modern dual-cab electric loco.",
+          "move": "slow pan right",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "आधुनिक इंजन के दोनों तरफ़ ड्राइवर केबिन!"
+        },
+        {
+          "vo": "इसलिए पूरी ट्रेन को कभी नहीं घुमाया जाता — रेलवे सिर्फ़ आगे लगे एक सौ बीस टन के इंजन को खोलकर ट्रेन के दूसरे छोर पर जोड़ देता है।",
+          "prompt": "Clean minimalist top-down schematic showing only the red loco moving from front to back.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "ट्रेन नहीं घूमती — सिर्फ़ इंजन घूमता है!"
+        },
+        {
+          "vo": "और यही कारण है कि भारत के कई बड़े जंक्शनों पर हर रात दर्जनों ट्रेनों की दिशा उल्टी करनी पड़ती है।",
+          "prompt": "Illuminated multi-platform Indian junction glowing warmly at twilight.",
+          "move": "slow pull back",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        }
+      ]
+    },
+    {
+      "id": "ch2",
+      "title": "जंक्शन का छुपा भूगोल",
+      "card": "अध्याय २ · जंक्शन का छुपा भूगोल",
+      "shots": [
+        {
+          "vo": "अब सवाल उठता है — आख़िर एक सीधी चलती ट्रेन को बीच रास्ते उल्टा चलने की ज़रूरत ही क्यों पड़ती है?",
+          "prompt": "Clean overhead Y-junction railway schematic showing train entering one arm and exiting the other.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        },
+        {
+          "vo": "इसके पीछे भारतीय रेल के नक्शे की दो दिलचस्प भौगोलिक वजहें छिपी हैं।",
+          "prompt": "Gleaming multiple steel crossover rails converging inside a sunlit junction throat.",
+          "move": "slow pan right",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        },
+        {
+          "vo": "पहली वजह हैं टर्मिनल स्टेशन — यानी ऐसे स्टेशन जहाँ पटरियाँ अंदर आकर मोटी लोहे की दीवार या बफ़र स्टॉप पर ख़त्म हो जाती हैं।",
+          "prompt": "Monumental Indian terminus rails ending squarely against heavy yellow hydraulic buffer stops.",
+          "move": "slow pull back",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "टर्मिनल स्टेशन: आगे पटरी ख़त्म!"
+        },
+        {
+          "vo": "मुंबई सीएसएमटी, चेन्नई सेंट्रल और हावड़ा जैसे ऐतिहासिक स्टेशनों में जो ट्रेन अंदर घुसती है, उसके आगे कोई रास्ता ही नहीं होता — बाहर निकलने के लिए पीछे से इंजन लगाना पड़ता है।",
+          "prompt": "Grand vaulted sunlit Indian terminus with trains docked nose-in at buffer blocks.",
+          "move": "slow pan right",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        },
+        {
+          "vo": "दूसरी वजह हैं वाई-आकार के पुराने जंक्शन — जैसे पुणे, दौंड, इरोड, सिकंदराबाद, गुंटकल और अकोला।",
+          "prompt": "India map highlighting iconic loco-reversal junctions across western and southern corridors.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "भारत के मशहूर Loco Reversal जंक्शन",
+          "map": {
+            "title": "भारत के प्रमुख लोको रिवर्सल जंक्शन",
+            "region": "india",
+            "points": [
+              {
+                "label": "मुंबई CSMT",
+                "lat": 18.94,
+                "lon": 72.83,
+                "color": "#ef4444"
+              },
+              {
+                "label": "पुणे / दौंड",
+                "lat": 18.52,
+                "lon": 73.87,
+                "color": "#f59e0b"
+              },
+              {
+                "label": "सिकंदराबाद",
+                "lat": 17.43,
+                "lon": 78.5,
+                "color": "#38bdf8"
+              },
+              {
+                "label": "चेन्नई सेंट्रल",
+                "lat": 13.08,
+                "lon": 80.27,
+                "color": "#ef4444"
+              },
+              {
+                "label": "इरोड",
+                "lat": 11.34,
+                "lon": 77.72,
+                "color": "#22c55e"
+              },
+              {
+                "label": "हावड़ा",
+                "lat": 22.58,
+                "lon": 88.34,
+                "color": "#eab308"
+              }
+            ],
+            "routes": [
+              {
+                "from": "मुंबई CSMT",
+                "to": "पुणे / दौंड",
+                "color": "#f59e0b"
+              },
+              {
+                "from": "पुणे / दौंड",
+                "to": "सिकंदराबाद",
+                "color": "#38bdf8"
+              },
+              {
+                "from": "सिकंदराबाद",
+                "to": "चेन्नई सेंट्रल",
+                "color": "#ef4444"
+              },
+              {
+                "from": "चेन्नई सेंट्रल",
+                "to": "इरोड",
+                "color": "#22c55e"
+              }
+            ]
+          }
+        },
+        {
+          "vo": "अंग्रेज़ों के ज़माने में जब ये रेल लाइनें बिछाई गईं, तो दोनों शहरों की पटरियाँ एक ही छोर से आकर प्लेटफ़ॉर्म से जुड़ गईं।",
+          "prompt": "Elevated sunlit view of two converging trunk railway lines merging into the same platform throat.",
+          "move": "slow pan right",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        },
+        {
+          "vo": "इसलिए ट्रेन शहर के अंदर घुसकर रुकती है, और अगले शहर की लाइन पकड़ने के लिए उसे ठीक उल्टे मुँह बाहर निकलना पड़ता है।",
+          "prompt": "Clean architectural cutaway showing a train entering north-west and reversing out south-west.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        },
+        {
+          "vo": "और यहीं रात दो बजे शुरू होती है बारह मिनट की वह अद्भुत मशीनी कोरियोग्राफ़ी जिसे ज़्यादातर यात्री सोते हुए मिस कर देते हैं।",
+          "prompt": "Quiet stationary night sleeper train under glowing junction floodlights as ground crew approach.",
+          "move": "slow pull back",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        }
+      ]
+    },
+    {
+      "id": "ch3",
+      "title": "बारह मिनट का आधी रात ऑपरेशन",
+      "card": "अध्याय ३ · बारह मिनट का आधी रात ऑपरेशन",
+      "shots": [
+        {
+          "vo": "जैसे ही आपकी ट्रेन रात के सन्नाटे में प्लेटफ़ॉर्म पर रुकती है, इंजन और पहले डिब्बे के बीच खड़े शंटर पॉइंट्समैन तुरंत हरकत में आ जाते हैं।",
+          "prompt": "Two uniformed railway shunters in hi-vis vests stepping briskly between locomotive and first coach.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "स्टेप 1: 120 टन इंजन की अनकपलिंग"
+        },
+        {
+          "vo": "सबसे पहले वे दोनों भारी ब्रेक और फ़ीड एयर पाइप के पीतल के कॉक बंद करते हैं और रबर की मोटी नलियों को अलग करते हैं।",
+          "prompt": "Gloved hands turning brass angle-cock valve 90 degrees and unhooking rubber air hoses.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        },
+        {
+          "vo": "साथ ही इंजन से डिब्बों को मिलने वाली हेड-ऑन-जनरेशन की साढ़े सात सौ वोल्ट बिजली सप्लाई भी काट दी जाती है।",
+          "prompt": "Technician disconnecting heavy insulated power jumper cable between locomotive and generator car.",
+          "move": "slow pan right",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        },
+        {
+          "vo": "यही वह पल है जब आधी रात को अचानक आपके एसी कोच का पंखा और कूलिंग कुछ मिनट के लिए शांत हो जाती है — और सिर्फ़ बैटरी बैकअप से हल्की लाइट जलती है।",
+          "prompt": "Calm night AC coach interior as lights dim subtly onto quiet battery backup while passengers sleep.",
+          "move": "slow pull back",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "रात में कुछ मिनट AC बंद होने की असली वजह!"
+        },
+        {
+          "vo": "अब शंटर सेंटर बफ़र कपलिंग का भारी स्टील लीवर खींचता है और हाथ की हरी टॉर्च हिलाकर लोको पायलट को अलग होने का इशारा देता है।",
+          "prompt": "Forged steel CBC coupler lever lifting smoothly as shunter waves small green hand torch.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        },
+        {
+          "vo": "स्टेशन मास्टर आगे का छोटा सफ़ेद शंट सिग्नल खोलता है — और अकेला एक सौ बीस टन का इंजन खाली समानांतर एस्केप लाइन पर मुड़कर पीछे की ओर दौड़ लगाता है।",
+          "prompt": "Solo red electric locomotive gliding smoothly along parallel empty escape loop past stationary coaches.",
+          "move": "slow pan right",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "स्टेप 2: Escape Line से 650m पीछे की दौड़"
+        },
+        {
+          "vo": "छह सौ पचास मीटर पार करके इंजन दूसरे छोर के क्रॉसओवर से घूमता है और बेहद धीमे-धीमे ट्रेन के आख़िरी डिब्बे की तरफ़ इंच-इंच बढ़ता है।",
+          "prompt": "Massive red locomotive creeping centimetre by centimetre toward stationary rear coach coupler under torchlight.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        },
+        {
+          "vo": "एक हल्के से झटके और लोहे की खटाक आवाज़ के साथ कपलिंग लॉक हो जाती है — यही वह रात तीन बजे वाला हल्का धक्का है जो अक्सर आपकी नींद खोल देता है।",
+          "prompt": "Massive forged steel coupler knuckles colliding gently and locking shut with crisp precision.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "रात 3 बजे का हल्का झटका = इंजन जुड़ा!"
+        }
+      ]
+    },
+    {
+      "id": "ch4",
+      "title": "हवा के पाइप और ब्रेक का इम्तिहान",
+      "card": "अध्याय ४ · हवा के पाइप और ब्रेक का इम्तिहान",
+      "shots": [
+        {
+          "vo": "इंजन तो पीछे जुड़ गया — लेकिन अभी ट्रेन एक इंच भी नहीं हिल सकती, क्योंकि अब शुरू होती है सबसे सख़्त सुरक्षा जाँच।",
+          "prompt": "Night close-up of freshly coupled twin black air hoses and power cables between loco and coach.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        },
+        {
+          "vo": "शंटर दोनों तरफ़ के छह किलो दबाव वाले फ़ीड पाइप और पाँच किलो दबाव वाले ब्रेक पाइप को दोबारा जोड़कर हवा के वाल्व खोलता है।",
+          "prompt": "Translucent cutaway of cyan 6 kg Feed Pipe and amber 5 kg Brake Pipe charging smoothly down coach floor.",
+          "move": "slow pan right",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "Feed Pipe (6 kg) + Brake Pipe (5 kg)"
+        },
+        {
+          "vo": "इंजन का कंप्रेसर तेज़ गूँज के साथ चौबीस डिब्बों के नीचे दौड़ते छह सौ पचास मीटर लंबे ब्रेक पाइप में फिर से हवा भरता है।",
+          "prompt": "Mechanical undercarriage cutaway showing compressed air racing evenly down twenty-four linked coaches.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        },
+        {
+          "vo": "इसके बाद लोको पायलट और सबसे पीछे बैठे गार्ड के बीच वॉकी-टॉकी पर शुरू होता है अनिवार्य ब्रेक कंटिन्यूटी टेस्ट।",
+          "prompt": "Split documentary view of loco pilot easing brake handle in cab while guard checks gauge on walkie-talkie.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "Brake Continuity Test: अनिवार्य जाँच"
+        },
+        {
+          "vo": "आगे से ड्राइवर हवा का दबाव ठीक एक किलो घटाता है — और छह सौ पचास मीटर दूर गार्ड के केबिन में लगी सुई ठीक उसी पल पाँच से चार पर गिरनी चाहिए।",
+          "prompt": "Macro close-up inside guard cabin as round steel brake gauge needle swings steadily from five to four.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        },
+        {
+          "vo": "अगर सुई न गिरे, तो इसका मतलब बीच में किसी डिब्बे का वाल्व बंद रह गया है — और ऐसी ट्रेन को बिना ब्रेक ठीक किए चलाने की अनुमति कभी नहीं मिलती।",
+          "prompt": "Clean glowing red valve blockage warning clearing cleanly to full green air continuity.",
+          "move": "slow pull back",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        },
+        {
+          "vo": "इसी अनकपलिंग, एस्केप रन और ब्रेक टेस्ट की वजह से टाइमटेबल में ऐसे जंक्शनों पर जानबूझकर बीस से पच्चीस मिनट का लंबा ठहराव रखा जाता है।",
+          "prompt": "Glowing platform station clock ticking calmly beside the newly reversed ready express train.",
+          "move": "slow pan right",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "इसीलिए 20–25 मिनट का लंबा स्टॉप!"
+        }
+      ]
+    },
+    {
+      "id": "ch5",
+      "title": "गार्ड का डिब्बा आगे कैसे बदलता है?",
+      "card": "अध्याय ५ · गार्ड का डिब्बा आगे कैसे बदलता है?",
+      "shots": [
+        {
+          "vo": "अब एक बेहद चतुर सवाल — जब इंजन पीछे जाकर लग गया, तो जो डिब्बा पहले सबसे आगे था, अब वही सबसे आख़िरी डिब्बा बन चुका है।",
+          "prompt": "Clean schematic flip showing front and trailing ends swapping cleanly along a 24-coach consist.",
+          "move": "slow pan right",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        },
+        {
+          "vo": "तो उस नए आख़िरी डिब्बे पर गार्ड का केबिन, बड़ा पीला एक्स और चमकती लाल टेल लैंप कहाँ से आ जाती है?",
+          "prompt": "Technician sliding glowing blinking red LED tail lamp securely onto rear steel bracket at night.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "नया आख़िरी डिब्बा = नई टेल लैंप!"
+        },
+        {
+          "vo": "दरअसल भारतीय रेल की हर लंबी एलएचबी ट्रेन के दोनों छोर पर एक-एक पावर और गार्ड डिब्बा यानी ईओजी कोच पहले से लगा होता है।",
+          "prompt": "Architectural cutaway highlighting identical generator-and-guard end cars positioned at both ends of train.",
+          "move": "slow pull back",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "दोनों छोर पर एक-एक Guard / EOG कोच"
+        },
+        {
+          "vo": "दोनों छोर वाले डिब्बों की बाहरी दीवार पर पीला एक्स पहले से पेंट रहता है — और दोनों में पूरा गार्ड केबिन व ब्रेक मीटर बना होता है।",
+          "prompt": "Crisp close-up of rear coach wall showing bold yellow X and integrated guard side window.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        },
+        {
+          "vo": "इसलिए जैसे ही इंजन उल्टी तरफ़ जुड़ता है, ट्रेन का गार्ड अपना हरा-लाल झंडा, वॉकी-टॉकी और भारी बक्सा उठाकर पैदल नए आख़िरी डिब्बे में चला जाता है।",
+          "prompt": "Uniformed railway guard striding calmly along misty night platform carrying his metal box toward new tail cabin.",
+          "move": "slow pan right",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        },
+        {
+          "vo": "और जिन बड़े जंक्शनों पर समय बचाना बेहद ज़रूरी होता है, वहाँ रेलवे पुराने इंजन को घुमाने की बजाय दूसरे छोर पर पहले से तैयार दूसरा इंजन जोड़ देता है।",
+          "prompt": "Standby unlettered red electric locomotive gliding smoothly onto rear crossover ready to couple immediately.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "स्टैंडबाय इंजन से 10 मिनट की सीधी बचत!"
+        },
+        {
+          "vo": "लेकिन आज भारतीय रेल इस पूरे पच्चीस मिनट के झंझट को हमेशा के लिए ख़त्म करने वाली दो आधुनिक तकनीकों पर तेज़ी से बढ़ रही है।",
+          "prompt": "Sleek futuristic white Indian semi-high-speed train resting cleanly under modern station lights.",
+          "move": "slow pull back",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        }
+      ]
+    },
+    {
+      "id": "ch6",
+      "title": "पुश-पुल और वंदे भारत का चमत्कार",
+      "card": "अध्याय ६ · पुश-पुल और वंदे भारत का चमत्कार",
+      "shots": [
+        {
+          "vo": "शायद आपने मुंबई राजधानी जैसी प्रीमियम ट्रेनों के आगे और पीछे — दोनों छोर पर एक-एक लाल इंजन लगा देखा होगा।",
+          "prompt": "Wide sunlit Push-Pull express with identical unlettered locomotives at both front and rear ends.",
+          "move": "slow pan right",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "Push-Pull तकनीक: दोनों तरफ़ इंजन"
+        },
+        {
+          "vo": "इसे पुश-पुल तकनीक कहते हैं — आगे वाला इंजन खींचता है, पीछे वाला धक्का देता है, और दोनों एक ही ड्राइवर केबिन से डिजिटल तार द्वारा कंट्रोल होते हैं।",
+          "prompt": "Translucent roof-spine cutaway showing glowing green digital control pulse syncing both locomotives.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        },
+        {
+          "vo": "ऐसे में दिशा बदलने के लिए कोई इंजन खोलना ही नहीं पड़ता — ड्राइवर बस दूसरे छोर के इंजन में बैठकर ट्रेन को उल्टी दिशा में चला देता है।",
+          "prompt": "Uniformed loco pilot stepping cleanly down from front cab to walk smoothly along platform.",
+          "move": "slow pan right",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        },
+        {
+          "vo": "और वंदे भारत जैसी सेमी-हाई-स्पीड ट्रेनों में तो अलग इंजन ही नहीं होता — दोनों तरफ़ स्थायी एयरोडायनामिक ड्राइवर केबिन बने हैं।",
+          "prompt": "Cutaway of white semi-high-speed trainset showing identical futuristic driver cabs built at both noses.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "वंदे भारत: 25 मिनट का काम 3 मिनट में!"
+        },
+        {
+          "vo": "ड्राइवर एक छोर से चाबी निकालकर दूसरे केबिन में लगाता है और सिर्फ़ तीन मिनट में पूरी ट्रेन उल्टी दिशा में रवाना हो जाती है।",
+          "prompt": "Loco pilot inserting master key into sleek sunlit glass cockpit illuminating crisp speedometer dials.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        },
+        {
+          "vo": "इसके साथ ही रेलवे पूरे देश में दर्जनों पुराने जंक्शनों के बाहर बाईपास कॉर्ड लाइनें बिछा रहा है, ताकि सुपरफ़ास्ट ट्रेनों को शहर में घुसकर उल्टा मुड़ना ही न पड़े।",
+          "prompt": "Sweeping elevated sunlit view of a curved modern railway bypass chord line skirting cleanly around a dense junction.",
+          "move": "slow pull back",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "caption": "नई Bypass Chord लाइनों से सीधी रफ़्तार"
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "title": "Outro",
+      "card": null,
+      "shots": [
+        {
+          "vo": "तो अगली बार जब रात तीन बजे किसी जंक्शन पर खड़ी आपकी ट्रेन का एसी अचानक कुछ मिनट शांत हो जाए और एक हल्का सा झटका लगे, तो घबराइएगा मत।",
+          "prompt": "Cozy night sleeper bay as a smiling traveler pulls up his blanket calmly listening to the distant coupler lock.",
+          "move": "slow pull back",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        },
+        {
+          "vo": "समझ जाइएगा कि बाहर अँधेरे में एक सौ बीस टन का इंजन आगे से खुलकर पीछे जुड़ चुका है — और सुबह आप उल्टी दिशा में मंज़िल पर पहुँचने वाले हैं।",
+          "prompt": "Golden sunrise wide view of spotless red LHB express streaking smoothly across misty green Indian plains.",
+          "move": "slow push in",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+        },
+        {
+          "vo": "अगर आपको ये वीडियो पसंद आ रही है, तो चैनल को सब्सक्राइब करना न भूलें। इससे हमें ऐसी और वीडियो बनाने की प्रेरणा मिलती है।",
+          "prompt": "Warm golden-hour panoramic view of gleaming Indian railway tracks stretching smoothly across a long concrete viaduct.",
+          "move": "slow pull back",
+          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+          "subscribe_ask": true
+        }
+      ]
+    }
+  ],
+  "flow": {
+    "planned": true,
+    "clips": [
+      {
+        "id": "f01",
+        "label": "Waking up going backwards & 650m rigid train",
+        "shots": [
+          1,
+          2
+        ],
+        "hook": true,
+        "secs": 20.4,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Atmospheric early-dawn interior shot inside an Indian sleeper train berth: a young Indian traveler pulls back a soft blue window curtain and stares outside in genuine surprise as sunlit green trees and electric poles stream steadily across the window in the opposite direction. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Sweeping high-angle sunlit architectural shot of a massive full-length 24-coach plain unlettered crimson-red Indian express train sitting arrow-straight along a long level station platform, emphasizing its immense 650-metre rigidity on gleaming steel rails, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f02",
+        "label": "Midnight loco detachment & 12-minute shunter crew",
+        "shots": [
+          3,
+          4
+        ],
+        "hook": true,
+        "secs": 17.7,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Dramatic cinematic night exterior ground-level shot at a misty Indian junction platform: a heavy unlettered crimson-and-white electric locomotive pulls smoothly and quietly forward just three metres away from the dark silent first coach of a sleeping passenger train, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp night documentary close-up between a stationary locomotive and passenger coach under bright platform floodlights: two uniformed Indian railway shunters in reflective orange vests work swiftly with practiced precision around heavy steel couplings and rubber air hoses. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f03",
+        "label": "Escape-line run-around, air hoses & night ready",
+        "shots": [
+          5,
+          6,
+          7
+        ],
+        "hook": true,
+        "secs": 27.0,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Sweeping elevated night documentary shot over an illuminated Indian railway junction yard: a long unlettered passenger train sits completely stationary on the platform track while on the parallel empty loop track beside it a single unlettered red electric locomotive glides smoothly left to right toward the far rear end, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Razor-sharp night industrial macro close-up beneath coupled railway buffers: gloved hands snap two thick black braided steel-reinforced air-brake hoses tightly together, releasing a crisp brief puff of clean white compressed air under warm yard lamps. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Cinematic night ground-level shot at the far end of a bustling Indian junction platform: a spotless unlettered crimson electric locomotive sits freshly coupled to the tail of a long passenger train as its twin warm halogen headlights brighten steadily against the dark sky, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f04",
+        "label": "Road U-turn contrast & 1,500-ton full express",
+        "shots": [
+          8,
+          9
+        ],
+        "hook": false,
+        "secs": 17.0,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean sunlit overhead architectural view contrasting a compact curved city road loop on the left against razor-straight gleaming double Indian railway tracks locked tightly between concrete platforms on the right. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp sunlit ground-level side-on documentary view across open Indian plains: a very long 24-coach unlettered red LHB passenger train with a single leading electric locomotive glides smoothly left to right on a straight level track under clear blue sky, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f05",
+        "label": "Steel flanges & impossible 300m turning circle",
+        "shots": [
+          10,
+          11
+        ],
+        "hook": false,
+        "secs": 20.4,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Razor-sharp sunlit macro close-up at rail height beside a stationary Indian express: heavy solid steel train wheel flanges sit locked tightly inside gleaming steel rail heads while massive forged couplers link adjacent coaches rigidly. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean architectural 3D blueprint model on a sleek dark slate drafting table: a long rigid glowing miniature train line sits locked inside a dense miniature city grid while an enormous glowing red 300-metre turning-circle ring shows why a full train cannot physically U-turn. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f06",
+        "label": "Dense urban yard & dual-cab electric locomotive",
+        "shots": [
+          12,
+          13
+        ],
+        "hook": false,
+        "secs": 19.3,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Sweeping elevated afternoon documentary shot of a tightly packed historic Indian city railway station yard surrounded closely on all sides by dense apartment buildings and road overbridges, leaving zero room for curved turning loops. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp sunlit documentary exterior tracking glide along a spotless unlettered crimson-and-white Indian electric locomotive resting on straight depot rails, showcasing identical windshield driver cabins built symmetrically at both ends, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f07",
+        "label": "Only the loco flips & twilight junction glow",
+        "shots": [
+          14,
+          15
+        ],
+        "hook": false,
+        "secs": 20.0,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Ultra-clean minimalist top-down glass-table schematic animation: a straight row of glowing white coach blocks stays completely still on the centre track while a single bright red locomotive block detaches cleanly, slides smoothly along a parallel upper loop line, and couples smoothly onto the opposite end. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Warm twilight architectural wide shot overlooking a grand multi-platform Indian railway junction: dozens of gleaming steel tracks glow softly beneath crisp evening floodlights and emerald signals. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f08",
+        "label": "Y-junction schematic & converging steel throat",
+        "shots": [
+          16,
+          17
+        ],
+        "hook": false,
+        "secs": 13.9,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean illuminated glass-table schematic showing a glowing Y-shaped railway junction: a crisp bright amber train line enters smoothly from the upper branch into a straight platform stem and then reverses seamlessly back out onto the lower angled branch. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp sunlit low-angle architectural shot looking straight down a gleaming web of interlocking steel crossover rails and point motors converging inside a bustling Indian junction throat. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f09",
+        "label": "Terminus buffer stops & historic dead-end concourse",
+        "shots": [
+          18,
+          19
+        ],
+        "hook": false,
+        "secs": 23.1,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp sunlit low-angle architectural shot inside a grand vaulted Indian terminus railway station: gleaming twin steel platform rails terminate squarely against massive painted yellow-and-black heavy steel hydraulic buffer stops beneath towering steel roof trusses. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Atmospheric wide documentary shot inside a monumental sunlit Indian railway terminus hall: spotless unlettered red passenger trains rest neatly nose-in beside broad concrete platforms ending squarely at the wide passenger concourse. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f10",
+        "label": "Converging Y-junction tracks & midnight calm",
+        "shots": [
+          21,
+          22,
+          23
+        ],
+        "hook": false,
+        "secs": 28.9,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean elevated sunlit architectural view of a complex Indian Y-junction railway throat where twin gleaming steel trunk lines converge cleanly into the same end of a multi-platform station yard beneath overhead steel catenary gantries. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Minimalist dark-slate glass blueprint cutaway illustrating two angled regional rail lines entering a single terminal platform throat from the exact same side. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Atmospheric night exterior wide shot of a quiet stationary unlettered red Indian sleeper train resting under misty junction floodlights as two uniformed railway shunters walk briskly toward the front locomotive. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f11",
+        "label": "Shunters closing air cocks & unhooking hoses",
+        "shots": [
+          24,
+          25
+        ],
+        "hook": false,
+        "secs": 21.2,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp night documentary medium shot between a red electric locomotive and a stationary first coach: two uniformed railway shunters in reflective orange vests step cleanly into the coupling gap with warm hand lamps. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Tight dramatic night mechanical close-up: a shunter's gloved hand turns a heavy brass air-hose angle-cock handle ninety degrees smoothly, shutting off compressed air before decoupling the thick black rubber brake hoses. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f12",
+        "label": "750V HOG cable disconnect & quiet AC battery dim",
+        "shots": [
+          26,
+          27
+        ],
+        "hook": false,
+        "secs": 22.0,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Sharp night industrial close-up between a locomotive and power car: a gloved technician smoothly twists and unlatches a thick heavy-duty insulated high-voltage power coupler cable under bright floodlights. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Calm atmospheric night interior shot inside an Indian AC 3-tier coach: cool ceiling overhead lighting dims gently down to soft serene battery-backup emergency lights while sleeping passengers rest peacefully undisturbed. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f13",
+        "label": "CBC steel coupler unlock & solo loco escape run",
+        "shots": [
+          28,
+          29
+        ],
+        "hook": false,
+        "secs": 22.7,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Razor-sharp mechanical night macro close-up of a heavy forged steel Center Buffer Coupler between two railway vehicles: the heavy steel operating rod lifts smoothly upward, unlocking the steel knuckle cleanly as a small green hand lamp waves nearby. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp ground-level side-on night shot at a well-lit Indian railway junction: a single unlettered crimson electric locomotive with no coaches behind it glides steadily left to right along a straight level empty escape loop track beneath glowing overhead wires, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f14",
+        "label": "Inch-by-inch creep approach & 3 AM locking jolt",
+        "shots": [
+          30,
+          31
+        ],
+        "hook": false,
+        "secs": 23.5,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Tense dramatic night macro side-angle shot at coupler height: a heavy unlettered red locomotive glides slowly left to right centimetre by centimetre toward the stationary steel coupler of a darkened rear passenger coach as a ground shunter signals calmly with a small green hand lamp. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Ultra-crisp night industrial macro close-up of two heavy forged steel railway coupler knuckles meeting smoothly and locking tightly shut with a solid authoritative metallic snap under warm golden yard lights. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f15",
+        "label": "Fresh air-hose hookup & Feed/Brake pipe cutaway",
+        "shots": [
+          32,
+          33
+        ],
+        "hook": false,
+        "secs": 19.6,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp night documentary close-up between the freshly joined rear locomotive and coach: gloved hands lock twin black braided air hoses firmly together and open the brass angle cocks cleanly. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean translucent engineering cutaway of coupled railway air hoses between a locomotive and coach: luminous cyan pressurized air flows steadily through the outer Feed Pipe while glowing amber pressurized air charges the inner Brake Pipe evenly down the coach floor. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f16",
+        "label": "Air compressor surge, cab drop & rear gauge sync",
+        "shots": [
+          34,
+          35,
+          36
+        ],
+        "hook": false,
+        "secs": 31.2,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean elongated undercarriage cutaway beneath a straight row of railway coaches: a continuous bright pressurized pulse of compressed air races smoothly down the twin steel brake pipes from the locomotive all the way to the twenty-fourth coach. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Realistic night documentary shot inside a softly lit Indian electric locomotive cab: a uniformed loco pilot eases the brass automatic brake handle gently back while watching twin crisp round pressure-gauge needles drop smoothly in unison. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Tight crisp night macro close-up inside a railway guard's cabin at the far rear of a train: the gleaming needle on a classic round steel air-brake pressure gauge swings steadily downward from five to four, confirming full air continuity down the entire train. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f17",
+        "label": "Valve safety check & 25-minute platform clock",
+        "shots": [
+          37,
+          38
+        ],
+        "hook": false,
+        "secs": 23.1,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean illuminated technical cutaway along a straight railway brake-pipe line: a brief glowing crimson blockage ring snaps smoothly open into a clear bright emerald pressurized flow bar across the entire length. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Atmospheric night close-up of a classic glowing round Indian railway station platform clock ticking calmly beside a freshly coupled spotless unlettered red passenger express ready to depart. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f18",
+        "label": "End-to-end consist flip & red LED tail lamp lock",
+        "shots": [
+          39,
+          40
+        ],
+        "hook": false,
+        "secs": 19.6,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Ultra-clean minimalist schematic animation on a dark glass table: the glowing emerald front marker and bright red tail marker smoothly swap ends along a stationary straight 24-coach train silhouette. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Atmospheric night documentary close-up at the rear end of a stationary unlettered red LHB coach: a uniformed railway technician slides a compact steel red-lens LED tail lamp cleanly onto the rear bracket and switches it on to a bright steady flashing red pulse. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f19",
+        "label": "Identical dual EOG coaches & yellow X rear wall",
+        "shots": [
+          41,
+          42
+        ],
+        "hook": false,
+        "secs": 21.2,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean sunlit architectural cutaway profile of an unlettered full-length red LHB train on a dark studio table: subtle glowing amber highlights illuminate the identical power-and-guard end cars positioned symmetrically at both the front and rear ends. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp evening documentary close-up of the spotless rear end of an unlettered red LHB guard coach showcasing its bold painted yellow diagonal cross and neat side cabin lookout window. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f20",
+        "label": "Guard walking end-to-end, standby loco & modern gleam",
+        "shots": [
+          43,
+          44,
+          45
+        ],
+        "hook": false,
+        "secs": 33.1,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Authentic cinematic night tracking shot along a calm mist-lit Indian railway platform: an anonymous uniformed railway guard in a crisp white uniform walks briskly alongside stationary sleeping red coaches carrying his sturdy black equipment case toward the new tail cabin. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp night exterior ground-level shot at the far end of an illuminated junction yard: a fresh standby unlettered red electric locomotive glides smoothly left to right along a straight level crossover track approaching a waiting passenger consist, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Sleek twilight documentary wide shot inside a modern clean Indian railway station: a spotless unlettered white-and-orange aerodynamic semi-high-speed trainset rests gleaming on polished steel rails beneath bright canopy LEDs, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f21",
+        "label": "Push-Pull dual locomotives & synchronized control",
+        "shots": [
+          46,
+          47
+        ],
+        "hook": false,
+        "secs": 20.0,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp wide sunlit side-on shot of a sleek modern Indian Push-Pull express gliding smoothly left to right across a straight level concrete viaduct: an unlettered crimson electric locomotive leads at the front while a matching unlettered locomotive trails seamlessly at the very back pushing in unison, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean translucent technical cutaway of a Push-Pull trainset: a crisp glowing emerald electronic control signal streams smoothly along the length of the roof spine from the leading locomotive directly to the trailing locomotive so both throttle in exact sync. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f22",
+        "label": "Pilot cab walk & Vande Bharat dual-nose cutaway",
+        "shots": [
+          48,
+          49
+        ],
+        "hook": false,
+        "secs": 20.4,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp sunlit documentary medium shot along a clean concrete Indian railway platform: an anonymous uniformed loco pilot in light-blue shirt carrying a small crew bag walks briskly beside a sleek train toward the opposite driver cabin. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean architectural translucent cutaway of a modern white semi-high-speed trainset on a studio display: identical illuminated futuristic driver cockpits glow cleanly inside both streamlined aerodynamic nose cones. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f23",
+        "label": "3-minute glass cockpit start & new bypass chord line",
+        "shots": [
+          50,
+          51
+        ],
+        "hook": false,
+        "secs": 22.0,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp sunlit documentary shot inside a futuristic clean Indian semi-high-speed train driver's cab: a uniformed loco pilot sits calmly into the ergonomic driver's seat, inserts the master control key smoothly, and illuminates the clean minimalist glass cockpit dials. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Sweeping elevated golden-hour architectural view of a brand-new gracefully curving double-track railway bypass chord line gliding cleanly around the outer edge of a dense city junction toward open green plains. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      },
+      {
+        "id": "f24",
+        "label": "Cozy night sleeper, sunrise express & viaduct finale",
+        "shots": [
+          52,
+          53,
+          54
+        ],
+        "hook": false,
+        "secs": 34.3,
+        "scenes": [
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Warm peaceful night interior shot inside a softly lit Indian sleeper coach bay: a relaxed passenger smiles faintly, pulls his soft quilt comfortably up to his shoulder, and rests peacefully against the window as the train begins gliding smoothly forward. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Breathtaking golden-sunrise wide ground-level side-on shot across misty green Indian countryside: a spotless unlettered crimson LHB passenger train with a single leading electric locomotive glides steadily left to right across a straight level track in warm amber dawn light, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          },
+          {
+            "secs": 8,
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Majestic sunlit wide architectural view of twin gleaming steel Indian railway tracks stretching smoothly across a long elevated concrete viaduct into golden morning mist, zero trains, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+          }
+        ]
+      }
+    ]
+  }
+}
