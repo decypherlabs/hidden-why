@@ -1,854 +1,855 @@
 {
-  "slug": "gk-65-flooded-track-25000v-train-no-shock",
-  "format": "long",
-  "brand": "hidden-why-hindi",
-  "build": "github",
-  "lang": "hi",
-  "words_in_edit": true,
-  "approved": true,
-  "paint_hold": true,
-  "review": "auto",
-  "voice_review": true,
-  "title": "बाढ़ के पानी में डूबी पटरी पर भी 25,000V ट्रेन को करंट क्यों नहीं लगता? 🚆",
-  "source": "Indian Railways (RDSO 25 kV AC OHE Porcelain & Silicone Shed Insulator Specs, Faraday Cage Coach Earthing Standards, Axle-Box Carbon Earthing Return Brushes, IRPWM 100mm Monsoon Flood Running Rules)",
-  "journey_score": 9.6,
-  "late_intro": true,
-  "playbook": {
-    "topic_type": "system",
-    "points": [
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1
-    ]
-  },
-  "music": {
-    "style": "documentary_curiosity",
-    "volume": 0.14
-  },
-  "thumbnail": {
-    "text": "25,000V + बाढ़ का पानी — *फिर भी ज़ीरो झटका!*",
-    "plane": "High-CTR 16:9 YouTube thumbnail (India only, HIGH-DRAMA MONSOON SPLIT MYSTERY — breaks left-uncle cloning): Left 55% dramatic monsoon exterior of an unlettered crimson Indian express splashing through flooded tracks in pouring rain with a glaring 25,000V electric-blue spark on the wet overhead wire & ribbed roof insulator circled in BOLD RED with a sharp red arrow; Right 45% warm glowing cutaway view straight through a bright coach window showing a completely dry, relaxed Indian passenger smiling calmly sipping steaming chai while rain pours outside. Top-left 55%: Line 1 huge white with thick black outline '25,000V + बाढ़ का पानी', Line 2 on bold yellow band huge black 'फिर भी ज़ीरो झटका!' with 'ज़ीरो झटका!' in bright red. High-contrast cinematic storm vs warm interior contrast, zero extra clutter or logos."
-  },
-  "sections": [
+ "slug": "gk-65-flooded-track-25000v-train-no-shock",
+ "format": "long",
+ "brand": "hidden-why-hindi",
+ "build": "github",
+ "lang": "hi",
+ "words_in_edit": true,
+ "approved": true,
+ "paint_hold": true,
+ "review": "auto",
+ "voice_review": true,
+ "title": "बाढ़ के पानी में डूबी पटरी पर भी 25,000V ट्रेन को करंट क्यों नहीं लगता? 🚆",
+ "source": "Indian Railways (RDSO 25 kV AC OHE Porcelain & Silicone Shed Insulator Specs, Faraday Cage Coach Earthing Standards, Axle-Box Carbon Earthing Return Brushes, IRPWM 100mm Monsoon Flood Running Rules)",
+ "journey_score": 9.6,
+ "late_intro": true,
+ "playbook": {
+  "topic_type": "system",
+  "points": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ "music": {
+  "style": "documentary_curiosity",
+  "volume": 0.14
+ },
+ "thumbnail": {
+  "text": "25,000V + बाढ़ का पानी — *फिर भी ज़ीरो झटका!*",
+  "plane": "High-CTR 16:9 YouTube thumbnail (India only, HIGH-DRAMA MONSOON SPLIT MYSTERY — breaks left-uncle cloning): Left 55% dramatic monsoon exterior of an unlettered crimson Indian express splashing through flooded tracks in pouring rain with a glaring 25,000V electric-blue spark on the wet overhead wire & ribbed roof insulator circled in BOLD RED with a sharp red arrow; Right 45% warm glowing cutaway view straight through a bright coach window showing a completely dry, relaxed Indian passenger smiling calmly sipping steaming chai while rain pours outside. Top-left 55%: Line 1 huge white with thick black outline '25,000V + बाढ़ का पानी', Line 2 on bold yellow band huge black 'फिर भी ज़ीरो झटका!' with 'ज़ीरो झटका!' in bright red. High-contrast cinematic storm vs warm interior contrast, zero extra clutter or logos."
+ },
+ "sections": [
+  {
+   "id": "cold_open",
+   "title": "Cold Open",
+   "card": null,
+   "shots": [
     {
-      "id": "cold_open",
-      "title": "Cold Open",
-      "card": null,
-      "shots": [
-        {
-          "vo": "घर के दो सौ बीस वोल्ट के स्विच को गीले हाथ से छू लें, तो ज़ोरदार झटका लग जाता है — लेकिन मुंबई और भारत की मूसलाधार बारिश में ट्रेन घुटनों तक बाढ़ के पानी में दौड़ती है।",
-          "prompt": "Dramatic monsoon rain pouring over a red Indian express splashing through flooded tracks.",
-          "move": "slow push in",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-          "caption": "25,000V + बाढ़ का पानी = फिर भी ज़ीरो झटका!"
-        },
-        {
-          "vo": "ठीक उस लोहे के डिब्बे के कुछ इंच ऊपर पच्चीस हज़ार वोल्ट का नंगा बिजली का तार बारिश में भीगता रहता है।",
-          "prompt": "Close-up of rain streaming over a gleaming 25,000V overhead catenary wire and pantograph with blue spark.",
-          "move": "slow push in",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-          "caption": "छत से कुछ इंच ऊपर 25,000V नंगा तार!"
-        },
-        {
-          "vo": "हैरानी की बात यह है कि पूरा डिब्बा लोहे का है, बाहर पानी भरा है और तार खुला है — फिर भी अंदर खिड़की से हाथ लगाकर बैठे हज़ारों यात्रियों को एक हल्का झटका भी क्यों नहीं लगता?",
-          "prompt": "Dry serene Indian passengers sipping tea inside a warm AC coach as monsoon rain lashes the window.",
-          "move": "slow pull back",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
-        },
-        {
-          "vo": "अगर घर की बिजली से सौ गुना ज़्यादा ताक़तवर यह करंट बारिश की धार से छत पर उतर जाए, तो पल भर में क्या होगा?",
-          "prompt": "Dramatic close-up of pouring monsoon rainwater streaming around roof ceramic ribbed insulators.",
-          "move": "slow push in",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
-        },
-        {
-          "vo": "लेकिन बारिश की एक बूँद भी उस पच्चीस हज़ार वोल्ट को छत तक नहीं ला पाती — क्योंकि ऊपर लगी हैं अजीब सी छतरी जैसी सिरेमिक प्लेटें।",
-          "prompt": "Sharp macro cutaway of umbrella-ribbed shed insulators breaking continuous water droplets cleanly.",
-          "move": "slow pan right",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-          "caption": "छतरी जैसे इंसुलेटर तोड़ते हैं पानी की धार!"
-        },
-        {
-          "vo": "और उससे भी बड़ा राज़ — बाढ़ का पानी पटरी से ठीक एक निश्चित मिलीमीटर ऊपर जाते ही पूरी रेलवे लाइन अपने आप लाल होकर बंद क्यों हो जाती है?",
-          "prompt": "Flooded railway track signal snapping red automatically as murky water rises above rail heads.",
-          "move": "slow push in",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-          "caption": "100 mm पानी पार = ट्रेनें तुरंत बंद!"
-        },
-        {
-          "vo": "आज अंदर से समझेंगे मॉनसून में पच्चीस हज़ार वोल्ट वाली ट्रेन के उन चार अदृश्य कवचों को जो बारिश और बाढ़ में भी हर यात्री को सुरक्षित रखते हैं।",
-          "prompt": "Heroic monsoon shot of unlettered red express cruising smoothly through silver rain under glowing sky.",
-          "move": "slow push in",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-          "caption": "बाढ़ में 25,000V ट्रेन का सुरक्षा विज्ञान"
-        }
-      ]
+     "vo": "घर के दो सौ बीस वोल्ट के स्विच को गीले हाथ से छू लें, तो ज़ोरदार झटका लग जाता है — लेकिन मुंबई और भारत की मूसलाधार बारिश में ट्रेन घुटनों तक बाढ़ के पानी में दौड़ती है।",
+     "prompt": "Dramatic monsoon rain pouring over a red Indian express splashing through flooded tracks.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "25,000V + बाढ़ का पानी = फिर भी ज़ीरो झटका!"
     },
     {
-      "id": "ch1",
-      "title": "पच्चीस हज़ार वोल्ट और बारिश का विरोधाभास",
-      "card": "अध्याय १ · पच्चीस हज़ार वोल्ट और बारिश का विरोधाभास",
-      "shots": [
-        {
-          "vo": "सबसे पहले इस ख़तरे के असली पैमाने को समझिए — आपके घर के सॉकेट में सिर्फ़ दो सौ बीस वोल्ट की बिजली आती है।",
-          "prompt": "Dramatic split contrast showing a tiny household spark beside a towering glowing 25kV railway catenary line.",
-          "move": "slow push in",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
-        },
-        {
-          "vo": "लेकिन भारतीय रेल के ऊपर लटकते तांबे के उस पतले तार में पच्चीस हज़ार वोल्ट का भयानक करंट दौड़ता है — यानी घर से सौ गुना ज़्यादा ताक़तवर।",
-          "prompt": "Crisp rainy close-up of gleaming 25,000V overhead traction wire strung tightly across heavy steel portals.",
-          "move": "slow pan right",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-          "caption": "घर की बिजली से 110 गुना ज़्यादा वोल्टेज!"
-        },
-        {
-          "vo": "और हम स्कूल से पढ़ते आए हैं कि पानी और लोहा — दोनों ही बिजली के सबसे अच्छे सुचालक हैं।",
-          "prompt": "Macro shot of rain droplets glistening across sleek riveted stainless-steel coach roof panels.",
-          "move": "slow push in",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
-        },
-        {
-          "vo": "जब मूसलाधार मॉनसून में ऊपर नंगा तार भीग रहा हो, नीचे पूरा डिब्बा लोहे का हो और पहिये बाढ़ के पानी में डूबे हों, तो यह किसी विशाल शॉर्ट-सर्किट जैसा लगता है।",
-          "prompt": "Dramatic monsoon exterior shot of an unlettered crimson train splashing steadily through shallow floodwater over rails.",
-          "move": "slow pull back",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
-        },
-        {
-          "vo": "फिर भी बारिश के बीच पैंटोग्राफ़ तार से रगड़कर नीली चिंगारियाँ छोड़ता रहता है, और ठीक दो फ़ीट नीचे यात्री आराम से चाय पीते हुए मोबाइल चार्ज करते हैं।",
-          "prompt": "Warm interior shot of calm Indian passengers relaxing inside a bright dry coach while rain streaks past the glass.",
-          "move": "slow pan right",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
-        },
-        {
-          "vo": "यह कोई संयोग नहीं — इसके पीछे इलेक्ट्रिकल इंजीनियरिंग के चार बेहद चतुर सुरक्षा नियम एक के ऊपर एक काम करते हैं।",
-          "prompt": "Clean architectural cutaway highlighting four glowing safety zones from roof wire down to grounded steel rails.",
-          "move": "slow push in",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-          "caption": "4-लेयर इलेक्ट्रिकल सुरक्षा कवच"
-        }
-      ]
+     "vo": "ठीक उस लोहे के डिब्बे के कुछ इंच ऊपर पच्चीस हज़ार वोल्ट का नंगा बिजली का तार बारिश में भीगता रहता है।",
+     "prompt": "Close-up of rain streaming over a gleaming 25,000V overhead catenary wire and pantograph with blue spark.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "छत से कुछ इंच ऊपर 25,000V नंगा तार!"
     },
     {
-      "id": "ch2",
-      "title": "छत पर लगे छतरी जैसे इंसुलेटर का कमाल",
-      "card": "अध्याय २ · छत पर लगे छतरी जैसे इंसुलेटर का कमाल",
-      "shots": [
-        {
-          "vo": "पहला कवच ठीक आपके सिर के ऊपर इंजन की छत पर लगा है — जहाँ पच्चीस हज़ार वोल्ट वाला पैंटोग्राफ़ लोहे की बॉडी से जुड़ता है।",
-          "prompt": "Crisp macro close-up on the roof of a rain-drenched Indian electric locomotive focusing on heavy brown ribbed insulators beneath the pantograph.",
-          "move": "slow push in",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-          "caption": "कवच 1: पैंटोग्राफ़ के नीचे सिरेमिक इंसुलेटर"
-        },
-        {
-          "vo": "अगर पैंटोग्राफ़ को सीधा इंजन की लोहे की छत पर कस दिया जाए, तो पूरा इंजन पहले ही सेकंड पच्चीस हज़ार वोल्ट से भर जाएगा।",
-          "prompt": "Clean cutaway showing intense glowing blue high-voltage halted abruptly at the insulator base.",
-          "move": "slow pan right",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
-        },
-        {
-          "vo": "इसलिए पैंटोग्राफ़ को हमेशा मोटे चीनी मिट्टी यानी पोर्सिलेन और सिलिकॉन रबर के ऊँचे इंसुलेटर खंभों के ऊपर खड़ा किया जाता है।",
-          "prompt": "Razor-sharp close-up of sculpted brown porcelain and grey silicone composite railway roof insulators gleaming in rain.",
-          "move": "slow push in",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
-        },
-        {
-          "vo": "लेकिन ध्यान से देखिए — ये इंसुलेटर सीधे चिकने पाइप जैसे नहीं होते, बल्कि इन पर एक के ऊपर एक कई गोल छतरियों जैसी तश्तरियाँ बनी होती हैं।",
-          "prompt": "Slow macro glide along the alternating wide umbrella-shaped ceramic sheds of a high-voltage roof insulator.",
-          "move": "slow push in",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-          "caption": "सीधे नहीं — छतरी जैसे क्यों बने होते हैं?"
-        },
-        {
-          "vo": "इंजीनियरिंग में इन्हें शेड इंसुलेटर कहते हैं — जब तेज़ बारिश पड़ती है, तो ऊपरी छतरी का किनारा पानी को नीचे सीधी धार बनने से तोड़ देता है।",
-          "prompt": "High-speed slow-motion macro cutaway of pouring rain breaking cleanly off umbrella insulator rims while underside troughs stay completely dry.",
-          "move": "slow pan right",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-          "caption": "नीचे का हिस्सा भारी बारिश में भी सूखा रहता है!"
-        },
-        {
-          "vo": "हर छतरी के नीचे का हिस्सा भारी तूफ़ान में भी बिल्कुल सूखा रहता है — जिससे पानी की लगातार लाइन नहीं बनती और करंट कभी छत पर उतर ही नहीं पाता।",
-          "prompt": "Clean translucent voltage-barrier diagram showing glowing blue 25kV stopped cleanly at the dry shaded ribs.",
-          "move": "slow pull back",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
-        }
-      ]
+     "vo": "हैरानी की बात यह है कि पूरा डिब्बा लोहे का है, बाहर पानी भरा है और तार खुला है — फिर भी अंदर खिड़की से हाथ लगाकर बैठे हज़ारों यात्रियों को एक हल्का झटका भी क्यों नहीं लगता?",
+     "prompt": "Dry serene Indian passengers sipping tea inside a warm AC coach as monsoon rain lashes the window.",
+     "move": "slow pull back",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
     },
     {
-      "id": "ch3",
-      "title": "फैराडे केज — लोहे का डिब्बा ही सबसे बड़ा कवच",
-      "card": "अध्याय ३ · फैराडे केज — लोहे का डिब्बा ही सबसे बड़ा कवच",
-      "shots": [
-        {
-          "vo": "अब मान लीजिए किसी भयानक आंधी में ऊपर का पच्चीस हज़ार वोल्ट वाला तार टूटकर सीधा ट्रेन की लोहे की छत पर ही गिर जाए — तो क्या अंदर बैठे सारे यात्री मारे जाएँगे?",
-          "prompt": "Dramatic stormy night cutaway showing a severed overhead catenary wire striking the top roof skin of a steel passenger coach.",
-          "move": "slow push in",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-          "caption": "अगर 25,000V तार सीधा छत पर गिर जाए तो?"
-        },
-        {
-          "vo": "जवाब सुनकर आप चौंक जाएँगे — अंदर बैठे यात्रियों को तब भी एक हल्का सा झटका तक नहीं लगेगा, जब तक वे बाहर ज़मीन को न छूएँ।",
-          "prompt": "Calm interior cutaway showing seated passengers completely untouched inside a glowing shielded metal shell.",
-          "move": "slow pull back",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-          "caption": "तब भी अंदर बैठे यात्री 100% सुरक्षित!"
-        },
-        {
-          "vo": "इसे भौतिकी का प्रसिद्ध फैराडे केज प्रभाव कहते हैं — बिजली हमेशा सबसे कम प्रतिरोध वाला बाहरी रास्ता चुनती है।",
-          "prompt": "Clean translucent architectural cutaway of an unlettered crimson LHB coach: glowing blue electrical currents race strictly around the outer stainless-steel skin straight down to the grounded rails while the cabin interior remains completely dark and zero-voltage.",
-          "move": "slow pan right",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-          "caption": "Faraday Cage: करंट सिर्फ़ बाहरी खोल पर बहता है!"
-        },
-        {
-          "vo": "पूरा एलएचबी डिब्बा स्टेनलेस स्टील का एक बंद पिंजरा है जो लोहे के पहियों के ज़रिये सीधे धरती की पटरियों से जुड़ा हुआ है।",
-          "prompt": "Close-up of solid steel wheelsets resting squarely on gleaming grounded steel rails.",
-          "move": "slow push in",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
-        },
-        {
-          "vo": "इसलिए अगर छत पर बिजली गिर भी जाए या तार टूटकर छू भी जाए, तो सारा करंट डिब्बे की बाहरी दीवार से फिसलकर मिलीसेकंड में ज़मीन में समा जाता है।",
-          "prompt": "Dramatic cutaway showing brilliant blue lightning strike dispersing seamlessly over the outer steel coach roof straight down through the wheels into the wet earth.",
-          "move": "slow push in",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
-        },
-        {
-          "vo": "अंदर बैठे यात्री और कोच की सीटें शून्य वोल्टेज के सुरक्षित बुलबुले के भीतर रहती हैं — और ठीक उसी सेकंड सबस्टेशन का सर्किट ब्रेकर बिजली काट देता है।",
-          "prompt": "High-voltage railway traction substation breaker snapping cleanly open cutting power in milliseconds.",
-          "move": "slow pan right",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-          "caption": "मिलीसेकंड में सबस्टेशन की बिजली ऑटो-कट!"
-        },
-        {
-          "vo": "और चूँकि पटरी पूरे रास्ते हज़ारों जगह ज़मीन से अर्थ की हुई होती है, इसलिए बाढ़ के पानी में डूबी पटरी का वोल्टेज भी शून्य रहता है।",
-          "prompt": "Rain-slicked sunlit close-up of heavy copper earthing straps bolting steel rails and masts firmly into wet earth.",
-          "move": "slow pull back",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-          "caption": "पटरी का वोल्टेज हमेशा ज़ीरो रहता है!"
-        }
-      ]
+     "vo": "अगर घर की बिजली से सौ गुना ज़्यादा ताक़तवर यह करंट बारिश की धार से छत पर उतर जाए, तो पल भर में क्या होगा?",
+     "prompt": "Dramatic close-up of pouring monsoon rainwater streaming around roof ceramic ribbed insulators.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
     },
     {
-      "id": "ch5",
-      "title": "सौ मिलीमीटर वाला बाढ़ का लाल नियम",
-      "card": "अध्याय ५ · सौ मिलीमीटर वाला बाढ़ का लाल नियम",
-      "shots": [
-        {
-          "vo": "अगर बाढ़ के पानी से करंट नहीं लगता, तो फिर मुंबई की भारी बारिश में कई बार लोकल और एक्सप्रेस ट्रेनें रोक क्यों दी जाती हैं?",
-          "prompt": "Dramatic monsoon wide shot of heavily flooded urban railway tracks shimmering beneath pouring rain as trains sit halted.",
-          "move": "slow push in",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-          "caption": "करंट नहीं लगता — फिर बाढ़ में ट्रेनें क्यों रुकती हैं?"
-        },
-        {
-          "vo": "इसका कारण करंट का झटका नहीं, बल्कि इंजन की ट्रैक्शन मोटर और सिग्नल प्रणाली का सबसे सख़्त सौ मिलीमीटर नियम है।",
-          "prompt": "Crisp macro cutaway measuring rising floodwater cleanly against the steel height of a railway rail head.",
-          "move": "slow push in",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-          "caption": "भारतीय रेल का 100 mm बाढ़ नियम!"
-        },
-        {
-          "vo": "जब बाढ़ का पानी पटरी के ऊपरी हिस्से से चार इंच यानी सौ मिलीमीटर तक रहता है, तब ट्रेनें दस से पंद्रह किलोमीटर प्रति घंटा की धीमी रफ़्तार पर सुरक्षित निकल सकती हैं।",
-          "prompt": "Atmospheric monsoon ground-level side-on shot of an unlettered crimson train creeping very slowly left to right through shallow water covering the rail tops, clean gentle water ripple, zero smoke.",
-          "move": "slow pan right",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-          "caption": "100 mm तक पानी = 10–15 km/h की सावधान चाल"
-        },
-        {
-          "vo": "लेकिन जैसे ही पानी सौ से एक सौ पचास मिलीमीटर पार करता है, दो बड़ी तकनीकी रुकावटें एक साथ खड़ी हो जाती हैं।",
-          "prompt": "Low mechanical cutaway beneath a locomotive showing heavy electric traction motors and cooling air vents hovering just centimetres above rising floodwater.",
-          "move": "slow push in",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
-        },
-        {
-          "vo": "पहली — पहियों के ठीक बीच में लगी भारी ट्रैक्शन मोटरों के हवा खींचने वाले वेंट में पानी घुसने का ख़तरा पैदा हो जाता है, जिससे मोटर तुरंत शॉर्ट हो सकती है।",
-          "prompt": "Close-up mechanical cutaway highlighting water splashing dangerously near undercarriage traction-motor blower intakes.",
-          "move": "slow pan right",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-          "caption": "ख़तरा 1: Traction Motor में पानी घुसने का डर!"
-        },
-        {
-          "vo": "दूसरी — दोनों पटरियों के बीच भरा गंदा पानी ट्रैक सर्किट को शॉर्ट कर देता है, जिससे सिग्नल अपने आप लाल होकर लॉक हो जाते हैं और पॉइंट मशीनें काम करना बंद कर देती हैं।",
-          "prompt": "Flooded railway trackside switch motor submerged in rainwater as nearby colour-light signal locks solid blazing red.",
-          "move": "slow pull back",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-          "caption": "ख़तरा 2: Track Circuit शॉर्ट = सारे सिग्नल लाल!"
-        },
-        {
-          "vo": "यानी करंट से नहीं, बल्कि मोटर और सिग्नल की सुरक्षा के लिए ही भारतीय रेल सौ मिलीमीटर से ऊपर पानी भरते ही तुरंत ट्रेनों को रोक देती है।",
-          "prompt": "Reassuring monsoon platform scene of stationary dry passenger trains waiting calmly under covered sheds while rain pours outside.",
-          "move": "slow push in",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
-        }
-      ]
+     "vo": "लेकिन बारिश की एक बूँद भी उस पच्चीस हज़ार वोल्ट को छत तक नहीं ला पाती — क्योंकि ऊपर लगी हैं अजीब सी छतरी जैसी सिरेमिक प्लेटें।",
+     "prompt": "Sharp macro cutaway of umbrella-ribbed shed insulators breaking continuous water droplets cleanly.",
+     "move": "slow pan right",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "छतरी जैसे इंसुलेटर तोड़ते हैं पानी की धार!"
     },
     {
-      "id": "ch6",
-      "title": "छत पर चढ़ने की एक गलती और दो मीटर दूर से मौत",
-      "card": "अध्याय ६ · छत पर चढ़ने की एक गलती और दो मीटर दूर से मौत",
-      "shots": [
-        {
-          "vo": "अंदर बैठना तो सौ प्रतिशत सुरक्षित है — लेकिन मानसून में एक ऐसी लापरवाही है जो बिना तार छुए भी जान ले लेती है।",
-          "prompt": "Dramatic stormy low-angle view looking up at gleaming 25,000V overhead catenary wires sizzling softly in heavy rain.",
-          "move": "slow push in",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-          "caption": "अंदर 100% सेफ़ — छत पर सीधी मौत!"
-        },
-        {
-          "vo": "बहुत से लोग सोचते हैं कि जब तक ऊपर के तार को हाथ से न छुओ, तब तक करंट नहीं लग सकता — लेकिन पच्चीस हज़ार वोल्ट के साथ यह नियम काम नहीं करता।",
-          "prompt": "Clean glowing high-voltage cutaway showing an invisible luminous blue electrical ionization halo extending wide around a 25kV wire.",
-          "move": "slow pan right",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
-        },
-        {
-          "vo": "बारिश और नमी भरी हवा में यह पच्चीस हज़ार वोल्ट का करंट हवा को चीरकर लगभग दो मीटर दूर से ही किसी इंसान के शरीर की तरफ़ छलांग लगा सकता है।",
-          "prompt": "Dramatic scientific cutaway of a brilliant blue high-voltage electric arc leaping across moist rainy air from an overhead 25kV conductor.",
-          "move": "slow push in",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-          "caption": "नमी में 2 मीटर दूर से खींच लेता है करंट!"
-        },
-        {
-          "vo": "इसीलिए रेलवे हर स्टेशन पर सख़्त चेतावनी देता है कि कभी भी ट्रेन की छत पर न चढ़ें, न ही सेल्फ़ी लें और न ही बारिश में छतरी ऊपर तार की तरफ़ उठाएँ।",
-          "prompt": "Crisp cautionary rainy platform shot of gleaming red coaches safely beneath distant overhead traction wires under covered station roof.",
-          "move": "slow pull back",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-          "caption": "छत पर चढ़ना और तार के पास छतरी उठाना जानलेवा!"
-        },
-        {
-          "vo": "जब तक आप डिब्बे के अंदर हैं, तब तक सिरेमिक इंसुलेटर, फैराडे केज और अर्थिंग ब्रश का यह तिहरा कवच आपको हर तूफ़ान में सुरक्षित रखता है।",
-          "prompt": "Clean architectural cutaway highlighting the complete glowing shield around a dry warm train gliding through monsoon rain.",
-          "move": "slow push in",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
-        }
-      ]
+     "vo": "और उससे भी बड़ा राज़ — बाढ़ का पानी पटरी से ठीक एक निश्चित मिलीमीटर ऊपर जाते ही पूरी रेलवे लाइन अपने आप लाल होकर बंद क्यों हो जाती है?",
+     "prompt": "Flooded railway track signal snapping red automatically as murky water rises above rail heads.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "100 mm पानी पार = ट्रेनें तुरंत बंद!"
     },
     {
-      "id": "outro",
-      "title": "Outro",
-      "card": null,
-      "shots": [
-        {
-          "vo": "तो अगली बार जब मूसलाधार बारिश में आपकी ट्रेन पानी से भरी पटरियों पर आराम से चल रही हो और ऊपर तार में नीली चिंगारी चमके, तो घबराइएगा मत।",
-          "prompt": "Atmospheric warm interior view inside a cozy monsoon Indian train coach as a smiling traveler watches raindrops race across the glass.",
-          "move": "slow pull back",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
-        },
-        {
-          "vo": "अंदर की वह शांति और सुरक्षा उन छतरी जैसे इंसुलेटर, स्टेनलेस स्टील के फैराडे केज और पहियों में छिपे कार्बन ब्रश के कमाल का नतीजा है।",
-          "prompt": "Majestic monsoon golden-break wide side-on shot of an unlettered crimson LHB express gliding smoothly across a rain-washed bridge as sunlight breaks through storm clouds.",
-          "move": "slow push in",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
-        },
-        {
-          "vo": "अगर आपको ये वीडियो पसंद आ रही है, तो चैनल को सब्सक्राइब करना न भूलें। इससे हमें ऐसी और वीडियो बनाने की प्रेरणा मिलती है।",
-          "prompt": "Serene post-rain sunset view of gleaming wet Indian railway double tracks reflecting glowing golden clouds.",
-          "move": "slow pull back",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-          "subscribe_ask": true
-        }
-      ]
+     "vo": "आज अंदर से समझेंगे मॉनसून में पच्चीस हज़ार वोल्ट वाली ट्रेन के उन चार अदृश्य कवचों को जो बारिश और बाढ़ में भी हर यात्री को सुरक्षित रखते हैं।",
+     "prompt": "Heroic monsoon shot of unlettered red express cruising smoothly through silver rain under glowing sky.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "बाढ़ में 25,000V ट्रेन का सुरक्षा विज्ञान"
     }
-  ],
-  "flow": {
-    "planned": true,
-    "clips": [
-      {
-        "id": "f01",
-        "label": "Monsoon flooded track splash & 25kV blue roof arc",
-        "shots": [
-          1,
-          2
-        ],
-        "hook": true,
-        "secs": 20.3,
-        "scenes": [
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Dramatic moody monsoon ground-level side-on shot across rain-lashed Indian tracks: heavy silver rain pours down as an unlettered crimson-red passenger train with a single leading electric locomotive glides smoothly left to right at steady slow speed across shallow flooded rails, throwing crisp low water sprays from the wheels, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Tight dramatic rainy close-up directly above an electric locomotive roof in heavy monsoon downpour: a sleek steel pantograph glides steadily beneath a glistening copper 25,000-volt overhead wire, flashing a brief crisp electric-blue contact spark through falling raindrops. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow steady cinematic documentary detail shot expanding the moment: Close-up of rain streaming over a gleaming 25,000V overhead catenary wire and pantograph with blue spark, rich authentic Indian Railways lighting and texture. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          }
-        ]
-      },
-      {
-        "id": "f02",
-        "label": "Dry cozy interior tea & rain-lashed roof insulators",
-        "shots": [
-          3,
-          4
-        ],
-        "hook": true,
-        "secs": 21.2,
-        "scenes": [
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Warm comforting interior documentary shot inside a bright dry Indian AC train coach during heavy monsoon rain: calm Indian passengers sip steaming cups of chai beside wide glass windows streaked with pouring raindrops outside. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Razor-sharp monsoon macro shot atop a wet Indian electric locomotive roof: heavy sheets of pouring rainwater cascade over tall sculpted brown ribbed porcelain insulators beneath the raised steel pantograph. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow steady cinematic documentary detail shot expanding the moment: Dramatic close-up of pouring monsoon rainwater streaming around roof ceramic ribbed insulators, rich authentic Indian Railways lighting and texture. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          }
-        ]
-      },
-      {
-        "id": "f03",
-        "label": "Umbrella shed insulator break, 100mm red lock & monsoon glide",
-        "shots": [
-          5,
-          6
-        ],
-        "hook": true,
-        "secs": 19.3,
-        "scenes": [
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. High-precision slow-motion scientific macro cutaway in pouring rain: water pours rapidly down the top surfaces of alternating wide umbrella-shaped ceramic insulator discs, dripping cleanly off each outer rim while the deep shaded undersides remain bone dry. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Dramatic monsoon ground-level shot beside flooded Indian railway tracks: rising murky rainwater laps over the steel rail heads as a tall trackside colour-light railway signal snaps abruptly from green to blazing crimson red. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow steady cinematic documentary detail shot expanding the moment: Flooded railway track signal snapping red automatically as murky water rises above rail heads, rich authentic Indian Railways lighting and texture. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          }
-        ]
-      },
-      {
-        "id": "f04",
-        "label": "Umbrella shed insulator break, 100mm red lock & monsoon glide (cont.)",
-        "shots": [
-          7
-        ],
-        "hook": true,
-        "secs": 9.8,
-        "scenes": [
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Heroic atmospheric monsoon wide exterior side-on shot across lush wet emerald Indian countryside: a spotless unlettered crimson LHB express with a single leading electric locomotive glides smoothly left to right across a straight rain-washed viaduct, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow steady cinematic documentary detail shot expanding the moment: Heroic monsoon shot of unlettered red express cruising smoothly through silver rain under glowing sky, rich authentic Indian Railways lighting and texture. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          }
-        ]
-      },
-      {
-        "id": "f05",
-        "label": "220V vs 25kV power & rain-slicked catenary portal",
-        "shots": [
-          8,
-          9
-        ],
-        "hook": false,
-        "secs": 17.7,
-        "scenes": [
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean high-contrast studio visual comparison: a tiny modest warm yellow electrical spark on the left contrasts sharply against an intense crackling brilliant blue high-voltage arc humming along a heavy overhead traction conductor on the right. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp moody monsoon low-angle architectural view looking upward at heavy gleaming copper overhead railway traction wires strung tautly across towering galvanized steel gantry portals under dark storm clouds. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          }
-        ]
-      },
-      {
-        "id": "f06",
-        "label": "Rain on stainless roof & shallow flood crossing",
-        "shots": [
-          10,
-          11
-        ],
-        "hook": false,
-        "secs": 17.7,
-        "scenes": [
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Tight sunlit-storm macro shot across the gleaming riveted stainless-steel roof of a modern Indian passenger coach: hundreds of bright silver raindrops bounce and bead swiftly across the curved wet metal skin. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Atmospheric monsoon exterior ground-level side-on shot on a straight urban Indian rail track: an unlettered blue-and-red passenger train with a single leading locomotive rolls steadily left to right through shallow rain-pooled water covering the concrete sleepers, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          }
-        ]
-      },
-      {
-        "id": "f07",
-        "label": "Calm mobile charging inside & 4-layer electric shield",
-        "shots": [
-          12,
-          13
-        ],
-        "hook": false,
-        "secs": 17.4,
-        "scenes": [
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Warm authentic documentary medium shot inside a dry softly lit Indian train coach during a rainstorm: a relaxed passenger plugs his phone cleanly into a bright wall socket beside the rain-streaked glass window. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Ultra-clean architectural translucent cutaway of a rain-drenched Indian train on a dark studio table: four distinct subtle glowing safety layers—roof ceramic insulators, steel outer shell, axle earthing brushes, and grounded steel rails—illuminate cleanly in sequence. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          }
-        ]
-      },
-      {
-        "id": "f08",
-        "label": "Pantograph ceramic pillar base & blocked voltage",
-        "shots": [
-          14,
-          15
-        ],
-        "hook": false,
-        "secs": 17.4,
-        "scenes": [
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp documentary close-up atop a gleaming Indian electric locomotive roof inside a clean depot: three thick heavy sculpted brown porcelain insulator columns bolt the steel pantograph frame high above the painted red metal roof. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean translucent engineering cutaway of a high-voltage roof mount: intense luminous blue 25,000-volt electrical energy flows freely down the steel pantograph arms and stops dead cold at the upper porcelain insulator flanges. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          }
-        ]
-      },
-      {
-        "id": "f09",
-        "label": "Sculpted porcelain vs silicone sheds in rain",
-        "shots": [
-          16,
-          17
-        ],
-        "hook": false,
-        "secs": 17.0,
-        "scenes": [
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Razor-sharp industrial macro shot gliding smoothly along a heavy alternating-rib composite silicone and porcelain high-voltage railway insulator glistening cleanly under crisp workshop light. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Tight high-detail side-profile macro shot of wide umbrella-like circular ceramic discs stacked cleanly along a vertical high-voltage railway roof insulator pillar as steady raindrops strike the top rims. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          }
-        ]
-      },
-      {
-        "id": "f10",
-        "label": "Broken water stream & dry shaded underside barrier",
-        "shots": [
-          18,
-          19
-        ],
-        "hook": false,
-        "secs": 19.9,
-        "scenes": [
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Ultra-crisp slow-motion rain macro cutaway on a sculpted shed insulator: falling rain streams break abruptly into separate falling droplets off every wide overhanging ceramic rim instead of forming one unbroken wet sheet. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean translucent high-voltage cutaway over ribbed ceramic sheds: crisp glowing blue voltage waves halt completely at the dry protected shadow zones tucked underneath every umbrella disc. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow steady cinematic documentary detail shot expanding the moment: Clean translucent voltage-barrier diagram showing glowing blue 25kV stopped cleanly at the dry shaded ribs, rich authentic Indian Railways lighting and texture. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          }
-        ]
-      },
-      {
-        "id": "f11",
-        "label": "Snapped 25kV wire hitting roof & calm untouched interior",
-        "shots": [
-          20,
-          21
-        ],
-        "hook": false,
-        "secs": 20.6,
-        "scenes": [
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Dramatic stormy technical cutaway above a rain-lashed railway coach: a snapped overhead traction wire touches down briefly onto the top stainless-steel roof with a sharp burst of bright electric-blue sparks. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Calm reassuring translucent interior shot inside a modern Indian LHB passenger coach: seated passengers read peacefully in warm cabin light completely unaffected as subtle bright blue charge lines stay strictly outside the outer steel shell. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow steady cinematic documentary detail shot expanding the moment: Calm interior cutaway showing seated passengers completely untouched inside a glowing shielded metal shell, rich authentic Indian Railways lighting and texture. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          }
-        ]
-      },
-      {
-        "id": "f12",
-        "label": "Faraday Cage outer-skin flow & grounded steel wheels",
-        "shots": [
-          22,
-          23
-        ],
-        "hook": false,
-        "secs": 15.1,
-        "scenes": [
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Stunning ultra-clean translucent architectural cutaway of an unlettered crimson LHB passenger coach: brilliant glowing blue electrical currents wrap strictly around the exterior stainless-steel roof and outer walls straight down through the bogies while the entire cabin interior stays completely calm and zero-voltage. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Razor-sharp low-angle monsoon macro shot at rail height: solid massive forged steel train wheels roll steadily left to right maintaining firm continuous metal-to-metal contact with wet gleaming steel rails. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          }
-        ]
-      },
-      {
-        "id": "f13",
-        "label": "Lightning dispersion & substation breaker millisecond trip",
-        "shots": [
-          24,
-          25
-        ],
-        "hook": false,
-        "secs": 19.9,
-        "scenes": [
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Dramatic stormy documentary cutaway over open monsoon plains: a bright electrical surge touches the roof of a grounded unlettered steel train and disperses smoothly over its outer metallic shell directly into the wet earth through the wheels. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp industrial close-up inside a gleaming modern Indian railway traction substation switchgear hall: a heavy automated high-voltage vacuum circuit breaker snaps cleanly open in a fraction of a second, instantly cutting overhead traction power. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow steady cinematic documentary detail shot expanding the moment: High-voltage railway traction substation breaker snapping cleanly open cutting power in milliseconds, rich authentic Indian Railways lighting and texture. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          }
-        ]
-      },
-      {
-        "id": "f14",
-        "label": "Flooded earthed rail, zero voltage",
-        "shots": [
-          26
-        ],
-        "hook": false,
-        "secs": 8.8,
-        "scenes": [
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Calm low-angle shot along an Indian double-track line standing in still monsoon floodwater up to the rail head: thick copper earth bonds run from the rails into the ground beside a steel mast, rain ripples the water and nothing sparks. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          }
-        ]
-      },
-      {
-        "id": "f15",
-        "label": "Flooded Mumbai-style yard & 100mm rail height gauge",
-        "shots": [
-          27,
-          28
-        ],
-        "hook": false,
-        "secs": 16.1,
-        "scenes": [
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Moody wide monsoon documentary shot overlooking a flooded Indian urban railway yard under steady silver rain: murky brown rainwater shimmers across submerged concrete sleepers as unlettered passenger trains wait calmly at platforms. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Razor-sharp engineering macro cutaway directly against a wet steel railway rail profile: clean rising translucent rainwater climbs gently up the steel web toward a bright crimson 100-millimetre threshold line right above the rail head. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          }
-        ]
-      },
-      {
-        "id": "f16",
-        "label": "Slow 10 km/h water crawl & low undercarriage traction motors",
-        "shots": [
-          29,
-          30
-        ],
-        "hook": false,
-        "secs": 19.0,
-        "scenes": [
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Atmospheric monsoon ground-level side-on shot on a straight flooded urban track: an unlettered crimson passenger train with a single leading locomotive glides very slowly left to right through shallow water just covering the rail tops, creating gentle low ripples, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Tight mechanical cutaway directly beneath a modern Indian electric locomotive bogie: massive heavy steel traction motors and downward cooling air ducts sit suspended just centimetres above rippling murky rainwater. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow steady cinematic documentary detail shot expanding the moment: Low mechanical cutaway beneath a locomotive showing heavy electric traction motors and cooling air vents hovering just centimetres above rising floodwater, rich authentic Indian Railways lighting and texture. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          }
-        ]
-      },
-      {
-        "id": "f17",
-        "label": "Motor intake danger, shorted switch lock & sheltered calm",
-        "shots": [
-          31,
-          32
-        ],
-        "hook": false,
-        "secs": 22.5,
-        "scenes": [
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. High-detail undercarriage cutaway beneath a locomotive bogie wading through deeper water: splashing droplets rise dangerously close to the open metallic cooling-blower louvers of a heavy traction motor. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Dramatic rainy ground-level shot at a flooded railway turnout: murky rainwater floods across a grey trackside point-motor box while the tall steel railway signal mast standing right beside it locks blazing crimson red. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow steady cinematic documentary detail shot expanding the moment: Flooded railway trackside switch motor submerged in rainwater as nearby colour-light signal locks solid blazing red, rich authentic Indian Railways lighting and texture. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          }
-        ]
-      },
-      {
-        "id": "f18",
-        "label": "Motor intake danger, shorted switch lock & sheltered calm (cont.)",
-        "shots": [
-          33
-        ],
-        "hook": false,
-        "secs": 9.5,
-        "scenes": [
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Reassuring monsoon documentary wide shot under a grand covered Indian railway station roof: spotless unlettered crimson passenger trains sit safely dry and brightly lit beside sheltered platforms while heavy rain sheets down outside. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow steady cinematic documentary detail shot expanding the moment: Reassuring monsoon platform scene of stationary dry passenger trains waiting calmly under covered sheds while rain pours outside, rich authentic Indian Railways lighting and texture. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          }
-        ]
-      },
-      {
-        "id": "f19",
-        "label": "Sizzling rainy 25kV wire & invisible 2-metre ionization halo",
-        "shots": [
-          34,
-          35
-        ],
-        "hook": false,
-        "secs": 19.6,
-        "scenes": [
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Moody stormy low-angle close-up looking directly up at a wet glistening 25,000-volt overhead copper railway traction wire trembling gently under pouring monsoon rain against dark grey clouds. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean high-contrast scientific cutaway around a live 25kV overhead railway conductor: a subtle shimmering translucent electric-blue high-voltage field aura radiates outward two full metres into moist rainy air. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow steady cinematic documentary detail shot expanding the moment: Clean glowing high-voltage cutaway showing an invisible luminous blue electrical ionization halo extending wide around a 25kV wire, rich authentic Indian Railways lighting and texture. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          }
-        ]
-      },
-      {
-        "id": "f20",
-        "label": "Moist-air electric arc, covered platform & triple shield",
-        "shots": [
-          36,
-          37
-        ],
-        "hook": false,
-        "secs": 21.5,
-        "scenes": [
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Dramatic crisp high-voltage laboratory-style cutaway in misty rainy air: a sharp jagged brilliant blue electrical arc leaps cleanly across open humid air from an overhead 25kV wire toward a grounded metal test rod below. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp rainy documentary wide shot along a spotless covered Indian railway platform: commuters stand calmly well back behind the yellow safety line beneath the protective steel roof canopy while distant overhead traction wires gleam in the rain. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow steady cinematic documentary detail shot expanding the moment: Crisp cautionary rainy platform shot of gleaming red coaches safely beneath distant overhead traction wires under covered station roof, rich authentic Indian Railways lighting and texture. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          }
-        ]
-      },
-      {
-        "id": "f21",
-        "label": "Moist-air electric arc, covered platform & triple shield (cont.)",
-        "shots": [
-          38
-        ],
-        "hook": false,
-        "secs": 9.2,
-        "scenes": [
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean architectural cutaway of a gleaming unlettered crimson train gliding through monsoon rain: subtle glowing emerald safety shields highlight the ceramic roof insulators, outer Faraday steel shell, and axle earthing brushes working together. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow steady cinematic documentary detail shot expanding the moment: Clean architectural cutaway highlighting the complete glowing shield around a dry warm train gliding through monsoon rain, rich authentic Indian Railways lighting and texture. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          }
-        ]
-      },
-      {
-        "id": "f22",
-        "label": "Cozy rainy window, post-storm bridge & wet sunset tracks",
-        "shots": [
-          39,
-          40
-        ],
-        "hook": false,
-        "secs": 18.6,
-        "scenes": [
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Warm cozy interior documentary shot inside a bright Indian AC train coach during evening rain: a calm smiling passenger gazes peacefully through rain-beaded window glass as glowing city twilight passes smoothly outside. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Breathtaking post-monsoon golden-break wide ground-level side-on shot across a long Indian railway river bridge: a spotless unlettered crimson LHB express with a single leading electric locomotive glides smoothly left to right across the rain-washed bridge as dramatic golden sunbeams pierce storm clouds, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow steady cinematic documentary detail shot expanding the moment: Majestic monsoon golden-break wide side-on shot of an unlettered crimson LHB express gliding smoothly across a rain-washed bridge as sunlight breaks through storm clouds, rich authentic Indian Railways lighting and texture. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          }
-        ]
-      },
-      {
-        "id": "f23",
-        "label": "Cozy rainy window, post-storm bridge & wet sunset tracks (cont.)",
-        "shots": [
-          41
-        ],
-        "hook": false,
-        "secs": 8.5,
-        "scenes": [
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Serene post-rain golden-sunset wide architectural view of twin gleaming rain-wet Indian railway steel tracks reflecting rich amber clouds stretching cleanly into the horizon, zero trains, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          }
-        ]
-      }
-    ]
+   ]
   },
-  "cut_note": "19 Dec 2026: return-current/earthing-brush section cut (repeats gk-47); earthed-rail line kept in ch3"
+  {
+   "id": "ch1",
+   "title": "पच्चीस हज़ार वोल्ट और बारिश का विरोधाभास",
+   "card": "अध्याय १ · पच्चीस हज़ार वोल्ट और बारिश का विरोधाभास",
+   "shots": [
+    {
+     "vo": "सबसे पहले इस ख़तरे के असली पैमाने को समझिए — आपके घर के सॉकेट में सिर्फ़ दो सौ बीस वोल्ट की बिजली आती है।",
+     "prompt": "Dramatic split contrast showing a tiny household spark beside a towering glowing 25kV railway catenary line.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    },
+    {
+     "vo": "लेकिन भारतीय रेल के ऊपर लटकते तांबे के उस पतले तार में पच्चीस हज़ार वोल्ट का भयानक करंट दौड़ता है — यानी घर से सौ गुना ज़्यादा ताक़तवर।",
+     "prompt": "Crisp rainy close-up of gleaming 25,000V overhead traction wire strung tightly across heavy steel portals.",
+     "move": "slow pan right",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "घर की बिजली से 110 गुना ज़्यादा वोल्टेज!"
+    },
+    {
+     "vo": "और हम स्कूल से पढ़ते आए हैं कि पानी और लोहा — दोनों ही बिजली के सबसे अच्छे सुचालक हैं।",
+     "prompt": "Macro shot of rain droplets glistening across sleek riveted stainless-steel coach roof panels.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    },
+    {
+     "vo": "जब मूसलाधार मॉनसून में ऊपर नंगा तार भीग रहा हो, नीचे पूरा डिब्बा लोहे का हो और पहिये बाढ़ के पानी में डूबे हों, तो यह किसी विशाल शॉर्ट-सर्किट जैसा लगता है।",
+     "prompt": "Dramatic monsoon exterior shot of an unlettered crimson train splashing steadily through shallow floodwater over rails.",
+     "move": "slow pull back",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    },
+    {
+     "vo": "फिर भी बारिश के बीच पैंटोग्राफ़ तार से रगड़कर नीली चिंगारियाँ छोड़ता रहता है, और ठीक दो फ़ीट नीचे यात्री आराम से चाय पीते हुए मोबाइल चार्ज करते हैं।",
+     "prompt": "Warm interior shot of calm Indian passengers relaxing inside a bright dry coach while rain streaks past the glass.",
+     "move": "slow pan right",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    },
+    {
+     "vo": "यह कोई संयोग नहीं — इसके पीछे इलेक्ट्रिकल इंजीनियरिंग के चार बेहद चतुर सुरक्षा नियम एक के ऊपर एक काम करते हैं।",
+     "prompt": "Clean architectural cutaway highlighting four glowing safety zones from roof wire down to grounded steel rails.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "4-लेयर इलेक्ट्रिकल सुरक्षा कवच"
+    }
+   ]
+  },
+  {
+   "id": "ch2",
+   "title": "छत पर लगे छतरी जैसे इंसुलेटर का कमाल",
+   "card": "अध्याय २ · छत पर लगे छतरी जैसे इंसुलेटर का कमाल",
+   "shots": [
+    {
+     "vo": "पहला कवच ठीक आपके सिर के ऊपर इंजन की छत पर लगा है — जहाँ पच्चीस हज़ार वोल्ट वाला पैंटोग्राफ़ लोहे की बॉडी से जुड़ता है।",
+     "prompt": "Crisp macro close-up on the roof of a rain-drenched Indian electric locomotive focusing on heavy brown ribbed insulators beneath the pantograph.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "कवच 1: पैंटोग्राफ़ के नीचे सिरेमिक इंसुलेटर"
+    },
+    {
+     "vo": "अगर पैंटोग्राफ़ को सीधा इंजन की लोहे की छत पर कस दिया जाए, तो पूरा इंजन पहले ही सेकंड पच्चीस हज़ार वोल्ट से भर जाएगा।",
+     "prompt": "Clean cutaway showing intense glowing blue high-voltage halted abruptly at the insulator base.",
+     "move": "slow pan right",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    },
+    {
+     "vo": "इसलिए पैंटोग्राफ़ को हमेशा मोटे चीनी मिट्टी यानी पोर्सिलेन और सिलिकॉन रबर के ऊँचे इंसुलेटर खंभों के ऊपर खड़ा किया जाता है।",
+     "prompt": "Razor-sharp close-up of sculpted brown porcelain and grey silicone composite railway roof insulators gleaming in rain.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    },
+    {
+     "vo": "लेकिन ध्यान से देखिए — ये इंसुलेटर सीधे चिकने पाइप जैसे नहीं होते, बल्कि इन पर एक के ऊपर एक कई गोल छतरियों जैसी तश्तरियाँ बनी होती हैं।",
+     "prompt": "Slow macro glide along the alternating wide umbrella-shaped ceramic sheds of a high-voltage roof insulator.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "सीधे नहीं — छतरी जैसे क्यों बने होते हैं?"
+    },
+    {
+     "vo": "इंजीनियरिंग में इन्हें शेड इंसुलेटर कहते हैं — जब तेज़ बारिश पड़ती है, तो ऊपरी छतरी का किनारा पानी को नीचे सीधी धार बनने से तोड़ देता है।",
+     "prompt": "High-speed slow-motion macro cutaway of pouring rain breaking cleanly off umbrella insulator rims while underside troughs stay completely dry.",
+     "move": "slow pan right",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "नीचे का हिस्सा भारी बारिश में भी सूखा रहता है!"
+    },
+    {
+     "vo": "हर छतरी के नीचे का हिस्सा भारी तूफ़ान में भी बिल्कुल सूखा रहता है — जिससे पानी की लगातार लाइन नहीं बनती और करंट कभी छत पर उतर ही नहीं पाता।",
+     "prompt": "Clean translucent voltage-barrier diagram showing glowing blue 25kV stopped cleanly at the dry shaded ribs.",
+     "move": "slow pull back",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    }
+   ]
+  },
+  {
+   "id": "ch3",
+   "title": "फैराडे केज — लोहे का डिब्बा ही सबसे बड़ा कवच",
+   "card": "अध्याय ३ · फैराडे केज — लोहे का डिब्बा ही सबसे बड़ा कवच",
+   "shots": [
+    {
+     "vo": "अब मान लीजिए किसी भयानक आंधी में ऊपर का पच्चीस हज़ार वोल्ट वाला तार टूटकर सीधा ट्रेन की लोहे की छत पर ही गिर जाए — तो क्या अंदर बैठे सारे यात्री मारे जाएँगे?",
+     "prompt": "Dramatic stormy night cutaway showing a severed overhead catenary wire striking the top roof skin of a steel passenger coach.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "अगर 25,000V तार सीधा छत पर गिर जाए तो?"
+    },
+    {
+     "vo": "जवाब सुनकर आप चौंक जाएँगे — अंदर बैठे यात्रियों को तब भी एक हल्का सा झटका तक नहीं लगेगा, जब तक वे बाहर ज़मीन को न छूएँ।",
+     "prompt": "Calm interior cutaway showing seated passengers completely untouched inside a glowing shielded metal shell.",
+     "move": "slow pull back",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "तब भी अंदर बैठे यात्री 100% सुरक्षित!"
+    },
+    {
+     "vo": "इसे भौतिकी का प्रसिद्ध फैराडे केज प्रभाव कहते हैं — बिजली हमेशा सबसे कम प्रतिरोध वाला बाहरी रास्ता चुनती है।",
+     "prompt": "Clean translucent architectural cutaway of an unlettered crimson LHB coach: glowing blue electrical currents race strictly around the outer stainless-steel skin straight down to the grounded rails while the cabin interior remains completely dark and zero-voltage.",
+     "move": "slow pan right",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "Faraday Cage: करंट सिर्फ़ बाहरी खोल पर बहता है!"
+    },
+    {
+     "vo": "पूरा एलएचबी डिब्बा स्टेनलेस स्टील का एक बंद पिंजरा है जो लोहे के पहियों के ज़रिये सीधे धरती की पटरियों से जुड़ा हुआ है।",
+     "prompt": "Close-up of solid steel wheelsets resting squarely on gleaming grounded steel rails.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    },
+    {
+     "vo": "इसलिए अगर छत पर बिजली गिर भी जाए या तार टूटकर छू भी जाए, तो सारा करंट डिब्बे की बाहरी दीवार से फिसलकर मिलीसेकंड में ज़मीन में समा जाता है।",
+     "prompt": "Dramatic cutaway showing brilliant blue lightning strike dispersing seamlessly over the outer steel coach roof straight down through the wheels into the wet earth.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    },
+    {
+     "vo": "अंदर बैठे यात्री और कोच की सीटें शून्य वोल्टेज के सुरक्षित बुलबुले के भीतर रहती हैं — और ठीक उसी सेकंड सबस्टेशन का सर्किट ब्रेकर बिजली काट देता है।",
+     "prompt": "High-voltage railway traction substation breaker snapping cleanly open cutting power in milliseconds.",
+     "move": "slow pan right",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "मिलीसेकंड में सबस्टेशन की बिजली ऑटो-कट!"
+    },
+    {
+     "vo": "और चूँकि पटरी पूरे रास्ते हज़ारों जगह ज़मीन से अर्थ की हुई होती है, इसलिए बाढ़ के पानी में डूबी पटरी का वोल्टेज भी शून्य रहता है।",
+     "prompt": "Rain-slicked sunlit close-up of heavy copper earthing straps bolting steel rails and masts firmly into wet earth.",
+     "move": "slow pull back",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "पटरी का वोल्टेज हमेशा ज़ीरो रहता है!"
+    }
+   ]
+  },
+  {
+   "id": "ch5",
+   "title": "सौ मिलीमीटर वाला बाढ़ का लाल नियम",
+   "card": "अध्याय ५ · सौ मिलीमीटर वाला बाढ़ का लाल नियम",
+   "shots": [
+    {
+     "vo": "अगर बाढ़ के पानी से करंट नहीं लगता, तो फिर मुंबई की भारी बारिश में कई बार लोकल और एक्सप्रेस ट्रेनें रोक क्यों दी जाती हैं?",
+     "prompt": "Dramatic monsoon wide shot of heavily flooded urban railway tracks shimmering beneath pouring rain as trains sit halted.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "करंट नहीं लगता — फिर बाढ़ में ट्रेनें क्यों रुकती हैं?"
+    },
+    {
+     "vo": "इसका कारण करंट का झटका नहीं, बल्कि इंजन की ट्रैक्शन मोटर और सिग्नल प्रणाली का सबसे सख़्त सौ मिलीमीटर नियम है।",
+     "prompt": "Crisp macro cutaway measuring rising floodwater cleanly against the steel height of a railway rail head.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "भारतीय रेल का 100 mm बाढ़ नियम!"
+    },
+    {
+     "vo": "जब बाढ़ का पानी पटरी के ऊपरी हिस्से से चार इंच यानी सौ मिलीमीटर तक रहता है, तब ट्रेनें दस से पंद्रह किलोमीटर प्रति घंटा की धीमी रफ़्तार पर सुरक्षित निकल सकती हैं।",
+     "prompt": "Atmospheric monsoon ground-level side-on shot of an unlettered crimson train creeping very slowly left to right through shallow water covering the rail tops, clean gentle water ripple, zero smoke.",
+     "move": "slow pan right",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "100 mm तक पानी = 10–15 km/h की सावधान चाल"
+    },
+    {
+     "vo": "लेकिन जैसे ही पानी सौ से एक सौ पचास मिलीमीटर पार करता है, दो बड़ी तकनीकी रुकावटें एक साथ खड़ी हो जाती हैं।",
+     "prompt": "Low mechanical cutaway beneath a locomotive showing heavy electric traction motors and cooling air vents hovering just centimetres above rising floodwater.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    },
+    {
+     "vo": "पहली — पहियों के ठीक बीच में लगी भारी ट्रैक्शन मोटरों के हवा खींचने वाले वेंट में पानी घुसने का ख़तरा पैदा हो जाता है, जिससे मोटर तुरंत शॉर्ट हो सकती है।",
+     "prompt": "Close-up mechanical cutaway highlighting water splashing dangerously near undercarriage traction-motor blower intakes.",
+     "move": "slow pan right",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "ख़तरा 1: Traction Motor में पानी घुसने का डर!"
+    },
+    {
+     "vo": "दूसरी — दोनों पटरियों के बीच भरा गंदा पानी ट्रैक सर्किट को शॉर्ट कर देता है, जिससे सिग्नल अपने आप लाल होकर लॉक हो जाते हैं और पॉइंट मशीनें काम करना बंद कर देती हैं।",
+     "prompt": "Flooded railway trackside switch motor submerged in rainwater as nearby colour-light signal locks solid blazing red.",
+     "move": "slow pull back",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "ख़तरा 2: Track Circuit शॉर्ट = सारे सिग्नल लाल!"
+    },
+    {
+     "vo": "यानी करंट से नहीं, बल्कि मोटर और सिग्नल की सुरक्षा के लिए ही भारतीय रेल सौ मिलीमीटर से ऊपर पानी भरते ही तुरंत ट्रेनों को रोक देती है।",
+     "prompt": "Reassuring monsoon platform scene of stationary dry passenger trains waiting calmly under covered sheds while rain pours outside.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    }
+   ]
+  },
+  {
+   "id": "ch6",
+   "title": "छत पर चढ़ने की एक गलती और दो मीटर दूर से मौत",
+   "card": "अध्याय ६ · छत पर चढ़ने की एक गलती और दो मीटर दूर से मौत",
+   "shots": [
+    {
+     "vo": "अंदर बैठना तो सौ प्रतिशत सुरक्षित है — लेकिन मानसून में एक ऐसी लापरवाही है जो बिना तार छुए भी जान ले लेती है।",
+     "prompt": "Dramatic stormy low-angle view looking up at gleaming 25,000V overhead catenary wires sizzling softly in heavy rain.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "अंदर 100% सेफ़ — छत पर सीधी मौत!"
+    },
+    {
+     "vo": "बहुत से लोग सोचते हैं कि जब तक ऊपर के तार को हाथ से न छुओ, तब तक करंट नहीं लग सकता — लेकिन पच्चीस हज़ार वोल्ट के साथ यह नियम काम नहीं करता।",
+     "prompt": "Clean glowing high-voltage cutaway showing an invisible luminous blue electrical ionization halo extending wide around a 25kV wire.",
+     "move": "slow pan right",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    },
+    {
+     "vo": "बारिश और नमी भरी हवा में यह पच्चीस हज़ार वोल्ट का करंट हवा को चीरकर लगभग दो मीटर दूर से ही किसी इंसान के शरीर की तरफ़ छलांग लगा सकता है।",
+     "prompt": "Dramatic scientific cutaway of a brilliant blue high-voltage electric arc leaping across moist rainy air from an overhead 25kV conductor.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "नमी में 2 मीटर दूर से खींच लेता है करंट!"
+    },
+    {
+     "vo": "इसीलिए रेलवे हर स्टेशन पर सख़्त चेतावनी देता है कि कभी भी ट्रेन की छत पर न चढ़ें, न ही सेल्फ़ी लें और न ही बारिश में छतरी ऊपर तार की तरफ़ उठाएँ।",
+     "prompt": "Crisp cautionary rainy platform shot of gleaming red coaches safely beneath distant overhead traction wires under covered station roof.",
+     "move": "slow pull back",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "छत पर चढ़ना और तार के पास छतरी उठाना जानलेवा!"
+    },
+    {
+     "vo": "जब तक आप डिब्बे के अंदर हैं, तब तक सिरेमिक इंसुलेटर, फैराडे केज और अर्थिंग ब्रश का यह तिहरा कवच आपको हर तूफ़ान में सुरक्षित रखता है।",
+     "prompt": "Clean architectural cutaway highlighting the complete glowing shield around a dry warm train gliding through monsoon rain.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "title": "Outro",
+   "card": null,
+   "shots": [
+    {
+     "vo": "तो अगली बार जब मूसलाधार बारिश में आपकी ट्रेन पानी से भरी पटरियों पर आराम से चल रही हो और ऊपर तार में नीली चिंगारी चमके, तो घबराइएगा मत।",
+     "prompt": "Atmospheric warm interior view inside a cozy monsoon Indian train coach as a smiling traveler watches raindrops race across the glass.",
+     "move": "slow pull back",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    },
+    {
+     "vo": "अंदर की वह शांति और सुरक्षा उन छतरी जैसे इंसुलेटर, स्टेनलेस स्टील के फैराडे केज और पहियों में छिपे कार्बन ब्रश के कमाल का नतीजा है।",
+     "prompt": "Majestic monsoon golden-break wide side-on shot of an unlettered crimson LHB express gliding smoothly across a rain-washed bridge as sunlight breaks through storm clouds.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    },
+    {
+     "vo": "अगर आपको ये वीडियो पसंद आ रही है, तो चैनल को सब्सक्राइब करना न भूलें। इससे हमें ऐसी और वीडियो बनाने की प्रेरणा मिलती है।",
+     "prompt": "Serene post-rain sunset view of gleaming wet Indian railway double tracks reflecting glowing golden clouds.",
+     "move": "slow pull back",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "subscribe_ask": true
+    }
+   ]
+  }
+ ],
+ "flow": {
+  "planned": true,
+  "clips": [
+   {
+    "id": "f01",
+    "label": "Monsoon flooded track splash & 25kV blue roof arc",
+    "shots": [
+     1,
+     2
+    ],
+    "hook": true,
+    "secs": 20.3,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Dramatic moody monsoon ground-level side-on shot across rain-lashed Indian tracks: heavy silver rain pours down as an unlettered crimson-red passenger train with a single leading electric locomotive glides smoothly left to right at steady slow speed across shallow flooded rails, throwing crisp low water sprays from the wheels, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Tight dramatic rainy close-up directly above an electric locomotive roof in heavy monsoon downpour: a sleek steel pantograph glides steadily beneath a glistening copper 25,000-volt overhead wire, flashing a brief crisp electric-blue contact spark through falling raindrops. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow steady cinematic documentary detail shot expanding the moment: Close-up of rain streaming over a gleaming 25,000V overhead catenary wire and pantograph with blue spark, rich authentic Indian Railways lighting and texture. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f02",
+    "label": "Dry cozy interior tea & rain-lashed roof insulators",
+    "shots": [
+     3,
+     4
+    ],
+    "hook": true,
+    "secs": 21.2,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Warm comforting interior documentary shot inside a bright dry Indian AC train coach during heavy monsoon rain: calm Indian passengers sip steaming cups of chai beside wide glass windows streaked with pouring raindrops outside. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Razor-sharp monsoon macro shot atop a wet Indian electric locomotive roof: heavy sheets of pouring rainwater cascade over tall sculpted brown ribbed porcelain insulators beneath the raised steel pantograph. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow steady cinematic documentary detail shot expanding the moment: Dramatic close-up of pouring monsoon rainwater streaming around roof ceramic ribbed insulators, rich authentic Indian Railways lighting and texture. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f03",
+    "label": "Umbrella shed insulator break, 100mm red lock & monsoon glide",
+    "shots": [
+     5,
+     6
+    ],
+    "hook": true,
+    "secs": 19.3,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. High-precision slow-motion scientific macro cutaway in pouring rain: water pours rapidly down the top surfaces of alternating wide umbrella-shaped ceramic insulator discs, dripping cleanly off each outer rim while the deep shaded undersides remain bone dry. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Dramatic monsoon ground-level shot beside flooded Indian railway tracks: rising murky rainwater laps over the steel rail heads as a tall trackside colour-light railway signal snaps abruptly from green to blazing crimson red. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow steady cinematic documentary detail shot expanding the moment: Flooded railway track signal snapping red automatically as murky water rises above rail heads, rich authentic Indian Railways lighting and texture. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f04",
+    "label": "Umbrella shed insulator break, 100mm red lock & monsoon glide (cont.)",
+    "shots": [
+     7
+    ],
+    "hook": true,
+    "secs": 9.8,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Heroic atmospheric monsoon wide exterior side-on shot across lush wet emerald Indian countryside: a spotless unlettered crimson LHB express with a single leading electric locomotive glides smoothly left to right across a straight rain-washed viaduct, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow steady cinematic documentary detail shot expanding the moment: Heroic monsoon shot of unlettered red express cruising smoothly through silver rain under glowing sky, rich authentic Indian Railways lighting and texture. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f05",
+    "label": "220V vs 25kV power & rain-slicked catenary portal",
+    "shots": [
+     8,
+     9
+    ],
+    "hook": false,
+    "secs": 17.7,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean high-contrast studio visual comparison: a tiny modest warm yellow electrical spark on the left contrasts sharply against an intense crackling brilliant blue high-voltage arc humming along a heavy overhead traction conductor on the right. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp moody monsoon low-angle architectural view looking upward at heavy gleaming copper overhead railway traction wires strung tautly across towering galvanized steel gantry portals under dark storm clouds. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f06",
+    "label": "Rain on stainless roof & shallow flood crossing",
+    "shots": [
+     10,
+     11
+    ],
+    "hook": false,
+    "secs": 17.7,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Tight sunlit-storm macro shot across the gleaming riveted stainless-steel roof of a modern Indian passenger coach: hundreds of bright silver raindrops bounce and bead swiftly across the curved wet metal skin. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Atmospheric monsoon exterior ground-level side-on shot on a straight urban Indian rail track: an unlettered blue-and-red passenger train with a single leading locomotive rolls steadily left to right through shallow rain-pooled water covering the concrete sleepers, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f07",
+    "label": "Calm mobile charging inside & 4-layer electric shield",
+    "shots": [
+     12,
+     13
+    ],
+    "hook": false,
+    "secs": 17.4,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Warm authentic documentary medium shot inside a dry softly lit Indian train coach during a rainstorm: a relaxed passenger plugs his phone cleanly into a bright wall socket beside the rain-streaked glass window. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Ultra-clean architectural translucent cutaway of a rain-drenched Indian train on a dark studio table: four distinct subtle glowing safety layers—roof ceramic insulators, steel outer shell, axle earthing brushes, and grounded steel rails—illuminate cleanly in sequence. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f08",
+    "label": "Pantograph ceramic pillar base & blocked voltage",
+    "shots": [
+     14,
+     15
+    ],
+    "hook": false,
+    "secs": 17.4,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp documentary close-up atop a gleaming Indian electric locomotive roof inside a clean depot: three thick heavy sculpted brown porcelain insulator columns bolt the steel pantograph frame high above the painted red metal roof. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean translucent engineering cutaway of a high-voltage roof mount: intense luminous blue 25,000-volt electrical energy flows freely down the steel pantograph arms and stops dead cold at the upper porcelain insulator flanges. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f09",
+    "label": "Sculpted porcelain vs silicone sheds in rain",
+    "shots": [
+     16,
+     17
+    ],
+    "hook": false,
+    "secs": 17.0,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Razor-sharp industrial macro shot gliding smoothly along a heavy alternating-rib composite silicone and porcelain high-voltage railway insulator glistening cleanly under crisp workshop light. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Tight high-detail side-profile macro shot of wide umbrella-like circular ceramic discs stacked cleanly along a vertical high-voltage railway roof insulator pillar as steady raindrops strike the top rims. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f10",
+    "label": "Broken water stream & dry shaded underside barrier",
+    "shots": [
+     18,
+     19
+    ],
+    "hook": false,
+    "secs": 19.9,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Ultra-crisp slow-motion rain macro cutaway on a sculpted shed insulator: falling rain streams break abruptly into separate falling droplets off every wide overhanging ceramic rim instead of forming one unbroken wet sheet. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean translucent high-voltage cutaway over ribbed ceramic sheds: crisp glowing blue voltage waves halt completely at the dry protected shadow zones tucked underneath every umbrella disc. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow steady cinematic documentary detail shot expanding the moment: Clean translucent voltage-barrier diagram showing glowing blue 25kV stopped cleanly at the dry shaded ribs, rich authentic Indian Railways lighting and texture. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f11",
+    "label": "Snapped 25kV wire hitting roof & calm untouched interior",
+    "shots": [
+     20,
+     21
+    ],
+    "hook": false,
+    "secs": 20.6,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Dramatic stormy technical cutaway above a rain-lashed railway coach: a snapped overhead traction wire touches down briefly onto the top stainless-steel roof with a sharp burst of bright electric-blue sparks. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Calm reassuring translucent interior shot inside a modern Indian LHB passenger coach: seated passengers read peacefully in warm cabin light completely unaffected as subtle bright blue charge lines stay strictly outside the outer steel shell. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow steady cinematic documentary detail shot expanding the moment: Calm interior cutaway showing seated passengers completely untouched inside a glowing shielded metal shell, rich authentic Indian Railways lighting and texture. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f12",
+    "label": "Faraday Cage outer-skin flow & grounded steel wheels",
+    "shots": [
+     22,
+     23
+    ],
+    "hook": false,
+    "secs": 15.1,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Stunning ultra-clean translucent architectural cutaway of an unlettered crimson LHB passenger coach: brilliant glowing blue electrical currents wrap strictly around the exterior stainless-steel roof and outer walls straight down through the bogies while the entire cabin interior stays completely calm and zero-voltage. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Razor-sharp low-angle monsoon macro shot at rail height: solid massive forged steel train wheels roll steadily left to right maintaining firm continuous metal-to-metal contact with wet gleaming steel rails. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f13",
+    "label": "Lightning dispersion & substation breaker millisecond trip",
+    "shots": [
+     24,
+     25
+    ],
+    "hook": false,
+    "secs": 19.9,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Dramatic stormy documentary cutaway over open monsoon plains: a bright electrical surge touches the roof of a grounded unlettered steel train and disperses smoothly over its outer metallic shell directly into the wet earth through the wheels. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp industrial close-up inside a gleaming modern Indian railway traction substation switchgear hall: a heavy automated high-voltage vacuum circuit breaker snaps cleanly open in a fraction of a second, instantly cutting overhead traction power. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow steady cinematic documentary detail shot expanding the moment: High-voltage railway traction substation breaker snapping cleanly open cutting power in milliseconds, rich authentic Indian Railways lighting and texture. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f14",
+    "label": "Flooded earthed rail, zero voltage",
+    "shots": [
+     26
+    ],
+    "hook": false,
+    "secs": 8.8,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Calm low-angle shot along an Indian double-track line standing in still monsoon floodwater up to the rail head: thick copper earth bonds run from the rails into the ground beside a steel mast, rain ripples the water and nothing sparks. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f15",
+    "label": "Flooded Mumbai-style yard & 100mm rail height gauge",
+    "shots": [
+     27,
+     28
+    ],
+    "hook": false,
+    "secs": 16.1,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Moody wide monsoon documentary shot overlooking a flooded Indian urban railway yard under steady silver rain: murky brown rainwater shimmers across submerged concrete sleepers as unlettered passenger trains wait calmly at platforms. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Razor-sharp engineering macro cutaway directly against a wet steel railway rail profile: clean rising translucent rainwater climbs gently up the steel web toward a bright crimson 100-millimetre threshold line right above the rail head. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f16",
+    "label": "Slow 10 km/h water crawl & low undercarriage traction motors",
+    "shots": [
+     29,
+     30
+    ],
+    "hook": false,
+    "secs": 19.0,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Atmospheric monsoon ground-level side-on shot on a straight flooded urban track: an unlettered crimson passenger train with a single leading locomotive glides very slowly left to right through shallow water just covering the rail tops, creating gentle low ripples, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Tight mechanical cutaway directly beneath a modern Indian electric locomotive bogie: massive heavy steel traction motors and downward cooling air ducts sit suspended just centimetres above rippling murky rainwater. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow steady cinematic documentary detail shot expanding the moment: Low mechanical cutaway beneath a locomotive showing heavy electric traction motors and cooling air vents hovering just centimetres above rising floodwater, rich authentic Indian Railways lighting and texture. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f17",
+    "label": "Motor intake danger, shorted switch lock & sheltered calm",
+    "shots": [
+     31,
+     32
+    ],
+    "hook": false,
+    "secs": 22.5,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. High-detail undercarriage cutaway beneath a locomotive bogie wading through deeper water: splashing droplets rise dangerously close to the open metallic cooling-blower louvers of a heavy traction motor. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Dramatic rainy ground-level shot at a flooded railway turnout: murky rainwater floods across a grey trackside point-motor box while the tall steel railway signal mast standing right beside it locks blazing crimson red. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow steady cinematic documentary detail shot expanding the moment: Flooded railway trackside switch motor submerged in rainwater as nearby colour-light signal locks solid blazing red, rich authentic Indian Railways lighting and texture. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f18",
+    "label": "Motor intake danger, shorted switch lock & sheltered calm (cont.)",
+    "shots": [
+     33
+    ],
+    "hook": false,
+    "secs": 9.5,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Reassuring monsoon documentary wide shot under a grand covered Indian railway station roof: spotless unlettered crimson passenger trains sit safely dry and brightly lit beside sheltered platforms while heavy rain sheets down outside. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow steady cinematic documentary detail shot expanding the moment: Reassuring monsoon platform scene of stationary dry passenger trains waiting calmly under covered sheds while rain pours outside, rich authentic Indian Railways lighting and texture. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f19",
+    "label": "Sizzling rainy 25kV wire & invisible 2-metre ionization halo",
+    "shots": [
+     34,
+     35
+    ],
+    "hook": false,
+    "secs": 19.6,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Moody stormy low-angle close-up looking directly up at a wet glistening 25,000-volt overhead copper railway traction wire trembling gently under pouring monsoon rain against dark grey clouds. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean high-contrast scientific cutaway around a live 25kV overhead railway conductor: a subtle shimmering translucent electric-blue high-voltage field aura radiates outward two full metres into moist rainy air. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow steady cinematic documentary detail shot expanding the moment: Clean glowing high-voltage cutaway showing an invisible luminous blue electrical ionization halo extending wide around a 25kV wire, rich authentic Indian Railways lighting and texture. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f20",
+    "label": "Moist-air electric arc, covered platform & triple shield",
+    "shots": [
+     36,
+     37
+    ],
+    "hook": false,
+    "secs": 21.5,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Dramatic crisp high-voltage laboratory-style cutaway in misty rainy air: a sharp jagged brilliant blue electrical arc leaps cleanly across open humid air from an overhead 25kV wire toward a grounded metal test rod below. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp rainy documentary wide shot along a spotless covered Indian railway platform: commuters stand calmly well back behind the yellow safety line beneath the protective steel roof canopy while distant overhead traction wires gleam in the rain. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow steady cinematic documentary detail shot expanding the moment: Crisp cautionary rainy platform shot of gleaming red coaches safely beneath distant overhead traction wires under covered station roof, rich authentic Indian Railways lighting and texture. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f21",
+    "label": "Moist-air electric arc, covered platform & triple shield (cont.)",
+    "shots": [
+     38
+    ],
+    "hook": false,
+    "secs": 9.2,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean architectural cutaway of a gleaming unlettered crimson train gliding through monsoon rain: subtle glowing emerald safety shields highlight the ceramic roof insulators, outer Faraday steel shell, and axle earthing brushes working together. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow steady cinematic documentary detail shot expanding the moment: Clean architectural cutaway highlighting the complete glowing shield around a dry warm train gliding through monsoon rain, rich authentic Indian Railways lighting and texture. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f22",
+    "label": "Cozy rainy window, post-storm bridge & wet sunset tracks",
+    "shots": [
+     39,
+     40
+    ],
+    "hook": false,
+    "secs": 18.6,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Warm cozy interior documentary shot inside a bright Indian AC train coach during evening rain: a calm smiling passenger gazes peacefully through rain-beaded window glass as glowing city twilight passes smoothly outside. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Breathtaking post-monsoon golden-break wide ground-level side-on shot across a long Indian railway river bridge: a spotless unlettered crimson LHB express with a single leading electric locomotive glides smoothly left to right across the rain-washed bridge as dramatic golden sunbeams pierce storm clouds, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow steady cinematic documentary detail shot expanding the moment: Majestic monsoon golden-break wide side-on shot of an unlettered crimson LHB express gliding smoothly across a rain-washed bridge as sunlight breaks through storm clouds, rich authentic Indian Railways lighting and texture. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f23",
+    "label": "Cozy rainy window, post-storm bridge & wet sunset tracks (cont.)",
+    "shots": [
+     41
+    ],
+    "hook": false,
+    "secs": 8.5,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Serene post-rain golden-sunset wide architectural view of twin gleaming rain-wet Indian railway steel tracks reflecting rich amber clouds stretching cleanly into the horizon, zero trains, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   }
+  ]
+ },
+ "cut_note": "19 Dec 2026: return-current/earthing-brush section cut (repeats gk-47); earthed-rail line kept in ch3",
+ "framework": "2026-12-19 16:33"
 }
