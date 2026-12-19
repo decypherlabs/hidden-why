@@ -223,48 +223,9 @@
           "move": "slow pan right",
           "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
           "caption": "मिलीसेकंड में सबस्टेशन की बिजली ऑटो-कट!"
-        }
-      ]
-    },
-    {
-      "id": "ch4",
-      "title": "पहिये के अंदर छिपा अर्थिंग रिटर्न ब्रश",
-      "card": "अध्याय ४ · पहिये के अंदर छिपा अर्थिंग रिटर्न ब्रश",
-      "shots": [
-        {
-          "vo": "लेकिन एक और शानदार सवाल — सामान्य मौसम में भी इंजन ऊपर के तार से जो पच्चीस हज़ार वोल्ट खींचता है, वह सर्किट पूरा करने के लिए वापस ज़मीन में कैसे जाता है?",
-          "prompt": "Clean full-circuit cutaway tracing power from 25kV overhead wire through pantograph, locomotive transformer, and downward toward steel wheels.",
-          "move": "slow push in",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
         },
         {
-          "vo": "वह सारा करंट इंजन के ट्रांसफ़ॉर्मर और मोटर से निकलकर सीधा लोहे के पहियों के रास्ते नीचे की पटरियों में लौटता है।",
-          "prompt": "Glowing translucent undercarriage cutaway tracing safe cyan return current through locomotive wheels into grounded steel rails.",
-          "move": "slow pan right",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-          "caption": "करंट पहियों से वापस पटरी में जाता है!"
-        },
-        {
-          "vo": "लेकिन अगर यह भारी करंट पहिये के बॉल बेयरिंग से होकर गुज़रे, तो चिंगारी से ग्रीस जल जाएगा और बेयरिंग आपस में वेल्ड होकर जाम हो जाएँगे।",
-          "prompt": "Macro mechanical cutaway of gleaming steel roller axle bearings protected from electric arcing.",
-          "move": "slow push in",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
-        },
-        {
-          "vo": "इसे बचाने के लिए हर इंजन के पहिये की धुरी के सिरे पर खास कार्बन के अर्थिंग रिटर्न ब्रश लगाए जाते हैं।",
-          "prompt": "Razor-sharp industrial macro cutaway of spring-loaded carbon earthing brushes gliding smoothly against a polished copper slip ring on the locomotive axle end.",
-          "move": "slow push in",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-          "caption": "Axle-Box Carbon Earthing Brushes"
-        },
-        {
-          "vo": "ये कार्बन ब्रश बेयरिंग को पूरी तरह बाईपास करके सारा रिटर्न करंट सुरक्षित तरीक़े से पहिये और पटरी में उतार देते हैं।",
-          "prompt": "Clean technical flow showing glowing return current bypassing bearings via carbon brushes straight into the wheel rim and rail.",
-          "move": "slow pan right",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
-        },
-        {
-          "vo": "और चूँकि पटरी पूरे देश की ज़मीन से हज़ारों जगह अर्थ की हुई होती है, इसलिए बाढ़ के पानी में खड़े होने पर भी पटरी का वोल्टेज शून्य रहता है।",
+          "vo": "और चूँकि पटरी पूरे रास्ते हज़ारों जगह ज़मीन से अर्थ की हुई होती है, इसलिए बाढ़ के पानी में डूबी पटरी का वोल्टेज भी शून्य रहता है।",
           "prompt": "Rain-slicked sunlit close-up of heavy copper earthing straps bolting steel rails and masts firmly into wet earth.",
           "move": "slow pull back",
           "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
@@ -681,74 +642,25 @@
       },
       {
         "id": "f14",
-        "label": "Full 25kV loop & cyan return current into rails",
+        "label": "Flooded earthed rail, zero voltage",
         "shots": [
-          26,
-          27
+          26
         ],
         "hook": false,
-        "secs": 18.6,
+        "secs": 8.8,
         "scenes": [
           {
             "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean illuminated architectural cutaway of an unlettered Indian electric locomotive on straight rails: glowing blue current enters through the roof pantograph, drops smoothly through the central transformer, and flows safely downward toward the steel wheels. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Translucent undercarriage cutaway beneath a moving electric locomotive: crisp luminous cyan return current streams smoothly down through the massive steel wheels directly into the twin grounded steel railway tracks. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow steady cinematic documentary detail shot expanding the moment: Glowing translucent undercarriage cutaway tracing safe cyan return current through locomotive wheels into grounded steel rails, rich authentic Indian Railways lighting and texture. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Calm low-angle shot along an Indian double-track line standing in still monsoon floodwater up to the rail head: thick copper earth bonds run from the rails into the ground beside a steel mast, rain ripples the water and nothing sparks. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
           }
         ]
       },
       {
         "id": "f15",
-        "label": "Roller bearing protection & carbon earthing brush macro",
-        "shots": [
-          28,
-          29
-        ],
-        "hook": false,
-        "secs": 16.7,
-        "scenes": [
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Razor-sharp mechanical cutaway inside a gleaming stainless-steel railway axle box: precision cylindrical steel roller bearings spin smoothly in clean golden grease while completely isolated from electrical arcing. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Ultra-crisp industrial macro cutaway at the end cap of a locomotive axle: spring-loaded dark graphite-carbon earthing brushes press cleanly against a spinning gleaming copper collector ring, channeling return current safely past the bearings. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          }
-        ]
-      },
-      {
-        "id": "f16",
-        "label": "Bypassing bearings to wheel rim & copper earth straps",
-        "shots": [
-          30,
-          31
-        ],
-        "hook": false,
-        "secs": 17.7,
-        "scenes": [
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean translucent mechanical cutaway of a locomotive wheelset: glowing cyan return current routes smoothly through the carbon earthing brushes directly into the solid steel wheel hub and down onto the gleaming rail head, bypassing the bearings completely. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp rain-slicked documentary macro close-up beside wet railway tracks: thick braided copper earthing straps bolt steel trackside masts and steel rails solidly down into heavy buried earth rods in wet soil. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          }
-        ]
-      },
-      {
-        "id": "f17",
         "label": "Flooded Mumbai-style yard & 100mm rail height gauge",
         "shots": [
-          32,
-          33
+          27,
+          28
         ],
         "hook": false,
         "secs": 16.1,
@@ -764,11 +676,11 @@
         ]
       },
       {
-        "id": "f18",
+        "id": "f16",
         "label": "Slow 10 km/h water crawl & low undercarriage traction motors",
         "shots": [
-          34,
-          35
+          29,
+          30
         ],
         "hook": false,
         "secs": 19.0,
@@ -788,11 +700,11 @@
         ]
       },
       {
-        "id": "f19",
+        "id": "f17",
         "label": "Motor intake danger, shorted switch lock & sheltered calm",
         "shots": [
-          36,
-          37
+          31,
+          32
         ],
         "hook": false,
         "secs": 22.5,
@@ -812,10 +724,10 @@
         ]
       },
       {
-        "id": "f20",
+        "id": "f18",
         "label": "Motor intake danger, shorted switch lock & sheltered calm (cont.)",
         "shots": [
-          38
+          33
         ],
         "hook": false,
         "secs": 9.5,
@@ -831,11 +743,11 @@
         ]
       },
       {
-        "id": "f21",
+        "id": "f19",
         "label": "Sizzling rainy 25kV wire & invisible 2-metre ionization halo",
         "shots": [
-          39,
-          40
+          34,
+          35
         ],
         "hook": false,
         "secs": 19.6,
@@ -855,11 +767,11 @@
         ]
       },
       {
-        "id": "f22",
+        "id": "f20",
         "label": "Moist-air electric arc, covered platform & triple shield",
         "shots": [
-          41,
-          42
+          36,
+          37
         ],
         "hook": false,
         "secs": 21.5,
@@ -879,10 +791,10 @@
         ]
       },
       {
-        "id": "f23",
+        "id": "f21",
         "label": "Moist-air electric arc, covered platform & triple shield (cont.)",
         "shots": [
-          43
+          38
         ],
         "hook": false,
         "secs": 9.2,
@@ -898,11 +810,11 @@
         ]
       },
       {
-        "id": "f24",
+        "id": "f22",
         "label": "Cozy rainy window, post-storm bridge & wet sunset tracks",
         "shots": [
-          44,
-          45
+          39,
+          40
         ],
         "hook": false,
         "secs": 18.6,
@@ -922,10 +834,10 @@
         ]
       },
       {
-        "id": "f25",
+        "id": "f23",
         "label": "Cozy rainy window, post-storm bridge & wet sunset tracks (cont.)",
         "shots": [
-          46
+          41
         ],
         "hook": false,
         "secs": 8.5,
@@ -937,5 +849,6 @@
         ]
       }
     ]
-  }
+  },
+  "cut_note": "19 Dec 2026: return-current/earthing-brush section cut (repeats gk-47); earthed-rail line kept in ch3"
 }

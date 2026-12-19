@@ -9,7 +9,7 @@
   "paint_hold": true,
   "review": "auto",
   "voice_review": true,
-  "title": "ट्रेन के डिब्बे पर पीली, लाल और हरी लकीर का मतलब क्या है? 99% नहीं जानते! 🚆",
+  "title": "ट्रेन के डिब्बे पर पीली, हरी और लाल लकीर का मतलब क्या है? गलत डिब्बे में चढ़े तो जुर्माना 🚆",
   "source": "Indian Railways (RDSO Coach Colour Coding & Diagonal Corner Stripe Standards, Railway Act Section 162 Ladies Coach Rules, 5-Digit Coach Numbering Year/Class System & Periodic Overhaul POH Return Date Standards)",
   "journey_score": 9.6,
   "late_intro": true,
@@ -47,7 +47,7 @@
           "caption": "डिब्बे पर ये रंगीन लकीरें क्यों होती हैं?"
         },
         {
-          "vo": "निन्यानवे प्रतिशत यात्री इन्हें सिर्फ़ डिज़ाइन या पेंट समझकर अनदेखा कर देते हैं — और कई बार इसी चक्कर में भारी जुर्माना भर बैठते हैं।",
+          "vo": "ज़्यादातर यात्री इन्हें सिर्फ़ डिज़ाइन या पेंट समझकर अनदेखा कर देते हैं — और कई बार इसी चक्कर में जुर्माना भर बैठते हैं।",
           "prompt": "Surprised passenger stepping into a striped coach doorway realizing it is restricted.",
           "move": "slow push in",
           "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
@@ -67,14 +67,14 @@
           "caption": "पीली लकीर का असली मतलब क्या?"
         },
         {
-          "vo": "और अगर आप मुंबई या दिल्ली की लोकल में लाल-सफ़ेद लकीर वाले डिब्बे में सामान्य टिकट लेकर चढ़ गए, तो टीटीई तुरंत दस गुना जुर्माना ठोक सकता है।",
+          "vo": "और अगर आप मुंबई की लोकल में लाल लकीर वाले फ़र्स्ट क्लास डिब्बे में सेकंड क्लास टिकट लेकर चढ़ गए, तो किराये के अंतर के साथ ढाई सौ रुपये से ज़्यादा जुर्माना भरना पड़ सकता है।",
           "prompt": "Expressive commuter checking red-and-grey corner stripes outside gleaming suburban coach doorway.",
           "move": "slow pull back",
           "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-          "caption": "लाल लकीर = तुरंत भारी जुर्माना!"
+          "caption": "लाल लकीर = ₹250+ जुर्माना!"
         },
         {
-          "vo": "यही नहीं — हर डिब्बे के किनारे पर छपी पाँच अंकों की संख्या आपको दो सेकंड में बता सकती है कि आपका डिब्बा कितना पुराना और सुरक्षित है।",
+          "vo": "यही नहीं — हर डिब्बे पर छपी पाँच या छह अंकों की संख्या आपको दो सेकंड में बता सकती है कि आपका डिब्बा किस साल बना और किस तरह का है।",
           "prompt": "Sharp technical cutaway showing 5-digit manufacturing year and coach class code.",
           "move": "slow pan right",
           "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
@@ -165,7 +165,7 @@
           "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
         },
         {
-          "vo": "कई बार नए ग्रे और नीले दीन दयालु या अंत्योदय डिब्बों पर भी यही पीली पट्टी अनारक्षित डिब्बे को दूर से अलग दिखाने के लिए बनाई जाती है।",
+          "vo": "इसलिए पीली पट्टी दिखे तो चढ़ने से पहले दरवाज़े के पास बना निशान ज़रूर पढ़िए — वह हिस्सा हर यात्री के लिए नहीं है।",
           "prompt": "Sunlit exterior view of a modern unreserved stainless-steel grey-and-yellow banded passenger coach resting cleanly on sunlit rails.",
           "move": "slow pan right",
           "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
@@ -919,5 +919,6 @@
         ]
       }
     ]
-  }
+  },
+  "title_before": "ट्रेन के डिब्बे पर पीली, लाल और हरी लकीर का मतलब क्या है? 99% नहीं जानते! 🚆"
 }
