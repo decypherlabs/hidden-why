@@ -1,971 +1,972 @@
 {
-  "slug": "gk-63-dropped-phone-train-pole-number-code",
-  "format": "long",
-  "brand": "hidden-why-hindi",
-  "build": "github",
-  "lang": "hi",
-  "words_in_edit": true,
-  "approved": true,
-  "paint_hold": true,
-  "review": "auto",
-  "voice_review": true,
-  "title": "चलती ट्रेन से फोन गिर जाए तो चेन मत खींचिए! खिड़की के बाहर का ये नंबर याद रखिए 🚆",
-  "source": "Indian Railways (Railway Act 1989 Section 141 Alarm Chain Misuse, OHE Traction Mast Numbering & Up/Down Odd-Even Convention, RailMadad 139 Helpline & RPF Operation Amanat Recovery Protocol)",
-  "journey_score": 9.6,
-  "late_intro": true,
-  "playbook": {
-    "topic_type": "system",
-    "points": [
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1
-    ]
-  },
-  "music": {
-    "style": "documentary_curiosity",
-    "volume": 0.14
-  },
-  "thumbnail": {
-    "text": "फोन गिरा? चेन मत खींचो — *ये नंबर देखो!*",
-    "plane": "High-CTR 16:9 YouTube thumbnail (India only, MACRO OBJECT PROOF + PASSENGER-RIGHT SHOCK — breaks left-uncle cloning): Left 55% dramatic crisp outdoor close-up of a smartphone falling out of a rushing blue Indian sleeper train window directly beside a towering galvanized steel trackside OHE mast featuring a huge bright yellow-and-black plate reading '142 / 18' circled in BOLD RED with a sharp red arrow pointing straight at '142 / 18'; Right 45% expressive young Indian passenger (24, casual shirt) leaning toward the barred window staring back in shock. Top-left 55%: Line 1 huge white with thick black outline 'फोन गिरा? चेन मत खींचो', Line 2 on bold yellow band huge black 'ये नंबर देखो!' with 'ये नंबर' in bright red. Crisp high-contrast daylight, zero extra clutter or logos."
-  },
-  "sections": [
+ "slug": "gk-63-dropped-phone-train-pole-number-code",
+ "format": "long",
+ "brand": "hidden-why-hindi",
+ "build": "github",
+ "lang": "hi",
+ "words_in_edit": true,
+ "approved": true,
+ "paint_hold": true,
+ "review": "auto",
+ "voice_review": true,
+ "title": "चलती ट्रेन से फोन गिर जाए तो चेन मत खींचिए! खिड़की के बाहर का ये नंबर याद रखिए 🚆",
+ "source": "Indian Railways (Railway Act 1989 Section 141 Alarm Chain Misuse, OHE Traction Mast Numbering & Up/Down Odd-Even Convention, RailMadad 139 Helpline & RPF Operation Amanat Recovery Protocol)",
+ "journey_score": 9.6,
+ "late_intro": true,
+ "playbook": {
+  "topic_type": "system",
+  "points": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ "music": {
+  "style": "documentary_curiosity",
+  "volume": 0.14
+ },
+ "thumbnail": {
+  "text": "फोन गिरा? चेन मत खींचो — *ये नंबर देखो!*",
+  "plane": "High-CTR 16:9 YouTube thumbnail (India only, MACRO OBJECT PROOF + PASSENGER-RIGHT SHOCK — breaks left-uncle cloning): Left 55% dramatic crisp outdoor close-up of a smartphone falling out of a rushing blue Indian sleeper train window directly beside a towering galvanized steel trackside OHE mast featuring a huge bright yellow-and-black plate reading '142 / 18' circled in BOLD RED with a sharp red arrow pointing straight at '142 / 18'; Right 45% expressive young Indian passenger (24, casual shirt) leaning toward the barred window staring back in shock. Top-left 55%: Line 1 huge white with thick black outline 'फोन गिरा? चेन मत खींचो', Line 2 on bold yellow band huge black 'ये नंबर देखो!' with 'ये नंबर' in bright red. Crisp high-contrast daylight, zero extra clutter or logos."
+ },
+ "sections": [
+  {
+   "id": "cold_open",
+   "title": "Cold Open",
+   "card": null,
+   "shots": [
     {
-      "id": "cold_open",
-      "title": "Cold Open",
-      "card": null,
-      "shots": [
-        {
-          "vo": "सौ की रफ़्तार से दौड़ती ट्रेन की खिड़की से आपका मोबाइल या कीमती बैग फिसलकर नीचे गिर गया — अब आप पहले पाँच सेकंड में क्या करेंगे?",
-          "prompt": "Smartphone slipping out of Indian sleeper window above rushing gravel track.",
-          "move": "slow push in",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-          "caption": "चलती ट्रेन से फोन गिरा — अब क्या करें?"
-        },
-        {
-          "vo": "ज़्यादातर यात्री घबराकर तुरंत ऊपर लटकी लाल इमरजेंसी चेन खींच देते हैं — और यही उनकी सबसे बड़ी भूल बन जाती है।",
-          "prompt": "Panicked passenger reaching up to pull metal emergency alarm chain inside coach.",
-          "move": "slow push in",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-          "caption": "चेन खींचना = सबसे बड़ी गलती!"
-        },
-        {
-          "vo": "न तो फोन वापस मिलता है, उल्टा रेलवे एक्ट के तहत एक साल की जेल या भारी जुर्माना गले पड़ जाता है।",
-          "prompt": "Uniformed railway police officer writing report inside halted train aisle.",
-          "move": "slow pull back",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-          "caption": "चेन खींची = 1 साल जेल या जुर्माना!"
-        },
-        {
-          "vo": "जबकि ठीक उसी खिड़की के बाहर, बिजली के हर खंभे पर, भारतीय रेल ने एक पीली-काली प्लेट पर उस जगह का पता लिख रखा है।",
-          "prompt": "Close-up of sunlit yellow-and-black metal plate bolted onto trackside electric steel mast.",
-          "move": "slow pan right",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-          "caption": "हर खंभे पर लिखा है जगह का पता!"
-        },
-        {
-          "vo": "अगर आपने फोन गिरते ही बस दो सेकंड बाहर देखकर वह छोटा सा पोल नंबर याद कर लिया, तो आरपीएफ को पता होता है कि ठीक किस खंभे के पास ढूँढना है।",
-          "prompt": "RPF officer walking briskly along gravel ballast locating a dropped phone beside steel pole.",
-          "move": "slow push in",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-          "caption": "खंभे का नंबर = फोन की लोकेशन!"
-        },
-        {
-          "vo": "आख़िर बिजली के हर खंभे पर लिखे इन दो नंबरों के बीच की तिरछी लकीर का गुप्त मतलब क्या होता है?",
-          "prompt": "Clean architectural cutaway showing km count and mast count along steel electric poles.",
-          "move": "slow push in",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
-        },
-        {
-          "vo": "आज जानिए वह असली रेलवे कोड और हेल्पलाइन प्रक्रिया जो सफ़र में हर यात्री का सबसे बड़ा हथियार बन सकती है।",
-          "prompt": "Confident Indian passenger gazing calmly past passing electric masts from sunny train window.",
-          "move": "slow push in",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-          "caption": "Pole Number का गुप्त कोड"
-        }
-      ]
+     "vo": "सौ की रफ़्तार से दौड़ती ट्रेन की खिड़की से आपका मोबाइल या कीमती बैग फिसलकर नीचे गिर गया — अब आप पहले पाँच सेकंड में क्या करेंगे?",
+     "prompt": "Smartphone slipping out of Indian sleeper window above rushing gravel track.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "चलती ट्रेन से फोन गिरा — अब क्या करें?"
     },
     {
-      "id": "ch1",
-      "title": "चेन खींचना सबसे बड़ी भूल क्यों?",
-      "card": "अध्याय १ · चेन खींचना सबसे बड़ी भूल क्यों?",
-      "shots": [
-        {
-          "vo": "जब चलती ट्रेन से किसी का पचास हज़ार का फ़ोन या ज़रूरी काग़ज़ वाला बैग गिरता है, तो दिमाग़ एक सेकंड के लिए सुन्न पड़ जाता है।",
-          "prompt": "Shocked young Indian traveler staring anxiously back out of open barred sleeper window.",
-          "move": "slow push in",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
-        },
-        {
-          "vo": "पहला ख़याल यही आता है कि अभी चेन खींचकर ट्रेन रोक दूँ और नीचे उतरकर भागते हुए सामान उठा लाऊँ।",
-          "prompt": "Close-up of hand trembling near the red emergency alarm chain handle above berth.",
-          "move": "slow pull back",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
-        },
-        {
-          "vo": "लेकिन भौतिकी का कठोर नियम समझिए — एक सौ दस की रफ़्तार से दौड़ती चौबीस डिब्बों की ट्रेन चेन खींचने पर भी तुरंत नहीं रुकती।",
-          "prompt": "Speeding crimson express gliding swiftly along level rural rails.",
-          "move": "slow pan right",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
-        },
-        {
-          "vo": "इमरजेंसी ब्रेक लगने के बाद भी वह भारी गाड़ी आठ सौ से एक हज़ार मीटर — यानी पूरे एक किलोमीटर आगे जाकर ही पूरी तरह ठहरती है।",
-          "prompt": "Clean overhead cutaway showing 1,000-metre stopping distance between dropped object and halted train.",
-          "move": "slow push in",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-          "caption": "चेन खींचने के बाद भी 1 km आगे रुकती है!"
-        },
-        {
-          "vo": "यानी आप नीचे उतर भी जाएँ, तो अँधेरे या सुनसान जंगल में एक किलोमीटर पीछे पैदल लौटना न सिर्फ़ ख़तरनाक है, बल्कि तब तक ट्रेन छूट भी सकती है।",
-          "prompt": "Lone person stranded far behind a halted train beside desolate gravel track at dusk.",
-          "move": "slow pull back",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
-        },
-        {
-          "vo": "ऊपर से भारतीय रेल अधिनियम की धारा एक सौ इकतालीस के तहत मोबाइल या बैग गिरने पर चेन खींचना वैध आपातकाल नहीं माना जाता।",
-          "prompt": "Alert railway protection officer stepping down onto ballast beside halted coach.",
-          "move": "slow push in",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-          "caption": "Railway Act Section 141: ग़ैर-कानूनी"
-        },
-        {
-          "vo": "बिना सही वजह चेन खींचने पर एक हज़ार रुपये जुर्माना या एक साल तक की जेल — या दोनों सज़ाएँ हो सकती हैं।",
-          "prompt": "Serious documentary shot of coach alarm flasher blinking brightly outside halted train.",
-          "move": "slow pan right",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
-        },
-        {
-          "vo": "तो जब चेन खींचनी ही नहीं है, तो चलती ट्रेन में बैठे-बैठे सामान वापस पाने का असली और क़ानूनी रास्ता क्या है?",
-          "prompt": "Calm passenger glancing out open sunlit window spotting passing steel OHE masts cleanly.",
-          "move": "slow push in",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
-        }
-      ]
+     "vo": "ज़्यादातर यात्री घबराकर तुरंत ऊपर लटकी लाल इमरजेंसी चेन खींच देते हैं — और यही उनकी सबसे बड़ी भूल बन जाती है।",
+     "prompt": "Panicked passenger reaching up to pull metal emergency alarm chain inside coach.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "चेन खींचना = सबसे बड़ी गलती!"
     },
     {
-      "id": "ch2",
-      "title": "खिड़की के बाहर लिखा पटरी का पता",
-      "card": "अध्याय २ · खिड़की के बाहर लिखा पटरी का पता",
-      "shots": [
-        {
-          "vo": "जिस पल आपका फोन या बैग खिड़की से नीचे गिरे, घबराने के बजाय ठीक उसी सेकंड अपनी नज़र खिड़की के बाहर बिजली के खंभों पर टिका दीजिए।",
-          "prompt": "Point-of-view shot from moving train window focusing sharply on trackside steel OHE electric masts.",
-          "move": "slow push in",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-          "caption": "स्टेप 1: 2 सेकंड में पोल नंबर देखें!"
-        },
-        {
-          "vo": "पटरियों के किनारे हर पचास से साठ मीटर की दूरी पर लोहे के मोटे ओएचई मास्ट यानी बिजली के खंभे खड़े होते हैं।",
-          "prompt": "Sweeping sunlit tracking glide beside evenly spaced gleaming steel catenary masts lining double tracks.",
-          "move": "slow pan right",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-          "caption": "हर 50–60 मीटर पर एक OHE Mast"
-        },
-        {
-          "vo": "ध्यान से देखेंगे तो हर खंभे पर आँख की ऊँचाई पर पीले रंग की प्लेट पर काले रंग से दो संख्याएँ लिखी होती हैं — बीच में एक तिरछी लकीर के साथ।",
-          "prompt": "Sharp sunlit macro close-up of a painted yellow-and-black steel marker plate mounted cleanly on an electric trackside mast.",
-          "move": "slow push in",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
-        },
-        {
-          "vo": "मान लीजिए उस पीली प्लेट पर ऊपर लिखा है एक सौ बयालीस और नीचे लिखा है अठारह — यही साधारण सा दिखने वाला नंबर पटरी पर उस जगह का सबसे सटीक पता है।",
-          "prompt": "Clean dark-glass graphic cutaway splitting the upper kilometre block and lower mast-step block cleanly.",
-          "move": "slow push in",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-          "caption": "ऊपर का नंबर = किमी | नीचे का = खंभा!"
-        },
-        {
-          "vo": "ऊपर की संख्या बताती है कि आप उस रेलवे लाइन के शुरुआती ज़ीरो पॉइंट से ठीक एक सौ बयालीस किलोमीटर की दूरी पर हैं।",
-          "prompt": "Architectural relief diagram tracing 142 kilometres cleanly from a major division hub along twin tracks.",
-          "move": "slow pan right",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
-        },
-        {
-          "vo": "और नीचे की संख्या बताती है कि उस एक सौ बयालीसवें किलोमीटर के भीतर यह ठीक अठारहवाँ बिजली का खंभा है।",
-          "prompt": "Crisp geometric track diagram highlighting individual 60-metre mast intervals lighting up in sequence.",
-          "move": "slow push in",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
-        },
-        {
-          "vo": "यानी एक किलोमीटर के भीतर भी रेलवे हर साठ मीटर के टुकड़े का अलग पता जानता है — यहाँ तक कि गूगल मैप्स से भी ज़्यादा सटीक।",
-          "prompt": "Aerial sunlit cutaway showing pinpoint 50-metre green precision ring locked squarely around one single trackside mast.",
-          "move": "slow pull back",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-          "caption": "Google Maps से भी ज़्यादा सटीक पता!"
-        },
-        {
-          "vo": "लेकिन इस नंबर में एक और गुप्त राज़ छिपा है — जो आरपीएफ को यह भी बता देता है कि आपका फोन बाईं पटरी पर गिरा है या दाईं पटरी पर।",
-          "prompt": "Split trackside close-up comparing left-side mast and right-side mast across parallel double rails.",
-          "move": "slow push in",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
-        }
-      ]
+     "vo": "न तो फोन वापस मिलता है, उल्टा रेलवे एक्ट के तहत एक साल की जेल या भारी जुर्माना गले पड़ जाता है।",
+     "prompt": "Uniformed railway police officer writing report inside halted train aisle.",
+     "move": "slow pull back",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "चेन खींची = 1 साल जेल या जुर्माना!"
     },
     {
-      "id": "ch3",
-      "title": "दोनों पटरियों के खंभे अलग कैसे?",
-      "card": "अध्याय ३ · दोनों पटरियों के खंभे अलग कैसे?",
-      "shots": [
-        {
-          "vo": "दोहरी पटरी पर अगर आप दोनों तरफ़ के बिजली के खंभों को गौर से देखें, तो उनके नंबर एक जैसे नहीं होते।",
-          "prompt": "Elevated sunlit view looking straight down twin parallel railway tracks flanked symmetrically by steel electric masts.",
-          "move": "slow push in",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
-        },
-        {
-          "vo": "कई सेक्शन में एक तरफ़ के खंभों के निचले नंबर विषम होते हैं — जैसे एक, तीन, पाँच, सात।",
-          "prompt": "Clean left-side track cutaway illuminating odd-interval trackside masts glowing bright amber sequentially.",
-          "move": "slow pan right",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-          "caption": "एक तरफ़ अक्सर Odd (1, 3, 5...)"
-        },
-        {
-          "vo": "और सामने वाली पटरी के खंभों पर सम — जैसे दो, चार, छह, आठ।",
-          "prompt": "Clean right-side track cutaway illuminating even-interval trackside masts glowing crisp cyan sequentially.",
-          "move": "slow pan right",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-          "caption": "दूसरी तरफ़ Even (2, 4, 6...)"
-        },
-        {
-          "vo": "इसीलिए पूरा नंबर बताना ज़रूरी है — सिर्फ़ किलोमीटर नहीं, नीचे वाला नंबर भी, ताकि ढूँढने वाले सही पटरी के किनारे पहुँचें।",
-          "prompt": "Misty dawn documentary shot of a track patrolman checking steel mast markings along twin parallel tracks.",
-          "move": "slow pull back",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
-        },
-        {
-          "vo": "तो जब आप बताते हैं कि सामान एक सौ बयालीस बटा अठारह के पास गिरा है, तो आरपीएफ को किलोमीटर के साथ ठीक वह खंभा भी पता चल जाता है।",
-          "prompt": "Clean top-down cutaway highlighting the exact right-side track edge pinpointed within fifty metres.",
-          "move": "slow push in",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-          "caption": "किमी + खंभा = सटीक जगह!"
-        },
-        {
-          "vo": "इसके अलावा हर खंभे के पास छोटे कंक्रीट के किलोमीटर पोस्ट और हेक्टोमीटर पोस्ट भी गड़े रहते हैं जो सौ-सौ मीटर की दूरी बताते हैं।",
-          "prompt": "Sunlit macro close-up of a classic white-and-black painted concrete trackside kilometre post nestled in clean granite ballast.",
-          "move": "slow pan right",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
-        },
-        {
-          "vo": "अब सवाल है — पोल नंबर नोट करने के अगले तीस सेकंड में आपको किस नंबर पर कॉल करना है?",
-          "prompt": "Calm focused passenger dialing helpline quickly on a fellow traveler's smartphone inside moving coach.",
-          "move": "slow push in",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
-        }
-      ]
+     "vo": "जबकि ठीक उसी खिड़की के बाहर, बिजली के हर खंभे पर, भारतीय रेल ने एक पीली-काली प्लेट पर उस जगह का पता लिख रखा है।",
+     "prompt": "Close-up of sunlit yellow-and-black metal plate bolted onto trackside electric steel mast.",
+     "move": "slow pan right",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "हर खंभे पर लिखा है जगह का पता!"
     },
     {
-      "id": "ch4",
-      "title": "हेल्पलाइन एक सौ उनतालीस और आरपीएफ ऑपरेशन",
-      "card": "अध्याय ४ · हेल्पलाइन एक सौ उनतालीस और आरपीएफ ऑपरेशन",
-      "shots": [
-        {
-          "vo": "पोल नंबर याद करते ही तुरंत किसी साथी यात्री का फोन लेकर भारतीय रेल के एकीकृत हेल्पलाइन नंबर एक सौ उनतालीस पर कॉल कीजिए।",
-          "prompt": "Indian passenger speaking calmly and clearly on a borrowed smartphone beside coach window.",
-          "move": "slow push in",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-          "caption": "स्टेप 2: तुरंत 139 पर कॉल करें!"
-        },
-        {
-          "vo": "आप चाहें तो रेलमदद ऐप या सीधे आरपीएफ सुरक्षा हेल्पलाइन एक सौ बयासी के विकल्प को चुनकर भी लाइव शिकायत दर्ज करा सकते हैं।",
-          "prompt": "Clean smartphone interface showing glowing shield security alert connecting swiftly to railway protection desk.",
-          "move": "slow pan right",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-          "caption": "139 या RailMadad App से लाइव अलर्ट"
-        },
-        {
-          "vo": "कॉल पर सिर्फ़ चार जानकारियाँ बिल्कुल साफ़ बताइए — अपनी ट्रेन का नंबर, पिछला गुज़रा स्टेशन, सटीक पोल नंबर और गिरे हुए सामान का रंग व पहचान।",
-          "prompt": "Four crisp glowing checklist bars illuminating cleanly on dark glass console.",
-          "move": "slow push in",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-          "caption": "4 ज़रूरी बातें: ट्रेन · स्टेशन · पोल नंबर · पहचान"
-        },
-        {
-          "vo": "कॉल कटते ही सेंट्रल कंट्रोल रूम उस लोकेशन के सबसे क़रीबी आरपीएफ पोस्ट और अगले स्टेशन के स्टेशन मास्टर को तुरंत वायरलेस संदेश भेज देता है।",
-          "prompt": "Modern railway security control room flashing an active glowing pinpoint alert to the nearest RPF post.",
-          "move": "slow pan right",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
-        },
-        {
-          "vo": "कई बार उस सेक्शन में पहले से गश्त कर रहा रेलवे ट्रैक मैन या कीमैन, जो हर दिन आठ किलोमीटर पैदल पटरी जाँचता है, पाँच मिनट में उसी खंभे पर पहुँच जाता है।",
-          "prompt": "Uniformed Indian railway trackman in orange hi-vis vest walking swiftly along sunlit gravel tracks toward a marked OHE mast.",
-          "move": "slow push in",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-          "caption": "गश्त करता ट्रैक मैन 5 मिनट में पहुँचता है!"
-        },
-        {
-          "vo": "या फिर पास के आरपीएफ पोस्ट से दो जवान मोटरसाइकिल या ट्रॉली से सीधे उसी खंभे के आसपास खोजबीन शुरू कर देते हैं।",
-          "prompt": "Two uniformed railway protection personnel scanning clean trackside gravel beside an electric mast in daylight.",
-          "move": "slow pull back",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
-        },
-        {
-          "vo": "ज़्यादातर मामलों में अगर सामान किसी खेत या झाड़ी के किनारे गिरा हो, तो आधे से एक घंटे के भीतर आरपीएफ उसे सुरक्षित उठा लेती है।",
-          "prompt": "RPF officer carefully picking up a recovered smartphone from gravel beside steel railway mast.",
-          "move": "slow push in",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-          "caption": "अक्सर 1 घंटे के अंदर सामान मिल जाता है!"
-        }
-      ]
+     "vo": "अगर आपने फोन गिरते ही बस दो सेकंड बाहर देखकर वह छोटा सा पोल नंबर याद कर लिया, तो आरपीएफ को पता होता है कि ठीक किस खंभे के पास ढूँढना है।",
+     "prompt": "RPF officer walking briskly along gravel ballast locating a dropped phone beside steel pole.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "खंभे का नंबर = फोन की लोकेशन!"
     },
     {
-      "id": "ch5",
-      "title": "रात के अँधेरे में पोल नंबर न दिखे तो क्या करें?",
-      "card": "अध्याय ५ · रात के अँधेरे में पोल नंबर न दिखे तो क्या करें?",
-      "shots": [
-        {
-          "vo": "अब एक बेहद व्यावहारिक सवाल — मान लीजिए फोन रात के दो बजे गिरा है, बाहर घुप अँधेरा है और खिड़की से कोई पोल नंबर दिखाई ही नहीं दे रहा।",
-          "prompt": "Pitch-dark night sleeper window with blurred silhouettes of electric masts rushing silently past outside.",
-          "move": "slow push in",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-          "caption": "रात के अँधेरे में पोल नंबर न दिखे तो?"
-        },
-        {
-          "vo": "ऐसे वक्त में भी घबराने की ज़रूरत नहीं — रेलवे कंट्रोल रूम दूसरे स्मार्ट तरीक़े से आपकी सटीक जगह निकाल लेता है।",
-          "prompt": "Glowing night railway operations screen tracking real-time train position smoothly along illuminated line.",
-          "move": "slow pan right",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
-        },
-        {
-          "vo": "सबसे पहले अपनी घड़ी में ठीक वही मिनट और सेकंड नोट कर लीजिए जिस पल सामान नीचे गिरा — यह टाइमस्टैम्प सोने जितना कीमती है।",
-          "prompt": "Close-up of traveler checking glowing digital time instantly on wristwatch inside night train.",
-          "move": "slow push in",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-          "caption": "जुगाड़ 1: ठीक वही मिनट-सेकंड नोट करें!"
-        },
-        {
-          "vo": "क्योंकि भारतीय रेल का नेशनल ट्रेन एन्क्वायरी सिस्टम और इंजन में लगा रियल-टाइम जीपीएस हर सेकंड ट्रेन की लोकेशन रिकॉर्ड करता है।",
-          "prompt": "Sleek glowing train-tracking telemetry line plotting live second-by-second GPS coordinates across dark map.",
-          "move": "slow pan right",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-          "caption": "इंजन का रियल-टाइम GPS हर सेकंड रिकॉर्ड करता है!"
-        },
-        {
-          "vo": "इसके साथ ही पिछले गुज़रे हुए स्टेशन या फाटक का नाम और किसी साथी के फ़ोन पर तुरंत ऑफ़लाइन गूगल मैप्स पिन सेव कर लीजिए।",
-          "prompt": "Traveler dropping a crisp glowing blue location pin instantly on a smartphone map inside dim coach.",
-          "move": "slow push in",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-          "caption": "जुगाड़ 2: तुरंत Google Maps Pin सेव करें!"
-        },
-        {
-          "vo": "ये तीन छोटे सुराग — सटीक समय, ट्रेन नंबर और पिछला स्टेशन — मिलकर रात के अँधेरे में भी आरपीएफ को लगभग ठीक उसी जगह पहुँचा देते हैं।",
-          "prompt": "RPF night patrol team sweeping bright flashlight beams carefully along gravel trackside ballast.",
-          "move": "slow pull back",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
-        }
-      ]
+     "vo": "आख़िर बिजली के हर खंभे पर लिखे इन दो नंबरों के बीच की तिरछी लकीर का गुप्त मतलब क्या होता है?",
+     "prompt": "Clean architectural cutaway showing km count and mast count along steel electric poles.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
     },
     {
-      "id": "ch6",
-      "title": "मिला हुआ फोन वापस कैसे मिलता है?",
-      "card": "अध्याय ६ · मिला हुआ फोन वापस कैसे मिलता है?",
-      "shots": [
-        {
-          "vo": "मान लीजिए आरपीएफ को आपका फोन या बैग मिल गया — तो अब आप तो सैकड़ों किलोमीटर आगे निकल चुके हैं, वह सामान आप तक वापस कैसे आएगा?",
-          "prompt": "Recovered smartphone safely logged inside a clean organized Indian RPF station office.",
-          "move": "slow push in",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-          "caption": "फोन मिल गया — अब वापस कैसे आएगा?"
-        },
-        {
-          "vo": "रेलवे सुरक्षा बल इसे सबसे नज़दीकी आरपीएफ पोस्ट के सुरक्षित रिकॉर्ड रजिस्टर में दर्ज करता है और आपके दिए नंबर पर तुरंत फ़ोन करके सूचना देता है।",
-          "prompt": "Uniformed RPF officer dialing politely from desk phone inside bright neat station security office.",
-          "move": "slow pan right",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
-        },
-        {
-          "vo": "आप वापसी की यात्रा में ख़ुद जाकर, या अपने किसी परिचित को लिखित अधिकार पत्र भेजकर उस पोस्ट से सामान ले सकते हैं।",
-          "prompt": "Smiling young Indian traveler arriving at a sunlit railway protection office counter holding ID card.",
-          "move": "slow push in",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
-        },
-        {
-          "vo": "सौंपने से पहले अधिकारी आपका आधार कार्ड, ट्रेन टिकट और फ़ोन का आईएमईआई नंबर या लॉक खोलकर पक्की पहचान करते हैं ताकि सामान असली मालिक को ही मिले।",
-          "prompt": "Close-up of traveler smoothly unlocking his recovered smartphone safely in front of smiling RPF officer.",
-          "move": "slow push in",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-          "caption": "ID + IMEI वेरिफ़िकेशन के बाद सुरक्षित वापसी"
-        },
-        {
-          "vo": "हर साल भारतीय रेल का ऑपरेशन अमानत इसी तरह हज़ारों यात्रियों के करोड़ों रुपये के खोए हुए फ़ोन, लैपटॉप और बैग सुरक्षित लौटा रहा है।",
-          "prompt": "Warm documentary scene of relieved passenger shaking hands gratefully with uniformed RPF officer on sunny platform.",
-          "move": "slow pull back",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-          "caption": "Operation Amanat: हर साल हज़ारों सामान वापस!"
-        }
-      ]
-    },
-    {
-      "id": "outro",
-      "title": "Outro",
-      "card": null,
-      "shots": [
-        {
-          "vo": "तो अगली बार जब आप ट्रेन की खिड़की के पास बैठें, तो बाहर गुज़रते उन पीले-काले बिजली के खंभों को साधारण लोहा मत समझिएगा।",
-          "prompt": "Golden-hour point-of-view shot from moving Indian sleeper window gliding smoothly past sunlit steel electric masts.",
-          "move": "slow pull back",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
-        },
-        {
-          "vo": "वह हर साठ मीटर पर खड़ा खंभा मुसीबत के वक्त आपका सबसे सटीक पता है — इस वीडियो को अपने परिवार के साथ ज़रूर शेयर कीजिए ताकि कोई चेन खींचने की गलती न करे।",
-          "prompt": "Warm sunlit exterior wide side-on shot of unlettered crimson LHB express gliding gracefully across Indian countryside.",
-          "move": "slow push in",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
-        },
-        {
-          "vo": "अगर आपको ये वीडियो पसंद आ रही है, तो चैनल को सब्सक्राइब करना न भूलें। इससे हमें ऐसी और वीडियो बनाने की प्रेरणा मिलती है।",
-          "prompt": "Serene sunset wide view of twin gleaming Indian railway tracks stretching smoothly toward amber clouds.",
-          "move": "slow pull back",
-          "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
-          "subscribe_ask": true
-        }
-      ]
+     "vo": "आज जानिए वह असली रेलवे कोड और हेल्पलाइन प्रक्रिया जो सफ़र में हर यात्री का सबसे बड़ा हथियार बन सकती है।",
+     "prompt": "Confident Indian passenger gazing calmly past passing electric masts from sunny train window.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "Pole Number का गुप्त कोड"
     }
-  ],
-  "flow": {
-    "planned": true,
-    "clips": [
-      {
-        "id": "f01",
-        "label": "Phone slipping from window & panic chain pull",
-        "shots": [
-          1,
-          2
-        ],
-        "hook": true,
-        "secs": 17.4,
-        "scenes": [
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Dramatic crisp sunlit close-up beside an open barred Indian sleeper train window moving smoothly through green countryside: a traveler's smartphone slips unexpectedly from a hand resting on the steel window sill and tumbles downward toward the rushing grey gravel track below. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Tense realistic documentary shot inside a sunlit Indian sleeper train bay: a panicked young Indian traveler lunges upward grabbing tightly onto the metallic red emergency alarm chain handle mounted above the berth. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          }
-        ]
-      },
-      {
-        "id": "f02",
-        "label": "Railway Act fine & secret trackside yellow-black mast",
-        "shots": [
-          3,
-          4
-        ],
-        "hook": true,
-        "secs": 14.8,
-        "scenes": [
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Authentic documentary medium shot inside a halted Indian train aisle: a calm uniformed Indian railway protection officer holding a neat clipboard speaks seriously to an embarrassed passenger beside the doorway. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp sunlit documentary macro glide beside a straight Indian railway track: a sturdy galvanized steel overhead-wire electric mast stands sharply in focus featuring a clean bright yellow-and-black painted metal identification plate mounted at eye level, zero readable letters. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          }
-        ]
-      },
-      {
-        "id": "f03",
-        "label": "50-metre RPF find, mast cutaway & calm traveler",
-        "shots": [
-          5,
-          6,
-          7
-        ],
-        "hook": true,
-        "secs": 24.3,
-        "scenes": [
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp sunlit documentary shot beside a quiet rural Indian railway track: a uniformed Indian railway protection officer walks briskly along clean crushed ballast straight to a steel electric mast and bends down spotting a dark smartphone resting in the gravel. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean illuminated architectural cutaway along a miniature double-track railway corridor: evenly spaced steel electric masts glow softly in sequence every sixty metres with clean dual-segment numerical indicator blocks floating neatly beside one mast. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Serene golden-afternoon medium shot inside a moving Indian sleeper coach: a calm attentive Indian traveler looks smoothly out the open barred window watching gleaming trackside electric masts pass rhythmically by. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          }
-        ]
-      },
-      {
-        "id": "f04",
-        "label": "Window shock & trembling hand on alarm chain",
-        "shots": [
-          8,
-          9
-        ],
-        "hook": false,
-        "secs": 16.1,
-        "scenes": [
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Realistic sunlit documentary medium shot inside a moving Indian train bay: a startled young Indian passenger leans anxiously toward the barred window staring back down the rushing track bed in sudden alarm. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Tight tense close-up inside a swaying train compartment: a passenger's nervous hand pauses just centimetres below the gleaming red-painted emergency brake chain pull handle mounted high on the coach wall. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          }
-        ]
-      },
-      {
-        "id": "f05",
-        "label": "110 km/h momentum & 1,000-metre stopping cutaway",
-        "shots": [
-          10,
-          11
-        ],
-        "hook": false,
-        "secs": 17.7,
-        "scenes": [
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp sunlit exterior ground-level side-on shot across wide open Indian plains: a heavy 24-coach unlettered crimson-red LHB passenger train with a single leading electric locomotive glides swiftly left to right along a straight level track, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean high-precision illuminated dark-slate overhead cutaway: a tiny glowing amber object drops beside a straight railway track while the speeding crimson train bar continues gliding a full glowing one-kilometre distance forward before coming to a complete halt. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          }
-        ]
-      },
-      {
-        "id": "f06",
-        "label": "Desolate track walk & Section 141 officer check",
-        "shots": [
-          12,
-          13
-        ],
-        "hook": false,
-        "secs": 18.0,
-        "scenes": [
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Atmospheric late-afternoon wide shot along a quiet lonely rural Indian railway embankment: a distant halted unlettered passenger train stands far ahead on straight gleaming tracks across empty thorny countryside. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp sunlit documentary close-up beside a halted unlettered red passenger coach: a uniformed railway protection officer steps swiftly along the gravel ballast looking sharply up at the coach exterior. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow steady cinematic documentary detail shot expanding the moment: Alert railway protection officer stepping down onto ballast beside halted coach, rich authentic Indian Railways lighting and texture. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          }
-        ]
-      },
-      {
-        "id": "f07",
-        "label": "Exterior chain-pull flasher & calm mast spotting",
-        "shots": [
-          14,
-          15
-        ],
-        "hook": false,
-        "secs": 15.4,
-        "scenes": [
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Tight sunlit mechanical close-up on the upper exterior wall of a halted unlettered crimson LHB coach: an amber emergency chain-pull indicator lamp flashes steadily while a small white steel disc sits rotated cleanly sideways. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp sunlit point-of-view shot looking cleanly out an open barred Indian train window: tall steel electric catenary masts pass evenly one by one beside the lush green embankment. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          }
-        ]
-      },
-      {
-        "id": "f08",
-        "label": "Two-second window focus & 60-metre OHE mast row",
-        "shots": [
-          16,
-          17
-        ],
-        "hook": false,
-        "secs": 17.0,
-        "scenes": [
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Sharp sunlit over-the-shoulder documentary shot from inside a moving Indian sleeper coach: a calm focused traveler peers cleanly through the open window straight at a bright yellow-and-black painted plate on a passing steel electric mast. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Sweeping sunlit architectural forward glide along straight Indian double railway tracks: an endless rhythmic colonnade of galvanized steel overhead-wire masts marches cleanly every sixty metres into the horizon, zero trains. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          }
-        ]
-      },
-      {
-        "id": "f09",
-        "label": "Yellow-black mast plate & upper/lower split cutaway",
-        "shots": [
-          18,
-          19
-        ],
-        "hook": false,
-        "secs": 20.9,
-        "scenes": [
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Razor-sharp sunlit documentary close-up directly facing a galvanized steel railway electric mast beside gleaming rails: a vivid clean yellow-and-black painted metal rectangular plate sits bolted squarely at eye height, crisp metallic bolts and weathered paint texture, zero readable text. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Ultra-clean minimalist luminous cutaway on a sleek dark glass studio table: a glowing yellow-and-black rectangular badge separates cleanly into an upper amber kilometre block and a lower cyan mast-step block divided by a sharp white diagonal bar. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow steady cinematic documentary detail shot expanding the moment: Clean dark-glass graphic cutaway splitting the upper kilometre block and lower mast-step block cleanly, rich authentic Indian Railways lighting and texture. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          }
-        ]
-      },
-      {
-        "id": "f10",
-        "label": "142 km distance line & individual 60-metre steps",
-        "shots": [
-          20,
-          21
-        ],
-        "hook": false,
-        "secs": 15.4,
-        "scenes": [
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean 3D illuminated architectural relief map on a dark slate table: a crisp glowing golden rail route measures cleanly outward from a bright central city hub across sunlit terrain to a precise illuminated milestone marker. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Minimalist geometric cutaway animation along a sleek straight track segment: evenly spaced miniature steel catenary masts light up crisply one after another in steady rhythmic sixty-metre intervals. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          }
-        ]
-      },
-      {
-        "id": "f11",
-        "label": "Pinpoint 50m green circle & opposite track masts",
-        "shots": [
-          22,
-          23
-        ],
-        "hook": false,
-        "secs": 19.6,
-        "scenes": [
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp high-angle architectural sunlit view above straight double Indian railway tracks: a clean glowing emerald fifty-metre precision ring locks smoothly down onto a single steel trackside electric mast. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Balanced sunlit symmetrical low-angle view looking straight down twin parallel gleaming Indian railway tracks flanked neatly on both left and right edges by matching rows of steel electric masts. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow steady cinematic documentary detail shot expanding the moment: Split trackside close-up comparing left-side mast and right-side mast across parallel double rails, rich authentic Indian Railways lighting and texture. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          }
-        ]
-      },
-      {
-        "id": "f12",
-        "label": "Twin parallel tracks & odd-number left mast row",
-        "shots": [
-          24,
-          25
-        ],
-        "hook": false,
-        "secs": 16.4,
-        "scenes": [
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Sweeping sunlit elevated architectural shot looking straight down arrow-straight twin Indian railway tracks bordered symmetrically by tall steel overhead-wire masts on both sides beneath clear blue sky. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean sunlit translucent trackside visualization along the left railway embankment: successive steel electric masts along the left track illuminate cleanly one by one in warm glowing amber pulses. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          }
-        ]
-      },
-      {
-        "id": "f13",
-        "label": "Even-number right mast row & misty dawn trackman",
-        "shots": [
-          26,
-          27
-        ],
-        "hook": false,
-        "secs": 17.0,
-        "scenes": [
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean sunlit translucent trackside visualization along the right railway embankment: successive steel electric masts along the right track illuminate cleanly one by one in crisp glowing cyan pulses. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Atmospheric misty early-morning documentary shot along quiet twin Indian railway tracks: a uniformed track patrolman wearing a bright orange reflective vest walks steadily beside steel electric masts inspecting rail fastenings. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          }
-        ]
-      },
-      {
-        "id": "f14",
-        "label": "Exact trackside edge, concrete post & swift dial",
-        "shots": [
-          28,
-          29,
-          30
-        ],
-        "hook": false,
-        "secs": 25.9,
-        "scenes": [
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean top-down architectural cutaway over twin straight railway tracks: a crisp glowing pinpoint marker isolates not just the exact mast interval, but the exact right-hand gravel embankment side. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Razor-sharp sunlit ground-level macro close-up of a classic painted white-and-black concrete railway kilometre marker post planted solidly in clean crushed grey granite ballast beside steel rails, zero readable text. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Realistic sunlit documentary close-up inside a moving Indian train bay: a calm focused traveler swiftly taps a bright green call icon on a fellow passenger's smartphone beside the sunlit coach window. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          }
-        ]
-      },
-      {
-        "id": "f15",
-        "label": "Calling 139 helpline & RailMadad live security link",
-        "shots": [
-          31,
-          32
-        ],
-        "hook": false,
-        "secs": 16.4,
-        "scenes": [
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Authentic sunlit medium documentary shot inside a moving Indian sleeper coach: a composed young traveler speaks clearly into a borrowed smartphone held to his ear while a helpful co-passenger listens attentively beside him. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean minimalist visual cutaway on a sleek dark glass surface: a crisp luminous green emergency signal wave arcs swiftly out of a smartphone and links instantly into a central illuminated railway protection shield hub. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          }
-        ]
-      },
-      {
-        "id": "f16",
-        "label": "Four crisp info bars & security control room alert",
-        "shots": [
-          33,
-          34
-        ],
-        "hook": false,
-        "secs": 18.0,
-        "scenes": [
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Sleek dark-glass documentary graphic animation: four neat horizontal luminous cyan progress bars illuminate cleanly in smooth sequence one beneath the next, zero readable text. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp modern documentary shot inside a well-lit Indian railway security command room: uniformed protection officers watch a wide wall display where a bright emerald pinpoint marker flashes steadily along a clean rail corridor. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow steady cinematic documentary detail shot expanding the moment: Modern railway security control room flashing an active glowing pinpoint alert to the nearest RPF post, rich authentic Indian Railways lighting and texture. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          }
-        ]
-      },
-      {
-        "id": "f17",
-        "label": "Trackman 5-minute reach, RPF search & phone recovery",
-        "shots": [
-          35,
-          36
-        ],
-        "hook": false,
-        "secs": 20.3,
-        "scenes": [
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp sunlit documentary tracking shot along rural Indian railway tracks: an alert railway trackman in an orange hi-vis vest strides briskly over concrete sleepers toward a tall galvanized steel electric mast. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Authentic sunlit documentary exterior shot beside rural double tracks: two uniformed Indian railway protection officers scan the crushed stone embankment carefully beside a steel electric mast in bright afternoon daylight. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow steady cinematic documentary detail shot expanding the moment: Two uniformed railway protection personnel scanning clean trackside gravel beside an electric mast in daylight, rich authentic Indian Railways lighting and texture. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          }
-        ]
-      },
-      {
-        "id": "f18",
-        "label": "Trackman 5-minute reach, RPF search & phone recovery (cont.)",
-        "shots": [
-          37
-        ],
-        "hook": false,
-        "secs": 8.8,
-        "scenes": [
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Heartwarming sunlit macro documentary close-up beside a steel trackside mast: a uniformed officer's hand gently lifts a dusty intact dark smartphone safely off the grey gravel stones. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          }
-        ]
-      },
-      {
-        "id": "f19",
-        "label": "Pitch-black night window & live operations tracking",
-        "shots": [
-          38,
-          39
-        ],
-        "hook": false,
-        "secs": 17.7,
-        "scenes": [
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Moody realistic night interior shot inside a dimly lit Indian sleeper coach: dark silhouettes of trackside electric poles rush silently past the barred night window while faint moonlight shimmers outside. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Sleek modern documentary close-up inside a dimly lit Indian railway operations centre: a bright glowing green train dot glides steadily along a dark illuminated track corridor line in real time. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          }
-        ]
-      },
-      {
-        "id": "f20",
-        "label": "Exact wristwatch timestamp & locomotive GPS telemetry",
-        "shots": [
-          40,
-          41
-        ],
-        "hook": false,
-        "secs": 16.1,
-        "scenes": [
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Tight atmospheric night close-up inside a softly lit Indian sleeper bay: a traveler's thumb illuminates a crisp wristwatch face in the dim cabin glow, noting the exact minute immediately. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean high-precision illuminated dark-glass cutaway of a moving electric locomotive: a sleek glowing cyan satellite beam connects smoothly from overhead down onto the speeding locomotive roof, tracing a live telemetry trail. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          }
-        ]
-      },
-      {
-        "id": "f21",
-        "label": "Offline map pin drop & RPF night flashlight patrol",
-        "shots": [
-          42,
-          43
-        ],
-        "hook": false,
-        "secs": 18.0,
-        "scenes": [
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp night close-up of a traveler's hand tapping a softly glowing smartphone map inside a dim sleeper coach: a bright luminous blue pinpoint marker drops cleanly onto the thin rail route line. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Atmospheric realistic night documentary shot along quiet rural Indian railway tracks: two uniformed railway protection officers sweep strong bright white flashlight beams steadily across the trackside ballast beside a steel electric mast. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow steady cinematic documentary detail shot expanding the moment: RPF night patrol team sweeping bright flashlight beams carefully along gravel trackside ballast, rich authentic Indian Railways lighting and texture. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          }
-        ]
-      },
-      {
-        "id": "f22",
-        "label": "Safe RPF log register & reassuring desk phone call",
-        "shots": [
-          44,
-          45
-        ],
-        "hook": false,
-        "secs": 18.6,
-        "scenes": [
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp bright documentary shot inside a tidy sunlit Indian railway protection post office: a recovered dark smartphone rests safely inside a clear sealed evidence pouch beside a neat leather ledger on a clean wooden desk. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Warm reassuring documentary medium shot inside a bright Indian railway security office: a courteous uniformed officer speaks calmly into a desk telephone while checking his neatly organized logbook. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow steady cinematic documentary detail shot expanding the moment: Uniformed RPF officer dialing politely from desk phone inside bright neat station security office, rich authentic Indian Railways lighting and texture. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          }
-        ]
-      },
-      {
-        "id": "f23",
-        "label": "Owner arrival, IMEI unlock & Operation Amanat handshake",
-        "shots": [
-          46,
-          47,
-          48
-        ],
-        "hook": false,
-        "secs": 25.9,
-        "scenes": [
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Bright sunlit documentary shot at the clean reception counter of an Indian railway station protection office: a smiling relieved young Indian traveler steps up holding his identification folder. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp sunlit close-up across a clean wooden office desk: the joyful young traveler picks up his recovered smartphone and smoothly unlocks the glowing screen right in front of a smiling uniformed officer. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Heartwarming sunlit documentary medium shot outside a clean Indian station protection office: the grateful young traveler shakes hands warmly with the uniformed railway protection officer beside gleaming sunlit platforms. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          }
-        ]
-      },
-      {
-        "id": "f24",
-        "label": "Golden window masts, sunlit express & sunset finale",
-        "shots": [
-          49,
-          50
-        ],
-        "hook": false,
-        "secs": 19.6,
-        "scenes": [
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Warm golden-hour point-of-view shot from inside a moving Indian sleeper train window: tall sunlit galvanized steel electric masts glide rhythmically past across lush golden-lit green countryside. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Majestic golden-hour wide ground-level side-on shot across sunlit Indian plains: a spotless unlettered crimson-red LHB passenger express with a single leading electric locomotive glides smoothly left to right along a straight level track under clear amber sky, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          },
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow steady cinematic documentary detail shot expanding the moment: Warm sunlit exterior wide side-on shot of unlettered crimson LHB express gliding gracefully across Indian countryside, rich authentic Indian Railways lighting and texture. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          }
-        ]
-      },
-      {
-        "id": "f25",
-        "label": "Golden window masts, sunlit express & sunset finale (cont.)",
-        "shots": [
-          51
-        ],
-        "hook": false,
-        "secs": 8.5,
-        "scenes": [
-          {
-            "secs": 8,
-            "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Serene wide golden sunset architectural view of twin gleaming steel Indian railway tracks stretching cleanly toward glowing horizon clouds, zero trains, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
-          }
-        ]
-      }
-    ]
+   ]
   },
-  "title_before": "चलती ट्रेन से फोन गिर जाए तो 90% लोग यह गलती करते हैं! Pole Number का राज़ 🚆"
+  {
+   "id": "ch1",
+   "title": "चेन खींचना सबसे बड़ी भूल क्यों?",
+   "card": "अध्याय १ · चेन खींचना सबसे बड़ी भूल क्यों?",
+   "shots": [
+    {
+     "vo": "जब चलती ट्रेन से किसी का पचास हज़ार का फ़ोन या ज़रूरी काग़ज़ वाला बैग गिरता है, तो दिमाग़ एक सेकंड के लिए सुन्न पड़ जाता है।",
+     "prompt": "Shocked young Indian traveler staring anxiously back out of open barred sleeper window.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    },
+    {
+     "vo": "पहला ख़याल यही आता है कि अभी चेन खींचकर ट्रेन रोक दूँ और नीचे उतरकर भागते हुए सामान उठा लाऊँ।",
+     "prompt": "Close-up of hand trembling near the red emergency alarm chain handle above berth.",
+     "move": "slow pull back",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    },
+    {
+     "vo": "लेकिन भौतिकी का कठोर नियम समझिए — एक सौ दस की रफ़्तार से दौड़ती चौबीस डिब्बों की ट्रेन चेन खींचने पर भी तुरंत नहीं रुकती।",
+     "prompt": "Speeding crimson express gliding swiftly along level rural rails.",
+     "move": "slow pan right",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    },
+    {
+     "vo": "इमरजेंसी ब्रेक लगने के बाद भी वह भारी गाड़ी आठ सौ से एक हज़ार मीटर — यानी पूरे एक किलोमीटर आगे जाकर ही पूरी तरह ठहरती है।",
+     "prompt": "Clean overhead cutaway showing 1,000-metre stopping distance between dropped object and halted train.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "चेन खींचने के बाद भी 1 km आगे रुकती है!"
+    },
+    {
+     "vo": "यानी आप नीचे उतर भी जाएँ, तो अँधेरे या सुनसान जंगल में एक किलोमीटर पीछे पैदल लौटना न सिर्फ़ ख़तरनाक है, बल्कि तब तक ट्रेन छूट भी सकती है।",
+     "prompt": "Lone person stranded far behind a halted train beside desolate gravel track at dusk.",
+     "move": "slow pull back",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    },
+    {
+     "vo": "ऊपर से भारतीय रेल अधिनियम की धारा एक सौ इकतालीस के तहत मोबाइल या बैग गिरने पर चेन खींचना वैध आपातकाल नहीं माना जाता।",
+     "prompt": "Alert railway protection officer stepping down onto ballast beside halted coach.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "Railway Act Section 141: ग़ैर-कानूनी"
+    },
+    {
+     "vo": "बिना सही वजह चेन खींचने पर एक हज़ार रुपये जुर्माना या एक साल तक की जेल — या दोनों सज़ाएँ हो सकती हैं।",
+     "prompt": "Serious documentary shot of coach alarm flasher blinking brightly outside halted train.",
+     "move": "slow pan right",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    },
+    {
+     "vo": "तो जब चेन खींचनी ही नहीं है, तो चलती ट्रेन में बैठे-बैठे सामान वापस पाने का असली और क़ानूनी रास्ता क्या है?",
+     "prompt": "Calm passenger glancing out open sunlit window spotting passing steel OHE masts cleanly.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    }
+   ]
+  },
+  {
+   "id": "ch2",
+   "title": "खिड़की के बाहर लिखा पटरी का पता",
+   "card": "अध्याय २ · खिड़की के बाहर लिखा पटरी का पता",
+   "shots": [
+    {
+     "vo": "जिस पल आपका फोन या बैग खिड़की से नीचे गिरे, घबराने के बजाय ठीक उसी सेकंड अपनी नज़र खिड़की के बाहर बिजली के खंभों पर टिका दीजिए।",
+     "prompt": "Point-of-view shot from moving train window focusing sharply on trackside steel OHE electric masts.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "स्टेप 1: 2 सेकंड में पोल नंबर देखें!"
+    },
+    {
+     "vo": "पटरियों के किनारे हर पचास से साठ मीटर की दूरी पर लोहे के मोटे ओएचई मास्ट यानी बिजली के खंभे खड़े होते हैं।",
+     "prompt": "Sweeping sunlit tracking glide beside evenly spaced gleaming steel catenary masts lining double tracks.",
+     "move": "slow pan right",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "हर 50–60 मीटर पर एक OHE Mast"
+    },
+    {
+     "vo": "ध्यान से देखेंगे तो हर खंभे पर आँख की ऊँचाई पर पीले रंग की प्लेट पर काले रंग से दो संख्याएँ लिखी होती हैं — बीच में एक तिरछी लकीर के साथ।",
+     "prompt": "Sharp sunlit macro close-up of a painted yellow-and-black steel marker plate mounted cleanly on an electric trackside mast.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    },
+    {
+     "vo": "मान लीजिए उस पीली प्लेट पर ऊपर लिखा है एक सौ बयालीस और नीचे लिखा है अठारह — यही साधारण सा दिखने वाला नंबर पटरी पर उस जगह का सबसे सटीक पता है।",
+     "prompt": "Clean dark-glass graphic cutaway splitting the upper kilometre block and lower mast-step block cleanly.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "ऊपर का नंबर = किमी | नीचे का = खंभा!"
+    },
+    {
+     "vo": "ऊपर की संख्या बताती है कि आप उस रेलवे लाइन के शुरुआती ज़ीरो पॉइंट से ठीक एक सौ बयालीस किलोमीटर की दूरी पर हैं।",
+     "prompt": "Architectural relief diagram tracing 142 kilometres cleanly from a major division hub along twin tracks.",
+     "move": "slow pan right",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    },
+    {
+     "vo": "और नीचे की संख्या बताती है कि उस एक सौ बयालीसवें किलोमीटर के भीतर यह ठीक अठारहवाँ बिजली का खंभा है।",
+     "prompt": "Crisp geometric track diagram highlighting individual 60-metre mast intervals lighting up in sequence.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    },
+    {
+     "vo": "यानी एक किलोमीटर के भीतर भी रेलवे हर साठ मीटर के टुकड़े का अलग पता जानता है — यहाँ तक कि गूगल मैप्स से भी ज़्यादा सटीक।",
+     "prompt": "Aerial sunlit cutaway showing pinpoint 50-metre green precision ring locked squarely around one single trackside mast.",
+     "move": "slow pull back",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "Google Maps से भी ज़्यादा सटीक पता!"
+    },
+    {
+     "vo": "लेकिन इस नंबर में एक और गुप्त राज़ छिपा है — जो आरपीएफ को यह भी बता देता है कि आपका फोन बाईं पटरी पर गिरा है या दाईं पटरी पर।",
+     "prompt": "Split trackside close-up comparing left-side mast and right-side mast across parallel double rails.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    }
+   ]
+  },
+  {
+   "id": "ch3",
+   "title": "दोनों पटरियों के खंभे अलग कैसे?",
+   "card": "अध्याय ३ · दोनों पटरियों के खंभे अलग कैसे?",
+   "shots": [
+    {
+     "vo": "दोहरी पटरी पर अगर आप दोनों तरफ़ के बिजली के खंभों को गौर से देखें, तो उनके नंबर एक जैसे नहीं होते।",
+     "prompt": "Elevated sunlit view looking straight down twin parallel railway tracks flanked symmetrically by steel electric masts.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    },
+    {
+     "vo": "कई सेक्शन में एक तरफ़ के खंभों के निचले नंबर विषम होते हैं — जैसे एक, तीन, पाँच, सात।",
+     "prompt": "Clean left-side track cutaway illuminating odd-interval trackside masts glowing bright amber sequentially.",
+     "move": "slow pan right",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "एक तरफ़ अक्सर Odd (1, 3, 5...)"
+    },
+    {
+     "vo": "और सामने वाली पटरी के खंभों पर सम — जैसे दो, चार, छह, आठ।",
+     "prompt": "Clean right-side track cutaway illuminating even-interval trackside masts glowing crisp cyan sequentially.",
+     "move": "slow pan right",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "दूसरी तरफ़ Even (2, 4, 6...)"
+    },
+    {
+     "vo": "इसीलिए पूरा नंबर बताना ज़रूरी है — सिर्फ़ किलोमीटर नहीं, नीचे वाला नंबर भी, ताकि ढूँढने वाले सही पटरी के किनारे पहुँचें।",
+     "prompt": "Misty dawn documentary shot of a track patrolman checking steel mast markings along twin parallel tracks.",
+     "move": "slow pull back",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    },
+    {
+     "vo": "तो जब आप बताते हैं कि सामान एक सौ बयालीस बटा अठारह के पास गिरा है, तो आरपीएफ को किलोमीटर के साथ ठीक वह खंभा भी पता चल जाता है।",
+     "prompt": "Clean top-down cutaway highlighting the exact right-side track edge pinpointed within fifty metres.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "किमी + खंभा = सटीक जगह!"
+    },
+    {
+     "vo": "इसके अलावा हर खंभे के पास छोटे कंक्रीट के किलोमीटर पोस्ट और हेक्टोमीटर पोस्ट भी गड़े रहते हैं जो सौ-सौ मीटर की दूरी बताते हैं।",
+     "prompt": "Sunlit macro close-up of a classic white-and-black painted concrete trackside kilometre post nestled in clean granite ballast.",
+     "move": "slow pan right",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    },
+    {
+     "vo": "अब सवाल है — पोल नंबर नोट करने के अगले तीस सेकंड में आपको किस नंबर पर कॉल करना है?",
+     "prompt": "Calm focused passenger dialing helpline quickly on a fellow traveler's smartphone inside moving coach.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    }
+   ]
+  },
+  {
+   "id": "ch4",
+   "title": "हेल्पलाइन एक सौ उनतालीस और आरपीएफ ऑपरेशन",
+   "card": "अध्याय ४ · हेल्पलाइन एक सौ उनतालीस और आरपीएफ ऑपरेशन",
+   "shots": [
+    {
+     "vo": "पोल नंबर याद करते ही तुरंत किसी साथी यात्री का फोन लेकर भारतीय रेल के एकीकृत हेल्पलाइन नंबर एक सौ उनतालीस पर कॉल कीजिए।",
+     "prompt": "Indian passenger speaking calmly and clearly on a borrowed smartphone beside coach window.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "स्टेप 2: तुरंत 139 पर कॉल करें!"
+    },
+    {
+     "vo": "आप चाहें तो रेलमदद ऐप या सीधे आरपीएफ सुरक्षा हेल्पलाइन एक सौ बयासी के विकल्प को चुनकर भी लाइव शिकायत दर्ज करा सकते हैं।",
+     "prompt": "Clean smartphone interface showing glowing shield security alert connecting swiftly to railway protection desk.",
+     "move": "slow pan right",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "139 या RailMadad App से लाइव अलर्ट"
+    },
+    {
+     "vo": "कॉल पर सिर्फ़ चार जानकारियाँ बिल्कुल साफ़ बताइए — अपनी ट्रेन का नंबर, पिछला गुज़रा स्टेशन, सटीक पोल नंबर और गिरे हुए सामान का रंग व पहचान।",
+     "prompt": "Four crisp glowing checklist bars illuminating cleanly on dark glass console.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "4 ज़रूरी बातें: ट्रेन · स्टेशन · पोल नंबर · पहचान"
+    },
+    {
+     "vo": "कॉल कटते ही सेंट्रल कंट्रोल रूम उस लोकेशन के सबसे क़रीबी आरपीएफ पोस्ट और अगले स्टेशन के स्टेशन मास्टर को तुरंत वायरलेस संदेश भेज देता है।",
+     "prompt": "Modern railway security control room flashing an active glowing pinpoint alert to the nearest RPF post.",
+     "move": "slow pan right",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    },
+    {
+     "vo": "कई बार उस सेक्शन में पहले से गश्त कर रहा रेलवे ट्रैक मैन या कीमैन, जो हर दिन आठ किलोमीटर पैदल पटरी जाँचता है, पाँच मिनट में उसी खंभे पर पहुँच जाता है।",
+     "prompt": "Uniformed Indian railway trackman in orange hi-vis vest walking swiftly along sunlit gravel tracks toward a marked OHE mast.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "गश्त करता ट्रैक मैन 5 मिनट में पहुँचता है!"
+    },
+    {
+     "vo": "या फिर पास के आरपीएफ पोस्ट से दो जवान मोटरसाइकिल या ट्रॉली से सीधे उसी खंभे के आसपास खोजबीन शुरू कर देते हैं।",
+     "prompt": "Two uniformed railway protection personnel scanning clean trackside gravel beside an electric mast in daylight.",
+     "move": "slow pull back",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    },
+    {
+     "vo": "ज़्यादातर मामलों में अगर सामान किसी खेत या झाड़ी के किनारे गिरा हो, तो आधे से एक घंटे के भीतर आरपीएफ उसे सुरक्षित उठा लेती है।",
+     "prompt": "RPF officer carefully picking up a recovered smartphone from gravel beside steel railway mast.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "अक्सर 1 घंटे के अंदर सामान मिल जाता है!"
+    }
+   ]
+  },
+  {
+   "id": "ch5",
+   "title": "रात के अँधेरे में पोल नंबर न दिखे तो क्या करें?",
+   "card": "अध्याय ५ · रात के अँधेरे में पोल नंबर न दिखे तो क्या करें?",
+   "shots": [
+    {
+     "vo": "अब एक बेहद व्यावहारिक सवाल — मान लीजिए फोन रात के दो बजे गिरा है, बाहर घुप अँधेरा है और खिड़की से कोई पोल नंबर दिखाई ही नहीं दे रहा।",
+     "prompt": "Pitch-dark night sleeper window with blurred silhouettes of electric masts rushing silently past outside.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "रात के अँधेरे में पोल नंबर न दिखे तो?"
+    },
+    {
+     "vo": "ऐसे वक्त में भी घबराने की ज़रूरत नहीं — रेलवे कंट्रोल रूम दूसरे स्मार्ट तरीक़े से आपकी सटीक जगह निकाल लेता है।",
+     "prompt": "Glowing night railway operations screen tracking real-time train position smoothly along illuminated line.",
+     "move": "slow pan right",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    },
+    {
+     "vo": "सबसे पहले अपनी घड़ी में ठीक वही मिनट और सेकंड नोट कर लीजिए जिस पल सामान नीचे गिरा — यह टाइमस्टैम्प सोने जितना कीमती है।",
+     "prompt": "Close-up of traveler checking glowing digital time instantly on wristwatch inside night train.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "जुगाड़ 1: ठीक वही मिनट-सेकंड नोट करें!"
+    },
+    {
+     "vo": "क्योंकि भारतीय रेल का नेशनल ट्रेन एन्क्वायरी सिस्टम और इंजन में लगा रियल-टाइम जीपीएस हर सेकंड ट्रेन की लोकेशन रिकॉर्ड करता है।",
+     "prompt": "Sleek glowing train-tracking telemetry line plotting live second-by-second GPS coordinates across dark map.",
+     "move": "slow pan right",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "इंजन का रियल-टाइम GPS हर सेकंड रिकॉर्ड करता है!"
+    },
+    {
+     "vo": "इसके साथ ही पिछले गुज़रे हुए स्टेशन या फाटक का नाम और किसी साथी के फ़ोन पर तुरंत ऑफ़लाइन गूगल मैप्स पिन सेव कर लीजिए।",
+     "prompt": "Traveler dropping a crisp glowing blue location pin instantly on a smartphone map inside dim coach.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "जुगाड़ 2: तुरंत Google Maps Pin सेव करें!"
+    },
+    {
+     "vo": "ये तीन छोटे सुराग — सटीक समय, ट्रेन नंबर और पिछला स्टेशन — मिलकर रात के अँधेरे में भी आरपीएफ को लगभग ठीक उसी जगह पहुँचा देते हैं।",
+     "prompt": "RPF night patrol team sweeping bright flashlight beams carefully along gravel trackside ballast.",
+     "move": "slow pull back",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    }
+   ]
+  },
+  {
+   "id": "ch6",
+   "title": "मिला हुआ फोन वापस कैसे मिलता है?",
+   "card": "अध्याय ६ · मिला हुआ फोन वापस कैसे मिलता है?",
+   "shots": [
+    {
+     "vo": "मान लीजिए आरपीएफ को आपका फोन या बैग मिल गया — तो अब आप तो सैकड़ों किलोमीटर आगे निकल चुके हैं, वह सामान आप तक वापस कैसे आएगा?",
+     "prompt": "Recovered smartphone safely logged inside a clean organized Indian RPF station office.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "फोन मिल गया — अब वापस कैसे आएगा?"
+    },
+    {
+     "vo": "रेलवे सुरक्षा बल इसे सबसे नज़दीकी आरपीएफ पोस्ट के सुरक्षित रिकॉर्ड रजिस्टर में दर्ज करता है और आपके दिए नंबर पर तुरंत फ़ोन करके सूचना देता है।",
+     "prompt": "Uniformed RPF officer dialing politely from desk phone inside bright neat station security office.",
+     "move": "slow pan right",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    },
+    {
+     "vo": "आप वापसी की यात्रा में ख़ुद जाकर, या अपने किसी परिचित को लिखित अधिकार पत्र भेजकर उस पोस्ट से सामान ले सकते हैं।",
+     "prompt": "Smiling young Indian traveler arriving at a sunlit railway protection office counter holding ID card.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    },
+    {
+     "vo": "सौंपने से पहले अधिकारी आपका आधार कार्ड, ट्रेन टिकट और फ़ोन का आईएमईआई नंबर या लॉक खोलकर पक्की पहचान करते हैं ताकि सामान असली मालिक को ही मिले।",
+     "prompt": "Close-up of traveler smoothly unlocking his recovered smartphone safely in front of smiling RPF officer.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "ID + IMEI वेरिफ़िकेशन के बाद सुरक्षित वापसी"
+    },
+    {
+     "vo": "हर साल भारतीय रेल का ऑपरेशन अमानत इसी तरह हज़ारों यात्रियों के करोड़ों रुपये के खोए हुए फ़ोन, लैपटॉप और बैग सुरक्षित लौटा रहा है।",
+     "prompt": "Warm documentary scene of relieved passenger shaking hands gratefully with uniformed RPF officer on sunny platform.",
+     "move": "slow pull back",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "Operation Amanat: हर साल हज़ारों सामान वापस!"
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "title": "Outro",
+   "card": null,
+   "shots": [
+    {
+     "vo": "तो अगली बार जब आप ट्रेन की खिड़की के पास बैठें, तो बाहर गुज़रते उन पीले-काले बिजली के खंभों को साधारण लोहा मत समझिएगा।",
+     "prompt": "Golden-hour point-of-view shot from moving Indian sleeper window gliding smoothly past sunlit steel electric masts.",
+     "move": "slow pull back",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    },
+    {
+     "vo": "वह हर साठ मीटर पर खड़ा खंभा मुसीबत के वक्त आपका सबसे सटीक पता है — इस वीडियो को अपने परिवार के साथ ज़रूर शेयर कीजिए ताकि कोई चेन खींचने की गलती न करे।",
+     "prompt": "Warm sunlit exterior wide side-on shot of unlettered crimson LHB express gliding gracefully across Indian countryside.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    },
+    {
+     "vo": "अगर आपको ये वीडियो पसंद आ रही है, तो चैनल को सब्सक्राइब करना न भूलें। इससे हमें ऐसी और वीडियो बनाने की प्रेरणा मिलती है।",
+     "prompt": "Serene sunset wide view of twin gleaming Indian railway tracks stretching smoothly toward amber clouds.",
+     "move": "slow pull back",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "subscribe_ask": true
+    }
+   ]
+  }
+ ],
+ "flow": {
+  "planned": true,
+  "clips": [
+   {
+    "id": "f01",
+    "label": "Phone slipping from window & panic chain pull",
+    "shots": [
+     1,
+     2
+    ],
+    "hook": true,
+    "secs": 17.4,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Dramatic crisp sunlit close-up beside an open barred Indian sleeper train window moving smoothly through green countryside: a traveler's smartphone slips unexpectedly from a hand resting on the steel window sill and tumbles downward toward the rushing grey gravel track below. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Tense realistic documentary shot inside a sunlit Indian sleeper train bay: a panicked young Indian traveler lunges upward grabbing tightly onto the metallic red emergency alarm chain handle mounted above the berth. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f02",
+    "label": "Railway Act fine & secret trackside yellow-black mast",
+    "shots": [
+     3,
+     4
+    ],
+    "hook": true,
+    "secs": 14.8,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Authentic documentary medium shot inside a halted Indian train aisle: a calm uniformed Indian railway protection officer holding a neat clipboard speaks seriously to an embarrassed passenger beside the doorway. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp sunlit documentary macro glide beside a straight Indian railway track: a sturdy galvanized steel overhead-wire electric mast stands sharply in focus featuring a clean bright yellow-and-black painted metal identification plate mounted at eye level, zero readable letters. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f03",
+    "label": "50-metre RPF find, mast cutaway & calm traveler",
+    "shots": [
+     5,
+     6,
+     7
+    ],
+    "hook": true,
+    "secs": 24.3,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp sunlit documentary shot beside a quiet rural Indian railway track: a uniformed Indian railway protection officer walks briskly along clean crushed ballast straight to a steel electric mast and bends down spotting a dark smartphone resting in the gravel. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean illuminated architectural cutaway along a miniature double-track railway corridor: evenly spaced steel electric masts glow softly in sequence every sixty metres with clean dual-segment numerical indicator blocks floating neatly beside one mast. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Serene golden-afternoon medium shot inside a moving Indian sleeper coach: a calm attentive Indian traveler looks smoothly out the open barred window watching gleaming trackside electric masts pass rhythmically by. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f04",
+    "label": "Window shock & trembling hand on alarm chain",
+    "shots": [
+     8,
+     9
+    ],
+    "hook": false,
+    "secs": 16.1,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Realistic sunlit documentary medium shot inside a moving Indian train bay: a startled young Indian passenger leans anxiously toward the barred window staring back down the rushing track bed in sudden alarm. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Tight tense close-up inside a swaying train compartment: a passenger's nervous hand pauses just centimetres below the gleaming red-painted emergency brake chain pull handle mounted high on the coach wall. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f05",
+    "label": "110 km/h momentum & 1,000-metre stopping cutaway",
+    "shots": [
+     10,
+     11
+    ],
+    "hook": false,
+    "secs": 17.7,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp sunlit exterior ground-level side-on shot across wide open Indian plains: a heavy 24-coach unlettered crimson-red LHB passenger train with a single leading electric locomotive glides swiftly left to right along a straight level track, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean high-precision illuminated dark-slate overhead cutaway: a tiny glowing amber object drops beside a straight railway track while the speeding crimson train bar continues gliding a full glowing one-kilometre distance forward before coming to a complete halt. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f06",
+    "label": "Desolate track walk & Section 141 officer check",
+    "shots": [
+     12,
+     13
+    ],
+    "hook": false,
+    "secs": 18.0,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Atmospheric late-afternoon wide shot along a quiet lonely rural Indian railway embankment: a distant halted unlettered passenger train stands far ahead on straight gleaming tracks across empty thorny countryside. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp sunlit documentary close-up beside a halted unlettered red passenger coach: a uniformed railway protection officer steps swiftly along the gravel ballast looking sharply up at the coach exterior. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow steady cinematic documentary detail shot expanding the moment: Alert railway protection officer stepping down onto ballast beside halted coach, rich authentic Indian Railways lighting and texture. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f07",
+    "label": "Exterior chain-pull flasher & calm mast spotting",
+    "shots": [
+     14,
+     15
+    ],
+    "hook": false,
+    "secs": 15.4,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Tight sunlit mechanical close-up on the upper exterior wall of a halted unlettered crimson LHB coach: an amber emergency chain-pull indicator lamp flashes steadily while a small white steel disc sits rotated cleanly sideways. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp sunlit point-of-view shot looking cleanly out an open barred Indian train window: tall steel electric catenary masts pass evenly one by one beside the lush green embankment. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f08",
+    "label": "Two-second window focus & 60-metre OHE mast row",
+    "shots": [
+     16,
+     17
+    ],
+    "hook": false,
+    "secs": 17.0,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Sharp sunlit over-the-shoulder documentary shot from inside a moving Indian sleeper coach: a calm focused traveler peers cleanly through the open window straight at a bright yellow-and-black painted plate on a passing steel electric mast. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Sweeping sunlit architectural forward glide along straight Indian double railway tracks: an endless rhythmic colonnade of galvanized steel overhead-wire masts marches cleanly every sixty metres into the horizon, zero trains. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f09",
+    "label": "Yellow-black mast plate & upper/lower split cutaway",
+    "shots": [
+     18,
+     19
+    ],
+    "hook": false,
+    "secs": 20.9,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Razor-sharp sunlit documentary close-up directly facing a galvanized steel railway electric mast beside gleaming rails: a vivid clean yellow-and-black painted metal rectangular plate sits bolted squarely at eye height, crisp metallic bolts and weathered paint texture, zero readable text. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Ultra-clean minimalist luminous cutaway on a sleek dark glass studio table: a glowing yellow-and-black rectangular badge separates cleanly into an upper amber kilometre block and a lower cyan mast-step block divided by a sharp white diagonal bar. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow steady cinematic documentary detail shot expanding the moment: Clean dark-glass graphic cutaway splitting the upper kilometre block and lower mast-step block cleanly, rich authentic Indian Railways lighting and texture. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f10",
+    "label": "142 km distance line & individual 60-metre steps",
+    "shots": [
+     20,
+     21
+    ],
+    "hook": false,
+    "secs": 15.4,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean 3D illuminated architectural relief map on a dark slate table: a crisp glowing golden rail route measures cleanly outward from a bright central city hub across sunlit terrain to a precise illuminated milestone marker. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Minimalist geometric cutaway animation along a sleek straight track segment: evenly spaced miniature steel catenary masts light up crisply one after another in steady rhythmic sixty-metre intervals. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f11",
+    "label": "Pinpoint 50m green circle & opposite track masts",
+    "shots": [
+     22,
+     23
+    ],
+    "hook": false,
+    "secs": 19.6,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp high-angle architectural sunlit view above straight double Indian railway tracks: a clean glowing emerald fifty-metre precision ring locks smoothly down onto a single steel trackside electric mast. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Balanced sunlit symmetrical low-angle view looking straight down twin parallel gleaming Indian railway tracks flanked neatly on both left and right edges by matching rows of steel electric masts. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow steady cinematic documentary detail shot expanding the moment: Split trackside close-up comparing left-side mast and right-side mast across parallel double rails, rich authentic Indian Railways lighting and texture. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f12",
+    "label": "Twin parallel tracks & odd-number left mast row",
+    "shots": [
+     24,
+     25
+    ],
+    "hook": false,
+    "secs": 16.4,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Sweeping sunlit elevated architectural shot looking straight down arrow-straight twin Indian railway tracks bordered symmetrically by tall steel overhead-wire masts on both sides beneath clear blue sky. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean sunlit translucent trackside visualization along the left railway embankment: successive steel electric masts along the left track illuminate cleanly one by one in warm glowing amber pulses. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f13",
+    "label": "Even-number right mast row & misty dawn trackman",
+    "shots": [
+     26,
+     27
+    ],
+    "hook": false,
+    "secs": 17.0,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean sunlit translucent trackside visualization along the right railway embankment: successive steel electric masts along the right track illuminate cleanly one by one in crisp glowing cyan pulses. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Atmospheric misty early-morning documentary shot along quiet twin Indian railway tracks: a uniformed track patrolman wearing a bright orange reflective vest walks steadily beside steel electric masts inspecting rail fastenings. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f14",
+    "label": "Exact trackside edge, concrete post & swift dial",
+    "shots": [
+     28,
+     29,
+     30
+    ],
+    "hook": false,
+    "secs": 25.9,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean top-down architectural cutaway over twin straight railway tracks: a crisp glowing pinpoint marker isolates not just the exact mast interval, but the exact right-hand gravel embankment side. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Razor-sharp sunlit ground-level macro close-up of a classic painted white-and-black concrete railway kilometre marker post planted solidly in clean crushed grey granite ballast beside steel rails, zero readable text. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Realistic sunlit documentary close-up inside a moving Indian train bay: a calm focused traveler swiftly taps a bright green call icon on a fellow passenger's smartphone beside the sunlit coach window. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f15",
+    "label": "Calling 139 helpline & RailMadad live security link",
+    "shots": [
+     31,
+     32
+    ],
+    "hook": false,
+    "secs": 16.4,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Authentic sunlit medium documentary shot inside a moving Indian sleeper coach: a composed young traveler speaks clearly into a borrowed smartphone held to his ear while a helpful co-passenger listens attentively beside him. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean minimalist visual cutaway on a sleek dark glass surface: a crisp luminous green emergency signal wave arcs swiftly out of a smartphone and links instantly into a central illuminated railway protection shield hub. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f16",
+    "label": "Four crisp info bars & security control room alert",
+    "shots": [
+     33,
+     34
+    ],
+    "hook": false,
+    "secs": 18.0,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Sleek dark-glass documentary graphic animation: four neat horizontal luminous cyan progress bars illuminate cleanly in smooth sequence one beneath the next, zero readable text. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp modern documentary shot inside a well-lit Indian railway security command room: uniformed protection officers watch a wide wall display where a bright emerald pinpoint marker flashes steadily along a clean rail corridor. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow steady cinematic documentary detail shot expanding the moment: Modern railway security control room flashing an active glowing pinpoint alert to the nearest RPF post, rich authentic Indian Railways lighting and texture. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f17",
+    "label": "Trackman 5-minute reach, RPF search & phone recovery",
+    "shots": [
+     35,
+     36
+    ],
+    "hook": false,
+    "secs": 20.3,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp sunlit documentary tracking shot along rural Indian railway tracks: an alert railway trackman in an orange hi-vis vest strides briskly over concrete sleepers toward a tall galvanized steel electric mast. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Authentic sunlit documentary exterior shot beside rural double tracks: two uniformed Indian railway protection officers scan the crushed stone embankment carefully beside a steel electric mast in bright afternoon daylight. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow steady cinematic documentary detail shot expanding the moment: Two uniformed railway protection personnel scanning clean trackside gravel beside an electric mast in daylight, rich authentic Indian Railways lighting and texture. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f18",
+    "label": "Trackman 5-minute reach, RPF search & phone recovery (cont.)",
+    "shots": [
+     37
+    ],
+    "hook": false,
+    "secs": 8.8,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Heartwarming sunlit macro documentary close-up beside a steel trackside mast: a uniformed officer's hand gently lifts a dusty intact dark smartphone safely off the grey gravel stones. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f19",
+    "label": "Pitch-black night window & live operations tracking",
+    "shots": [
+     38,
+     39
+    ],
+    "hook": false,
+    "secs": 17.7,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Moody realistic night interior shot inside a dimly lit Indian sleeper coach: dark silhouettes of trackside electric poles rush silently past the barred night window while faint moonlight shimmers outside. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Sleek modern documentary close-up inside a dimly lit Indian railway operations centre: a bright glowing green train dot glides steadily along a dark illuminated track corridor line in real time. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f20",
+    "label": "Exact wristwatch timestamp & locomotive GPS telemetry",
+    "shots": [
+     40,
+     41
+    ],
+    "hook": false,
+    "secs": 16.1,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Tight atmospheric night close-up inside a softly lit Indian sleeper bay: a traveler's thumb illuminates a crisp wristwatch face in the dim cabin glow, noting the exact minute immediately. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean high-precision illuminated dark-glass cutaway of a moving electric locomotive: a sleek glowing cyan satellite beam connects smoothly from overhead down onto the speeding locomotive roof, tracing a live telemetry trail. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f21",
+    "label": "Offline map pin drop & RPF night flashlight patrol",
+    "shots": [
+     42,
+     43
+    ],
+    "hook": false,
+    "secs": 18.0,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp night close-up of a traveler's hand tapping a softly glowing smartphone map inside a dim sleeper coach: a bright luminous blue pinpoint marker drops cleanly onto the thin rail route line. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Atmospheric realistic night documentary shot along quiet rural Indian railway tracks: two uniformed railway protection officers sweep strong bright white flashlight beams steadily across the trackside ballast beside a steel electric mast. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow steady cinematic documentary detail shot expanding the moment: RPF night patrol team sweeping bright flashlight beams carefully along gravel trackside ballast, rich authentic Indian Railways lighting and texture. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f22",
+    "label": "Safe RPF log register & reassuring desk phone call",
+    "shots": [
+     44,
+     45
+    ],
+    "hook": false,
+    "secs": 18.6,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp bright documentary shot inside a tidy sunlit Indian railway protection post office: a recovered dark smartphone rests safely inside a clear sealed evidence pouch beside a neat leather ledger on a clean wooden desk. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Warm reassuring documentary medium shot inside a bright Indian railway security office: a courteous uniformed officer speaks calmly into a desk telephone while checking his neatly organized logbook. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow steady cinematic documentary detail shot expanding the moment: Uniformed RPF officer dialing politely from desk phone inside bright neat station security office, rich authentic Indian Railways lighting and texture. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f23",
+    "label": "Owner arrival, IMEI unlock & Operation Amanat handshake",
+    "shots": [
+     46,
+     47,
+     48
+    ],
+    "hook": false,
+    "secs": 25.9,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Bright sunlit documentary shot at the clean reception counter of an Indian railway station protection office: a smiling relieved young Indian traveler steps up holding his identification folder. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp sunlit close-up across a clean wooden office desk: the joyful young traveler picks up his recovered smartphone and smoothly unlocks the glowing screen right in front of a smiling uniformed officer. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Heartwarming sunlit documentary medium shot outside a clean Indian station protection office: the grateful young traveler shakes hands warmly with the uniformed railway protection officer beside gleaming sunlit platforms. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f24",
+    "label": "Golden window masts, sunlit express & sunset finale",
+    "shots": [
+     49,
+     50
+    ],
+    "hook": false,
+    "secs": 19.6,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Warm golden-hour point-of-view shot from inside a moving Indian sleeper train window: tall sunlit galvanized steel electric masts glide rhythmically past across lush golden-lit green countryside. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Majestic golden-hour wide ground-level side-on shot across sunlit Indian plains: a spotless unlettered crimson-red LHB passenger express with a single leading electric locomotive glides smoothly left to right along a straight level track under clear amber sky, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow steady cinematic documentary detail shot expanding the moment: Warm sunlit exterior wide side-on shot of unlettered crimson LHB express gliding gracefully across Indian countryside, rich authentic Indian Railways lighting and texture. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f25",
+    "label": "Golden window masts, sunlit express & sunset finale (cont.)",
+    "shots": [
+     51
+    ],
+    "hook": false,
+    "secs": 8.5,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Serene wide golden sunset architectural view of twin gleaming steel Indian railway tracks stretching cleanly toward glowing horizon clouds, zero trains, zero smoke. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   }
+  ]
+ },
+ "title_before": "चलती ट्रेन से फोन गिर जाए तो 90% लोग यह गलती करते हैं! Pole Number का राज़ 🚆",
+ "framework": "2026-12-20 07:43"
 }
