@@ -1401,16 +1401,24 @@ class Captions:
 
     @staticmethod
     def for_shot(text, start, dur, size=3):
+        # no dashes or semicolons on screen (owner, 20 Dec 2026): each one is a clause break, not a character
+        text = re.sub(r"\s*(?:—|–|--|;)\s*", " \x00 ", text)
         words = text.split()
         # a group never runs across a sentence/clause end (29 Oct QC: "OPEN POP THE" read as nonsense)
         chunks, cur = [], []
         for w in words:
+            if w == "\x00":
+                if cur:
+                    chunks.append(cur)
+                    cur = []
+                continue
             cur.append(w)
             if len(cur) == size or w[-1] in ".,!?;:।":
                 chunks.append(cur)
                 cur = []
         if cur:
             chunks.append(cur)
+        words = [w for w in words if w != "\x00"]
         total = sum(len(w) + 1 for w in words) or 1
         out, t = [], start
         for c in chunks:

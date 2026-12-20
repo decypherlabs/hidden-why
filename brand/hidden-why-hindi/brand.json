@@ -21,11 +21,7 @@
   "body": "fonts/Inter.ttf",
   "_about": "owner, 1 Nov 2026: THW Hindi captions and covers in Devanagari; Hind (OFL) has Devanagari and Latin, Anton has no Devanagari"
  },
- "long_captions": {
-  "font": "fonts/Mukta-Medium.ttf",
-  "size": 44,
-  "_about": "owner, 7 Nov 2026: long-form captions simpler and medium-sized, no box: warm off-white with a soft shadow over a faint bottom gradient (DK picked Tiro Devanagari, sample B)"
- },
+ "long_captions": {"font": "logos-and-legends/fonts/AnekDevanagari.ttf", "weight": 600, "size": 56, "color": [255, 255, 255], "shadow": true, "shade": true, "y": 0.9, "_about": "owner, 20 Dec 2026: 'the Anek Semibold is good' - LL's subtitle style for GK (Anek Devanagari SemiBold, white, soft shadow over a soft bottom fade)", "_before": {"font": "fonts/Mukta-Medium.ttf", "size": 44, "_about": "owner, 7 Nov 2026: long-form captions simpler and medium-sized, no box: warm off-white with a soft shadow over a faint bottom gradient (DK picked Tiro Devanagari, sample B)"}},
  "voice": {
   "engine": "parler",
   "model": "ai4bharat/indic-parler-tts",
