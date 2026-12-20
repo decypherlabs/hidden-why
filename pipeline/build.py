@@ -2191,12 +2191,15 @@ def main(script_path, out_dir):
                 if m and not YEAR.fullmatch(m.group().strip()):
                     counters.append((t + 0.2, m.group().strip()))
                     last_counter = t
+            # what's on screen is what's said (owner, 20 Dec 2026, gk-58: the hook's captions were an older script's
+            # lines, "both lagging from each other"): a brand with "captions_from_vo" ignores the shot's caption text
+            cap_txt = s["vo"] if K.B.get("captions_from_vo") else (s.get("caption") or s["vo"])
             if short:  # the very first words show at 0.0 s, not after a pause
-                caps += Captions.for_shot(s.get("caption") or s["vo"], t + (0.0 if t == 0 else 0.15), vo[f"{n:02d}"],
+                caps += Captions.for_shot(cap_txt, t + (0.0 if t == 0 else 0.15), vo[f"{n:02d}"],
                                           **({"size": 6} if K.B.get("short_captions") else {}))  # small subtitles: longer phrases
             elif not s.get("diagram"):  # diagrams carry their own labels; captions from the first second (owner,
                 # 15 Nov 2026; a "late_intro" episode's first minute had none since 13 Nov)
-                caps += Captions.for_shot(s.get("caption") or s["vo"], t + 0.15, vo[f"{n:02d}"], size=7)
+                caps += Captions.for_shot(cap_txt, t + 0.15, vo[f"{n:02d}"], size=7)
             t += d
     if len(MISSING) > max(4, n // 12):  # a whole batch lost (expired links, a broken release): no video of repeats
         sys.exit(f"{len(MISSING)} of {n} shots have no picture of their own ({MISSING[:20]}): build stopped")
