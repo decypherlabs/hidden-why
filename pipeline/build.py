@@ -922,7 +922,10 @@ class MapShot:
                 n += 1
 
     def _proj(self, u):
-        lat, lon = self.s["center"]
+        # 22 Dec 2026: gk-59's map came without "center" (points only): centre on its points, else India
+        pts = [(q["lat"], q["lon"]) for q in self.s.get("points") or [] if "lat" in q and "lon" in q]
+        lat, lon = self.s.get("center") or ((sum(x for x, _ in pts) / len(pts), sum(y for _, y in pts) / len(pts))
+                                             if pts else (22.0, 80.0))
         e = ease(u / 0.45)
         span = self.s.get("from_span", self.s.get("span", 20) * 4) * (1 - e) + self.s.get("span", 20) * e
         k = H / span
@@ -996,7 +999,7 @@ class MapShot:
             else:
                 a0, a1 = P(it["from"][1], it["from"][0]), P(it["to"][1], it["to"][0])
             end = (a0[0] + (a1[0] - a0[0]) * p, a0[1] + (a1[1] - a0[1]) * p)
-            cv2.line(fr, (int(a0[0]), int(a0[1])), (int(end[0]), int(end[1])), self.COLORS[it.get("color", "yellow")], 7, cv2.LINE_AA)
+            cv2.line(fr, (int(a0[0]), int(a0[1])), (int(end[0]), int(end[1])), self.COLORS.get(it.get("color"), self.COLORS["yellow"]), 7, cv2.LINE_AA)
             if it.get("label") and p > 0.6:
                 lx = W * 0.08 if "lat" in it else (a0[0] + a1[0]) / 2
                 ly = a0[1] + 150 if "lat" in it else (a0[1] + a1[1]) / 2 - 50
