@@ -2240,7 +2240,8 @@ def main(script_path, out_dir):
         voice[i:i + len(x)] += x[:len(voice) - i]
     import voicefx  # the brand's narrator treatment (DK's heavy voice, 15 Nov 2026), on the whole voice track
     voice = voicefx.apply(voice, SR, K.B, script)
-    mood_of = {sid: mood for mood, sids in (script.get("music") or {}).items() for sid in sids}
+    # {mood: [section ids]}; any other key (22 Dec 2026: gk-59 came with {"style": ..., "volume": 0.14}) is ignored
+    mood_of = {sid: mood for mood, sids in (script.get("music") or {}).items() if isinstance(sids, list) for sid in sids}
     if script.get("music"):  # every section has music (11 Nov 2026: a rewrite renamed "ch1" to "chapter_1" and
         # Lijjat's and Ambassador's chapters played silent): an unplanned id takes its number's mood, else reflective
         num = lambda x: "".join(c for c in str(x) if c.isdigit())
