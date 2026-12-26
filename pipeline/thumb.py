@@ -28,7 +28,21 @@ def plane(out):
     """The thumbnail painting, or, for a channel whose thumbnails come from ChatGPT (brand "thumb_by_owner"), the
     episode's first painting: a stand-in thumb.jpg the owner's image replaces (11 Nov 2026)."""
     p = out / "thumb-plane.png"
-    return p if p.exists() else next(iter(sorted(out.glob("shot-*.png"))), p)
+    if p.exists():
+        return p
+    shot = next(iter(sorted(out.glob("shot-*.png"))), None)
+    if shot:
+        return shot
+    # 26 Dec 2026: gk-60 was all Flow clips, no painting at all: a frame from the middle of its first clip
+    import subprocess
+    clip = next(iter(sorted((out / "flow").glob("*.mp4"))), None) if (out / "flow").is_dir() else None
+    if clip:
+        f = out / "thumb-frame.png"
+        subprocess.run(["ffmpeg", "-nostdin", "-y", "-loglevel", "error", "-ss", "2", "-i", str(clip),
+                        "-frames:v", "1", str(f)], check=False)
+        if f.exists():
+            return f
+    return p
 
 
 def cover(img, w, h):
