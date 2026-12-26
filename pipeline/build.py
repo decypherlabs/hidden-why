@@ -913,6 +913,19 @@ class MapShot:
             for c in _WORLD["countries"] + _WORLD["disputed"]:
                 a = np.concatenate([np.array(r) for r in c["rings"]])
                 c["bbox"] = (a[:, 0].min(), a[:, 1].min(), a[:, 0].max(), a[:, 1].max())
+        spec = dict(spec)
+        pts = [q for q in spec.get("points") or [] if "lat" in q and "lon" in q]
+        if spec.get("routes"):  # 26 Dec 2026: gk-60 named its lines "routes", ends by point label
+            at = {q.get("label"): [q["lat"], q["lon"]] for q in pts}
+            spec["lines"] = list(spec.get("lines") or []) + [
+                {"from": at[r["from"]], "to": at[r["to"]], "color": r.get("color")}
+                for r in spec["routes"] if r.get("from") in at and r.get("to") in at]
+        if not spec.get("center") and pts:  # centre and size the view on the points (gk-59, gk-60 came without)
+            la, lo = [q["lat"] for q in pts], [q["lon"] for q in pts]
+            spec.setdefault("span", max(12.0, 1.9 * max(max(la) - min(la), max(lo) - min(lo))))
+            # labels sit ~150 px over their pins: lift the view so the top point's label stays on the frame
+            spec["center"] = [(max(la) + min(la)) / 2 + 0.1 * spec["span"], (max(lo) + min(lo)) / 2]
+        spec.setdefault("center", [22.0, 80.0])
         self.s, self.dur = spec, dur
         self.events = []  # (seconds into the shot, kind) for the sound
         n = 0
@@ -921,11 +934,16 @@ class MapShot:
                 self.events.append((min(0.7 * dur, 0.5 + 0.55 * n), k))
                 n += 1
 
+    def _col(self, c):  # a named colour, or "#rrggbb" (gk-60's routes), as BGR
+        if isinstance(c, str) and len(c) == 7 and c.startswith("#"):
+            try:
+                return tuple(int(c[i:i + 2], 16) for i in (5, 3, 1))
+            except ValueError:
+                pass
+        return self.COLORS.get(c, self.COLORS["yellow"])
+
     def _proj(self, u):
-        # 22 Dec 2026: gk-59's map came without "center" (points only): centre on its points, else India
-        pts = [(q["lat"], q["lon"]) for q in self.s.get("points") or [] if "lat" in q and "lon" in q]
-        lat, lon = self.s.get("center") or ((sum(x for x, _ in pts) / len(pts), sum(y for _, y in pts) / len(pts))
-                                             if pts else (22.0, 80.0))
+        lat, lon = self.s["center"]  # always set in __init__ (from the points, else India)
         e = ease(u / 0.45)
         span = self.s.get("from_span", self.s.get("span", 20) * 4) * (1 - e) + self.s.get("span", 20) * e
         k = H / span
@@ -999,7 +1017,7 @@ class MapShot:
             else:
                 a0, a1 = P(it["from"][1], it["from"][0]), P(it["to"][1], it["to"][0])
             end = (a0[0] + (a1[0] - a0[0]) * p, a0[1] + (a1[1] - a0[1]) * p)
-            cv2.line(fr, (int(a0[0]), int(a0[1])), (int(end[0]), int(end[1])), self.COLORS.get(it.get("color"), self.COLORS["yellow"]), 7, cv2.LINE_AA)
+            cv2.line(fr, (int(a0[0]), int(a0[1])), (int(end[0]), int(end[1])), self._col(it.get("color")), 7, cv2.LINE_AA)
             if it.get("label") and p > 0.6:
                 lx = W * 0.08 if "lat" in it else (a0[0] + a1[0]) / 2
                 ly = a0[1] + 150 if "lat" in it else (a0[1] + a1[1]) / 2 - 50
