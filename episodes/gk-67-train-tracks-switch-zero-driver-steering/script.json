@@ -1,0 +1,792 @@
+{
+ "slug": "gk-67-train-tracks-switch-zero-driver-steering",
+ "format": "long",
+ "brand": "hidden-why-hindi",
+ "build": "github",
+ "lang": "hi",
+ "words_in_edit": true,
+ "approved": true,
+ "review": "auto",
+ "voice_review": true,
+ "title": "एक पटरी से दूसरी पटरी पर 110 की स्पीड से ट्रेन कैसे मुड़ती है? ड्राइवर नहीं, कौन बदलता है आपकी ट्रेन का रास्ता! 🚆",
+ "source": "Indian Railways (RDSO IRS Point Machine 143mm Throw Specs, Tongue Rail & Stock Rail Turnout Geometry, Electronic Interlocking Failsafe Route Locking, 3.5mm Obstruction Detection Circuit)",
+ "journey_score": 9.5,
+ "late_intro": true,
+ "playbook": {
+  "topic_type": "system",
+  "points": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ "music": {
+  "style": "documentary_curiosity",
+  "volume": 0.14
+ },
+ "thumbnail": {
+  "text": "ड्राइवर के पास 0 स्टीयरिंग — *तो ट्रेन मुड़ती कैसे है?!*",
+  "plane": "High-CTR 16:9 YouTube thumbnail (India only, HIGH-DRAMA TRACK-SWITCH MYSTERY — zero left-uncle cloning): Foreground crisp low-angle photorealistic close-up of a gleaming steel railway track switch (turnout) where the tapered steel tongue rail slides tightly against the main rail with an electric point-machine motor box glowing subtly in crisp daylight, circled in bright yellow/red with a sleek thin arrow; right behind it, a massive unlettered crimson Indian express pulled by one leading electric locomotive approaches cleanly along the exact aligned branch toward a bright green signal. Top: huge crisp yellow & white bold Hindi text (clean FactRadar style, NO ugly red ribbon) 'ट्रेन में 0 स्टीयरिंग' / 'तो रास्ता बदला किसने?!'. Ultra-sharp natural contrast, zero text on train."
+ },
+ "sections": [
+  {
+   "id": "cold_open",
+   "title": "Cold Open",
+   "card": null,
+   "shots": [
+    {
+     "vo": "बड़े रेलवे जंक्शन के बाहर आपने देखा होगा कि एक ही जगह दस-बारह पटरियाँ मकड़ी के जाले की तरह आपस में उलझी रहती हैं।",
+     "prompt": "Dramatic aerial view of complex sunlit Indian railway junction multi-track yard.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "12 उलझी पटरियों का मकड़ी-जाल!"
+    },
+    {
+     "vo": "आपकी पाँच हज़ार टन भारी ट्रेन तेज़ रफ़्तार से उस जाले में घुसती है और बिल्कुल सटीक प्लेटफॉर्म नंबर चार पर जाकर रुक जाती है।",
+     "prompt": "Red Indian express smoothly branching cleanly onto platform line at sunlit junction.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    },
+    {
+     "vo": "लेकिन हैरानी की बात यह है कि आगे बैठे लोको पायलट के पास न कोई स्टीयरिंग व्हील होता है और न ही ट्रेन को दाएँ या बाएँ मोड़ने का कोई बटन!",
+     "prompt": "Indian loco pilot inside electric locomotive cab with only throttle and brake levers.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "ड्राइवर के पास 0 स्टीयरिंग व्हील!"
+    },
+    {
+     "vo": "तो फिर बिना स्टीयरिंग के आपकी ट्रेन को पता कैसे चलता है कि उसे सीधे दिल्ली जाना है या बाएँ मुड़कर स्टेशन के अंदर घुसना है?",
+     "prompt": "Close-up of gleaming steel railway switch tongue rail shifting crisply against stock rail.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    },
+    {
+     "vo": "और सबसे ख़तरनाक सवाल — मान लो रास्ता बदलते वक्त दो पटरियों के बीच एक छोटा सा पत्थर फँस जाए, तो क्या पूरी ट्रेन पटरी से उतर जाएगी?",
+     "prompt": "Macro view of tiny stone pebble beside steel switch rail gap triggering red signal.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "3.5 mm का पत्थर फँसा तो क्या होगा?!"
+    },
+    {
+     "vo": "आज जानेंगे भारतीय रेलवे के उस अदृश्य प्वाइंट मशीन और इंटरलॉकिंग दिमाग़ को जो हर दिन तेरह हज़ार ट्रेनों को बिना टकराए सही रास्ते पर भेजता है।",
+     "prompt": "Indian station master monitoring glowing electronic interlocking route panel.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "ट्रेन का रास्ता कौन बदलता है?"
+    }
+   ]
+  },
+  {
+   "id": "ch1",
+   "title": "Chapter 1",
+   "card": "अध्याय १ · टंग रेल और स्टील की चलती हुई पटरी",
+   "shots": [
+    {
+     "vo": "सड़क पर कार का ड्राइवर पहियों को मोड़कर रास्ता बदलता है, लेकिन रेलवे में ठीक उल्टा होता है — यहाँ ट्रेन नहीं मुड़ती, बल्कि ट्रेन के आगे की पटरी ख़ुद खिसककर रास्ता बदलती है।",
+     "prompt": "Overhead view of railway switch blades shifting cleanly to direct track path.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "ट्रेन नहीं — पटरी ख़ुद खिसकती है!"
+    },
+    {
+     "vo": "जिस जगह एक पटरी दो हिस्सों में बँटती है, उसे रेलवे की भाषा में टर्नआउट या प्वाइंट कहा जाता है, और इसके भीतर दो नुकीली हिलने वाली पटरियाँ लगी होती हैं जिन्हें टंग रेल कहते हैं।",
+     "prompt": "Macro shot of tapered forged steel tongue rails resting on greased steel slide plates.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    },
+    {
+     "vo": "ये दोनों टंग रेल आपस में एक मज़बूत लोहे की रॉड यानी स्ट्रेचर बार से जुड़ी होती हैं, जिससे दोनों पटरियाँ हमेशा एक साथ सिर्फ़ एक सौ तैंतालीस मिलीमीटर दाएँ या बाएँ खिसकती हैं।",
+     "prompt": "Close-up of heavy steel stretcher bar connecting left and right switch blades.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    },
+    {
+     "vo": "जब बाईं टंग रेल मुख्य पटरी से कसकर चिपक जाती है और दाईं तरफ़ हल्का सा गैप बन जाता है, तो ट्रेन के पहियों का अंदरूनी किनारा यानी फ़्लैंज ट्रेन को चुपचाप नई पटरी पर ले जाता है।",
+     "prompt": "Under-bogie view of steel train wheel flange guided smoothly onto diverging rail.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "पहिये का Flange नई पटरी पकड़ लेता है"
+    },
+    {
+     "vo": "यानी ड्राइवर को कुछ नहीं घुमाना पड़ता — बस पटरी के नीचे लगी ताक़तवर मोटर ने जिस तरफ़ टंग रेल को चिपकाया है, पाँच हज़ार टन की ट्रेन उसी दिशा में मुड़ जाती है।",
+     "prompt": "Crimson Indian express traversing aligned railway turnout cleanly under bright sky.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    },
+    {
+     "vo": "लेकिन सवाल यह है कि सैकड़ों किलो भारी लोहे की इन पटरियों को सेकंडों में इतना ज़ोर लगाकर खिसकाता कौन है?",
+     "prompt": "Heavy yellow-and-black electric point machine bolted right beside railway switch.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    }
+   ]
+  },
+  {
+   "id": "ch2",
+   "title": "Chapter 2",
+   "card": "अध्याय २ · प्वाइंट मशीन और चार सौ किलो का मैकेनिकल लॉक",
+   "shots": [
+    {
+     "vo": "पुराने ज़माने में स्टेशन के केबिन में कर्मचारी भारी लोहे के लीवर पूरी ताक़त से खींचते थे और तारों के ज़रिए दूर की पटरी हिलती थी।",
+     "prompt": "Traditional Indian railway mechanical lever frame cabin with gleaming steel levers.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    },
+    {
+     "vo": "लेकिन आज भारतीय रेलवे के ज़्यादातर बड़े स्टेशनों पर पटरियों के ठीक बगल में एक मज़बूत लोहे का डिब्बा लगा होता है जिसे इलेक्ट्रिक प्वाइंट मशीन कहते हैं।",
+     "prompt": "Cutaway inside modern electric railway point machine showing DC motor and reduction gears.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "110V Electric Point Machine = 4 सेकंड में शिफ़्ट"
+    },
+    {
+     "vo": "एक सौ दस वोल्ट डी-सी बिजली पर चलने वाली यह मोटर सिर्फ़ चार से पाँच सेकंड में चार सौ से ज़्यादा किलो का धक्का लगाकर भारी स्टील टंग रेल को दूसरी तरफ़ चिपका देती है।",
+     "prompt": "Steel throw rod extending decisively from point machine locking tongue rail tight.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    },
+    {
+     "vo": "लेकिन पटरी का सिर्फ़ चिपक जाना काफ़ी नहीं होता — अगर एक सौ दस की रफ़्तार से ट्रेन के पहिये गुज़रें, तो कंपन से वह पटरी वापस खिसककर खुल सकती है!",
+     "prompt": "Heavy train wheels vibrating powerfully over steel switch plates at speed.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    },
+    {
+     "vo": "इसीलिए प्वाइंट मशीन के अंदर एक ज़बरदस्त मैकेनिकल क्लैम्प लॉक लगा होता है जो पटरी खिसकने के ठीक बाद उसे लोहे के जबड़े से चट्टान की तरह जाम कर देता है।",
+     "prompt": "Internal cutaway of steel mechanical clamp lock snapping shut inside point machine.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "Mechanical Clamp Lock = कंपन से ज़ीरो हिलेगा"
+    },
+    {
+     "vo": "अब आता है सबसे बड़ा सुरक्षा सवाल — मान लो किसी स्टेशन मास्टर ने ग़लती से उस वक्त प्वाइंट मशीन का बटन दबा दिया जब आपकी ट्रेन ठीक उस पटरी के ऊपर से गुज़र रही है, तो क्या होगा?",
+     "prompt": "Red train coaches passing directly over steel junction switch area.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    }
+   ]
+  },
+  {
+   "id": "ch3",
+   "title": "Chapter 3",
+   "card": "अध्याय ३ · इलेक्ट्रॉनिक इंटरलॉकिंग और ग़लती को असंभव बनाने वाला नियम",
+   "shots": [
+    {
+     "vo": "यकीन मानिए, अगर कोई स्टेशन मास्टर जानबूझकर भी चलती ट्रेन के नीचे पटरी बदलने वाला बटन सौ बार दबा दे, तब भी वह पटरी एक मिलीमीटर नहीं हिलेगी!",
+     "prompt": "Indian station master demonstrating locked route screen inside modern control room.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "चलती ट्रेन के नीचे पटरी बदलना असंभव!"
+    },
+    {
+     "vo": "इसका श्रेय जाता है इलेक्ट्रॉनिक इंटरलॉकिंग और ट्रैक सर्किट को — पटरी के हर छोटे हिस्से में हल्का इलेक्ट्रिक करंट दौड़ता रहता है।",
+     "prompt": "Track circuit cutaway showing subtle electric sensing current along twin steel rails.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    },
+    {
+     "vo": "जैसे ही ट्रेन का पहला पहिया उस हिस्से में घुसता है, लोहे का एक्सल दोनों पटरियों के करंट को शॉर्ट कर देता है और कंप्यूटर को तुरंत पता चल जाता है कि पटरी पर ट्रेन मौजूद है।",
+     "prompt": "Steel train wheel axle bridging track circuit lighting red occupied indicator.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "Track Circuit तुरंत ट्रेन की मौजूदगी पकड़ता है"
+    },
+    {
+     "vo": "जब तक ट्रेन का आख़िरी डिब्बा उस पूरे ज़ोन को पूरी तरह पार करके खाली नहीं कर देता, इंटरलॉकिंग कंप्यूटर प्वाइंट मशीन की बिजली सप्लाई को हार्डवेयर स्तर पर लॉक रखता है।",
+     "prompt": "Last crimson coach with yellow X clearing junction turnout completely.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    },
+    {
+     "vo": "इतना ही नहीं — जब किसी ट्रेन के लिए प्लेटफॉर्म नंबर चार का रास्ता सेट होता है, तो उसी वक्त उस रास्ते को काटने वाली बाकी सारी पटरियों के सिग्नल अपने आप लाल होकर लॉक हो जाते हैं।",
+     "prompt": "Multiple railway signals along adjacent crossing lines glowing solid bright red.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    },
+    {
+     "vo": "यानी दो ट्रेनों के लिए कभी एक-दूसरे को काटने वाला हरा सिग्नल एक साथ जल ही नहीं सकता — लेकिन फिर भी अगर पटरी के बीच एक छोटा पत्थर फँस जाए तो क्या होगा?",
+     "prompt": "Close-up of small stone resting right inside switch rail blade gap.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    }
+   ]
+  },
+  {
+   "id": "ch4",
+   "title": "Chapter 4",
+   "card": "अध्याय ४ · साढ़े तीन मिलीमीटर का पत्थर और ऑटोमैटिक लाल सिग्नल",
+   "shots": [
+    {
+     "vo": "प्वाइंट मशीन के अंदर सिर्फ़ पटरी खिसकाने की मोटर नहीं होती, बल्कि उसके साथ एक बेहद संवेदनशील डिटेक्शन सर्किट लगा होता है।",
+     "prompt": "Precision steel detection rod and micro-contacts inside railway point machine cutaway.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "3.5 mm का गैप = तुरंत अलर्ट!"
+    },
+    {
+     "vo": "भारतीय रेलवे के सख़्त नियम के अनुसार, अगर टंग रेल और मुख्य पटरी के बीच सिर्फ़ साढ़े तीन मिलीमीटर यानी एक सिक्के की मोटाई जितना भी गैप रह जाए, तो लॉक पूरा नहीं होता।",
+     "prompt": "Macro caliper view showing tiny 3.5mm coin-thick gap stopping lock bar.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    },
+    {
+     "vo": "जैसे ही डिटेक्शन सर्किट को पता चलता है कि पटरी सौ प्रतिशत चिपकी नहीं है, इंटरलॉकिंग सिस्टम उस लाइन का हरा सिग्नल जलने ही नहीं देता और सिग्नल लाल बना रहता है।",
+     "prompt": "Railway signal mast staying locked bright red while station panel flashes alert.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "गैप रहा तो हरा सिग्नल जलेगा ही नहीं!"
+    },
+    {
+     "vo": "स्टेशन मास्टर के पैनल पर तुरंत प्वाइंट फ़ेलियर की घंटी बज उठती है, और सिग्नल व ट्रैक इंजीनियर मौके पर जाकर उस कंकड़ को साफ़ करके लॉक जाँचते हैं।",
+     "prompt": "Indian railway signal technicians inspecting and clearing steel switch point safely.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    },
+    {
+     "vo": "और यही नहीं — किसी भी जंक्शन पर जब ट्रेन सीधी मेन लाइन पर चलती है, तो वह एक सौ दस से एक सौ तीस की पूरी रफ़्तार पर निकल सकती है।",
+     "prompt": "Crimson Indian express roaring straight through high-speed main line at 130 km/h.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    },
+    {
+     "vo": "लेकिन जब ट्रेन को टर्नआउट से मुड़कर लूप लाइन या प्लेटफॉर्म पर जाना होता है, तो रफ़्तार अचानक तीस या पचास किलोमीटर प्रति घंटे क्यों कर दी जाती है?",
+     "prompt": "Yellow caution railway signal guiding approaching express smoothly onto loop branch.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    }
+   ]
+  },
+  {
+   "id": "ch5",
+   "title": "Chapter 5",
+   "card": "अध्याय ५ · लूप लाइन की रफ़्तार और थिक-वेब स्विच का भविष्य",
+   "shots": [
+    {
+     "vo": "साधारण टर्नआउट में पटरी का मोड़ काफ़ी तीखा होता है और वहाँ बाहरी पटरी को ऊपर नहीं उठाया जा सकता, इसलिए अगर ट्रेन सौ की रफ़्तार पर मुड़ी तो यात्रियों को ज़बरदस्त झटका लगेगा।",
+     "prompt": "Overhead view of crisp diverging steel turnout showing sharp branching angle.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "साधारण टर्नआउट पर सुरक्षित स्पीड: 30 km/h"
+    },
+    {
+     "vo": "इसीलिए सिग्नल पर पीली बत्ती के साथ ऊपर एक चमकता हुआ रूट इंडिकेटर जल जाता है जो लोको पायलट को पहले ही बता देता है कि आगे पटरी मुड़ने वाली है।",
+     "prompt": "Illuminated diagonal white LED route indicator lamps glowing atop railway signal.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    },
+    {
+     "vo": "पायलट एक किलोमीटर पहले ही रफ़्तार घटाकर तीस किलोमीटर प्रति घंटे पर ले आता है ताकि आप बिना एक भी झटके के आराम से प्लेटफॉर्म तक पहुँच सकें।",
+     "prompt": "Indian loco pilot smoothly easing brake handle inside cab approaching station.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    },
+    {
+     "vo": "अब वंदे भारत और एक सौ साठ की रफ़्तार वाली ट्रेनों के लिए भारतीय रेलवे नए थिक-वेब स्विच लगा रहा है, जिनकी लंबी लचीली टंग रेल पर ट्रेनें पचास से पचहत्तर की स्पीड से भी मुड़ सकती हैं।",
+     "prompt": "Sleek modern thick-web curved high-speed railway turnout on concrete sleepers.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "नया Thick-Web Switch = 50–75 km/h पर भी मुड़ाव!"
+    },
+    {
+     "vo": "यानी हर बार जब आप ट्रेन के मुड़ते वक्त हल्की सी खट-खट की आवाज़ सुनते हैं, वह असल में दुनिया के सबसे भरोसेमंद फ़ेल-सेफ़ सिस्टम का सटीक संगीत होता है।",
+     "prompt": "Clean red LHB express curving effortlessly across gleaming sunlit junction switches.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "title": "Outro",
+   "card": null,
+   "shots": [
+    {
+     "vo": "तो अब आप जान गए कि बिना स्टीयरिंग के भी आपकी ट्रेन कभी ग़लत रास्ते पर क्यों नहीं जाती — क्योंकि पटरी के नीचे बैठा है एक सौ दस वोल्ट का प्वाइंट मशीन और इंटरलॉकिंग का अभेद्य दिमाग़।",
+     "prompt": "Wide sunlit view of Indian station platform as express arrives neatly on platform.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    },
+    {
+     "vo": "जहाँ साढ़े तीन मिलीमीटर का एक छोटा पत्थर भी हरे सिग्नल को लाल कर देता है और चलती ट्रेन के नीचे कोई भी इंसान रास्ता नहीं बदल सकता।",
+     "prompt": "Heroic sunset wide shot of Indian railway junction signals and gleaming parallel tracks.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon",
+     "caption": "3.5 mm सेफ़्टी = करोड़ों यात्रियों की सुरक्षा!"
+    },
+    {
+     "vo": "भारतीय रेलवे के ऐसे ही गहरे और अनदेखे इंजीनियरिंग रहस्यों के लिए गज़ब क्यों को अभी सब्सक्राइब करें और कमेंट में बताएँ — अगला रेलवे रहस्य आप किस विषय पर देखना चाहते हैं!",
+     "prompt": "Twin gleaming railway steel tracks converging cleanly into golden sunrise horizon.",
+     "move": "slow push in",
+     "negative": "text, letters, watermark, logo, signs with writing, distorted wheels, extra tracks, smoke, cartoon"
+    }
+   ]
+  }
+ ],
+ "flow": {
+  "planned": true,
+  "clips": [
+   {
+    "id": "f01",
+    "label": "Dramatic aerial view of complex sunlit Indian railway junc",
+    "shots": [
+     1,
+     2
+    ],
+    "hook": true,
+    "secs": 18.5,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Sweeping bright-morning high-angle aerial tracking shot over a grand Indian railway junction yard where gleaming parallel steel tracks branch cleanly through precise steel turnouts leading into covered station platforms. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. Every moving train travels strictly in ONE single straight forward direction pulled by ONE single leading locomotive on ONE clear continuous track, never reversing, never splitting, and never crossing impossible perpendicular rails. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp low-angle trackside tracking shot of a gleaming unlettered crimson Indian LHB express pulled by one single leading white electric locomotive branching steadily along an aligned railway turnout toward a sunlit station platform. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. Every moving train travels strictly in ONE single straight forward direction pulled by ONE single leading locomotive on ONE clear continuous track, never reversing, never splitting, and never crossing impossible perpendicular rails. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Tight dynamic documentary detail shot expanding the physical mechanism: Crisp low-angle trackside tracking shot of a gleaming unlettered crimson Indian LHB express pulled by one single leading white electric locomotive branching steadily along an aligned railway turnout toward a sunlit station platform. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. Every moving train travels strictly in ONE single straight forward direction pulled by ONE single leading locomotive on ONE clear continuous track, never reversing, never splitting, and never crossing impossible perpendicular rails. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f02",
+    "label": "Indian loco pilot inside electric locomotive cab with only",
+    "shots": [
+     3,
+     4
+    ],
+    "hook": true,
+    "secs": 21.5,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Sharp over-the-shoulder documentary view inside a clean unlettered Indian electric locomotive cab: an Indian loco pilot in a crisp white uniform shirt keeps one hand on the throttle lever looking ahead at branching tracks, revealing zero steering wheel on the desk. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. Every moving train travels strictly in ONE single straight forward direction pulled by ONE single leading locomotive on ONE clear continuous track, never reversing, never splitting, and never crossing impossible perpendicular rails. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Tight dramatic track-level close-up of a precision Indian railway steel switch turnout: a heavy tapered steel tongue rail slides smoothly across oiled steel slide chairs and clicks flush airtight against the main stock rail. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. Every moving train travels strictly in ONE single straight forward direction pulled by ONE single leading locomotive on ONE clear continuous track, never reversing, never splitting, and never crossing impossible perpendicular rails. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Tight dynamic documentary detail shot expanding the physical mechanism: Tight dramatic track-level close-up of a precision Indian railway steel switch turnout: a heavy tapered steel tongue rail slides smoothly across oiled steel slide chairs and clicks flush airtight against the main stock rail. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. Every moving train travels strictly in ONE single straight forward direction pulled by ONE single leading locomotive on ONE clear continuous track, never reversing, never splitting, and never crossing impossible perpendicular rails. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f03",
+    "label": "Macro view of tiny stone pebble beside steel switch rail g",
+    "shots": [
+     5,
+     6
+    ],
+    "hook": true,
+    "secs": 20.8,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. High-contrast macro engineering shot at a steel railway switch gap showing a small grey track ballast stone resting near the 3.5-millimeter rail closing point as a bright signal lamp in the background snaps instantly bright RED. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. Every moving train travels strictly in ONE single straight forward direction pulled by ONE single leading locomotive on ONE clear continuous track, never reversing, never splitting, and never crossing impossible perpendicular rails. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp modern documentary shot inside a bright Indian railway station Master Control Panel room: an Indian railway station master in a crisp white uniform taps a glowing electronic track-layout monitor locking a clear green train route. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. Every moving train travels strictly in ONE single straight forward direction pulled by ONE single leading locomotive on ONE clear continuous track, never reversing, never splitting, and never crossing impossible perpendicular rails. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Tight dynamic documentary detail shot expanding the physical mechanism: Crisp modern documentary shot inside a bright Indian railway station Master Control Panel room: an Indian railway station master in a crisp white uniform taps a glowing electronic track-layout monitor locking a clear green train route. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. Every moving train travels strictly in ONE single straight forward direction pulled by ONE single leading locomotive on ONE clear continuous track, never reversing, never splitting, and never crossing impossible perpendicular rails. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f04",
+    "label": "Overhead view of railway switch blades shifting cleanly to",
+    "shots": [
+     7,
+     8
+    ],
+    "hook": false,
+    "secs": 26.4,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean overhead top-down documentary shot of a gleaming Indian railway turnout switch on concrete sleepers: the twin pointed steel inner switch rails glide sideways cleanly to align smoothly with the curving right-hand branch line. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. Every moving train travels strictly in ONE single straight forward direction pulled by ONE single leading locomotive on ONE clear continuous track, never reversing, never splitting, and never crossing impossible perpendicular rails. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Sharp daytime macro close-up of the finely tapered forged steel tip of an Indian railway tongue rail resting squarely atop gleaming lubricated steel slide chairs beside the solid outer stock rail. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. Every moving train travels strictly in ONE single straight forward direction pulled by ONE single leading locomotive on ONE clear continuous track, never reversing, never splitting, and never crossing impossible perpendicular rails. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Tight dynamic documentary detail shot expanding the physical mechanism: Sharp daytime macro close-up of the finely tapered forged steel tip of an Indian railway tongue rail resting squarely atop gleaming lubricated steel slide chairs beside the solid outer stock rail. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. Every moving train travels strictly in ONE single straight forward direction pulled by ONE single leading locomotive on ONE clear continuous track, never reversing, never splitting, and never crossing impossible perpendicular rails. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f05",
+    "label": "Close-up of heavy steel stretcher bar connecting left and ",
+    "shots": [
+     9,
+     10
+    ],
+    "hook": false,
+    "secs": 27.2,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp engineering close-up of the heavy bolted steel stretcher bar spanning across the gravel ballast between both left and right switch rails, moving them in exact synchronized 143-millimeter lateral travel. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. Every moving train travels strictly in ONE single straight forward direction pulled by ONE single leading locomotive on ONE clear continuous track, never reversing, never splitting, and never crossing impossible perpendicular rails. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean photorealistic low-angle mechanical close-up of a heavy forged steel train wheel rolling steadily across a locked railway switch, its inner steel flange guided effortlessly along the flush-locked tongue rail onto the diverging branch. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. Every moving train travels strictly in ONE single straight forward direction pulled by ONE single leading locomotive on ONE clear continuous track, never reversing, never splitting, and never crossing impossible perpendicular rails. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Tight dynamic documentary detail shot expanding the physical mechanism: Clean photorealistic low-angle mechanical close-up of a heavy forged steel train wheel rolling steadily across a locked railway switch, its inner steel flange guided effortlessly along the flush-locked tongue rail onto the diverging branch. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. Every moving train travels strictly in ONE single straight forward direction pulled by ONE single leading locomotive on ONE clear continuous track, never reversing, never splitting, and never crossing impossible perpendicular rails. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f06",
+    "label": "Crimson Indian express traversing aligned railway turnout ",
+    "shots": [
+     11,
+     12
+    ],
+    "hook": false,
+    "secs": 20.8,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Wide crisp daytime ground-level side-on shot of a gleaming unlettered crimson Indian express pulled by one single leading electric locomotive rolling steadily left to right across a locked junction turnout. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. Every moving train travels strictly in ONE single straight forward direction pulled by ONE single leading locomotive on ONE clear continuous track, never reversing, never splitting, and never crossing impossible perpendicular rails. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Tight sharp daylight close-up of a rugged iron Indian Railways electric point machine motor box bolted firmly to extended concrete sleepers right beside the moving steel switch rods. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. Every moving train travels strictly in ONE single straight forward direction pulled by ONE single leading locomotive on ONE clear continuous track, never reversing, never splitting, and never crossing impossible perpendicular rails. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Tight dynamic documentary detail shot expanding the physical mechanism: Tight sharp daylight close-up of a rugged iron Indian Railways electric point machine motor box bolted firmly to extended concrete sleepers right beside the moving steel switch rods. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. Every moving train travels strictly in ONE single straight forward direction pulled by ONE single leading locomotive on ONE clear continuous track, never reversing, never splitting, and never crossing impossible perpendicular rails. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f07",
+    "label": "Traditional Indian railway mechanical lever frame cabin wi",
+    "shots": [
+     13,
+     14
+    ],
+    "hook": false,
+    "secs": 20.4,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Warm historical documentary interior shot inside an old heritage Indian railway signal cabin showing a long neat row of tall painted red, blue, and black mechanical iron route levers gleaming in window sunlight. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. Every moving train travels strictly in ONE single straight forward direction pulled by ONE single leading locomotive on ONE clear continuous track, never reversing, never splitting, and never crossing impossible perpendicular rails. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean photorealistic mechanical cutaway inside a rugged cast-iron railway electric point machine beside steel tracks: a compact 110-volt DC motor drives heavy hardened steel reduction gears pushing a thick steel throw-bar cleanly sideways. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. Every moving train travels strictly in ONE single straight forward direction pulled by ONE single leading locomotive on ONE clear continuous track, never reversing, never splitting, and never crossing impossible perpendicular rails. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Tight dynamic documentary detail shot expanding the physical mechanism: Clean photorealistic mechanical cutaway inside a rugged cast-iron railway electric point machine beside steel tracks: a compact 110-volt DC motor drives heavy hardened steel reduction gears pushing a thick steel throw-bar cleanly sideways. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. Every moving train travels strictly in ONE single straight forward direction pulled by ONE single leading locomotive on ONE clear continuous track, never reversing, never splitting, and never crossing impossible perpendicular rails. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f08",
+    "label": "Steel throw rod extending decisively from point machine lo",
+    "shots": [
+     15,
+     16
+    ],
+    "hook": false,
+    "secs": 24.9,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp low-angle macro shot at trackside as the thick oiled steel operating rod extends decisively from the electric point machine box, sliding the heavy tapered steel tongue rail flush against the outer stock rail in four seconds. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. Every moving train travels strictly in ONE single straight forward direction pulled by ONE single leading locomotive on ONE clear continuous track, never reversing, never splitting, and never crossing impossible perpendicular rails. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Dynamic close-up track-level shot of massive steel railway wheels thundering rapidly across a heavy switch crossing plate, showing immense lateral vibration forces acting on the steel rails. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. Every moving train travels strictly in ONE single straight forward direction pulled by ONE single leading locomotive on ONE clear continuous track, never reversing, never splitting, and never crossing impossible perpendicular rails. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Tight dynamic documentary detail shot expanding the physical mechanism: Dynamic close-up track-level shot of massive steel railway wheels thundering rapidly across a heavy switch crossing plate, showing immense lateral vibration forces acting on the steel rails. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. Every moving train travels strictly in ONE single straight forward direction pulled by ONE single leading locomotive on ONE clear continuous track, never reversing, never splitting, and never crossing impossible perpendicular rails. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f09",
+    "label": "Internal cutaway of steel mechanical clamp lock snapping s",
+    "shots": [
+     17,
+     18
+    ],
+    "hook": false,
+    "secs": 26.4,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Sharp mechanical engineering cutaway inside the railway point machine showing a heavy forged steel locking bar sliding crisply into a deep steel notch right after the switch closes, mechanically immobilizing the rail. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. Every moving train travels strictly in ONE single straight forward direction pulled by ONE single leading locomotive on ONE clear continuous track, never reversing, never splitting, and never crossing impossible perpendicular rails. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp daytime wide shot of gleaming unlettered crimson Indian passenger coaches rolling smoothly in one continuous line directly over a locked junction turnout switch. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. Every moving train travels strictly in ONE single straight forward direction pulled by ONE single leading locomotive on ONE clear continuous track, never reversing, never splitting, and never crossing impossible perpendicular rails. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Tight dynamic documentary detail shot expanding the physical mechanism: Crisp daytime wide shot of gleaming unlettered crimson Indian passenger coaches rolling smoothly in one continuous line directly over a locked junction turnout switch. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. Every moving train travels strictly in ONE single straight forward direction pulled by ONE single leading locomotive on ONE clear continuous track, never reversing, never splitting, and never crossing impossible perpendicular rails. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f10",
+    "label": "Indian station master demonstrating locked route screen in",
+    "shots": [
+     19,
+     20
+    ],
+    "hook": false,
+    "secs": 19.2,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp documentary shot inside a bright Indian railway Electronic Interlocking station master room: an Indian railway officer in white uniform checks a glowing modern track-diagram display showing a locked bright red occupied track section. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. Every moving train travels strictly in ONE single straight forward direction pulled by ONE single leading locomotive on ONE clear continuous track, never reversing, never splitting, and never crossing impossible perpendicular rails. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean photorealistic railway engineering cutaway of twin steel tracks resting on insulated concrete sleepers with subtle crisp amber sensing current flowing cleanly along the rails toward a trackside relay box. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. Every moving train travels strictly in ONE single straight forward direction pulled by ONE single leading locomotive on ONE clear continuous track, never reversing, never splitting, and never crossing impossible perpendicular rails. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Tight dynamic documentary detail shot expanding the physical mechanism: Clean photorealistic railway engineering cutaway of twin steel tracks resting on insulated concrete sleepers with subtle crisp amber sensing current flowing cleanly along the rails toward a trackside relay box. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. Every moving train travels strictly in ONE single straight forward direction pulled by ONE single leading locomotive on ONE clear continuous track, never reversing, never splitting, and never crossing impossible perpendicular rails. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f11",
+    "label": "Steel train wheel axle bridging track circuit lighting red",
+    "shots": [
+     21,
+     22
+    ],
+    "hook": false,
+    "secs": 26.0,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Sharp technical cutaway as a heavy forged steel train wheelset rolls onto the steel rails, instantly completing the electrical circuit across the steel axle and switching the station track-occupancy display to solid red. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. Every moving train travels strictly in ONE single straight forward direction pulled by ONE single leading locomotive on ONE clear continuous track, never reversing, never splitting, and never crossing impossible perpendicular rails. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Bright sunlit wide shot of the tail end of an unlettered crimson Indian passenger train cleanly clearing a steel junction turnout as the switch stays solidly locked until every wheel has passed completely. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. Every moving train travels strictly in ONE single straight forward direction pulled by ONE single leading locomotive on ONE clear continuous track, never reversing, never splitting, and never crossing impossible perpendicular rails. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Tight dynamic documentary detail shot expanding the physical mechanism: Bright sunlit wide shot of the tail end of an unlettered crimson Indian passenger train cleanly clearing a steel junction turnout as the switch stays solidly locked until every wheel has passed completely. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. Every moving train travels strictly in ONE single straight forward direction pulled by ONE single leading locomotive on ONE clear continuous track, never reversing, never splitting, and never crossing impossible perpendicular rails. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f12",
+    "label": "Multiple railway signals along adjacent crossing lines glo",
+    "shots": [
+     23,
+     24
+    ],
+    "hook": false,
+    "secs": 27.2,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp daylight railway yard shot showing one main line signal glowing clear bright green for the approaching train while every adjacent converging branch signal stands locked solidly bright RED. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. Every moving train travels strictly in ONE single straight forward direction pulled by ONE single leading locomotive on ONE clear continuous track, never reversing, never splitting, and never crossing impossible perpendicular rails. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Tight high-contrast macro shot at track level showing a small rugged grey granite ballast stone lodged right between the closing steel tongue rail and main stock rail preventing flush closure. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. Every moving train travels strictly in ONE single straight forward direction pulled by ONE single leading locomotive on ONE clear continuous track, never reversing, never splitting, and never crossing impossible perpendicular rails. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Tight dynamic documentary detail shot expanding the physical mechanism: Tight high-contrast macro shot at track level showing a small rugged grey granite ballast stone lodged right between the closing steel tongue rail and main stock rail preventing flush closure. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. Every moving train travels strictly in ONE single straight forward direction pulled by ONE single leading locomotive on ONE clear continuous track, never reversing, never splitting, and never crossing impossible perpendicular rails. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f13",
+    "label": "Precision steel detection rod and micro-contacts inside ra",
+    "shots": [
+     25,
+     26
+    ],
+    "hook": false,
+    "secs": 21.1,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean macro engineering cutaway inside a railway electric point machine revealing twin precision steel detection slides and gleaming brass electrical contact fingers verifying exact millimeter-level rail alignment. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. Every moving train travels strictly in ONE single straight forward direction pulled by ONE single leading locomotive on ONE clear continuous track, never reversing, never splitting, and never crossing impossible perpendicular rails. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Ultra-sharp daytime engineering macro cutaway at the switch tip: a tiny 3.5-millimeter obstruction prevents the tapered steel blade from seating completely flush, causing the internal steel detection notch to stop short of closing the contact. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. Every moving train travels strictly in ONE single straight forward direction pulled by ONE single leading locomotive on ONE clear continuous track, never reversing, never splitting, and never crossing impossible perpendicular rails. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Tight dynamic documentary detail shot expanding the physical mechanism: Ultra-sharp daytime engineering macro cutaway at the switch tip: a tiny 3.5-millimeter obstruction prevents the tapered steel blade from seating completely flush, causing the internal steel detection notch to stop short of closing the contact. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. Every moving train travels strictly in ONE single straight forward direction pulled by ONE single leading locomotive on ONE clear continuous track, never reversing, never splitting, and never crossing impossible perpendicular rails. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f14",
+    "label": "Railway signal mast staying locked bright red while statio",
+    "shots": [
+     27,
+     28
+    ],
+    "hook": false,
+    "secs": 23.0,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp daylight shot looking up at a tall Indian railway color-light signal post beside a switch yard glowing solidly bright RED, holding back approaching traffic safely until the track is verified clear. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. Every moving train travels strictly in ONE single straight forward direction pulled by ONE single leading locomotive on ONE clear continuous track, never reversing, never splitting, and never crossing impossible perpendicular rails. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Authentic daytime documentary shot on a quiet empty Indian railway yard track: two Indian railway signal technicians in orange hi-vis vests and yellow helmets inspect a switch blade closely, clearing a tiny stone safely with a steel hook tool. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. Every moving train travels strictly in ONE single straight forward direction pulled by ONE single leading locomotive on ONE clear continuous track, never reversing, never splitting, and never crossing impossible perpendicular rails. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Tight dynamic documentary detail shot expanding the physical mechanism: Authentic daytime documentary shot on a quiet empty Indian railway yard track: two Indian railway signal technicians in orange hi-vis vests and yellow helmets inspect a switch blade closely, clearing a tiny stone safely with a steel hook tool. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. Every moving train travels strictly in ONE single straight forward direction pulled by ONE single leading locomotive on ONE clear continuous track, never reversing, never splitting, and never crossing impossible perpendicular rails. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f15",
+    "label": "Crimson Indian express roaring straight through high-speed",
+    "shots": [
+     29,
+     30
+    ],
+    "hook": false,
+    "secs": 23.0,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Dramatic sunlit ground-level wide tracking shot of an unlettered crimson Indian LHB express pulled by one single leading white electric locomotive thundering straight left to right at 130 km/h along a welded main line past a station. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. Every moving train travels strictly in ONE single straight forward direction pulled by ONE single leading locomotive on ONE clear continuous track, never reversing, never splitting, and never crossing impossible perpendicular rails. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp golden-afternoon trackside shot of a glowing double-yellow railway signal with an illuminated route indicator lamp guiding an unlettered crimson express at controlled steady speed onto a curving platform loop track. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. Every moving train travels strictly in ONE single straight forward direction pulled by ONE single leading locomotive on ONE clear continuous track, never reversing, never splitting, and never crossing impossible perpendicular rails. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Tight dynamic documentary detail shot expanding the physical mechanism: Crisp golden-afternoon trackside shot of a glowing double-yellow railway signal with an illuminated route indicator lamp guiding an unlettered crimson express at controlled steady speed onto a curving platform loop track. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. Every moving train travels strictly in ONE single straight forward direction pulled by ONE single leading locomotive on ONE clear continuous track, never reversing, never splitting, and never crossing impossible perpendicular rails. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f16",
+    "label": "Overhead view of crisp diverging steel turnout showing sha",
+    "shots": [
+     31,
+     32
+    ],
+    "hook": false,
+    "secs": 24.5,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Sharp elevated aerial view directly over a standard Indian railway turnout switch showing the flat level concrete sleepers and sharp branching angle where the loop track diverges cleanly from the straight main line. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. Every moving train travels strictly in ONE single straight forward direction pulled by ONE single leading locomotive on ONE clear continuous track, never reversing, never splitting, and never crossing impossible perpendicular rails. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Sharp dusk close-up of a tall Indian railway signal head displaying a steady yellow aspect crowned by a bright diagonal row of five white LED route-indicator lamps signaling a branch-line turnout ahead. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. Every moving train travels strictly in ONE single straight forward direction pulled by ONE single leading locomotive on ONE clear continuous track, never reversing, never splitting, and never crossing impossible perpendicular rails. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Tight dynamic documentary detail shot expanding the physical mechanism: Sharp dusk close-up of a tall Indian railway signal head displaying a steady yellow aspect crowned by a bright diagonal row of five white LED route-indicator lamps signaling a branch-line turnout ahead. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. Every moving train travels strictly in ONE single straight forward direction pulled by ONE single leading locomotive on ONE clear continuous track, never reversing, never splitting, and never crossing impossible perpendicular rails. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f17",
+    "label": "Indian loco pilot smoothly easing brake handle inside cab ",
+    "shots": [
+     33,
+     34
+    ],
+    "hook": false,
+    "secs": 24.9,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Crisp interior cab shot of the Indian Railways loco pilot in a white uniform shirt smoothly operating the brass train brake controller as the modern station canopy and illuminated platform come cleanly into view ahead. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. Every moving train travels strictly in ONE single straight forward direction pulled by ONE single leading locomotive on ONE clear continuous track, never reversing, never splitting, and never crossing impossible perpendicular rails. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Ultra-sharp bright daylight engineering shot along a brand-new heavy-duty Indian Railways thick-web high-speed railway turnout switch with long sweeping forged steel switch rails and heavy twin clamp-locks on pristine concrete sleepers. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. Every moving train travels strictly in ONE single straight forward direction pulled by ONE single leading locomotive on ONE clear continuous track, never reversing, never splitting, and never crossing impossible perpendicular rails. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Tight dynamic documentary detail shot expanding the physical mechanism: Ultra-sharp bright daylight engineering shot along a brand-new heavy-duty Indian Railways thick-web high-speed railway turnout switch with long sweeping forged steel switch rails and heavy twin clamp-locks on pristine concrete sleepers. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. Every moving train travels strictly in ONE single straight forward direction pulled by ONE single leading locomotive on ONE clear continuous track, never reversing, never splitting, and never crossing impossible perpendicular rails. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f18",
+    "label": "Clean red LHB express curving effortlessly across gleaming",
+    "shots": [
+     35,
+     36
+    ],
+    "hook": false,
+    "secs": 25.7,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Majestic golden-hour low-angle tracking shot of a gleaming unlettered crimson Indian LHB express pulled by one single leading electric locomotive gliding smoothly left to right across gleaming junction switches into a sunlit station. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. Every moving train travels strictly in ONE single straight forward direction pulled by ONE single leading locomotive on ONE clear continuous track, never reversing, never splitting, and never crossing impossible perpendicular rails. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Warm uplifting golden-evening wide shot along a bustling sunlit Indian railway platform as a spotless unlettered crimson express train arrives smoothly and steadily alongside waiting Indian families. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. Every moving train travels strictly in ONE single straight forward direction pulled by ONE single leading locomotive on ONE clear continuous track, never reversing, never splitting, and never crossing impossible perpendicular rails. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Tight dynamic documentary detail shot expanding the physical mechanism: Warm uplifting golden-evening wide shot along a bustling sunlit Indian railway platform as a spotless unlettered crimson express train arrives smoothly and steadily alongside waiting Indian families. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. Every moving train travels strictly in ONE single straight forward direction pulled by ONE single leading locomotive on ONE clear continuous track, never reversing, never splitting, and never crossing impossible perpendicular rails. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f19",
+    "label": "Heroic sunset wide shot of Indian railway junction signals",
+    "shots": [
+     37,
+     38
+    ],
+    "hook": false,
+    "secs": 23.0,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Majestic golden-sunset wide architectural shot over a gleaming multi-track Indian railway junction with crisp green and red signals illuminating polished steel rails stretching into warm amber sky, zero trains. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. Every moving train travels strictly in ONE single straight forward direction pulled by ONE single leading locomotive on ONE clear continuous track, never reversing, never splitting, and never crossing impossible perpendicular rails. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Radiant golden-sunrise ground-level wide architectural view of twin gleaming Indian railway steel tracks curving gracefully into a bright sunlit horizon across green Indian plains, zero trains. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. Every moving train travels strictly in ONE single straight forward direction pulled by ONE single leading locomotive on ONE clear continuous track, never reversing, never splitting, and never crossing impossible perpendicular rails. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Tight dynamic documentary detail shot expanding the physical mechanism: Radiant golden-sunrise ground-level wide architectural view of twin gleaming Indian railway steel tracks curving gracefully into a bright sunlit horizon across green Indian plains, zero trains. Plain unlettered Indian railway vehicles and equipment with zero painted text, numbers, or logos. Every moving train travels strictly in ONE single straight forward direction pulled by ONE single leading locomotive on ONE clear continuous track, never reversing, never splitting, and never crossing impossible perpendicular rails. One continuous 8-second shot with zero cuts, zero pans to another object, and zero morphing. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   }
+  ]
+ },
+ "framework": "2026-12-26 07:42",
+ "released_at": "2026-12-26 07:42"
+}
