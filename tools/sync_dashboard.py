@@ -150,6 +150,8 @@ def track_scripts(released):
         if slug in released or discarded(slug) or slug.startswith("preview-"):  # sample frames for the owner, never a project on a channel
             continue
         sc = json.loads(sp.read_text())
+        if sc.get("card_hidden"):  # owner, 26 Dec 2026: "let's clean this up" (dk-02 on a paused channel): script kept, no card
+            continue
         if sc.get("rejected") and not project_dir(slug):  # a rejected script never gets a card
             continue
         voicing = sc.get("voice_review") and not sc.get("voice_ok")
