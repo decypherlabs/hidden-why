@@ -12,7 +12,7 @@
   "ok": true,
   "why": "",
   "score": 7,
-  "weak": "The setup is too slow. The paneer example, the 'सीधा साइंस तो यही कहेगा' line (which wrongly suggests real science predicts this damage) and the strong-skull myth with its egg example delay the 'तैर रहा है' payoff and repeat the same idea. Cut them to one line, and drop the closing subscribe request. The '1.5 किलो लगता है सिर्फ़ 50 ग्राम' fact is the most repeatable part, so it should land much earlier.",
+  "weak": "The middle drags: lines 2-6 repeat the 'why doesn't it break' setup (paneer box, running steps, strong-skull myth, egg) before the floating answer pays off. Cut the running-steps line and merge the skull myth with the egg line. 'पनीर पल भर में चूरा' is also an overdone image. The closing 'दिमाग़ टकराता नहीं' is safer as 'रोज़ के गड्ढों में दिमाग़ ज़ोर से टकराता नहीं, तैरता है', since a hard crash can still slam the brain into the skull.",
   "match_first": [
    8,
    9,
@@ -47,13 +47,13 @@
    "card": null,
    "shots": [
     {
-     "vo": "सोचो यार, बाइक गड्ढे में उछली और खोपड़ी के अंदर बैठा करीब डेढ़ किलो का नरम दिमाग़ भी उसी झटके से हिल गया।"
+     "vo": "सोचो यार, बाइक के हर झटके में डेढ़ किलो का नरम दिमाग़ हड्डी के सख्त डिब्बे में हिलता है, फिर वो टकराकर टूटता क्यों नहीं?"
     },
     {
-     "vo": "स्टील के डिब्बे में नरम पनीर रखकर हिलाओ तो वो टकराकर टूट जाता है, फिर हमारा दिमाग़ खोपड़ी से टकराकर टूटता क्यों नहीं?"
+     "vo": "स्टील के डिब्बे में नरम पनीर रखकर हिलाओ तो पल भर में चूरा हो जाता है, और दिमाग़ तो उससे भी ज़्यादा नरम है।"
     },
     {
-     "vo": "सीधा साइंस तो यही कहेगा कि दौड़ते वक्त हर कदम पर दिमाग़ सख्त हड्डी से टकराएगा और उसका आकार बिगड़ जाएगा।"
+     "vo": "देखने में तो यही लगेगा कि दौड़ते वक्त हर कदम पर दिमाग़ सख्त हड्डी से टकराएगा और उसका आकार बिगड़ जाएगा।"
     },
     {
      "vo": "लेकिन असली बात क्या है जानते हो? आपका दिमाग़ हड्डी पर दबा नहीं है, वो एक छुपे तालाब में तैर रहा है।"
@@ -116,47 +116,47 @@
    {
     "id": "c1",
     "label": "Pothole jolt into the skull",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One plain red motorcycle slams through a deep muddy pothole on a sunny Indian village road, ridden by one grey crash-test dummy whose clear transparent skull fills the upper frame with a soft pink brain jolting inside. The camera pushes in one unbroken move from the bouncing dummy, through the clear skull wall, and ends in the narrow bright gap between skull and brain, where clear liquid is sloshing. Clean bloodless anatomical model. Ambient sound only: motorcycle engine, a heavy suspension thud, splashing mud, liquid slosh. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. A red motorcycle slams through a deep muddy pothole on a sunny Indian village road, and bolted on its handlebar, huge in the foreground, is one clear acrylic skull model holding a soft pink gelatin brain in clear liquid. On the hit the brain lurches forward and the liquid surges up the clear wall, bubbles racing around it. The camera is fixed close to the skull the whole time. Clearly a test model, rider out of frame. Ambient sound only: a hard suspension thud, splashing mud, sloshing liquid. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      0
     ]
    },
    {
     "id": "c2",
-    "label": "Paneer breaks in steel box",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Bright Indian kitchen counter by a sunny window, close view down into one open round steel dabba holding one soft white block of paneer. One Indian hand shakes the dabba sharply from side to side, the paneer slams against the steel walls, its corners crumble, and the camera drops closer to end on the broken white pieces rattling at the bottom. Ambient sound only: steel rattling, soft thuds, faint kitchen sounds. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Paneer crumbles in shaken steel dabba",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Close view down into one open round steel dabba on a bright Indian kitchen counter, already being shaken hard from side to side by one Indian hand. The single soft white block of paneer inside slams from wall to wall, its corners breaking away with every hit. The camera pushes steadily down into the dabba, ending on a heap of broken white crumbs bouncing against the shiny steel. Ambient sound only: steel rattling, soft wet thuds, faint kitchen sounds. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      1
     ]
    },
    {
     "id": "c3",
-    "label": "Dry brain model hits skull",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. In a sunlit Indian science lab, a clear acrylic skull model with no liquid inside pumps rapidly up and down on a steel spring stand at running rhythm. The camera circles closer as the soft pink gelatin brain model inside bangs against the hard clear wall with every bounce, and ends tight on its flattened, misshapen side. Clean gelatin teaching model, no blood. Ambient sound only: rhythmic spring creaks, wet gelatin slaps, light lab hum. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Dry skull model bounces on jogger",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. In a green Indian park at sunrise, one clear acrylic skull model, strapped high on the back of a running Indian man in a plain orange T-shirt, bounces huge in the foreground. It holds a soft pink gelatin brain and no liquid at all. With every running step the brain slaps against the hard clear wall. The camera follows right behind and pushes closer, ending on the brain's flattened, dented side. Clearly a test model. Ambient sound only: quick footsteps, soft gelatin slaps, morning birds. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      2
     ]
    },
    {
     "id": "c4",
-    "label": "Brain floating in hidden pool",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Clean 3D anatomical cutaway of an ivory-coloured skull in bright daylight tones. The camera dives through a neat round window in the bone, passes below a glinting surface of crystal-clear liquid, and glides under the soft pink folded brain, ending on a wide view from below of the whole brain gently bobbing with clear liquid beneath it. Bloodless medical model, realistic materials, no glow. Ambient sound only: a soft plunge, underwater bubbling, low liquid movement. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Brain floating in a hidden pond",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Inside a giant cutaway skull of ivory bone, the soft pink brain is already bobbing in crystal-clear liquid like a boat in a pond, ripples running across the bright surface. The camera starts level with the waterline and sinks smoothly below it, ending on a wide view from underneath: the whole brain hanging weightless overhead, with clear liquid between it and the bone. Clean and bloodless, matte real materials, soft daylight. Ambient sound only: lapping water, a soft plunge, low underwater murmur. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      3
     ]
    },
    {
     "id": "c5",
-    "label": "Ball strikes hard skull model",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. On a sunny Indian school laboratory bench, one large black rubber mallet is already swinging down at one closed, solid ivory anatomical skull model that fills the frame. The mallet strikes the top of the skull hard and bounces straight back up out of frame, the heavy skull stays firm on the bench, and the camera pushes in through a small puff of white chalk dust to end tight on the smooth, completely unmarked bone. The skull stays fully closed and opaque, its inside never visible. Clean teaching model, no people in view, no blood. Ambient sound only: a fast swish, a loud hollow knock, faint school courtyard ambience. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Cricket ball bounces off solid skull",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. On a sunny Indian cricket ground, one solid ivory skull model stands on a short wooden post, filling the frame against green grass. A hard red leather cricket ball is already flying at it, smacks the forehead and rebounds straight out of frame in a puff of dust, while the skull does not move at all. The camera pushes in steadily, ending tight on smooth, completely unmarked bone. The skull is closed and opaque, with nobody in view. Ambient sound only: a fast whoosh, a loud hollow knock, a light breeze. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      4
     ]
    },
    {
     "id": "c6",
-    "label": "Egg cracks inside strong box",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. On a yellow tablecloth in a bright Indian courtyard, one thick clear plastic box holds one brown egg. One Indian hand shakes the box hard from side to side, the egg knocks against the walls and cracks, and the camera pushes close to end on bright yellow yolk sliding down the inside of the completely undamaged box. Ambient sound only: hard plastic knocks, a crisp shell crack, birds in the courtyard. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Egg breaks inside unbroken box",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. In a bright Indian courtyard, over a yellow tablecloth, one Indian hand is already shaking a thick clear plastic box hard from side to side, with a single brown egg knocking about inside. The egg smashes against the wall and bright yellow yolk splashes across the inside. The camera pushes in close, ending on yolk sliding down the clear wall of the box, which has not a single crack. Ambient sound only: hard plastic knocks, a crisp shell crack, courtyard birds. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      5
     ]
@@ -171,16 +171,16 @@
    },
    {
     "id": "c8",
-    "label": "Clear fluid surrounds the brain",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Clean 3D side cutaway of a human head model, bone in ivory, brain in soft pink, against a pale sky-blue background. Crystal-clear liquid streams up from the base of the skull and flows around the back, over the top and down the front of the brain while the camera travels along with the flow, ending on the whole brain surrounded by a thin shining layer of liquid. Bloodless medical model, no glow. Ambient sound only: smooth flowing water, soft bubbles. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Clear liquid wraps the whole brain",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Side cutaway of a life-size head model against a plain pale sky-blue wall, with ivory bone and a soft pink brain. Crystal-clear liquid is already sweeping up behind the brain, curling over the top and pouring down the front to fill the whole gap beside the bone. The camera arcs around with the flow, ending on the brain floating free, wrapped on every side in one clear, sunlit layer. Clean and bloodless, matte real materials, soft daylight. Ambient sound only: smooth rushing water, soft gurgles. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      7
     ]
    },
    {
     "id": "c9",
-    "label": "Bucket rises from village well",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Inside a sunlit stone well in an Indian village, seen from just below the clear water surface, one full steel bucket is already shooting upward on a thick rope, hauled fast and easily by one pair of Indian hands visible at the bright well rim above. The camera rises steadily with the bucket in one upward move as it breaks the surface, the rope snaps tight, the wooden pulley beam bends under the sudden weight and the bucket slows to a heavy, swaying crawl with water pouring off its rim, ending close on the same two hands slipping back a little on the rope and gripping hard, forearms straining. The person stands safely behind the stone wall of the well. Ambient sound only: underwater murmur, a loud splash, creaking rope and pulley, pouring water. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Bucket turns heavy leaving well water",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Inside a sunlit stone well in an Indian village, seen from just under the clear green water, one full steel bucket is already shooting upward on a thick rope, light and fast. The camera rises with it in one smooth move. The bucket breaks the surface and instantly turns heavy: the rope snaps tight, the wooden beam above bends, and the bucket slows to a crawl, ending close on it swaying with water pouring off its rim. Ambient sound only: underwater murmur, a loud splash, creaking rope and wood. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      8
     ]
@@ -195,40 +195,40 @@
    },
    {
     "id": "c11",
-    "label": "Fluid cushions the bump",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One continuous extreme close anatomical cutaway just inside the top of an ivory skull: the smooth curved bone arches overhead like a ceiling, soft pink brain folds rise beneath it, and one narrow channel of clear liquid with tiny drifting bubbles runs between them. The bone jolts sharply down towards the brain, the liquid squeezes and streams away along the channel, and the camera glides with the stream, ending on the brain surface settling gently under an unbroken layer of clear liquid. Bloodless 3D anatomy, realistic wet surfaces, no glow. Ambient sound only: a muffled thud, squeezing liquid, small bubbles. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Liquid cushion stops bone hitting brain",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Extreme close cutaway inside the top of the skull: ivory bone curves overhead like a ceiling, the soft pink brain rises below like a hill, and a band of clear liquid fills the gap. The bone is already jolting down hard. The liquid squeezes into a thin, firm cushion and stops it short, while the camera glides sideways along the gap, ending on bone and brain almost touching, still separated by clear liquid. Clean and bloodless, matte real materials, soft daylight. Ambient sound only: a muffled thud, squeezing liquid. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      10
     ]
    },
    {
     "id": "c12",
-    "label": "Skull spins, brain lags behind",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Overhead view of a clear acrylic skull model filled with water on a steel turntable in a sunlit Indian lab, with a soft pink gelatin brain model floating inside. The turntable whips sharply to one side, the clear skull turns at once while the brain lags behind, and the camera plunges closer to end on its soft folds twisting under the clear dome amid swirling water. Clean teaching model, no blood. Ambient sound only: turntable whirr, a hard stop, swirling water. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Handlebar whips, floating brain twists",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. A red motorcycle ploughs through deep loose sand on a sunny Indian village road, and bolted on its handlebar, huge in the foreground, is one clear acrylic skull model holding a soft pink gelatin brain in clear liquid. The handlebar is already whipping hard sideways. The skull spins with it, but the brain lags behind, its folds twisting as the liquid whirls. The camera plunges closer from above, ending on the twisted brain filling the frame. Clearly a test model, motorcycle upright, rider out of frame. Ambient sound only: spraying sand, a revving engine, whirling liquid. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      11
     ]
    },
    {
     "id": "c13",
-    "label": "Three membranes over the brain",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Clean macro view of an anatomical brain model with a round window open in its ivory skull, in soft daylight colours. From the first frame, one pair of steel forceps yanks up the edge of a thick cream-coloured outer sheet with a tough woven canvas texture, and the sheet pulls taut like a tent without tearing. The camera makes one steady push-in as the sheet peels back to reveal exactly two more separate layers beneath it: a delicate, web-like, see-through film with clear liquid moving under it, and below that a very thin shiny film hugging the soft pink brain folds, ending close on all three layers visible one above another like steps. Bloodless medical model, realistic wet surfaces, no glow. Ambient sound only: a taut canvas stretch, a soft peel, light liquid movement. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Three membranes layered over the brain",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Macro view through a wide round opening in ivory bone. Steel forceps are already pulling up the tough cream canvas-like membrane that covers the brain, and it stretches taut like a tent without tearing. The camera pushes steadily in under the raised edge, ending on all three layers stacked like steps: the thick cream canvas, a see-through cobweb-like film, and a thin shiny film hugging the soft pink brain. Clean and bloodless, matte real materials, soft daylight. Ambient sound only: stretching canvas, a soft wet peel. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      12
     ]
    },
    {
     "id": "c14",
-    "label": "Tough curtain holds brain halves",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Clean 3D front cutaway of a head model showing the two pink halves of the brain with one tough cream-coloured curtain of membrane stretched down between them from the top of the skull. The head model rocks sharply sideways, one brain half presses into the curtain, the curtain pulls taut and holds it, and the camera flies down along the tight membrane to end on its firm lower edge. Bloodless medical model, pale green background. Ambient sound only: a strap pulling tight, a soft thump, liquid movement. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Taut membrane curtain catches brain half",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. In a sunlit Indian science museum hall with tall arched windows stands a room-high front cutaway model of a head: ivory bone, two huge soft pink brain halves, and one tough cream canvas-like membrane hanging between them like a curtain. One brain half is already swinging sideways into the curtain, which snaps taut like a seat belt and stops it dead. The camera pushes in low, ending on a view up the tight curtain holding back the bulging pink half. Ambient sound only: a strap snapping tight, a heavy soft thump, hall echo. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      13
     ]
    },
    {
     "id": "c15",
-    "label": "Fine nerve fibres stretch",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Microscopic 3D view inside brain tissue: hundreds of fine cream-coloured nerve fibres run side by side like soft threads through clear fluid. A strong sideways wave sweeps through, bending and pulling the fibres long and thin, while the camera races along a single fibre and ends on one narrow overstretched section trembling under tension. Clean scientific visualisation, natural warm white and soft peach colours, no blood, no glow. Ambient sound only: a deep muffled whoosh, stretching threads, faint fluid movement. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Jolt stretches nerve fibres thin",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Giant close view inside soft pink brain tissue, where five thick cream-yellow nerve fibres stretch across the frame like ropes. The tissue is already lurching sideways, dragging the fibres long and tight until their middles narrow like pulled dough. The camera glides along the nearest fibre, ending on its thinnest point, stretched almost to a thread and trembling, still unbroken. Clean and bloodless, matte real materials, soft daylight. Ambient sound only: a deep muffled whoosh, creaking stretched rope, a faint quiver. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      14
     ]
@@ -243,16 +243,16 @@
    },
    {
     "id": "c17",
-    "label": "Brain makes fresh fluid",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Clean 3D journey inside a hollow chamber deep in the brain, with smooth peach-coloured walls and a frilly coral-like tissue from which countless clear droplets are seeping. The camera follows the droplets as they gather into a bright stream, rushes with it through a narrow channel, and ends as the stream opens into the wide clear layer around the outside of the pink brain. Bloodless medical visualisation, realistic wet surfaces, no glow. Ambient sound only: trickling droplets, a small rushing stream, soft bubbles. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Fresh liquid refills the brain's pond",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Inside a smooth, pale pink hollow chamber deep in the brain, as big as a cave, a frilly coral-pink tissue hangs from the roof like a wet sponge. Crystal-clear liquid is already streaming from its folds like fresh spring water, and the pool below rises fast. The camera rises with the waterline, ending right beneath the frilly tissue as the chamber fills to the brim with sparkling clear liquid. Clean and bloodless, matte real materials, soft daylight. Ambient sound only: many small streams pouring, a filling pool, cave-like echo. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      16
     ]
    },
    {
     "id": "c18",
-    "label": "Safe rider, floating brain",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. On a sunny Indian village road between green fields, the front wheel of one plain red motorcycle is already slamming into a deep, water-filled pothole, muddy water bursting up around it. The rider, one Indian man about 30, medium build, trimmed black moustache, sky-blue cotton shirt, dark jeans, plain white full-face helmet with a clear visor, jolts in his seat, stays firmly in control and rides on safely. The camera sweeps up from the splashing wheel to the side of his helmet and pushes straight through it into a clean 3D anatomical cutaway, where the soft pink brain sways in clear liquid without touching the ivory bone, ending on it settling gently in the middle of the liquid. Bloodless medical view, no glow. Ambient sound only: motorcycle engine, a heavy suspension thud, splashing water, soft liquid slosh. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Same pothole, brain floats safely",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. The same red motorcycle is already splashing through a muddy pothole on a sunny Indian village road, and on its handlebar, huge in the foreground, the clear acrylic skull model holds a soft pink gelatin brain in clear liquid. The brain sways gently and settles in the centre, never touching the wall. The camera pulls back smoothly, ending on the rider, one Indian man about 30, sky-blue cotton shirt, white full-face helmet, riding on safely between green fields. Ambient sound only: a suspension thud, splashing water, soft slosh, steady engine. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      17
     ]
@@ -284,5 +284,7 @@
    "surprise": "A thin layer of crystal-clear liquid with tiny bubbles separates the brain from the skull wall",
    "arrows": "The narrow liquid-filled gap between the pink brain and the clear skull wall"
   }
- }
+ },
+ "hook_rewritten": "2026-12-28",
+ "directed": "2026-12-28"
 }

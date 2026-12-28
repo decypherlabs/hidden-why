@@ -11,8 +11,8 @@
  "check": {
   "ok": true,
   "why": "",
-  "score": 7,
-  "weak": "The middle drags and is hard to follow on one listen. The 'लोग सोचते हैं पानी पीकर भर जाता है' myth feels forced. The 'मान लो तेज लू… नली का बचा पानी भी बह गया' line is muddled; simplify it to 'तेज लू में पानी न मिले, तो दिमाग भांप लेता है कि खून गाढ़ा हो रहा है'. 'Proximal Tubule' and 'Vasopressin' add load without payoff. The most repeatable fact (your blood's liquid is filtered about 60 times a day) arrives only at the end, so tease it earlier and trim the analogies.",
+  "score": 8,
+  "weak": "The middle stretch from Proximal Tubule to Vasopressin is the hardest to follow on one listen: two English terms, several analogies (अलमारी, तौलिया, चौकीदार, खीरा) and a long explanation after the main reveal. 'तौलिए जैसे बारीक रेशे' is also a loose picture of microvilli ('तौलिए के रोएं जैसे बारीक उभार' is closer). Drop the Proximal Tubule name, trim one or two analogies, and bring the '60 बार' payoff in sooner.",
   "match_first": [
    8,
    7,
@@ -47,13 +47,13 @@
    "card": null,
    "shots": [
     {
-     "vo": "सोचो यार, तुम्हारी किडनियां हर दिन खून से करीब एक सौ अस्सी लीटर पानी जैसा तरल छानकर ऐसे निकालती हैं जैसे नल खुला हो।"
+     "vo": "सोचो यार, तुम्हारी किडनियां रोज़ खून से करीब एक सौ अस्सी लीटर पानी जैसा तरल निकालती हैं, फिर शरीर सूखता क्यों नहीं?"
     },
     {
-     "vo": "घर की छोटी टंकी का नल खुला रह जाए तो वो कुछ देर में खाली हो जाती है, फिर हमारा शरीर सूखता क्यों नहीं?"
+     "vo": "घर की टंकी का नल खुला रह जाए तो वो जल्दी खाली हो जाती है, और शरीर में तो खून ही बस करीब पाँच लीटर है!"
     },
     {
-     "vo": "सीधा साइंस तो यही कहेगा कि खून का सारा पानी करीब आधे घंटे में निकल जाएगा और नसें खाली पाइप जैसी पिचक जाएंगी।"
+     "vo": "देखने में तो यही लगेगा कि खून का सारा पानी करीब आधे घंटे में निकल जाएगा और नसें खाली पाइप जैसी पिचक जाएंगी।"
     },
     {
      "vo": "लेकिन असली बात क्या है जानते हो? किडनी ये पानी गलती से नहीं, जानबूझकर निकालती है, और फिर उसके साथ एक कमाल करती है।"
@@ -80,7 +80,7 @@
      "vo": "इस नली के अंदर तौलिए जैसे बारीक रेशे बिछे हैं, जिससे करीब दो तिहाई पानी इसी पहले हिस्से से वापस लौट जाता है।"
     },
     {
-     "vo": "लेकिन मान लो अगर तेज लू में घंटों पानी न मिले, तब नली का बचा पानी भी बह गया तो शरीर सूखने लगेगा।"
+     "vo": "लेकिन मान लो अगर तेज लू में घंटों पानी न मिले, और बचा हुआ पानी भी पेशाब में बहता रहे, तब तो शरीर सूखने लगेगा।"
     },
     {
      "vo": "तभी दिमाग भांप लेता है कि खून गाढ़ा हो रहा है और वो खून में एक रासायनिक संदेश भेजता है जिसका नाम है Vasopressin।"
@@ -123,104 +123,104 @@
    },
    {
     "id": "c2",
-    "label": "Rooftop water tank draining empty",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot on a sunny house rooftop in Jaipur, India: water blasts from the open brass tap of one small black plastic water tank and splashes across the terracotta floor, the camera rising quickly up the side of the tank and over its open rim, ending looking straight down at the last shallow water swirling away from the bare tank floor. No people. Ambient sound only: splashing water, hollow gurgling, distant sparrows. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Open tap empties the home tank",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot in a narrow lane beside a bright green painted house wall in Pune, India: water is already blasting from the wide-open brass tap at the bottom of one clear-walled household water tank, and the water level inside is plunging fast. The camera makes one quick push-in towards the tank as the level falls, ending tight on the completely bare tank with a last few drops falling from the tap. No people. Ambient sound only: gushing water, hollow gurgling, distant sparrows. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      1
     ]
    },
    {
     "id": "c3",
-    "label": "Model vessels collapse like empty pipes",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot of a clear museum-style model of a human torso with soft red silicone vessels, no person: the plump fluid-filled vessels lose their fluid quickly from top to bottom as the camera slides down along the largest vessel, its round walls shrinking inward, ending on the vessel squeezed completely flat like an empty hose. Clean white studio with window daylight, no blood, no wounds. Ambient sound only: draining liquid, soft rubber squeak. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Bus-sized vessel collapses flat",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot on a wide empty road in Delhi, India: one gigantic pale pink blood vessel, as tall as a bus, lies along the road like a soft pipe, clear pale-golden water already gushing from its open end as its round matte walls sag inward. The camera glides quickly backwards along the road beside it, ending on the whole vessel squashed flat like an empty hose. Clean anatomical model, no people, no blood. Ambient sound only: rushing water, soft rubbery flapping. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      2
     ]
    },
    {
     "id": "c4",
-    "label": "Fluid leaves kidney vessel, turns back",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot inside a clean 3D anatomical cutaway of kidney tissue in warm coral and cream colours: a stream of clear golden fluid shoots out of a red vessel into a pale looping tube, the camera chasing the front of the stream around the tight loop, ending where the golden fluid seeps through the tube wall and flows back into a neighbouring vessel. No blood spill, no wounds. Ambient sound only: fast flowing liquid, soft bubbling. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Water makes a U-turn inside kidney",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken close shot inside one smooth reddish-brown kidney, cut open cleanly like a matte anatomical model: clear pale-golden water is already racing down one thick translucent pale peach kidney tube shaped like a U. The camera chases the front of the water around the bend in one fast move, ending on the water pouring back into a wide pale pink vessel and filling it. Soft daylight, clean and bloodless. Ambient sound only: fast flowing water, soft bubbling. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      3
     ]
    },
    {
     "id": "c5",
-    "label": "Indian man drinks from steel glass",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot in a bright home courtyard in Lucknow, India: a large round clay matka stands on a wooden stool with a strong stream of water already pouring out of one hole near its bottom and splashing on the stone floor, while a healthy smiling Indian man in his thirties with short black hair and a light blue cotton kurta briskly pours water from a shiny steel glass into its open top. The camera makes one quick tilt up from the gushing hole to the rim, ending close on the water poured from the glass splashing into the matka, its water level staying at the same height just below the rim. One person only, relaxed and safe. Ambient sound only: water pouring, splashing on stone. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Leaking matka refilled by glass",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot in a bright courtyard in Lucknow, India: water is already streaming from one hole near the bottom of a large clay matka, while a smiling Indian man in his thirties with short black hair and a light blue cotton kurta pours water from a steel glass into its open top. The camera tilts up quickly from the leaking hole, ending close on the matka still full to its rim. One person only. Ambient sound only: pouring water, splashing on stone. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      4
     ]
    },
    {
     "id": "c6",
-    "label": "Small jug against overflowing big drum",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot in a sunlit courtyard in Bhopal, India, with both things in frame from the first moment: in the close foreground one Indian hand tips the last thin trickle of water from one small steel jug into one steel glass on a stone ledge, while right beside it a thick pipe blasts water into one enormous blue drum that is already overflowing on all sides. The camera pulls back quickly and rises in one move, ending wide on the giant overflowing drum towering over the tiny empty jug as water floods across the courtyard floor. One hand only. Ambient sound only: thin trickle, heavy gushing water, splashing on stone. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Kidney floods jug in cinema hall",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot in an empty old cinema hall with red seats in Bhopal, India, daylight pouring through open side doors: one car-sized smooth reddish-brown kidney hangs before the blank white screen, already blasting clear pale-golden water from its lower tube into one small steel jug on the aisle floor, the jug overflowing wildly. The camera pulls back fast up the aisle, ending wide on golden water flooding between the rows of seats. No people, no blood. Ambient sound only: roaring water, splashing, hall echo. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      5
     ]
    },
    {
     "id": "c7",
-    "label": "Pressure forces fluid through kidney filter",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken microscopic 3D anatomical shot: a round knot of tiny red capillaries pulses hard inside a cream-coloured cup, the camera pushing right up to the porous capillary wall as clear fluid with small white and amber grains sprays out through its many tiny pores, ending on the cup filling with golden fluid while the large red disc-shaped cells stay inside the capillaries. Clean scientific look, no blood spill. Ambient sound only: rhythmic pulse, pressurised liquid hiss. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Pressure sprays water through kidney sieve",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken extreme close-up of a matte anatomical model: a round knot of thick pale pink vessels sits inside a smooth cream cup, bulging hard with each heartbeat, clear pale-golden water already spraying out through holes in the vessel walls, carrying coarse white and amber grains. The camera pushes straight in, ending tight on one bulging vessel with jets bursting from every hole into the golden pool below. Soft daylight, clean and bloodless. Ambient sound only: strong heartbeat, pressurised water hiss. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      6
     ]
    },
    {
     "id": "c8",
-    "label": "Travel from filter into coiled tubule",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot travelling along a single translucent peach-coloured kidney tube in a clean 3D anatomical cutaway: starting at the round filter cup where the tube begins, the camera follows its outside quickly through several tight twists with golden fluid racing inside, ending wide on the whole coiled tube with thin red vessels wrapped closely around it. Pale blue background, soft daylight. Ambient sound only: liquid rushing through a narrow tube. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Kidney tube like giant water slide",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot in a sunny green public park in Bengaluru, India: one gigantic translucent pale peach kidney tube, twisted like a water-park slide, starts at a smooth cream cup high above the trees, clear pale-golden water already racing down through its tight coils. The camera starts close on the cup and pulls back fast in one straight move, ending wide on the whole towering tangle of coils dwarfing the trees. Matte anatomical model, no people. Ambient sound only: water rushing through a tube, park birds. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      7
     ]
    },
    {
     "id": "c9",
-    "label": "Mother returns useful clothes to cupboard",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot in a bright bedroom in Indore, India: a big colourful heap of clothes is already tumbling out of one open steel cupboard onto the bed in front of it, an Indian woman in her forties in a yellow cotton saree with a neat black bun lifting one folded stack from the bed and placing it back onto the empty shelf. The camera moves in one push from the messy heap past her shoulder, ending on the neat stack sitting alone on the clean cupboard shelf. One person only. Ambient sound only: rustling and thudding cloth, light metal cupboard creak. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Mother returns only useful clothes",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot in a bright bedroom in Indore, India: one steel cupboard stands wide open and bare, its entire contents piled in a huge colourful heap of clothes on the bed, as an Indian woman in her forties in a yellow cotton saree with a neat black bun is already placing one folded stack onto the empty shelf. The camera pushes in quickly over the messy heap, ending on the single neat stack inside the clean cupboard. One person only. Ambient sound only: rustling cloth, light metal creak. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      8
     ]
    },
    {
     "id": "c10",
-    "label": "Tube wall pulls salt, water follows",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken microscopic 3D cutaway shot travelling through a living peach-coloured kidney tube wall: starting inside the tube in rushing golden fluid, the camera follows small white salt grains and amber sugar grains as they are pulled quickly into the wall, passing through its soft cells with streams of clear water droplets trailing close behind the grains, ending inside the red vessel beyond the wall as the droplets merge into its flow. Clean scientific anatomy, no wounds. Ambient sound only: soft bubbling, trickling liquid. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Salt crosses wall, water follows",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken macro shot of a matte anatomical cutaway: a pale peach kidney tube full of clear pale-golden water lies pressed against a pale pink vessel, sharing one soft thick wall. Coarse white and amber grains are already sliding through the wall into the vessel, golden water streaming close behind them. The camera slides sideways across the wall in one quick move, ending on the vessel swelling full with the returned water. Soft daylight, clean and bloodless. Ambient sound only: trickling water, soft bubbling. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      9
     ]
    },
    {
     "id": "c11",
-    "label": "White towel soaks up spilled water",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot racing forward through the inside of a kidney tube, seen as a wide round tunnel in a clean 3D anatomical view: the whole wall is carpeted with thousands of soft cream-white fibres, thick and fluffy like the loops of a cotton towel, and a deep rushing stream of clear golden water fills most of the tunnel. The camera flies low along the stream as the fibres swell and soak the water up into the wall on every side, the water level dropping steadily, ending on a shallow stream, about one third of its starting depth, flowing on ahead between the plump wet fibres. Bright soft daylight, pale cream and gold colours, no blood, no wounds. Ambient sound only: rushing water, soft wet soaking sound. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Towel-lined tube soaks up torrent",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot in a bright green rice field in Kerala, India: one gigantic pale peach kidney tube, open along its top like a canal, is lined with thick cream fibres like a fluffy cotton towel, a deep torrent of clear pale-golden water already charging through it. The camera flies fast and low along the tube as the swelling fibres soak up the water, ending on a shallow stream, one third as deep, between plump wet fibres. No people. Ambient sound only: rushing water, wet soaking sounds. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      10
     ]
    },
    {
     "id": "c12",
-    "label": "Heatwave, empty clay pot, cracked ground",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot in harsh white midday heat on a dusty open terrace in Jaisalmer, India, with hot wind blowing sand: one transparent glass-like human torso model, no real person, stands beside one dry tipped-over clay matka, the last golden fluid already draining fast out of the tube below its exactly two kidneys while the red vessels across its chest shrink thin. The camera makes one fast push-in from the whole torso to the kidneys, ending tight on the nearly empty tube with the last thin trickle of golden fluid running out of it. Clean anatomical model, no blood, no wounds. Ambient sound only: hot gusting wind, blowing sand, draining liquid. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Giant kidney shrivels over cracked desert",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot in harsh white midday heat over cracked desert ground near Jaisalmer, India: one gigantic smooth reddish-brown kidney, as big as a house, hangs in the hot wind, its last clear pale-golden water already pouring from its lower tube into the thirsty cracks. The camera rises fast from the cracked ground up the thinning stream, ending on the enormous kidney shrivelled and wrinkled like a dry raisin. No people, no blood, no wounds. Ambient sound only: roaring hot wind, blowing sand, fading trickle. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      11
     ]
    },
    {
     "id": "c13",
-    "label": "Brain releases messenger into bloodstream",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot of a clean 3D anatomical human head model in side cutaway, no real person: the camera flies in past the folded pink brain to a tiny pea-sized gland hanging at its base, a burst of small turquoise particles leaving the gland into a red vessel, ending inside the vessel as the turquoise particles race away downstream between red disc-shaped cells. Bright neutral studio light, no wounds. Ambient sound only: soft pulse, flowing liquid. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Brain gland releases turquoise message",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken close shot of a matte anatomical head model in side cutaway, with ivory skull bone and a folded soft pink brain, no real person: one pea-shaped gland hanging beneath the brain is already squeezing bright turquoise liquid into a translucent pale pink vessel. The camera drops straight down beside the vessel in one quick move, following the turquoise liquid, ending with it racing down the neck and colouring the whole vessel. Soft daylight, clean and bloodless. Ambient sound only: soft heartbeat, flowing liquid. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      12
     ]
    },
    {
     "id": "c14",
-    "label": "Water gates open in final tube",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken microscopic 3D shot along the smooth lilac inner wall of a kidney tube: turquoise particles touch the far side of the wall and many tiny hourglass-shaped pores rise into its surface, the camera gliding forward low over them as clear water streams into each pore, ending looking straight through one open pore with water droplets passing in single file. Clean scientific anatomy, soft daylight colours. Ambient sound only: light popping, rushing water. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Watchman's turquoise key opens water gate",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot beside a sunny stone canal in Madhya Pradesh, India: an Indian watchman in his fifties with a grey moustache and a khaki uniform stands safely on a dry ledge, already turning one large turquoise key in a round door set into a towering smooth pale peach wall. The door swings open and clear pale-golden water bursts through into the canal. The camera pulls back quickly, ending wide on the powerful golden waterfall. One person only. Ambient sound only: heavy lock clunk, roaring water. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      13
     ]
@@ -235,24 +235,24 @@
    },
    {
     "id": "c16",
-    "label": "Kidney output shrinks to dark drops",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot of a clean 3D anatomical kidney in cutaway on a pale green background: a steady pale-yellow stream runs down through its funnel-shaped centre, the camera descending with it into the narrow exit tube as the stream thins and deepens to dark amber, ending on a few single dark amber drops falling inside the tube. Clean medical model, no blood, no wounds. Ambient sound only: thin trickle becoming separate drips. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Pale stream shrinks to amber drops",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken close shot of one smooth reddish-brown kidney, a matte anatomical model against a plain pale green wall: a pale-yellow stream is already running from its translucent lower tube into a small clear glass bowl, quickly thinning and darkening to deep amber. The camera moves straight down along the stream, ending tight on single dark amber drops falling into the nearly empty bowl. Soft window daylight, clean and bloodless, no people. Ambient sound only: thin trickle becoming separate drips. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      15
     ]
    },
    {
     "id": "c17",
-    "label": "Fluid circles between heart and kidneys",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot of a full-height transparent glass-like human torso model standing in a sunlit white hall, no real person: golden fluid surges from the beating heart down to exactly two kidneys, the camera circling the torso quickly as the fluid loops through both kidneys and back up again, ending wide on the complete vessel network brimming full with moving golden fluid. Clean anatomy, no wounds. Ambient sound only: steady heartbeat, circulating water. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Building-sized body recirculates golden fluid",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken wide shot on the seafront in Mumbai, India, in clear morning light: one transparent human torso model, as tall as a five-storey building, stands beside the blue sea, clear pale-golden water already racing in an endless loop from its heart down through exactly two smooth reddish-brown kidneys and back up. The camera circles it quickly in one low arc, ending looking up at the towering body brimming with moving golden water. No real person, no blood. Ambient sound only: deep heartbeat, rushing water, sea waves. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      16
     ]
    },
    {
     "id": "c18",
-    "label": "Open tap water returns to tank",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot in a green garden courtyard in Kerala, India: clear water gushes from the open brass tap of one transparent water tank into a stone channel, the camera following the rushing water along the curving channel and up a clear return pipe, ending above the tank as the same water pours back in and the tank stays full to the brim. No people. Ambient sound only: gushing water, splashing, garden birds. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Rooftop kidney takes its water back",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot above a sunny house rooftop in Jaipur, India: one gigantic glossy reddish-brown kidney, as big as the house, hangs over the terrace, clear pale-golden water already roaring out through its lower tube, around one huge transparent loop and back into its top. The camera makes one fast straight pull-back from the rushing loop, ending wide on the plump kidney above a perfectly dry terrace with exactly three empty blue plastic drums. No people, no blood. Ambient sound only: rushing water, cheerful sparrows. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      17
     ]
@@ -283,5 +283,7 @@
    "surprise": "Clear droplets inside the cutaway passing through the coiled tube's wall and flowing back into a thin red vessel",
    "arrows": "The coiled translucent tube inside the kidney's cutaway window, where the fluid turns back into the vessel"
   }
- }
+ },
+ "hook_rewritten": "2026-12-28",
+ "directed": "2026-12-28"
 }

@@ -12,7 +12,7 @@
   "ok": true,
   "why": "",
   "score": 7,
-  "weak": "The title asks how a person survives, but the answer skips the key last step: antivenom only neutralises the venom still active, and the liver then needs several hours to make new clotting factors. Add: 'एंटीवेनम जहर को रोकता है, फिर लीवर कुछ घंटों में खून जमाने वाला नया सामान बनाता है।' The ending also drifts into captopril, and 'उस एक बूंद का तोड़ जहर से ही निकला' can sound as if captopril treats snakebite. Cut the captopril line or make clear it is a BP medicine, not a snakebite cure, and tie 'तोड़' to antivenom. The tourniquet line's reason ('स्याही की तरह फैलता है') is muddled and does not explain why cutting or sucking is wrong. The script is also long and dense for one listen.",
+  "weak": "The ending. The captopril fact is a detour, and 'उस एक बूंद का तोड़ जहर से ही निकला' right after it can sound as if captopril cures snakebite. Close on the horse payoff instead: 'यानी जहर का तोड़ जहर से ही बनता है, घोड़े की मदद से', and drop captopril or move it before the safety advice. The krait and ventilator section also makes a second story that is harder to follow on one listen. Small wording fix: 'थोड़ा खून लेकर' is better as 'फिर उसका खून लेकर', since several litres are drawn from a horse.",
   "match_first": [
    7,
    8,
@@ -47,13 +47,13 @@
    "card": null,
    "shots": [
     {
-     "vo": "सोचो यार, कांच की नली में खून है, और उसमें वाइपर सांप के जहर की एक बूंद गिरते ही खून जेली बन जाता है।"
+     "vo": "सोचो यार, वाइपर सांप के जहर की एक बूंद कांच की नली में रखे खून को जेली बना देती है, फिर इंसान बचता कैसे है?"
     },
     {
-     "vo": "दूध में नींबू निचोड़ो तो वो फटकर दोबारा ठीक नहीं होता, फिर इलाज मिलने पर इंसान का खून इस जहर से हारता क्यों नहीं?"
+     "vo": "दूध में नींबू गिरे तो वो फटकर दोबारा ठीक नहीं होता, पर इस जहर का तोड़ ऐसे जानवर से आता है, जो आप सोच नहीं सकते।"
     },
     {
-     "vo": "सीधा साइंस तो यही कहेगा कि जहर नसों में पहुंचते ही सारा खून जम जाएगा और दिल का पूरा पंप वहीं जाम हो जाएगा।"
+     "vo": "देखने में तो यही लगेगा कि जहर नसों में पहुंचते ही सारा खून जम जाएगा और दिल का पूरा पंप वहीं जाम हो जाएगा।"
     },
     {
      "vo": "लेकिन असली बात क्या है जानते हो? शरीर के अंदर अक्सर इसका उल्टा होता है, खून जमना ही भूल जाता है।"
@@ -98,7 +98,7 @@
      "vo": "और सबसे हैरानी की बात, ब्राजील के एक वाइपर के जहर को समझकर ही ब्लड प्रेशर की मशहूर दवा कैप्टोप्रिल बनाई गई थी।"
     },
     {
-     "vo": "उस एक बूंद का तोड़ जहर से ही निकला। शरीर का ऐसा ही अद्भुत विज्ञान जानने के लिए बॉडी रडार को अभी सब्सक्राइब करें।"
+     "vo": "यानी जहर का तोड़ उसी जहर और घोड़े की मदद से बनता है। शरीर का ऐसा ही अद्भुत विज्ञान जानने के लिए बॉडी रडार को अभी सब्सक्राइब करें।"
     }
    ]
   }
@@ -116,103 +116,103 @@
    {
     "id": "c1",
     "label": "Venom drop turns blood to jelly",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot: the huge head of a brown Russell's viper with dark oval markings fills the upper frame, jaws wide open and long curved fangs bared, a golden venom drop already falling from one fang into a large wide glass tube of deep red sample fluid just below it in a sunlit Indian laboratory, the camera plunges with the drop to the glass as the red fluid stiffens on contact and the tube tips over in its steel cradle, ending close on the contents sliding out onto a white tray as one single wobbling solid red jelly blob. Exactly one snake, no person in frame, clean laboratory look, no gore. Ambient sound only: a sharp hiss, a wet drip, glass tilting on steel, a soft jelly plop. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Extreme close-up in a sunlit Indian laboratory: the huge head of one brown Russell's viper with dark oval markings fills the top of the frame, mouth open, a golden venom drop already falling from its fang into one wide glass dish of deep red liquid below. The drop lands and a stiff skin races outward across the red liquid until it is one solid, wobbling jelly. The camera falls with the drop and ends tight on the trembling jelly. Exactly one snake, no people, no wound. Ambient sound only: a sharp hiss, one heavy drop, a thick wet wobble. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      0
     ]
    },
    {
     "id": "c2",
-    "label": "Lemon curdles a pan of milk",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot: in a bright Indian home kitchen, one brown Indian hand squeezes a cut lemon over a steel pan of hot white milk, the camera pushes down towards the surface as the smooth milk breaks into lumpy white curds, ending close on curds floating in thin greenish whey. Ambient sound only: lemon juice dripping, gentle simmering, distant kitchen sounds. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Lemon splits hot milk into curds",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken close shot in a bright Indian home kitchen: one brown Indian hand is already squeezing a cut lemon over a wide steel pan of smooth hot white milk, juice streaming in. Where the juice lands, the milk breaks apart into thick lumpy curds that spread across the whole pan. The camera pushes steadily down to the surface, ending tight on big white curds drifting in thin greenish whey. Ambient sound only: juice splashing, gentle simmering, a distant pressure cooker. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      1
     ]
    },
    {
     "id": "c3",
-    "label": "Model heart jams with red gel",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot: a large transparent acrylic model heart pumps red liquid through clear tubes on a white bench in an Indian science museum, the camera glides along one tube into the heart as the liquid thickens into solid red gel, ending on the model's valve stuck half open and motionless. No person in frame. Ambient sound only: rhythmic pump clicks slowing to a stop, a low motor strain. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Model heart jams on red jelly",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot in an Indian science museum with dark green walls: a football-sized model heart of matte coral-red muscle is already beating hard on a dark stone plinth, deep red liquid sloshing behind a wide clear window in its side. The liquid thickens into solid wobbling jelly and the heart strains, shudders and locks still. The camera pushes slowly in to the window, ending on the packed jelly. No person in frame. Ambient sound only: heavy rhythmic thumps slowing, one low strain, silence. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      2
     ]
    },
    {
     "id": "c4",
-    "label": "Clot web dissolves inside vessel",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot inside a clean 3D CGI blood vessel cutaway with soft pink walls: a small net of pale fibres is plugging a tiny gap in the wall, the camera rushes towards it with the flowing red cells as the fibres fray and dissolve, ending on the unplugged gap with single red cells slipping through it. Clean medical animation look, no gore. Ambient sound only: soft rushing fluid, faint pulse. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Clot plug crumbles, stream escapes",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot inside a wide blood vessel with smooth pale pink walls: a thick cream-coloured mesh plug, like a wet sponge, is already sagging out of a round hole in the wall as clear red fluid rushes past. The plug softens, crumbles and washes away, leaving the hole wide open with the red stream slipping freely through it. The camera glides straight towards the hole. Clean bloodless anatomical look, matte real materials, soft daylight. Ambient sound only: rushing fluid, a soft wet crumble. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      3
     ]
    },
    {
     "id": "c5",
-    "label": "Cloth tied on training arm",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot: a plain beige silicone first-aid training arm lies on a wooden table in a sunny village courtyard in Bihar, India, one brown Indian hand pulls a red cotton cloth band tight around it, the camera swings low around the arm, ending close on the deep squeezed groove the cloth makes in the silicone. The arm is clearly a mannequin part. Ambient sound only: cloth creaking, birds, light breeze. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Red cloth squeezes training arm",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken low shot in a sunny village courtyard in Bihar, India, with mud walls and a neem tree behind: a plain beige silicone first-aid training arm lies on a wooden charpai, and one brown Indian hand is already hauling a red cotton cloth band tight around it. The silicone bulges fatter on both sides as the band sinks deeper. The camera swings low around the arm, ending close on the deep squeezed groove. The arm is clearly a mannequin part. Ambient sound only: cloth creaking, birds, light breeze. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      4
     ]
    },
    {
     "id": "c6",
-    "label": "Ink spreads through clear gel",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot: on a bright white table in an Indian first-aid classroom, a beige silicone training arm has a long clear cutaway window along its side showing bright red fluid streaming through a transparent tube inside soft clear gel, a red cotton cloth band around the arm yanks tight in the first second, the camera pushes in to the window and glides along it as dark blue ink keeps seeping through the gel inward past the band, ending close on the red fluid below the band standing completely still and turned dull dark maroon. The arm is clearly a mannequin part, no person in frame, no wound, no gore. Ambient sound only: cloth creaking tight, liquid flow gurgling to a stop, ceiling fan. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Ink creeps past the tight band",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken macro shot on a whitewashed Indian rooftop under open blue sky: a thick roll of wet white cotton lies stretched out, tied hard around its middle with a red cotton cloth band. Dark blue ink is already racing along the wet cotton towards the band. It soaks straight underneath the tight band and bursts out on the far side, still spreading. The camera slides along with the ink, ending on the clean white cotton turning deep blue beyond the band. No person in frame. Ambient sound only: wet soaking, rooftop breeze, distant pigeons. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      5
     ]
    },
    {
     "id": "c7",
-    "label": "Venom proteins use up clotting supply",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken macro shot inside a clean 3D CGI blood vessel: a spiky amber venom protein tumbles through a crowd of pale cream clotting proteins, the camera chases it as each one it touches snaps into a tiny useless thread, ending on an almost empty stream with only loose threads drifting past red cells. Clean medical animation look, no gore. Ambient sound only: soft fluid rush, tiny clicking snaps. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Venom ball wastes clotting threads",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot inside a wide blood vessel with smooth pale pink walls: one large spiky amber venom ball is already tumbling through clear red fluid filled with long loose cream-coloured clotting threads. Every thread it touches whips around it, winding into one fat useless tangle. The camera chases close behind the ball, ending on the huge knotted lump rolling away through a stream left completely empty of threads. Clean bloodless anatomical look, matte real materials, soft daylight. Ambient sound only: rushing fluid, soft fibrous twisting. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      6
     ]
    },
    {
     "id": "c8",
-    "label": "Horse gallops to antivenom farm",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot: a plain unlabelled glass medicine vial stands huge in the foreground on a white wooden fence rail in Maharashtra, India, already filling with pale-golden liquid streaming from a syringe held steady by one blue-gloved hand, the camera pushes past the glowing vial as focus racks from the golden liquid to a healthy chestnut-brown horse with a white blaze on its face trotting up right behind it in a sunny green paddock, ending close on the horse's face and shining eye beside the golden vial. Exactly one horse, exactly one vial, only the gloved hand visible. Ambient sound only: liquid streaming into glass, hoofbeats, a horse snort, wind in grass. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Horse gallops up behind golden vial",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot in a sunny green paddock in Maharashtra, India: one plain unlabelled glass vial of clear golden liquid stands huge in the foreground on a white wooden fence rail, while a healthy chestnut-brown horse with a white blaze on its face is already galloping straight towards it. The horse grows larger until it stops right behind the rail. The camera pushes gently in to the vial, ending on the horse's giant shining eye magnified through the golden liquid. Exactly one horse, no people. Ambient sound only: hoofbeats, a warm snort, wind in grass. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      7
     ]
    },
    {
     "id": "c9",
-    "label": "Horse body learns to fight venom",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot: in an airy sunlit Indian stable, an Indian vet's blue-gloved hand brings a fine syringe holding one tiny amber drop to the neck of a healthy chestnut-brown horse with a white blaze on its face, the horse flicks its head and mane lightly, the camera pushes straight past the syringe into the neck through a clean 3D anatomical window, ending inside a vessel where round white immune cells swarm around one tiny spiky amber venom particle and release a burst of small Y-shaped antibodies. Exactly one horse, only the gloved hand visible, the horse is calm and unhurt, clean medical animation look, no wound, no gore. Ambient sound only: a horse snort, straw rustling, soft fluid rush. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "White defender cell swallows venom ball",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot inside a wide blood vessel with smooth pale pink walls: one enormous soft white defender cell, like a ball of kneaded dough, is already lunging at a single very small spiky amber venom ball drifting in clear red fluid. The white cell folds around the amber ball and swallows it whole. The camera circles slowly around the cell, ending on the tiny amber ball trapped and glowing faintly through its soft white body. Clean bloodless anatomical look, matte real materials, soft daylight. Ambient sound only: rushing fluid, one soft gulp. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      8
     ]
    },
    {
     "id": "c10",
-    "label": "Golden antibodies fill glass vials",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot: clear pale-golden liquid streams through a shining steel nozzle on a clean pharmaceutical line in Hyderabad, India, the camera follows the stream down into one plain glass vial, ending inside the liquid where many small Y-shaped antibodies swirl in warm light. No person in frame, the vial has no label. Ambient sound only: liquid pouring, light glass clinks, machine hum. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Golden antibodies pour into a vial",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken macro shot on a gleaming steel pharmaceutical line in Hyderabad, India: clear golden liquid is already pouring from a steel nozzle into one plain unlabelled glass vial, carrying a few dozen solid golden Y-shaped antibodies that tumble in like coins. The vial fills to the neck until the Y-shapes crowd against the glass. The camera rises with the liquid level, ending tight on the packed golden Y-shapes shining in window light. No person in frame. Ambient sound only: liquid pouring, light glass clinks, machine hum. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      9
     ]
    },
    {
     "id": "c11",
-    "label": "Gummed key cannot enter lock",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot: on a sunny wooden table in an Indian home, one brown Indian hand pushes a brass key covered in a thick lump of pink chewing gum against a large brass padlock, the camera closes in on the keyhole as the gum squashes flat, ending on the key blocked outside and the padlock still shut. Ambient sound only: metal tapping, sticky gum squish, distant street sounds. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Gum-covered key cannot enter padlock",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken macro shot in a sunny Indian home: a big old brass padlock hangs on a bright green painted tin trunk, and one brown Indian hand is already jamming a large brass key, its teeth buried in a fat lump of pink chewing gum, against the keyhole. The gum squashes flat and the key cannot go in. The camera pushes steadily in, ending on pink gum bulging around the blocked keyhole with the padlock still shut. Ambient sound only: metal knocking on tin, sticky gum squish, distant street sounds. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      10
     ]
    },
    {
     "id": "c12",
-    "label": "Krait leads to breathing muscle",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot: a large clean 3D anatomical chest model with pale ribs, pink lungs and a dome-shaped red diaphragm muscle pumps strongly up and down on a dark wooden table in an Indian anatomy museum, a small glossy black krait with thin white bands gliding across the table just behind it, the camera races down the model's pale nerve alongside a soft warm pulse of light travelling towards the diaphragm, the pulse snaps off just before it reaches the muscle, ending close on the diaphragm jerking to a stop halfway through its movement with the lungs half filled. Exactly one snake, no person in frame, no bite, realistic medical anatomy, no neon, no gore. Ambient sound only: strong rhythmic breaths of air cutting off suddenly, a faint snap, scales brushing wood. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Krait on nerve stops breathing muscle",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Extreme close-up in a sunlit Indian anatomy museum: one glossy black krait with thin white bands is already coiling around the single thick cream-yellow nerve of a life-size chest model with ivory ribs, above a coral-red dome-shaped breathing muscle pumping hard. One amber pulse races down the nerve, goes dark under the snake's coil, and the muscle freezes mid-pump. The camera drops down the nerve, ending tight on the motionless muscle. Exactly one snake, no people, no bite. Ambient sound only: scales sliding, strong breaths of air cutting off dead. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      11
     ]
    },
    {
     "id": "c13",
-    "label": "Neurotoxin blocks nerve muscle gap",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot in a clean 3D CGI cutaway: a pale yellow nerve branch stretches towards striped red muscle fibre, the camera races along the nerve to its rounded tip, ending at the narrow gap where small amber toxin particles crowd the landing sites and tiny white messenger beads bounce away. Realistic medical anatomy, soft daylight colours, no neon, no gore. Ambient sound only: soft rushing fluid, faint taps. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Black toxin blocks nerve-to-muscle gap",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken microscopic-scale shot: the broad rounded tip of one thick cream-yellow nerve hangs just above a wide ridged landscape of coral-red muscle, the gap between them packed with large spiky black toxin balls. One amber pulse is already speeding along the nerve; it reaches the tip, meets the black balls and fades out, while the muscle below stays slack. The camera travels with the pulse, ending inside the blocked gap. Clean bloodless anatomical look, matte real materials, soft daylight. Ambient sound only: a soft rising hum stopping short, one dull thud. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      12
     ]
@@ -227,32 +227,32 @@
    },
    {
     "id": "c15",
-    "label": "Ventilator air inflates model lungs",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot: a hospital ventilator bellows pushes downward in a bright Indian intensive care training room, the camera follows the clear corrugated tube away from the machine, ending on a transparent anatomical chest model whose two pink lungs swell fully with air. No patient and no person in frame, machine screen is dark. Ambient sound only: rhythmic air whoosh, soft valve clicks. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Ventilator bellows fills model lungs",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot in a bright white Indian hospital training room: a ventilator's tall black rubber bellows is already plunging down like a bicycle pump, joined by one short clear hose to a life-size chest model with ivory ribs and soft pink lungs, both visible together. As the bellows drops, the limp lungs swell up big and round. The camera pushes in from the bellows to the ribs, ending with the full lungs pressing against them. No person in frame, machine screen dark. Ambient sound only: a deep air whoosh, soft valve clicks. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      14
     ]
    },
    {
     "id": "c16",
-    "label": "Patient wheeled quickly into hospital",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot: an Indian woman doctor in her 40s with black hair in a low bun, thin steel glasses and a white coat over a teal kurta briskly pushes a wheelchair up the ramp of a district hospital in Uttar Pradesh, India, a calm Indian farmer in a white kurta sits in it with one lower leg resting still in a padded splint, the camera leads them backwards, ending inside the bright emergency hall. Exactly two people, no wound visible. Ambient sound only: wheels rolling, quick footsteps, hospital murmur. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Doctor rushes farmer into hospital",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot outside a yellow-walled district hospital in Uttar Pradesh, India: an Indian woman doctor in her 40s with black hair in a low bun, thin steel glasses and a white coat over a teal kurta is already pushing a wheelchair fast up a sunny ramp. A calm Indian farmer in a white kurta sits with one leg straight and still in a padded splint. The camera leads them backwards, ending as the wide hospital doors swing open around them. Exactly two people, no wound. Ambient sound only: wheels rattling, quick footsteps, doors swinging. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      15
     ]
    },
    {
     "id": "c17",
-    "label": "Brazilian viper to medicine tablet",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot: the large head of a brown patterned jararaca pit viper with open jaws fills the upper frame above a mossy wooden table at the edge of a sunlit rainforest in Brazil, a golden drop already falling from its fang, the camera drops with it to the wood where the drop lands and turns into one plain round white tablet, the camera whips sideways to a blood pressure cuff with a large round dial lying right beside the tablet, ending close on the dial's red needle swinging quickly down from high to the middle. Exactly one snake, one tablet and one dial, the dial face is plain white with no markings, no person in frame, the snake does not strike. Ambient sound only: rainforest insects, a wet drip, a light tablet tap, air hissing out of the cuff. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Viper's golden drop becomes white tablet",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot at the edge of a sunlit green rainforest in Brazil: the large head of one brown patterned jararaca pit viper, jaws open, fills the top of the frame, a golden drop already falling from its fang towards a grey blood-pressure cuff coiled on a mossy log. The drop lands in the middle of the cuff and hardens into one round plain white tablet. The camera falls with the drop, ending tight on the tablet. Exactly one snake, no people. Ambient sound only: rainforest insects, one wet drip, a light tablet tap. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      16
     ]
    },
    {
     "id": "c18",
-    "label": "Antibodies lock around venom",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot: inside clean 3D red fluid, small golden Y-shaped antibodies clamp all around one spiky amber venom particle, the camera pulls back through the red cells and out through curved glass, ending on a test tube of smoothly swirling red sample fluid in a sunlit Indian laboratory. No person in frame, clean medical look, no gore. Ambient sound only: soft fluid swirl, light glass clink, quiet room hum. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Golden antidote drop, blood stays liquid",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Extreme close-up in a sunlit Indian laboratory: one blue-gloved hand tilts a plain glass vial at the top of the frame, a golden drop already falling from its lip into one wide glass dish of deep red liquid below. The drop lands and a smooth ripple races outward, the red liquid staying loose, shining and freely swirling. The camera falls with the drop, ending tight on the moving surface, with one brown Russell's viper with dark oval markings resting calmly behind thick glass beyond. Ambient sound only: one heavy drop, a light liquid swirl, quiet room hum. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      17
     ]
@@ -283,5 +283,7 @@
    "surprise": "One small golden Y-shaped antibody clamped onto a spiky amber venom particle among the red cells.",
    "arrows": "The spot inside the tube where the venom drop is turning the red fluid into jelly."
   }
- }
+ },
+ "hook_rewritten": "2026-12-28",
+ "directed": "2026-12-28"
 }
