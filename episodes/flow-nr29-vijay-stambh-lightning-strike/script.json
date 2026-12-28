@@ -12,28 +12,7 @@
   "ok": true,
   "why": "",
   "score": 6,
-  "weak": "The middle drags and loses the lightning question. The wrong-myth detour, then wind, jharokhas, stairs and the cycle-spoke analogy (a loose one, since spokes work in tension) pile up too many ideas for one listen and dilute the payoff. Cut the wind and stairs section, and replace 'सीधा साइंस तो यही कहेगा' with 'पहली नज़र में लगता है', because the line presents a wrong expectation as science.",
-  "match_first": [
-   9,
-   7,
-   6,
-   5,
-   3,
-   7,
-   9,
-   8,
-   9,
-   5,
-   8,
-   7,
-   7,
-   8,
-   8,
-   7,
-   8,
-   5
-  ],
-  "hook_first": 8
+  "weak": "The middle drags: the intuition, the myth, the steam villain, two 'secrets' and a follow-up question delay the payoff and are hard to follow in one listen. Cut the 'पहली नज़र में' and 'पत्थर में करंट दौड़ता ही नहीं' lines, and state the answer early: बिजली सिर्फ़ ऊपर का हिस्सा तोड़ पाई, जिस पर बाकी इमारत का भार टिका ही नहीं था. Surface flashover is correctly hedged as a possibility, but it is general physics, not a documented finding about this tower, so calling it 'दूसरा राज' overstates it. Change 'प्राचीन इंजीनियरिंग' to 'मध्यकालीन इंजीनियरिंग', since the tower dates to the 15th century."
  },
  "slate": "nr29",
  "publish_day": "2027-01-08",
@@ -53,7 +32,7 @@
      "vo": "बिजली गिरे तो घर के पास का पेड़ तक फट जाता है, यहां गुंबद भी टूटा था, फिर पूरा स्तंभ गिरता क्यों नहीं?"
     },
     {
-     "vo": "सीधा साइंस तो यही कहेगा कि बिजली पत्थर को चीर देगी, ऊपर की मंजिल टूटेगी और उसके धक्के से नीचे की मंजिलें ढह जाएंगी।"
+     "vo": "पहली नज़र में लगता है कि बिजली पत्थर को चीर देगी, ऊपर की मंजिल टूटेगी और उसके धक्के से नीचे की मंजिलें ढह जाएंगी।"
     },
     {
      "vo": "लेकिन असली बात क्या है जानते हो? बिजली ने जो गुंबद तोड़ा, उस पर कुछ टिका ही नहीं था, असली ताकत नीचे छुपी है।"
@@ -80,19 +59,19 @@
      "vo": "और बिजली का हर झटका पलक झपकने से छोटा होता है, इसलिए वो कुछ पत्थर फाड़ती है, पूरे स्तंभ को धकेल नहीं पाती।"
     },
     {
-     "vo": "लेकिन मान लो अगर तूफानी हवा इसे बगल से धकेले, तो अंदर से खोखला ये ऊंचा स्तंभ एक तरफ पलट क्यों नहीं जाता?"
+     "vo": "लेकिन मान लो अगर बिजली गुंबद पर न रुके और करंट नींव तक दौड़े, तो नीचे की मंजिलें क्यों नहीं फटतीं?"
     },
     {
-     "vo": "यहां दूसरा राज है इसका भारी वजन और चौड़ा निचला हिस्सा, जैसे पैर फैलाकर खड़े भारी पहलवान को हवा का झोंका गिरा नहीं पाता।"
+     "vo": "यहां दूसरा राज है सरफेस फ्लैशओवर, यानी कई बार करंट पत्थर के अंदर घुसने के बजाय उसकी गीली बाहरी सतह से नीचे भागता है।"
     },
     {
-     "vo": "हवा धक्का मारती है, लेकिन पत्थरों का वजन स्तंभ को नीचे दबाए रखता है, और खुले झरोखों से कुछ हवा आरपार निकल जाती है।"
+     "vo": "जैसे छाते पर गिरा बारिश का पानी कपड़े के ऊपर से बहकर किनारे से टपक जाता है, और नीचे की जगह सूखी रहती है।"
     },
     {
-     "vo": "और अंदर करीब एक सौ सत्तावन सीढ़ियां हैं, जो कभी बीच के कमरे से और कभी बाहर के गलियारे से घूमती ऊपर चढ़ती हैं।"
+     "vo": "इसलिए बारिश में भीगा स्तंभ करंट को बाहर से ही रास्ता दे सकता है, जिससे मोटी दीवारों के अंदर कम भाप बनती है।"
     },
     {
-     "vo": "पत्थर की यही सीढ़ियां और छतें बीच के हिस्से को बाहरी दीवार से जोड़ती हैं, जैसे साइकिल की तीलियां पहिये को बांधकर रखती हैं।"
+     "vo": "लेकिन करंट दरार में घुसे तो पत्थर फट सकता है, इसीलिए ऊंची इमारतों पर बिजली को जमीन में उतारने वाली धातु की पट्टी लगाते हैं।"
     },
     {
      "vo": "और सबसे मजेदार बात, आज दिखने वाला गुंबद पहले वाला नहीं है, उसे उन्नीसवीं सदी में महाराणा स्वरूप सिंह ने दोबारा बनवाया था।"
@@ -204,7 +183,7 @@
    {
     "id": "c12",
     "label": "Wind topples narrow hollow model",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. A tall narrow hollow terracotta model tower stands alone on a dusty open rooftop in Rajasthan, India under a yellow storm sky, a violent gust full of dust slams it from the side, it tips over and breaks on the ground, and the camera swoops low to end looking straight into its empty hollow inside. No people. Ambient sound only: roaring wind, clay smashing, blowing sand. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. A waist-high test model of a square sandstone tower stands on wet bare ground in an empty stone yard in Rajasthan, India under a grey daytime storm sky, a bright lightning bolt is already striking its top in the very first frame, the camera races down the model with the crackling white current, ending at the lowest storey as its stone face bursts outward in chips and steam. No people. Ambient sound only: thunder crack, electric crackle, stone bursting, rain. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      11
     ]
@@ -212,7 +191,7 @@
    {
     "id": "c13",
     "label": "Wrestler stance to wide platform",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. In a sunny red-earth akhara in India, one strong adult Indian wrestler in a plain maroon langot stamps his bare feet wide apart and leans firmly against a thick hanging rope that pulls sideways, the camera drops from his shoulders down to his planted legs, ending close on his wide feet gripping the red soil without sliding. He is safe and steady. Ambient sound only: feet stamping on earth, rope creaking, birds. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Inside a large daylight-filled high-voltage test hall in India, one tall sandstone slab with water streaming down its front face stands under a round metal electrode, a thin bright white spark snaps onto its top edge and crawls down the wet outer surface, the camera follows it downward, ending at the metal plate under the slab where the spark vanishes and the stone remains whole. No people. Ambient sound only: sharp electric crackle, running water, hall echo. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      12
     ]
@@ -220,7 +199,7 @@
    {
     "id": "c14",
     "label": "Wind passes through open windows",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Outside a middle storey of the carved sandstone Vijay Stambh in Chittorgarh, India on a bright windy day, a gust carrying dry leaves and pale dust hits the wall, the camera flies with the leaves through an open carved stone window, crosses the shaded stone gallery, and ends at the opposite window as the leaves stream out into blue sky. No people. Ambient sound only: rushing wind, rustling leaves. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Bright tabletop demo on a green table in a sunny Indian courtyard, one open black umbrella is fixed upright in a plain metal stand, one adult Indian hand with a plain white cotton sleeve pours water from a steel jug over its top, the water races down the outside of the cloth and drips off the rim, and the camera dips under the edge to end on the dry tabletop beneath the centre. Ambient sound only: water pouring, drops pattering on wood, birds. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      13
     ]
@@ -228,7 +207,7 @@
    {
     "id": "c15",
     "label": "Climbing the hidden winding stair",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Inside the carved sandstone Vijay Stambh in Chittorgarh, India, the camera climbs quickly up worn narrow stone steps through a dim central chamber, turns through a low doorway into a sunlit outer gallery with carved pillars, and ends looking up at the next flight of stone steps turning back inward. No people. Ambient sound only: echoing air, distant pigeons, soft breeze. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Close cutaway of a thick carved sandstone wall of the Vijay Stambh in Chittorgarh, India in heavy daytime rain, its wet outer face on one side and its sliced-open inside on the other, a thin white electric flash streaks down the shining wet outer face, the camera slides sideways across the cut edge, ending on the pale, dry, unbroken stone deep inside the wall. No people. Ambient sound only: electric crackle, heavy rain, low thunder. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      14
     ]
@@ -236,7 +215,7 @@
    {
     "id": "c16",
     "label": "Bicycle spokes hold wheel rim",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Bright tabletop demo in a sunny Indian courtyard, one upright bicycle wheel held in a plain metal stand on a blue table, one adult Indian hand with a plain white cotton sleeve spins the wheel, the shining spokes whirl between the hub and the rim, and the camera moves close to end on the central hub with every spoke stretching tightly outward. Ambient sound only: wheel whirring, soft ticking of the hub. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. A tall modern cream-coloured building in Jaipur, India stands under dark daytime storm clouds, a lightning bolt strikes the pointed metal rod on its roof in the first instant, the camera plunges down the flat copper strip fixed along the outer wall, passes through the ground line, and ends on the strip joined to a metal rod buried in damp brown soil. No people. Ambient sound only: thunder crack, rain, low rumble. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      15
     ]
@@ -260,7 +239,7 @@
   ],
   "captions": false,
   "cta": false,
-  "description": "सोचो यार, चित्तौड़गढ़ की पहाड़ी पर खड़े करीब सैंतीस मीटर ऊंचे विजय स्तंभ पर आसमान से बिजली गिरी और उसका गुंबद तक टूट गया। फिर पूरा स्तंभ क्यों नहीं गिरा? और अंदर से खोखला होकर भी ये तूफानी हवा में पलटता क्यों नहीं? जानिए Compression Masonry का विज्ञान इस वीडियो में!\n#vijaystambh #chittorgarh #ancientindia #engineering #hindifacts #shorts #shortsfeed #nirmaanrahasya",
+  "description": "सोचो यार, चित्तौड़गढ़ की पहाड़ी पर खड़े करीब सैंतीस मीटर ऊंचे विजय स्तंभ पर आसमान से बिजली गिरी और उसका गुंबद तक टूट गया। फिर पूरा स्तंभ क्यों नहीं गिरा? और अगर करंट नींव तक दौड़े, तो नीचे की मंजिलें क्यों नहीं फटतीं? जानिए Compression Masonry और Surface Flashover का विज्ञान इस वीडियो में!\n#vijaystambh #chittorgarh #ancientindia #engineering #hindifacts #shorts #shortsfeed #nirmaanrahasya",
   "tags": [
    "vijay stambh chittorgarh",
    "vijay stambh par bijli giri",
