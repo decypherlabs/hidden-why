@@ -12,7 +12,7 @@
   "ok": true,
   "why": "",
   "score": 7,
-  "weak": "The second line's सीढ़ी का डंडा analogy is muddled and slows the hook just before the key question. The script is also long for a Short, with two analogies plus ultrasonic testing, patrolling and a CTA diluting the main payoff (टूटी पटरी खुद सिग्नल लाल कर सकती है). Cut the सीढ़ी line and the headlight myth, and reach the signal reveal sooner. Optional precision: add that Indian Railways के कई हिस्सों में पटरी पर लगातार Track Circuit नहीं होता, so viewers don't assume every break turns a signal red.",
+  "weak": "Lines 2-3 right after the hook. The broken ladder rung vs 'धमाके' comparison makes no sense on one listen and gives away the detonator twist before it is explained. The 'सीधा साइंस' derailment line states as certain something that doesn't always happen (trains can pass over a small fracture) and delays the payoff. Cut both and go straight from the hook to 'टूटी पटरी खुद ही सिग्नल लाल कर सकती है'. The script is also long for a Short, with a second half (ultrasonic testing, patrolman) that dilutes the one repeatable payoff.",
   "match_first": [
    8,
    5,
@@ -47,10 +47,10 @@
    "card": null,
    "shots": [
     {
-     "vo": "सोचो यार, सर्दी की आधी रात में आप बर्थ पर सो रहे हैं और आगे अंधेरे में पटरी चटककर टूट चुकी है।"
+     "vo": "सोचो यार, सर्दी की आधी रात, आप बर्थ पर सो रहे हैं, आगे अंधेरे में पटरी चटककर टूट गई, अब ड्राइवर को पता कैसे चलेगा?"
     },
     {
-     "vo": "घर की सीढ़ी का डंडा टूटा हो तो अंधेरे में पैर सीधा नीचे जाता है, फिर ट्रेन को टूटी पटरी से पहले कौन रोकता है?"
+     "vo": "घर की सीढ़ी का डंडा टूटा हो तो अंधेरे में पैर नीचे जाता है, पर ट्रेन बचाने को पटरी पर धमाके तक किए जाते हैं।"
     },
     {
      "vo": "सीधा साइंस तो यही कहेगा कि पहिया टूटे हुए हिस्से पर चढ़ेगा, पटरी वहीं से खुल जाएगी और डिब्बे नीचे उतर जाएंगे।"
@@ -115,16 +115,16 @@
   "clips": [
    {
     "id": "c1",
-    "label": "Night train and the broken rail",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot on a moonlit winter railway line in the plains of Uttar Pradesh, India: a huge red Indian electric locomotive with one blazing headlight rushes toward the camera in the far half of the frame while a clean broken gap in the shiny steel rail sits large in the foreground, the camera dives low along the rail toward the gap and ends inside the jagged crack, raw grey steel grains filling the frame with headlight glow shining through. No people. Ambient sound only: distant train rumble, humming rail, night insects. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Frozen rail snaps as train nears",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot low beside a frosty moonlit railway track in the plains of Uttar Pradesh, India: from the very first frame a thick shiny steel rail is snapping clean across, white frost bursting off it as the two ends jerk apart into a finger-wide jagged gap. The camera pushes in towards the gap, ending with the broken rail huge in the foreground and one red Indian electric locomotive bearing down behind it, its single headlight blazing through fog. No people. Ambient sound only: sharp steel crack, humming rail, fast approaching train rumble. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      0
     ]
    },
    {
     "id": "c2",
-    "label": "Bamboo ladder with a broken rung",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot in the sunny courtyard of an Indian village home in Rajasthan beside a railway line: an obvious wooden dummy leg wearing a brown Indian chappal is already dropping onto the snapped middle rung of a bamboo ladder and plunges straight through the gap in the first second, the camera drops with it past the splintered bamboo to ground level and glides forward through the ladder's gap, ending on a steel rail just behind it with a matching broken gap and one train wheel rolling up to its edge. No people. Ambient sound only: bamboo snap, hollow wooden thud, steel wheel rumble. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Dummy leg smashes through ladder rung",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken close shot inside a dim Indian village home in Rajasthan, warm yellow lantern glow on an ochre mud wall: an obvious wooden dummy leg wearing a brown Indian chappal is already smashing through the cracked middle rung of a bamboo ladder in the first frame, splinters and dust flying. The camera drops straight down with the wooden leg, ending close on the snapped bamboo ends with the dummy leg dangling through the empty gap. No people. Ambient sound only: loud bamboo snap, hollow wooden knock, splinters scattering on a mud floor. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      1
     ]
@@ -283,5 +283,6 @@
    "surprise": "A small signal lamp beside the track glowing red although nobody is anywhere near it.",
    "arrows": "The open crack in the steel rail"
   }
- }
+ },
+ "hook_rewritten": "2026-12-28"
 }

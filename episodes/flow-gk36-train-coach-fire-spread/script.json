@@ -12,7 +12,7 @@
   "ok": true,
   "why": "",
   "score": 7,
-  "weak": "The middle drags: the तवा-रोटी, गीली लकड़ी and धूप-धूल analogies plus the fire-retardant explanation delay the best payoffs (self-braking and detaching the coach). The auto-brake reveal also comes early and is then repeated, so cut the early spoiler to a tease and trim the analogies. The smoke detection part should also say 'एसी डिब्बों में' again, so listeners don't assume sleeper coaches have it.",
+  "weak": "The middle is slow and too long for a Short: the fire-retardant explanation, with its wet-wood and char-layer detail, piles up before the more exciting auto-brake working and coach detaching. The 'लोहे का तवा' myth-bust also delays the answer. Cut these to one line each and bring the detaching payoff earlier.",
   "match_first": [
    7,
    8,
@@ -47,10 +47,10 @@
    "card": null,
    "shots": [
     {
-     "vo": "सोचो यार, आप रात की ट्रेन में सो रहे हैं और आगे वाले डिब्बे से लपटें निकलकर आपकी तरफ आ रही हैं।"
+     "vo": "सोचो यार, आप रात की ट्रेन में सो रहे हैं और अगला डिब्बा धू-धू कर जल रहा है, फिर पूरी ट्रेन जलती क्यों नहीं?"
     },
     {
-     "vo": "घर में एक जलती तीली पूरी माचिस को पल भर में जला देती है, फिर ये पूरी ट्रेन एक साथ जलती क्यों नहीं?"
+     "vo": "एक जलती तीली पूरी माचिस को पल भर में जला देती है, पर जलते डिब्बे के साथ रेलवे जो करता है, वो आपको चौंका देगा।"
     },
     {
      "vo": "सीधा साइंस तो यही कहेगा कि सीट, पर्दे और कंबल आग पकड़ेंगे और लपटें एक डिब्बे से दूसरे डिब्बे में दौड़ती चली जाएंगी।"
@@ -115,16 +115,16 @@
   "clips": [
    {
     "id": "c1",
-    "label": "Burning coach on speeding red train",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot starting on a huge red Indian LHB passenger train racing across the plains of Uttar Pradesh, India at dusk, bright orange flames streaming backward from the windows of one empty coach, the camera sweeping along the red steel side to the dark gangway joining it to the next coach and gliding through the gangway opening, ending inside the next coach on clean, untouched, empty blue berths with orange firelight flickering through the end door. No people visible. Ambient sound only: train wheels, roaring wind, crackling fire. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Burning coach flames reach next coach",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot at deep blue dusk on the plains of Uttar Pradesh, India, close beside exactly two coupled red Indian LHB passenger coaches filling the frame, both empty. From the very first frame, huge orange flames burst out of every window of the front coach, blackening its red steel side as thick smoke rolls over the roof. The camera tracks steadily sideways along the burning coach, ending tight on the dark gangway joint where the flames lash across the gap against the end wall of the second coach. No people visible. Ambient sound only: roaring fire, cracking window glass, rushing wind, metal creaking. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      0
     ]
    },
    {
     "id": "c2",
-    "label": "One match ignites whole matchbox",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Close tabletop shot in a bright Indian kitchen, starting on one burning matchstick lying against a tight row of unburnt matchsticks in a plain open matchbox on a steel plate, the flame racing along the row from head to head, ending with the whole matchbox blazing as the camera pushes in close. No people. Ambient sound only: match heads flaring, soft kitchen ambience. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "One matchstick ignites the whole matchbox",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Extreme close tabletop shot in a bright, sunlit Indian kitchen with a pale stone counter, one matchstick already flaring against a tight row of unburnt red-tipped matchsticks in a plain open matchbox on a shiny steel plate. The flame races along the row from head to head, each tip bursting alight in a white-yellow flash, as the camera pushes in close, ending with the whole matchbox blazing and the thin sticks curling black. No people. Ambient sound only: match heads flaring in quick succession, crackling flame, soft kitchen ambience. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      1
     ]
@@ -283,5 +283,6 @@
    "surprise": "A small round smoke-sampling hole in the white ceiling of the safe coach, pulling in a thin ribbon of grey smoke",
    "arrows": "One red arrow points at the gangway between the burning coach and the untouched coach"
   }
- }
+ },
+ "hook_rewritten": "2026-12-28"
 }

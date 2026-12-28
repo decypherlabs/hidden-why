@@ -12,7 +12,7 @@
   "ok": true,
   "why": "",
   "score": 7,
-  "weak": "The middle muddles the hook with two clashing myths. First 'science' says chairs will be sucked out, then 'people think' glass can only break inward. Calling the wrong idea 'सीधा साइंस' also confuses on one listen. Cut the second myth and go straight to 'असली विलन हवा का खिंचाव है', and change 'सीधा साइंस तो यही कहेगा' to 'आपको लगेगा'. The script is also long for a Short, with the Boston and test-chamber section diluting the main payoff (झुककर झेलता है).",
+  "weak": "The second line ('ऐसे कांच का इम्तिहान कई बार जो मशीन लेती है...') is a tangled, hard-to-follow teaser that pays off only near the end. Cut it or use 'ऐसे कांच को परखने के लिए कई बार हवाई जहाज़ का इंजन चलाया जाता है'. 'सीधा साइंस तो यही कहेगा' wrongly suggests science predicts failure, so say 'पहली नज़र में लगता है'. The Laminated Glass line should be hedged to 'कई इमारतों में', since not all high-rise panes are laminated. The script is also long for a Short, with the Boston and testing section diluting the suction payoff.",
   "match_first": [
    8,
    9,
@@ -47,10 +47,10 @@
    "card": null,
    "shots": [
     {
-     "vo": "सोचो यार, समंदर किनारे सौवीं मंज़िल पर तूफान दहाड़ रहा है, और तुम्हारे और खुले आसमान के बीच सिर्फ कांच की एक दीवार है।"
+     "vo": "सोचो यार, सौवीं मंज़िल पर तूफान दहाड़ रहा है, कांच की पूरी दीवार थरथरा रही है, फिर ये कांच उखड़कर बाहर उड़ता क्यों नहीं?"
     },
     {
-     "vo": "आंधी में तो घर की टीन की छत भी उखड़कर उड़ जाती है, फिर इतनी ऊंचाई पर ये कांच उखड़कर बाहर क्यों नहीं उड़ता?"
+     "vo": "आंधी में टीन की छत तक उड़ जाती है, पर ऐसे कांच का इम्तिहान कई बार जो मशीन लेती है, वो आप सोच नहीं सकते।"
     },
     {
      "vo": "सीधा साइंस तो यही कहेगा कि तूफान का एक तगड़ा झोंका आएगा, कांच चटकेगा और कमरे की कुर्सियां तक बाहर खिंच जाएंगी।"
@@ -115,8 +115,8 @@
   "clips": [
    {
     "id": "c1",
-    "label": "Storm slams tower, dive into glass edge",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, dark natural storm daylight, brisk real-time speed, never slow motion. One unbroken shot inside a hundredth-floor room of a Mumbai seafront skyscraper, starting already close on one huge floor-to-ceiling glass pane that fills the screen, with exactly one empty red Indian plastic chair standing just inside it and the Bandra-Worli Sea Link tiny far below on the raging grey sea: from the very first frame a violent gust slams the pane, the glass bows visibly in a deep curve, the reflections on it warp and slide, the red chair rattles and skids across the bare floor, and the camera makes one fast straight push past the chair toward the bending glass, ending right up against the streaming, uncracked pane with the sea bridge and the waves dizzyingly far below. The glass stays whole and the camera stays inside the room. No people. Ambient sound only: roaring wind, a heavy gust thudding on glass, rain hammering, plastic chair legs scraping on the floor. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Storm slams hundredth-floor glass wall",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot inside an empty hundredth-floor room of a Mumbai seafront skyscraper, one huge floor-to-ceiling glass pane filling the screen under dark blue-grey storm light: from the very first frame a violent gust slams a thick sheet of rain into the pane, the whole glass shudders hard and its reflections jolt and warp. The camera makes one fast straight push toward the shaking glass, ending close against the streaming, uncracked pane with the raging grey sea and the tiny Bandra-Worli Sea Link dizzyingly far below. The camera stays inside the room. No people. Ambient sound only: roaring wind, heavy gusts thudding on glass, rain hammering. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      0
     ]
@@ -124,7 +124,7 @@
    {
     "id": "c2",
     "label": "Tin roof rips off village shed",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot: a corrugated tin roof on a small empty brick shed in a green Maharashtra village is already flapping hard in a dusty storm, one edge peels upward, the whole sheet tears free and sails away over an empty field as the camera tilts up to follow it into dark clouds. No people, no animals. Ambient sound only: howling wind, rattling and tearing tin. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken low-angle shot close to a small empty brick shed in a dry Maharashtra village, warm orange dust storm light: from the very first frame its rusty corrugated tin roof is already half peeled up and flapping violently, and the whole sheet rips free and sails away over an empty brown field while the camera tilts up to follow it into the dusty sky. Loose straw and dry leaves race past the bare brick walls. No people, no animals. Ambient sound only: howling wind, rattling and tearing tin, dry leaves rustling. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      1
     ]
@@ -283,5 +283,6 @@
    "surprise": "The only thing holding the bulging pane at the cutaway edge is a stretched black rubbery silicone bead, with no screws visible",
    "arrows": "One red arrow points at the stretched black silicone bead between the glass edge and the aluminium frame"
   }
- }
+ },
+ "hook_rewritten": "2026-12-28"
 }

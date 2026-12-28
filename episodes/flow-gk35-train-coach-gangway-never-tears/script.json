@@ -12,7 +12,7 @@
   "ok": true,
   "why": "",
   "score": 7,
-  "weak": "The middle is slow. The shirt-stitching analogy and the bellows explanation delay the real payoff (if coaches separate, the brakes apply on their own), and the script is long and repeats 'the rubber doesn't hold them'. Cut the shirt line, merge the three bellows lines into one, and tease the self-braking twist in the first 5 seconds."
+  "weak": "The middle drags before the real payoff (the brakes apply on their own when the train parts). Line 2's shirt-stitching comparison and 'हवा का एक उल्टा खेल' are muddy on one listen, and lines 3-8 spend too long on the rubber bellows. Cut line 2, merge the bellows lines into two, and bring the 'कोच अलग हो जाएं तो?' question much earlier."
  },
  "slate": "gk35",
  "publish_day": "2027-01-08",
@@ -26,10 +26,10 @@
    "card": null,
    "shots": [
     {
-     "vo": "सोचो यार, एक सौ तीस की स्पीड पर मोड़ काटती ट्रेन के दो डिब्बों को पकड़ता कौन है? आपके सामने हिलता ये रबर नहीं!"
+     "vo": "सोचो यार, एक सौ तीस पर मुड़ती ट्रेन में दो डिब्बों के बीच का रबर ज़ोर से खिंच रहा है, फिर जोड़ टूटता क्यों नहीं?"
     },
     {
-     "vo": "घर में पुरानी शर्ट की सिलाई ज़रा सा खिंचते ही उधड़ जाती है, तो फिर इतने भारी डिब्बों का जोड़ टूटता क्यों नहीं?"
+     "vo": "पुरानी शर्ट की सिलाई खिंचते ही उधड़ जाती है, पर ट्रेन का जोड़ खुल जाए, तो उसे हवा का एक उल्टा खेल बचाता है।"
     },
     {
      "vo": "पहली नज़र में तो यही लगेगा कि मोड़ पर दोनों डिब्बे अलग दिशा में खिंचेंगे और बीच का रबर कागज़ की तरह फट जाएगा।"
@@ -94,16 +94,16 @@
   "clips": [
    {
     "id": "c1",
-    "label": "Dive into the gap between coaches",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot inside the passage between two red Indian Railways coaches speeding around a sharp curve in India: from the first frame huge black rubber folds stretch and twist violently on both sides, the patterned steel floor plates slide under the grey trousers and brown leather shoes of one Indian passenger standing safely, his hand gripping a steel grab rail, green countryside streaking past a side window; the camera makes one fast low push-in past his legs, along the sliding plates, and ends very close on the outer rubber folds straining wide open as the red coach ends twist against each other. Ambient sound only: roaring wheels, creaking rubber, scraping metal. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Rubber joint straining between speeding coaches",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken exterior shot travelling right beside the joint between exactly two red Indian Railways coaches racing around a sharp curve in dry Indian countryside: from the very first frame the giant black rubber folds between them fill the picture, jerking, shaking and stretching hard as the coach ends swing apart, dust blasting across them; the camera makes one fast push-in, staying above floor level, and ends very close on the outer folds pulled almost flat, trembling at their limit. No people. Ambient sound only: roaring wheels, creaking rubber, rushing wind. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      0
     ]
    },
    {
     "id": "c2",
-    "label": "Old shirt seam rips open",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken close shot on a sunny wooden table in an Indian home: an old faded yellow cotton shirt lies with one sleeve pinned under a heavy brass pot, one Indian hand pulls the shirt body sideways, the shoulder seam stretches, threads pop one after another, and the shot ends close on the wide open torn seam. Ambient sound only: popping threads, ripping cotton, a ceiling fan. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Old shirt seam ripping open",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken extreme close shot on a sunny wooden table in an Indian home: an old faded yellow cotton shirt lies with one sleeve pinned under a heavy brass pot, one Indian hand pulls the shirt body sideways, and from the very first frame the shoulder seam is already ripping, its threads popping one after another, until the shot ends close on the wide open torn seam with loose threads hanging. Ambient sound only: popping threads, ripping cotton, a ceiling fan. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      1
     ]
@@ -263,5 +263,6 @@
    "surprise": "The two interlocked steel coupler claws hidden under the passage floor, with a little bright worn metal where they grip.",
    "arrows": "One red arrow points at the locked steel coupler beneath the rubber passage."
   }
- }
+ },
+ "hook_rewritten": "2026-12-28"
 }

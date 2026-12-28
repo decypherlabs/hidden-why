@@ -11,8 +11,8 @@
  "check": {
   "ok": true,
   "why": "",
-  "score": 7,
-  "weak": "The 'drivers slow down' myth is one few viewers hold, and its rebuttal (you'd reach home late) explains nothing. It delays the real answer. Cut it and go from 'धप्प हवा की है, दो बार आती है' straight to the pressure push and pull. The curve section with the plate-and-scale analogy is also hard to follow on one listen. The repeatable payoff (nose thump, then tail thump) comes too late.",
+  "score": 6,
+  "weak": "The middle drags. The driver-slowing myth is one few viewers hold, and its rebuttal ('you'd reach home late') explains nothing about the glass. The sharp-curve detour then pulls away from the hook's question and packs in chord-overhang geometry that is hard to follow on one listen. It also simplifies: the corners move towards the other train mainly on the inner track, while on the outer track it is the coach's middle that moves closer. Cut the driver myth, shorten the curve section to one line, and end on the repeatable payoff: 'दो धप्प, एक नाक की और एक पूँछ की, और वो लोहे की नहीं, हवा की है'.",
   "match_first": [
    8,
    8,
@@ -47,10 +47,10 @@
    "card": null,
    "shots": [
     {
-     "vo": "सोचो यार, आप खिड़की वाली सीट पर हो और एक सौ तीस की स्पीड पर दूसरी ट्रेन बिल्कुल बगल से धड़धड़ाती निकलती है।"
+     "vo": "सोचो यार, एक सौ तीस की स्पीड पर दूसरी ट्रेन खिड़की के बगल से निकली, शीशा धप्प से काँप उठा, फिर वो टूटता क्यों नहीं?"
     },
     {
-     "vo": "घर में तो तेज़ हवा से खिड़की का पल्ला टकराते ही शीशा चटक जाता है, फिर ट्रेन का ये शीशा टूटता क्यों नहीं?"
+     "vo": "घर में हवा से खिड़की का पल्ला टकराते ही शीशा चटक जाता है, पर तीखे मोड़ पर ट्रेन इससे भी डरावनी चीज़ करती है।"
     },
     {
      "vo": "पहली नज़र में तो यही लगता है कि बीच में दबी हवा पहले शीशे फोड़ेगी, फिर दोनों ट्रेनों को खींचकर आपस में भिड़ा देगी।"
@@ -115,16 +115,16 @@
   "clips": [
    {
     "id": "c1",
-    "label": "Two trains rush past, into the gap",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Exactly two long passenger trains, one red and one blue, already rushing past each other in opposite directions on parallel tracks across monsoon-green plains in India, huge in frame, dust and leaves whipping up between them. In one unbroken move the camera dives from above the roofs down into the narrow gap between the two speeding steel walls, races along it, and ends tight against one sealed window of the red train as its glass shivers under the blast of air. Ambient sound only: roaring wind, thundering wheels, one deep air thump. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Passing train blasts water at window",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. From the very first frame, a wall of monsoon rainwater slams into the big sealed window of a red Indian passenger coach as a blue passenger train thunders past in the opposite direction on the next track, very close. Exactly two trains, both filling the frame, spray exploding in the narrow gap between them. The camera pushes steadily in along the red coach and ends tight on the unbroken glass shuddering hard, the blue train streaking across its wet reflection. No people visible. Ambient sound only: roaring wind, thundering wheels, water slapping glass, one deep air thump. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      0
     ]
    },
    {
     "id": "c2",
-    "label": "House window slams and glass cracks",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. An open wooden window shutter with a single glass pane on the yellow wall of an empty house in an Indian town swings hard in a gusty pre-monsoon wind, curtains flying, slams against its frame, and a long crack shoots across the pane as the camera pushes in to end on the cracked glass. No people. Ambient sound only: gusting wind, wooden bang, sharp glass crack. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "House window slams and cracks",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Close view of an open wooden window shutter with a single glass pane on the sunlit yellow wall of an empty house in an Indian town, already swinging fast in a dry, dusty pre-monsoon gust. It slams against its frame and one long jagged crack shoots across the whole pane, the glass staying in place, as the camera pushes in to end on the cracked glass trembling in the wind. No people. Ambient sound only: gusting wind, wooden bang, sharp glass crack. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      1
     ]
@@ -283,5 +283,6 @@
    "surprise": "The window's cut edge reveals two separate thick glass panes with a sealed air space between them",
    "arrows": "One red arrow points at the narrow air gap between the two trains, right beside the window glass"
   }
- }
+ },
+ "hook_rewritten": "2026-12-28"
 }

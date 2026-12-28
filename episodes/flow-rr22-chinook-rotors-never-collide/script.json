@@ -12,7 +12,7 @@
   "ok": true,
   "why": "",
   "score": 7,
-  "weak": "The answer (the hidden rotating shaft) is revealed in the 4th line, so the middle feels like explanation with little suspense. The rear-rotor height myth, the 'विलन' timing line and the engine-failure detail slow it for a single listen. Cut the 'विलन' line, and hold back 'रॉड' until after the height myth ('कोई कंप्यूटर नहीं, एक देसी-सा जुगाड़ बचाता है').",
+  "weak": "The middle drags: the height myth, the 'timing villain' line and the shaft and transmission explanations delay and repeat the payoff, and new terms like 'Synchronizing Shaft' and 'Combining Transmission' are heavy on one listen. The both-engines-off twist is teased early but paid off very late. It would also be clearer to say that the Chinook is then descending in autorotation, e.g. 'दोनों इंजन बंद हो जाएं, तो नीचे उतरते वक्त आती हवा पंखे घुमाती है', so nobody thinks it can keep flying normally.",
   "match_first": [
    8,
    9,
@@ -47,10 +47,10 @@
    "card": null,
    "shots": [
     {
-     "vo": "सोचो यार, लद्दाख के पहाड़ों पर वायुसेना का हेलीकॉप्टर Chinook उड़ रहा है और उसके दो विशाल पंखे एक-दूसरे के रास्ते में घूमते हैं।"
+     "vo": "सोचो यार, लद्दाख के ऊपर उड़ते Chinook के दो विशाल पंखे एक-दूसरे का रास्ता काट रहे हैं, फिर ये आपस में टकराते क्यों नहीं?"
     },
     {
-     "vo": "घर में दो सीलिंग फैन इतने पास लगा दो तो पंखुड़ियां टकराकर मुड़ जाएंगी, फिर Chinook के ये पंखे आपस में टकराते क्यों नहीं?"
+     "vo": "दो सीलिंग फैन इतने पास लगें तो पंखुड़ियां टकराकर मुड़ जाएंगी, पर असली हैरानी तब होगी जब Chinook के दोनों इंजन बंद हो जाएंगे।"
     },
     {
      "vo": "सीधा साइंस तो यही कहेगा कि एक पंखा दूसरे से थोड़ा भी तेज़ घूमा, तो ब्लेड से ब्लेड भिड़ेगा और टुकड़े उड़ जाएंगे।"
@@ -115,16 +115,16 @@
   "clips": [
    {
     "id": "c1",
-    "label": "Chinook over Ladakh into hidden shaft",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. The opening instant is tight on the overlap of two giant three-bladed rotors on one flying Chinook tandem-rotor helicopter, a long dark front blade and a long dark rear blade sweeping through the same space and missing each other by a hand's width, the plain grey-green fuselage and jagged brown Ladakh peaks in India right below. In one fast unbroken pull-back the camera stays outside the aircraft and reveals the whole huge helicopter banking hard between the mountains, ending on its full length tilted steeply toward the viewer with both rotor circles clearly crossing above the roof. Exactly one helicopter. Ambient sound only: heavy rotor thump, blades slicing air, rushing mountain wind. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Chinook rotors crossing in snow blast",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. From the very first frame a violent blast of snow slams into one huge grey-green Chinook tandem-rotor helicopter hovering low over a jagged brown Ladakh ridge in India, its two giant three-bladed rotors filling the top of the frame and whipping the snow into spirals. The camera makes one fast push-in from just above roof height toward the middle of the aircraft, ending close on the overlap where long dark front and rear blades sweep through the same patch of air, never touching. Exactly one helicopter, no people visible. Ambient sound only: heavy rotor thump, blades slicing air, roaring wind, snow hissing on metal. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      0
     ]
    },
    {
     "id": "c2",
-    "label": "Two ceiling fans clash at home",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Two brown three-bladed ceiling fans hang far too close together in an empty Indian living room with pale green walls and a wooden cot, both already spinning. The camera rises quickly from the cot toward the ceiling as the blades of the two fans strike each other, bend sharply and wobble, ending close on the crumpled metal blades rocking to a halt. The room is empty of people. Ambient sound only: fan hum, loud metallic clatter, creaking ceiling hooks. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Two ceiling fans smash and bend",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Two brown three-bladed ceiling fans hang far too close together in an empty Indian living room with pale green walls and a wooden cot, both already spinning fast with their blades about to meet. The camera rises quickly from the cot toward the ceiling as the blades of the two fans strike each other, bend sharply and wobble, ending close on the crumpled metal blades rocking to a halt. Exactly two fans, the room empty of people. Ambient sound only: fan hum, loud metallic clatter, creaking ceiling hooks. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      1
     ]
@@ -283,5 +283,6 @@
    "surprise": "The single long steel shaft hidden in the roof tunnel, joined to a gearbox under each rotor",
    "arrows": "One red arrow points at the overlap where the front and rear rotor blades cross the same space"
   }
- }
+ },
+ "hook_rewritten": "2026-12-28"
 }

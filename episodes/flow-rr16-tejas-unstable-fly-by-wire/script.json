@@ -12,7 +12,7 @@
   "ok": true,
   "why": "",
   "score": 7,
-  "weak": "The middle-to-late stretch (jargon 'Relaxed Static Stability', 'Fly-by-Wire', 'Quadruplex', then angle limiting and the F-16 test) stacks too many ideas for one listen and dilutes the broom-on-palm payoff. Cut the angle-limiter line and move to the ending sooner. Optional precision: 'नाक हर पल ऊपर पलटना चाहती है' is a simplification, since the instability mainly applies below supersonic speed and amplifies any pitch disturbance. 'ज़रा सा झटका लगे तो नाक और भटकना चाहती है' is tighter. The four-channel check guards against a faulty channel, not an identical software bug in all four, so avoid implying it catches every wrong calculation.",
+  "weak": "The opening is slow and slightly overdramatised. 'तूफ़ानी बादलों में… हर पल ऊपर पलटना चाहती है' suggests a storm-only, always-nose-up urge, when the instability really means any pitch disturbance grows unless corrected, mainly at subsonic speeds. Open with 'तेजस को जानबूझकर असंतुलित बनाया गया है' and then the झाड़ू analogy. The paper-plane tail-clip teaser is confusing because Tejas has no horizontal tail and the idea is never explained. The F-16 test, the most repeatable payoff, comes very late, and the quadruplex section adds a second topic that slows the middle.",
   "match_first": [
    6,
    9,
@@ -47,10 +47,10 @@
    "card": null,
    "shots": [
     {
-     "vo": "सोचो यार, करीब दस टन का तेजस फाइटर जेट काले बादल चीर रहा है और उसकी नाक हर पल ऊपर पलटना चाहती है।"
+     "vo": "सोचो यार, तूफ़ानी बादलों में तेजस फाइटर जेट की नाक हर पल ऊपर पलटना चाहती है, ये जेट असंतुलित है, फिर भी गिरता क्यों नहीं?"
     },
     {
-     "vo": "घर में कागज़ के जहाज़ की पूंछ पर क्लिप लगा दो तो वो पलटकर गिर जाता है, फिर ये तेजस गिरता क्यों नहीं?"
+     "vo": "पूंछ पर क्लिप लगा कागज़ का जहाज़ पलटकर गिर जाता है, पर तेजस को बचाने वाली चीज़ पहले दूसरे देश के जेट में उड़ी थी।"
     },
     {
      "vo": "सीधा साइंस तो यही कहेगा कि हवा का एक झोंका लगते ही नाक ऊपर उठेगी, जेट कलाबाज़ी खाएगा और पत्थर की तरह नीचे गिरेगा।"
@@ -115,16 +115,16 @@
   "clips": [
    {
     "id": "c1",
-    "label": "Tejas in storm, into its computer",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken air-to-air shot: from the very first frame one huge grey Indian Tejas fighter jet with a tailless delta wing fills the frame, already slicing at high speed through black monsoon storm clouds over India, its nose kicking sharply upward and being snapped back down to level three times in quick succession, torn cloud and white vapour ripping off the wing, as the camera pushes in from the wing along the body, ending tight on the sharp bucking nose against the dark storm. Ambient sound only: violent jet roar, tearing wind, distant thunder. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Storm gust slams Tejas nose upward",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken air-to-air shot: from the very first frame exactly one huge grey Indian Tejas fighter jet, single engine, tailless delta wing, no weapons fitted, fills the frame as a violent gust slams it inside black monsoon storm clouds over India. Its nose is already bucking sharply upward, the whole airframe shuddering, thick white vapour ripping off both wings. The camera makes one fast push toward the nose, ending tight and low beneath it as it rears steeply against a lightning-lit cloud wall. Ambient sound only: violent jet roar, tearing wind, sharp thunder crack. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      0
     ]
    },
    {
     "id": "c2",
-    "label": "Tail-heavy paper plane flips",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot in a bright Indian living room: one Indian hand launches a white paper plane with a shiny steel paper clip fixed on its tail, the camera tracks beside the plane as its nose rears straight up and it flips backward, ending with the plane dropped on a red patterned floor. Ambient sound only: soft paper flutter, ceiling fan, light tap on the floor. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Clipped paper plane flips and drops",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken close shot in a bright, sunlit Indian living room with warm yellow walls: exactly one white paper plane with a shiny steel paper clip fixed on its tail is already in the air, just released from an Indian hand at the frame edge. The camera tracks close beside it as its nose rears straight up, it flips over backward and drops tail first, ending tight on the crumpled plane lying on a red patterned floor. Ambient sound only: paper flutter, ceiling fan hum, light tap on the floor. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      1
     ]
@@ -283,5 +283,6 @@
    "surprise": "Exactly four separate coloured cables, red, blue, yellow and white, leaving the single computer box inside the jet",
    "arrows": "One red arrow points at the flight computer box visible through the cutaway window behind the cockpit"
   }
- }
+ },
+ "hook_rewritten": "2026-12-28"
 }

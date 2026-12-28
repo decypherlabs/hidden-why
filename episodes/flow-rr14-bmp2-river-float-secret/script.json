@@ -12,7 +12,7 @@
   "ok": true,
   "why": "",
   "score": 7,
-  "weak": "The misconception and 'villain' lines (riverbed walking, weight as villain, 'सीधा साइंस तो यही कहेगा') delay the payoff and feel like filler. The last line also misleads slightly, since science actually predicts floating. Cut these and reach the 'खाली कटोरी, 14,000 लीटर पानी' line sooner. Optionally add that it floats this way only after preparation and in fairly calm water.",
+  "weak": "The middle of the opening drags. After a good question hook, the nail teaser, 'water will get in', the no-propeller reveal and the river-bed myth all delay the buoyancy answer. The line 'अपना ही एक हिस्सा इसे पीछे धकेल सकता है' is also vague on one listen and only pays off near the end. Cut the myth and the early track teaser so that the 'iron bowl displaces 14,000 litres' payoff arrives much sooner.",
   "match_first": [
    8,
    8,
@@ -47,10 +47,10 @@
    "card": null,
    "shots": [
     {
-     "vo": "सोचो यार, सेना की चौदह टन की लोहे की गाड़ी बीएमपी टू गहरी नदी में उतरती है और नीचे ज़मीन गायब हो जाती है।"
+     "vo": "सोचो यार, सेना की चौदह टन की गाड़ी बीएमपी टू गहरी नदी में उतरी, नीचे ज़मीन गायब हो गई, फिर भी ये डूबती क्यों नहीं?"
     },
     {
-     "vo": "घर में लोहे की छोटी सी कील भी बाल्टी में डालो तो सीधी तले पर बैठती है, फिर ये भारी गाड़ी डूबती क्यों नहीं?"
+     "vo": "लोहे की छोटी कील भी बाल्टी में डूब जाती है, और इस गाड़ी का अपना ही एक हिस्सा नदी में इसे पीछे धकेल सकता है।"
     },
     {
      "vo": "सीधा साइंस तो यही कहेगा कि पानी हर दरवाज़े और दरार से अंदर घुसेगा और गाड़ी कुछ पलों में नदी के तले पर होगी।"
@@ -115,8 +115,8 @@
   "clips": [
    {
     "id": "c1",
-    "label": "BMP-2 plunges into deep river",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot: a huge olive-green Indian Army BMP-2 tracked armoured vehicle with a low pointed nose, a raised flat plate at its bow and a small flat turret already ploughs off a muddy riverbank into a wide brown river in India, water surging around its hull, as the camera drops down its steel side through the waterline and ends below the vehicle, where its tracks hang in green water far above the dark riverbed. Ambient sound only: diesel engine roar, heavy splash, muffled underwater rumble. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "River slams BMP-2, ground disappears below",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot: from the very first frame a heavy brown wave smashes against the nose of exactly one huge olive-green Indian Army BMP-2 tracked armoured vehicle, filling the frame in a wide muddy Indian river, its flat bow plate raised, hatches closed, small flat turret facing away, no people visible. The camera sinks straight down its wet steel side through the waterline, ending below the hull, where its tracks hang in murky green water far above the dark riverbed. Ambient sound only: wave slamming on steel, diesel engine roar, muffled underwater rumble. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      0
     ]
@@ -124,7 +124,7 @@
    {
     "id": "c2",
     "label": "Iron nail sinks in bucket",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot: in a sunny Indian courtyard, one Indian hand drops a single large iron nail into a transparent bucket of clear water, the camera follows the nail straight down through the water in close-up and ends on it lying on the bucket floor with a few bubbles rising. Ambient sound only: small plop, metal tap, courtyard birds. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken extreme close-up: in a sunny Indian home courtyard with warm terracotta walls, one large dark iron nail is already smacking through the surface of clear water in a transparent bucket, throwing up bright droplets. The camera follows the nail straight down as it plunges fast, trailing silver bubbles, and ends tight on it striking the bucket floor and lying still in the sunlight. Ambient sound only: sharp plop, rushing bubbles, hard metal tap, courtyard sparrows. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      1
     ]
@@ -283,5 +283,6 @@
    "surprise": "The tracks touch nothing: a tall empty gap of water separates them from the riverbed",
    "arrows": "The empty gap of water between the hanging tracks and the riverbed"
   }
- }
+ },
+ "hook_rewritten": "2026-12-28"
 }

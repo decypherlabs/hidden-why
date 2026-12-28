@@ -12,7 +12,7 @@
   "ok": true,
   "why": "",
   "score": 7,
-  "weak": "The setup is slow: the cooker analogy, the 'सीधा साइंस' line and the flat-plate myth delay the V-shape reveal, and 'सीधा साइंस तो यही कहेगा' wrongly suggests science predicts otherwise. Cut these to one line and reach the thali-and-water image sooner, as it is the most repeatable payoff. Optionally add that a big enough blast can still destroy such a vehicle, and that the 21 kg figure is TNT under a wheel.",
+  "weak": "The 'कुकर की सीटी' line is an unrelated analogy that slows the hook and muddles the seat tease. Replace it with something direct, e.g. 'और ऐसी कई गाड़ियों में सीट फर्श पर नहीं, छत या दीवार से टंगी होती है... क्यों?'. The opening 'फटती क्यों नहीं' also sounds like these vehicles are blast-proof, but large IEDs have destroyed mine-protected vehicles in India. Say 'आसानी से तबाह क्यों नहीं होती' and add 'हद से बड़ा धमाका इसे भी उड़ा सकता है' after the 21 kg line. The script also runs long, and the flat-plate and V-hull explanation could be tightened.",
   "match_first": [
    7,
    8,
@@ -47,10 +47,10 @@
    "card": null,
    "shots": [
     {
-     "vo": "सोचो यार, कच्ची सड़क पर Army की बख्तरबंद गाड़ी दौड़ रही है और ठीक उसके पेट के नीचे बारूदी सुरंग फट जाती है।"
+     "vo": "सोचो यार, दौड़ती हुई Army की गाड़ी के ठीक पेट के नीचे बारूदी सुरंग फट गई है, फिर भी ये गाड़ी फटती क्यों नहीं?"
     },
     {
-     "vo": "घर में कुकर की सीटी जाम हो जाए तो मोटा ढक्कन भी उड़ सकता है, फिर इस धमाके से ये गाड़ी फटती क्यों नहीं?"
+     "vo": "कुकर की सीटी जाम हो तो ढक्कन उड़ सकता है, पर ऐसी कई गाड़ियों में जान बचाने वाली एक चीज़ छत से टंगी होती है।"
     },
     {
      "vo": "सीधा साइंस तो यही कहेगा कि धमाका नीचे की चादर को कागज़ की तरह मोड़ देगा और पूरी गाड़ी को अंदर से चीर देगा।"
@@ -115,16 +115,16 @@
   "clips": [
    {
     "id": "c1",
-    "label": "Blast under vehicle, dive to V hull",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One huge olive-green four-wheeled armoured army vehicle, empty and remotely driven, speeds straight toward the low camera on a dusty dirt track at a desert test range in Rajasthan, India, already filling the frame; within the first half second a mine blasts directly under its belly, brown earth and orange flame shooting out from beneath as its front lifts off the track; the camera makes one simple low push-in toward the raised front, ending close on the sharp, intact V-shaped steel belly with sand streaming off both slopes. No people. Ambient sound only: roaring engine, one deep blast thump, falling soil. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Mine blast under speeding armoured vehicle",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. From the very first frame a mine is already exploding directly under the belly of one huge olive-green four-wheeled armoured army vehicle, empty and remotely driven, filling the frame on a dusty dirt track at a desert test range in Rajasthan, India. Orange flame and brown earth blast out around its wheels and hide its underside as the front heaves off the ground; the camera makes one simple low push-in toward it, ending close on the massive armoured nose looming above the lens, front wheels hanging in the air, flame and falling soil all around. No people. Ambient sound only: one deep blast thump, roaring engine, falling soil. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      0
     ]
    },
    {
     "id": "c2",
-    "label": "Cooker lid pops in empty courtyard",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One ordinary aluminium pressure cooker rattles hard on a small gas stove in an empty, sunlit open courtyard of an Indian village house, steam hissing from its rim; the lid bursts upward in a white cloud of steam as the camera tilts up following it, ending on the lid clanging down on the bare stone floor. No people. Ambient sound only: rattling metal, hissing steam, loud pop, metal clang. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Pressure cooker lid blows off",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Close-up of one ordinary silver aluminium pressure cooker shaking violently on a small gas stove with a blue flame, in an empty Indian village courtyard with a bright turquoise wall, steam screaming from its rim. Within the first second the lid bursts straight upward in a thick white cloud of steam, and the camera tilts up following it, ending on the dented lid spinning high against the turquoise wall above the boiling steam. No people. Ambient sound only: rattling metal, hissing steam, one loud metallic pop. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      1
     ]
@@ -284,5 +284,6 @@
    "surprise": "The belly is pointed like a boat keel instead of flat, with two separate dust streams sliding up its slopes",
    "arrows": "One red arrow points at the sharp lower tip of the V-shaped steel belly where the blast divides"
   }
- }
+ },
+ "hook_rewritten": "2026-12-28"
 }

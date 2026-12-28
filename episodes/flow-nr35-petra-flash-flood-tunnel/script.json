@@ -12,7 +12,7 @@
   "ok": true,
   "why": "",
   "score": 7,
-  "weak": "The second half drifts from the flood hook into drinking water (cisterns, plaster, spring, pipe slope), so the tunnel payoff is over too early and retention is likely to dip. Trim it to one or two lines. The line 'सीधा साइंस तो यही कहेगा... डुबो देगा' is also muddled, since science doesn't say the city must drown. Try 'तंग घाटी का सीधा मतलब था, शहर के दरवाज़े पर बाढ़'.",
+  "weak": "The middle drags: the supply system (cisterns, plaster, pipes, slope) pulls away from the flood hook, and the 'सीधा साइंस तो यही कहेगा' and 'बहुत से लोग सोचते हैं' set-ups delay the answer. The tunnel reveal should come sooner, with the 1963 rebuild as the payoff. The line that spice caravans entered through the Siq is also the least firmly established detail, since the Siq is better known as the ceremonial main entrance. 'मसाले लेकर अंदर आते थे' can be cut without loss.",
   "match_first": [
    8,
    7,
@@ -47,10 +47,10 @@
    "card": null,
    "shots": [
     {
-     "vo": "सोचो यार, दो हज़ार साल पुराने पेट्रा शहर का रास्ता तंग घाटी से है और पहाड़ों से दहाड़ती बाढ़ उसी तरफ आ रही है।"
+     "vo": "सोचो यार, तंग घाटी से दहाड़ती बाढ़ सीधे पेट्रा शहर पर आ रही है, फिर रास्ते में बसे इस शहर ने खुद को कैसे बचाया?"
     },
     {
-     "vo": "हमारी गली की नाली तेज़ बारिश में उफनकर घर में घुस जाती है, फिर बाढ़ के रास्ते वाला ये शहर खुद को कैसे बचाता था?"
+     "vo": "तेज़ बारिश में गली की नाली उफनकर घर में घुस जाती है, पर पेट्रा का जुगाड़ सदियों बाद इंजीनियरों को भी उसी जगह दोहराना पड़ा।"
     },
     {
      "vo": "सीधा साइंस तो यही कहेगा कि तंग घाटी में पानी शहर को डुबो देगा, पर यहां बाढ़ पहाड़ के अंदर ही मुड़ जाती थी।"
@@ -115,16 +115,16 @@
   "clips": [
    {
     "id": "c1",
-    "label": "Flood at Petra, tunnel swallows water",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. A towering brown wall of floodwater already crashes through a narrow red sandstone gorge at Petra, Jordan, straight toward the camera, tumbling exactly one empty green and yellow Indian auto-rickshaw in its front, the camera races backward just ahead of the wave in one straight move, passes out of the gorge mouth, and ends with the huge rose-red carved Treasury facade towering at the side of the frame as the wave bursts out toward it. One continuous unbroken shot, no people. Ambient sound only: thunderous roaring floodwater, metal banging on rock, canyon echo. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Flood charges at Petra's Treasury",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. From the very first frame, a violent brown flood fills the narrow red sandstone gorge at Petra, Jordan, smashing exactly one empty wooden cart against the rock wall, with the huge rose-red carved Treasury facade already visible through the tall gap straight ahead. The camera rushes forward just above the foaming crest in one straight move, ending as the wave bursts out of the gorge and surges around the base of the towering columns, the monument standing whole and undamaged. One continuous unbroken shot, no people. Ambient sound only: thunderous roaring floodwater, wood cracking on rock, deep canyon echo. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      0
     ]
    },
    {
     "id": "c2",
-    "label": "Overflowing Indian lane drain enters house",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. In a narrow residential lane in a small town in India during heavy monsoon rain, grey water bubbles up out of an open roadside drain, the low camera follows the water as it spreads across the lane, and ends as it spills over the doorstep of a blue-painted house and floats a pair of rubber slippers inside. No people. Ambient sound only: heavy rain, gurgling drain water. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Overflowing drain floods Indian home",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. In a narrow residential lane in a small town in India during heavy monsoon rain, dirty grey water is already gushing up out of an open roadside drain in the first frame. The camera glides low along the wet ground beside the spreading water, ending close on the doorstep of a bright blue-painted house as the water pours over it and floats exactly one pair of rubber slippers across the floor inside. One continuous unbroken shot, no people. Ambient sound only: heavy rain, gurgling drain water, water splashing over a stone step. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      1
     ]
@@ -284,5 +284,6 @@
    "surprise": "Inside the cut-open cliff, the hidden tunnel carries the brown water out into a separate valley behind the mountain",
    "arrows": "The dark mouth of the rock-cut tunnel where the floodwater turns into the mountain"
   }
- }
+ },
+ "hook_rewritten": "2026-12-28"
 }

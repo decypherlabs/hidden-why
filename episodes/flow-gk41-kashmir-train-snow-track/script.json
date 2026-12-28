@@ -11,8 +11,8 @@
  "check": {
   "ok": true,
   "why": "",
-  "score": 7,
-  "weak": "The middle-to-late snow-clearing section (Snow Plough, separate vehicle, rotary blades, why snow is thrown far) is long and slows the Short after the main tapered-wheel payoff. Cut it to two or three lines and move the coin-sized contact fact up. The opening line also spends too long on scene-setting before the question, and 'सीधा साइंस तो यही कहेगा' presents a naive guess as science; 'पहली नज़र में तो यही लगेगा' is better."
+  "score": 6,
+  "weak": "The middle drifts from the snow question to tapered wheels and the paper cup. Taper explains how a train stays centred, not how it copes with snow, so the real answer (snow is cleared from the rail and flangeway before it can lift the wheel) arrives late. The hook's buried track with a train running on it also clashes with the ending, where the track is cleared first. Open on 'पटरी बर्फ़ में गायब, फिर ट्रेन कैसे चलेगी?', cut the taper section to two lines or save it for its own Short, and drop 'सीधा साइंस तो यही कहेगा', which presents a wrong assumption as science."
  },
  "slate": "gk41",
  "publish_day": "2027-01-14",
@@ -26,10 +26,10 @@
    "card": null,
    "shots": [
     {
-     "vo": "सोचो यार, कश्मीर में रात भर बर्फ़ गिरी, पटरी उसमें छुप गई है, और आपकी ट्रेन उसी सफ़ेद मैदान में दौड़ती आ रही है।"
+     "vo": "सोचो यार, कश्मीर में पटरी बर्फ़ में दब चुकी है, आपकी ट्रेन उसी पर दौड़ रही है, फिर भी पटरी से उतरती क्यों नहीं?"
     },
     {
-     "vo": "घर के गीले फ़र्श पर तो चप्पल भी फिसल जाती है, फिर बर्फ़ में दबी पटरी से इतनी भारी ट्रेन उतरती क्यों नहीं?"
+     "vo": "गीले फ़र्श पर चप्पल भी फिसलकर रास्ता छोड़ देती है, पर इस ट्रेन को बचाने वाला राज़ आपके कागज़ के कप में छुपा है।"
     },
     {
      "vo": "सीधा साइंस तो यही कहेगा कि बर्फ़ पहिये के नीचे जमेगी, पहिया ऊपर उठेगा, और पूरा डिब्बा पटरी छोड़कर बर्फ़ में धँस जाएगा।"
@@ -94,16 +94,16 @@
   "clips": [
    {
     "id": "c1",
-    "label": "Train charges over vanished snowy track",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot in the Kashmir valley, India: from the very first frame one huge red Indian electric locomotive fills the frame, charging head-on at a low camera and throwing a tall wall of white snow up on both sides, the ground ahead of it a smooth unbroken white field with no rails visible anywhere, the camera racing straight backward just ahead of the engine in one fast pull-back move, ending with the whole roaring train bearing down across the empty white field under snowy mountains. Ambient sound only: roaring train, bursting snow, cold wind. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Red engine smashes through buried track",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot in the Kashmir valley, India: from the very first frame one huge red Indian electric locomotive pulling three blue coaches smashes head-on through a waist-high snowdrift, white snow exploding up both sides of its nose, the ground ahead a smooth unbroken white field with no rails visible anywhere, the low camera racing straight backward just ahead of the engine, ending with the snow-blasted red nose filling the frame, almost touching the lens. Ambient sound only: roaring train, heavy snow impact, bursting snow, cold wind. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      0
     ]
    },
    {
     "id": "c2",
-    "label": "Slipper skids on wet home floor",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot in a bright Indian home courtyard: a single empty blue rubber slipper slides fast across a wet, shiny tiled floor, the camera racing beside it at floor level through thin splashing water, ending as the slipper bumps against a steel bucket and spins to a stop. Ambient sound only: water splash, rubber squeak, soft metal clank. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Yellow slipper skids across wet floor",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken close shot in a sunlit Indian home courtyard with a warm terracotta-red tiled floor: from the very first frame a single empty bright yellow rubber slipper is already skidding fast and sideways across the wet, shiny tiles, spraying a thin fan of water, the camera racing beside it at floor level, ending as the slipper smacks hard into a steel bucket and water splashes up the shining metal. Ambient sound only: water spray, rubber squeak, sharp metal clang. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      1
     ]
@@ -262,5 +262,6 @@
    "surprise": "The raised rim of the wheel tucked just inside the hidden rail, with hard packed ice creeping toward it",
    "arrows": "One red arrow points at the wheel rim gripping the buried rail under the snow"
   }
- }
+ },
+ "hook_rewritten": "2026-12-28"
 }

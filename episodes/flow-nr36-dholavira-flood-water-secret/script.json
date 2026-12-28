@@ -12,7 +12,7 @@
   "ok": true,
   "why": "",
   "score": 7,
-  "weak": "The middle drags and muddles the payoff. 'बाढ़ से बड़ा डर प्यास का था' is followed by 'असली विलन है पानी की रफ्तार', so the listener gets two villains. The wells-and-wall myth feels invented, and 'दूसरा राज़' comes with no 'पहला राज़'. Cut the myth line, keep thirst as the single villain, drop 'दूसरा', and end on 'जो बाढ़ डुबो सकती थी, वही शहर का पीने का पानी बन गई'. The hook's flood danger is also somewhat dramatised, since the dams and reservoirs were mainly for storing water.",
+  "weak": "The middle drags and confuses. The 'बहुत से लोग सोचते हैं... पर ये गलत है क्योंकि कुएं तो थे' lines knock down a myth few viewers hold, and the logic is hard to follow on one listen. 'दूसरा राज़' also appears without any 'पहला राज़'. Cut the myth section, go straight from the thirst problem to the check dams, and replace 'दूसरा राज़' with 'और डैम फटने का डर?'. The repeatable payoff, 'बाढ़ को भगाया नहीं, पकड़कर पी लिया', comes too early and should return as the closing line.",
   "match_first": [
    8,
    8,
@@ -47,10 +47,10 @@
    "card": null,
    "shots": [
     {
-     "vo": "सोचो यार, नमक के रण में साढ़े चार हज़ार साल पुराना धोलावीरा, और बरसाती बाढ़ सीधी उसकी दीवारों की तरफ दौड़ रही है।"
+     "vo": "सोचो यार, बरसाती बाढ़ साढ़े चार हज़ार साल पुराने धोलावीरा की तरफ दौड़ रही है, फिर पत्थर और कच्ची ईंटों का शहर बहा क्यों नहीं?"
     },
     {
-     "vo": "मिट्टी का घरौंदा एक बाल्टी पानी में बह जाता है, फिर पत्थर और कच्ची ईंटों वाला ये शहर बाढ़ में बहा क्यों नहीं?"
+     "vo": "मिट्टी का घरौंदा एक बाल्टी पानी से बह जाए, पर यहां किले के नीचे इंसान जितना ऊंचा रास्ता है, जो इंसानों के लिए नहीं बना।"
     },
     {
      "vo": "सीधा साइंस तो यही कहेगा कि बाढ़ कच्ची ईंटों वाले हिस्से गला देगी, लेकिन शहर ने बाढ़ को भगाया नहीं, पकड़कर पी लिया।"
@@ -115,16 +115,16 @@
   "clips": [
    {
     "id": "c1",
-    "label": "Flood races at Dholavira, into reservoir",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. From the very first frame a huge brown flood wave is already racing across white salt ground toward the towering, intact tawny stone wall of ancient Dholavira in the Rann of Kutch, Gujarat, India, with exactly three full-size clay matkas standing at the foot of the wall for scale. In one low unbroken push-in the camera rushes beside the foaming wave front as it sweeps up the matkas and smashes them, ending with the wave rearing up an instant before it hits the wall. No people. Ambient sound only: roaring floodwater, cracking clay pots, wind. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Flood smashes matkas below Dholavira wall",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. From the very first frame a huge brown flood wave is smashing through exactly three large clay matkas on cracked white salt ground, shards and muddy spray bursting toward the lens. Close behind them towers the intact tawny stone and mud-brick wall of ancient Dholavira in the Rann of Kutch, Gujarat, India. In one low, unbroken push-in the camera rides beside the foaming wave front toward the wall, ending with the wave rearing up high, an instant before it hits the stone. The wall stays whole. No people. Ambient sound only: roaring floodwater, cracking clay pots, wind. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      0
     ]
    },
    {
     "id": "c2",
-    "label": "Bucket washes away toy mud house",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. In a sunny courtyard of a village home in Gujarat, India, one Indian hand tips a steel bucket beside a small toy house made of mud, water rushes across the ground into it, its walls slump, and the shot ends close on a flat brown puddle where the house stood. Ambient sound only: water sloshing, wet mud collapsing, sparrows. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Bucket of water collapses toy mud house",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Close-up at ground level in a sunny village courtyard in Gujarat, India, with a bright blue painted house wall softly blurred behind. From the very first frame water from a tipped steel bucket, held by one Indian hand, is already slamming into a small toy house made of dark wet mud. Its walls slump and its little roof caves in as the camera holds steady and low, ending on a flat brown puddle where the toy house stood. Ambient sound only: water sloshing, wet mud collapsing, sparrows. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      1
     ]
@@ -283,5 +283,6 @@
    "surprise": "A stone channel opening in the wall quietly swallowing the flood into the hidden reservoir",
    "arrows": "The hidden rock-cut reservoir behind the wall where the floodwater is pouring in"
   }
- }
+ },
+ "hook_rewritten": "2026-12-28"
 }

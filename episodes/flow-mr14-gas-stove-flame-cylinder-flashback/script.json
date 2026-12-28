@@ -12,7 +12,7 @@
   "ok": true,
   "why": "",
   "score": 7,
-  "weak": "The middle and end drag. After the main answer (no air inside the cylinder or pipe), the script moves to leaks, the self-closing valve and smell, which dilutes the payoff and makes it long for one listen. The valve is introduced as the 'दूसरा राज़', but it does not stop flame travelling back while the stove is on; it only shuts off gas once the regulator is closed, so say that plainly or cut it. The title line 'आग पहुँचकर' wrongly implies the flame does reach the cylinder; use 'चूल्हे की आग पाइप से सिलेंडर तक क्यों नहीं पहुँचती? 😱'. The closing subscribe pitch also adds nothing, and your saved Radar channel rule says no subscribe CTA.",
+  "weak": "The middle drags and muddles the main payoff ('सिलेंडर में हवा नहीं, तो आग नहीं'). The smell teaser in line 2 interrupts the hook and is paid off only at the end. 'असली विलन… आग की पीछे दौड़ने की आदत' and 'पहला राज़ Flammability Limit' are hard to follow on one listen. The leak and Self-Closing Valve section drifts from the opening question, since the valve stops gas flow when the regulator is off and is not what keeps the flame out of a lit stove's pipe. Fix: drop the early smell line, state the no-air answer sooner in plain Hindi ('आग को हवा चाहिए, सिलेंडर में हवा है ही नहीं'), and shorten the valve section. 'लपटें छत तक उछल रही हैं' also sounds exaggerated.",
   "match_first": [
    8,
    8,
@@ -47,10 +47,10 @@
    "card": null,
    "shots": [
     {
-     "vo": "सोचो यार, रसोई में चूल्हा तेज़ लपटों से जल रहा है, और उसी पाइप के दूसरे सिरे पर गैस से भरा सिलेंडर रखा है।"
+     "vo": "सोचो यार, चूल्हे पर लपटें छत तक उछल रही हैं, और उसी पाइप से गैस सिलेंडर जुड़ा है, फिर आग सिलेंडर तक क्यों नहीं पहुँचती?"
     },
     {
-     "vo": "पटाखे की बत्ती जलाओ तो आग दौड़कर सीधा बारूद तक पहुँचती है, फिर ये आग पाइप से होकर सिलेंडर को उड़ाती क्यों नहीं?"
+     "vo": "पटाखे की बत्ती में आग दौड़कर बारूद तक पहुँचती है, पर गैस की जिस बदबू से आप डरते हो, उसका सच कुछ और ही है।"
     },
     {
      "vo": "सीधा साइंस तो यही कहेगा कि आग गैस के पीछे-पीछे पाइप में घुसेगी, सिलेंडर तक पहुँचेगी और पूरी रसोई को उड़ा देगी।"
@@ -115,16 +115,16 @@
   "clips": [
    {
     "id": "c1",
-    "label": "Roaring burner down into cylinder",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Bright empty Indian home kitchen, no people. Very tall roaring orange and blue flames already leap from a steel gas stove, filling the top half of the frame. In one unbroken move the camera dives from the flames down along the clean, unburnt orange rubber hose to one huge red steel LPG cylinder on the floor and passes through a neat machined window in its side, ending on clear liquid gas rippling and bubbling calmly inside with no flame at all. Fire stays only on the stove burner. Ambient sound only: roaring gas flame, a soft hiss, liquid bubbling. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Ceiling-high stove fire behind red cylinder",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Empty Indian home kitchen, no people. From the very first frame, a huge roaring column of orange fire erupts from a blackened iron kadhai on a steel gas stove, slamming into the ceiling and scorching the white paint black. The camera pulls straight back at floor level in one fast move, ending with one big red steel LPG cylinder looming in the foreground, its orange rubber hose running up to the burning stove, firelight flickering across its metal. The fire stays only at the stove; the hose and cylinder are intact. Ambient sound only: roaring flames, crackling paint, rattling iron pan. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      0
     ]
    },
    {
     "id": "c2",
-    "label": "Firecracker fuse races to bang",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. A bright spark is already racing along a long green fuse lying on a dusty open ground in an Indian village at dusk, no people; the camera chases the spark low along the ground as it speeds toward one plain red paper firecracker, ending as the firecracker bursts in a flash of sparks, smoke and flying paper scraps. Ambient sound only: fizzing fuse, one sharp bang, paper scraps landing. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Fuse spark races into green firecracker",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Extreme close-up at ground level in an open Indian village field at blue dusk, no people. A fierce white spark is already racing along a long thin fuse lying on pale dusty soil, spitting tiny sparks and leaving a burnt black trail. The camera chases right behind the spark as it speeds toward one round firecracker wrapped in green twine, ending as the firecracker bursts in a white flash, with grey smoke and shredded green twine flying outward. Ambient sound only: fizzing fuse, one sharp bang, scraps pattering on soil. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      1
     ]
@@ -283,5 +283,6 @@
    "surprise": "The cutaway cylinder is full of bubbling liquid gas with no flame at all inside it",
    "arrows": "The orange hose where it enters the regulator on top of the red cylinder"
   }
- }
+ },
+ "hook_rewritten": "2026-12-28"
 }

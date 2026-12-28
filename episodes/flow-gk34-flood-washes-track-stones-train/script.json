@@ -11,8 +11,8 @@
  "check": {
   "ok": true,
   "why": "",
-  "score": 7,
-  "weak": "The detonator, the most repeatable payoff, is revealed in the first few lines and explained by mid-script. The later half (water sensors, inspection, refilling ballast, piloting) then plays like a procedure list and is likely to lose viewers. The hook also takes three lines, with a window seat and a khaat analogy, to reach the question. Fix: open directly on the washed-out track, tease the 'पटाखा' without explaining it, and cut the repair steps to one line. The cooker-whistle analogy is also loose, since the point is that the driver hears a bang under the wheels and stops."
+  "score": 6,
+  "weak": "The Short is too long and loses pace after the detonator payoff: the sensor, repair and walking-men sections play like a procedure list. The opening also stacks the question, the खाट analogy, the Diwali tease and a 'गिरा देगी' theory before any answer, and 'लेकिन असली बात... ये खतरा सच्चा है' is a muddled turn. Cut to the patrolman, the detonator and the water sensor, and reveal the पटाखा as the repeatable payoff. Optional precision: railway protection uses several detonators at set distances along with a red hand signal, so 'पटाखे' is more exact than a single 'पटाखा'."
  },
  "slate": "gk34",
  "publish_day": "2027-01-07",
@@ -26,10 +26,10 @@
    "card": null,
    "shots": [
     {
-     "vo": "सोचो यार, तेज़ बारिश में आप ट्रेन की खिड़की पर बैठे हो और नीचे बाढ़ का पानी पटरी के पत्थर बहा रहा है।"
+     "vo": "सोचो यार, बाढ़ पटरी के नीचे से पत्थर बहा रही है, और आपकी ट्रेन उसी तरफ दौड़ रही है, फिर वो बचती कैसे है?"
     },
     {
-     "vo": "घर में खाट के एक पाये के नीचे से ईंट खिसक जाए तो खाट झुक जाती है, फिर ये ट्रेन बचती कैसे है?"
+     "vo": "खाट के पाये के नीचे से ईंट खिसके तो खाट झुक जाती है, पर ट्रेन को बचाने वाली एक चीज़ दिवाली की याद दिला देगी।"
     },
     {
      "vo": "सीधा साइंस तो यही कहेगा कि पत्थर हटते ही पटरी हवा में लटकेगी, और इंजन का वज़न पड़ते ही नीचे झुककर ट्रेन गिरा देगी।"
@@ -94,16 +94,16 @@
   "clips": [
    {
     "id": "c1",
-    "label": "Flood tearing stones from under track",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot in rural Bihar, India: a huge blue Indian passenger train fills the frame on a low embankment in heavy rain, with raging brown floodwater slamming against the track; the camera drops in one fast continuous move from the train's front down past the steel rail to the grey stones, and ends inside a dark hollow under the concrete sleepers where the torrent is sweeping the stones away. Ambient sound only: roaring floodwater, heavy rain, clattering stones. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Flood rips stones from under railway track",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken low shot in rural Bihar, India, in heavy monsoon rain: from the very first frame a violent brown flood torrent bursts through the bed of a railway track that fills the frame, blasting grey stones out from under the concrete sleepers. The camera pulls back steadily along the rails, ending on both steel rails hanging bare over the roaring gap, with the single glowing headlight of one distant blue Indian locomotive beyond it. No people. Ambient sound only: roaring floodwater, heavy rain, clattering stones. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      0
     ]
    },
    {
     "id": "c2",
-    "label": "Charpai tilts as brick slips",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot in a sunny village courtyard in Uttar Pradesh, India: an empty wooden charpai with woven rope stands with one leg raised on a single red brick; a thin stream of water washes the mud from under the brick, the brick slides out sideways, and the empty charpai drops and tilts sharply at that corner as the camera pushes in low to the fallen leg. No people. Ambient sound only: trickling water, brick scraping, a wooden thud, sparrows. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Brick slips, empty charpai drops",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken close shot at ground level in a sunny village courtyard in Uttar Pradesh, India: one leg of an empty wooden charpai with woven rope rests on a single red brick, already sliding on wet mud as a thin stream of water washes the soil from under it. The brick slips out sideways and the charpai drops hard at that corner, tilting sharply as the camera pushes in to the fallen leg. No people. Ambient sound only: trickling water, brick scraping, a wooden thud, sparrows. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      1
     ]
@@ -263,5 +263,6 @@
    "surprise": "One small round red metal detonator disc strapped on top of the wet rail in the foreground",
    "arrows": "One red arrow points at the dark hollow under the sleepers where the stones have washed away"
   }
- }
+ },
+ "hook_rewritten": "2026-12-28"
 }

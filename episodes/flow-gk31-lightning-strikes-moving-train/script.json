@@ -12,7 +12,7 @@
   "ok": true,
   "why": "",
   "score": 7,
-  "weak": "The pantograph and surge-arrester section (from 'लेकिन मान लो...') starts a second topic after the Faraday cage answer has already landed, which makes the Short long and likely to lose viewers. Cut it to one line or drop it, and end on the tiffin-style Faraday cage payoff. The tiffin analogy is also loose, since it shows a sealed box keeping water out rather than current staying on a metal shell. A car or metal-cage comparison would be clearer.",
+  "weak": "The tiffin analogy is the weakest part: a tiffin keeps roti dry because it is sealed, not because water flows around a conductor, so it doesn't explain the Faraday cage, especially with coach windows open. A car in lightning, or water running down the outside of an umbrella, would be clearer. The hook's tiffin tease also pays off weakly, and the pantograph and surge arrester section reads like a second video that drags retention before the ending.",
   "match_first": [
    9,
    6,
@@ -47,10 +47,10 @@
    "card": null,
    "shots": [
     {
-     "vo": "सोचो यार, तूफान में आपकी ट्रेन खुले खेतों से भाग रही है और करोड़ों वोल्ट की बिजली सीधे डिब्बे की छत पर गिरती है।"
+     "vo": "सोचो यार, चलती ट्रेन की छत पर करोड़ों वोल्ट की बिजली गिरी, पूरा डिब्बा लोहे का है, फिर अंदर आपको झटका क्यों नहीं लगता?"
     },
     {
-     "vo": "घर में गीले हाथ से स्विच छू लो तो झटका लग सकता है, फिर लोहे के डिब्बे में यात्रियों को झटका लगता क्यों नहीं?"
+     "vo": "गीले हाथ से स्विच छुओ तो झटका लग सकता है, पर इस आसमानी बिजली से बचने का राज़ आपके खाने के टिफिन में छुपा है।"
     },
     {
      "vo": "सीधा साइंस तो यही कहेगा कि लोहे में करंट दौड़ता है, तो छत पर बिजली गिरते ही सीट और खिड़की सबमें करंट फैल जाएगा।"
@@ -115,16 +115,16 @@
   "clips": [
    {
     "id": "c1",
-    "label": "Lightning hits roof, camera drops inside",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot: a huge red Indian passenger train coach fills the frame, speeding through green Indian farmland under a dark monsoon afternoon sky as a brilliant white lightning bolt lands on its wet steel roof; the camera dives in one continuous move toward the struck roof, passes through the metal skin and ends inside the bright coach, where exactly four Indian passengers sit calm and unharmed on blue berths. Ambient sound only: thunder crack, rain, train wheels. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Lightning slams into moving train roof",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot: from the very first frame a huge, blinding white lightning bolt is already striking the wet steel roof of one red Indian passenger train coach that fills the frame, speeding through flooded green Indian farmland under a black monsoon sky. White sparks explode off the roof and rainwater bursts into steam. The camera pushes in fast at roof height and ends very close on the struck metal, glowing orange and spitting sparks just above a row of lit windows. No people visible. Ambient sound only: deafening thunder crack, electric crackle, heavy rain, train wheels. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      0
     ]
    },
    {
     "id": "c2",
-    "label": "Wet hand nears home switch",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot: extreme close view of an old white electric switch on a pale green wall in a small Indian home, one dripping wet Indian hand already touching it as water runs over the switch, a sharp bright white spark snaps at the fingertip and the hand jerks back out of frame unharmed, while the camera pushes in fast and ends tight on the wet switch with a thin curl of smoke rising from it. Ambient sound only: water drips, one sharp electric snap, faint sizzle. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Wet switch sparks at home",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot: extreme close view of an old white electric switch on a pale green wall in a small Indian home, water already running over it from one dripping wet Indian hand held just short of the switch. A sharp blue-white spark snaps inside the wet switch and the hand jerks back out of frame, untouched and unharmed, as the camera pushes in fast and ends tight on the scorched switch with a thin curl of grey smoke rising from it. Ambient sound only: water drips, one sharp electric snap, faint sizzle. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      1
     ]
@@ -283,5 +283,6 @@
    "surprise": "Thin white sparks running down only the outer steel skin toward the wheels, while the inside stays completely untouched",
    "arrows": "One red arrow points at the exact spot where the lightning bolt meets the coach roof, directly above the calm passengers"
   }
- }
+ },
+ "hook_rewritten": "2026-12-28"
 }

@@ -12,7 +12,7 @@
   "ok": true,
   "why": "",
   "score": 7,
-  "weak": "The third line ('सीधा साइंस तो यही कहेगा... लाल सिग्नल दिखते ही ब्रेक') is hard to follow on one listen and delays the payoff. Try: 'अगर ड्राइवर लाल सिग्नल देखकर ब्रेक लगाए, तो बहुत देर हो चुकी होगी।' Minor polish: the railway detonator dates to about 1837–1841, so '180 साल से भी पुरानी' is tighter than 'करीब 180'. The long detonator section and the generic subscribe outro also dilute the ending.",
+  "weak": "Lines 2-3 muddle the opening. The chai-steam-glasses line jumps awkwardly to the thing that bursts under the wheel, and 'सीधा साइंस तो यही कहेगा... तब भी घुस जाएगी' is hard to follow on one listen and overstates that passing a red signal means hitting the train ahead. Cut both and go straight from the hook to the braking-distance problem: 'तेज़ ट्रेन को रुकने में करीब एक किलोमीटर लगता है, और कोहरे में सिग्नल दिखता है बिल्कुल पास आकर।' The script is also long for a Short, so trim the headlight myth and bring the detonator payoff in sooner.",
   "match_first": [
    6,
    8,
@@ -47,10 +47,10 @@
    "card": null,
    "shots": [
     {
-     "vo": "सोचो यार, आप ट्रेन में कंबल ओढ़े लेटे हो, और बाहर इतना घना कोहरा है कि ड्राइवर को अगला सिग्नल ही नहीं दिख रहा।"
+     "vo": "सोचो यार, आप ट्रेन में कंबल ओढ़े लेटे हो, बाहर घने कोहरे में ड्राइवर को सिग्नल तक नहीं दिख रहा, फिर ट्रेन टकराती क्यों नहीं?"
     },
     {
-     "vo": "ऐसे कोहरे में हम स्कूटर भी रोक देते हैं, पर हज़ार टन से भारी ट्रेन चलती रहती है, फिर ये टकराती क्यों नहीं?"
+     "vo": "चाय की भाप से चश्मा धुंधला हो तो कुछ नहीं दिखता, पर ट्रेन को बचाने वाली एक चीज़ उसी के पहिए के नीचे फटती है।"
     },
     {
      "vo": "सीधा साइंस तो यही कहेगा कि लाल सिग्नल दिखते ही ब्रेक लगाओ, तब भी ट्रेन सिग्नल पार करके आगे खड़ी ट्रेन में घुस जाएगी।"
@@ -115,16 +115,16 @@
   "clips": [
    {
     "id": "c1",
-    "label": "Train bursts from fog into cab",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One huge red Indian electric locomotive already fills most of the frame, very close to the camera, rushing through dense white winter fog in the plains of Uttar Pradesh, India, toward one tall signal mast in the near foreground whose red light is only a faint blurred glow in the whiteness. The camera sweeps past the dim red glow straight at the locomotive, passes through its wet windscreen into the cab, and ends turned around behind the shoulder of an Indian man about 45 with a short black moustache, light blue uniform shirt and dark navy sweater, who leans forward squinting at a windscreen of solid blank white. One unbroken shot. Ambient sound only: roaring engine, rushing wheels, wind. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Red locomotive rips through fog at signal",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. From the very first frame one huge red Indian electric locomotive fills the frame head-on, ripping a solid wall of dense white winter fog apart on a railway track in the plains of Uttar Pradesh, India, cold water bursting off the shaking rails and stones rattling beneath it. The camera races straight backward, low above the track, just ahead of its wet steel nose, and ends as one tall signal mast slides into the near foreground, its red light only a faint smothered glow, with the locomotive still charging toward it. No people visible. One unbroken shot. Ambient sound only: roaring engine, pounding steel wheels, rattling stones, rushing wind. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      0
     ]
    },
    {
     "id": "c2",
-    "label": "Scooter stops while train passes",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. A single plain blue scooter with one Indian man in a helmet and brown jacket rolls to a stop on a foggy village road in Punjab, India, well away from a railway embankment. The camera rises over his shoulder toward the embankment as one long blue Indian passenger train rushes across the top of the frame and its last coach vanishes into the white fog. One unbroken shot. Ambient sound only: scooter engine idling, train wheels clattering, cold wind. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Chai steam blinds a pair of spectacles",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Extreme close-up in a warm, sunlit Indian home kitchen: one pair of black-framed spectacles rests across the rim of a steel tumbler of boiling-hot orange-brown chai, with shiny brass pots clearly visible through the lenses. Thick steam surges up from the chai and both lenses turn solid milky white within a second, wiping out the view of the pots completely. The camera pushes in quickly until one blind white lens beaded with tiny water droplets fills the frame. No people visible. One unbroken shot. Ambient sound only: chai bubbling, steam hissing softly, faint kitchen clinks. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      1
     ]
@@ -283,5 +283,6 @@
    "surprise": "A small flat round metal tin strapped on top of the rail just in front of the locomotive's wheel",
    "arrows": "One red arrow points at the small round metal tin on the rail"
   }
- }
+ },
+ "hook_rewritten": "2026-12-28"
 }

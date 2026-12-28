@@ -12,7 +12,7 @@
   "ok": true,
   "why": "",
   "score": 7,
-  "weak": "सबसे मज़ेदार payoff (जिस नदी से डर है, वही शायद बचाती है) बहुत देर से आता है और 'माना जाता है' व 'विशेषज्ञों में बहस' से फीका पड़ जाता है। 'मेहराबें... दो दोस्त बोरी बाँटते हैं' वाली लाइन एक बार सुनकर साफ़ नहीं होती, क्योंकि यह नहीं बताया कि मेहराबें कुओं को ऊपर से आपस में जोड़ती हैं। बीच में बाढ़ वाली दीवार का हिस्सा रफ़्तार धीमी करता है। 'सीधा साइंस तो यही कहेगा... चटक जाएगी' थोड़ा बढ़ा-चढ़ाकर है; 'चटक सकती है' बेहतर रहेगा।",
+  "weak": "The middle drags: the 'many people think' चबूतरा myth, the धंसाव definition and the arches line slow the story, and the best hook (लकड़ी जो पानी से बचती है) comes too late. The payoff also stays hedged ('शायद', 'माना जाता है', 'बहस है'), so there is no single crisp line to repeat. Cut the myth section, move the wood twist up and end on 'ताज को बाढ़ से ही नहीं, सूखती यमुना से भी खतरा हो सकता है'.",
   "match_first": [
    8,
    8,
@@ -47,10 +47,10 @@
    "card": null,
    "shots": [
     {
-     "vo": "सोचो यार, उन्नीस सौ अठहत्तर की बाढ़ में उफनती यमुना ताजमहल की दीवारों से टकरा रही है, और नीचे नरम, गीली मिट्टी है।"
+     "vo": "सोचो यार, बाढ़ में उफनती यमुना ताजमहल की दीवार से टकरा रही है, नीचे नरम गीला कीचड़ है, फिर इतना भारी ताजमहल धंसता क्यों नहीं?"
     },
     {
-     "vo": "गीली मिट्टी पर एक ईंट रखो तो वो भी धंस जाती है, फिर इतना भारी ताजमहल यमुना के कीचड़ में धंसता क्यों नहीं?"
+     "vo": "गीली मिट्टी पर रखी ईंट भी धंस जाती है, पर ताज की नींव में शायद वो चीज़ भी है, जिसे पानी में सड़ जाना चाहिए।"
     },
     {
      "vo": "सीधा साइंस तो यही कहेगा कि वज़न पड़ते ही नीचे की मिट्टी दबेगी, एक कोना बैठेगा, और पूरी इमारत टेढ़ी होकर चटक जाएगी।"
@@ -115,16 +115,16 @@
   "clips": [
    {
     "id": "c1",
-    "label": "Flooded Taj down to hidden wells",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot in Agra, India: the white marble Taj Mahal fills the frame above its red sandstone river wall while raging brown Yamuna floodwater slams the wall; the camera drops fast down the red wall, passes through the muddy waterline and into a clean cutaway of the dark wet riverbank soil, stopping on a row of round masonry wells standing deep under the monument. No people. Ambient sound only: roaring floodwater, a deep underwater rumble. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Yamuna flood slams Taj Mahal river wall",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot in Agra, India, under dark monsoon clouds: from the very first frame a huge brown Yamuna flood wave bursts against the long red sandstone river wall, spray shooting high in front of the giant white marble Taj Mahal towering directly above. The low camera skims the churning water and pushes straight toward the wall, ending close as another muddy surge climbs the red stone beneath the looming white dome. The monument stays completely intact. No people. Ambient sound only: roaring floodwater, heavy waves slapping stone, low wind. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      0
     ]
    },
    {
     "id": "c2",
-    "label": "Brick sinks into wet mud",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken close shot in a sunny Indian village courtyard: one Indian hand releases a single red clay brick onto a steel tray filled with glossy wet brown river mud; the brick tilts, mud squeezes up around its edges, and it settles until only its top face remains visible. Bright daylight, side-on low camera. Ambient sound only: wet squelching mud, courtyard birds. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Red brick sinks into wet mud",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken extreme close shot in a sunny Indian village courtyard: a single red clay brick, just released by one Indian hand, smacks into a steel tray filled with glossy wet brown mud; it tilts sharply, thick mud bulges up around its edges, and it sinks until only its top face remains visible. Low side-on camera, held steady, bright warm daylight, vivid red brick against dark shiny mud. Ambient sound only: a wet slap, squelching mud, courtyard birds. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      1
     ]
@@ -283,5 +283,6 @@
    "surprise": "Dark old wooden beams visible between the stones inside one of the underground wells.",
    "arrows": "One red arrow points at the hidden round well foundation beneath the Taj Mahal."
   }
- }
+ },
+ "hook_rewritten": "2026-12-28"
 }

@@ -12,7 +12,7 @@
   "ok": true,
   "why": "",
   "score": 7,
-  "weak": "The payoff is spread over too many mechanisms (girder depth, centre joint, trestles, base plates, launching), so no single line is easy to repeat. It runs long for one listen, and the centre-joint sentence, which actually answers the hook, is the hardest to picture. 'सीधा साइंस तो यही कहेगा' also wrongly suggests science predicts collapse; say 'पहली नज़र में लगता है' instead. Cut the trestle and base-plate detail, and explain the joint simply: ऊपर के सिरे आपस में भिड़ जाते हैं, नीचे का लॉक उन्हें खुलने नहीं देता.",
+  "weak": "The middle is the weakest part: the joint line ('दोनों हिस्से ऊपर से एक दूसरे को कसकर दबाते हैं, और नीचे का जोड़ खुलने नहीं देता') is hard to picture on one listen. The thick-iron-plate myth and the trestle details also delay the payoff, and the camel-foot tease is resolved very late. Cut the myth to one line, say plainly 'ऊपर के हिस्से टकराकर टिकते हैं, नीचे मज़बूत पिन उन्हें जकड़े रखती है', and end on a short repeatable line such as 'पुल की ताकत मोटाई में नहीं, ऊंचाई में है' before the subscribe ask.",
   "match_first": [
    8,
    9,
@@ -47,10 +47,10 @@
    "card": null,
    "shots": [
     {
-     "vo": "सोचो यार, एक चौड़ी नहर पर सेना का फोल्डिंग पुल बिछा है, और उस पर करीब साठ टन का अर्जुन टैंक चढ़ रहा है।"
+     "vo": "सोचो यार, नहर के ऊपर सेना का फोल्डिंग पुल करीब साठ टन के अर्जुन टैंक के नीचे दब रहा है, फिर ये टूटता क्यों नहीं?"
     },
     {
-     "vo": "घर की फोल्डिंग चारपाई पर चार लोग एक साथ बैठ जाएं तो वो बीच से झुक जाती है, फिर ये पुल टूटता क्यों नहीं?"
+     "vo": "घर की फोल्डिंग चारपाई चार लोग बैठते ही बीच से झुक जाती है, पर इस पुल का एक राज़ रेगिस्तानी जानवर के पैर जैसा है।"
     },
     {
      "vo": "सीधा साइंस तो यही कहेगा कि टैंक बीच में पहुंचते ही पुल अपने जोड़ से मुड़ेगा और टैंक समेत सीधा नहर में गिर जाएगा।"
@@ -115,8 +115,8 @@
   "clips": [
    {
     "id": "c1",
-    "label": "Tank on bridge, into hollow girder",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot in India: a huge sand and green Indian Arjun battle tank fills the frame, already rolling onto a slim olive green metal folding bridge over a wide brown irrigation canal, the camera drops from the turning tracks down past the deck edge and glides underneath the bridge, ending between its two tall silver aluminium girder walls with the canal water just below and daylight at the far end. Exactly one tank. Ambient sound only: tank engine rumble, clanking tracks, flowing water. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Arjun tank pounds folding bridge",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot over a wide brown irrigation canal in Rajasthan, India: from the very first frame a huge sand and green Indian Arjun battle tank fills the frame, its heavy steel tracks pounding the narrow deck of an olive green metal folding bridge, the deck shuddering hard, dried mud shaking loose and splashing into the water below. The camera drops steadily from the turning tracks to just above the canal surface, ending on the massive tank looming overhead, its tracks close to the deck edge above the rushing water. Exactly one tank, hatches closed, gun pointing straight ahead along the bridge, no people visible. Ambient sound only: roaring tank engine, clanking tracks, groaning metal, mud splashing into water. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      0
     ]
@@ -124,7 +124,7 @@
    {
     "id": "c2",
     "label": "Folding cot sags under four men",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot in a sunny village courtyard in Punjab, India: exactly four cheerful Indian men in cotton kurtas sit down together on a metal folding cot with woven straps, the middle of the cot sags deeply as the camera sinks to ground level, ending on the bowed straps hanging just above the brick floor. The men stay safely seated and smiling. Ambient sound only: creaking metal frame, sparrows, courtyard air. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken low close shot in a sunny village courtyard in Punjab, India, with a bright blue wall and red brick floor: exactly four cheerful Indian men in white and yellow cotton kurtas settle their weight together on one metal folding cot with colourful woven straps, and its middle immediately sags into a deep curve, the thin frame bowing and the straps stretching tight. The camera sinks to floor level, ending on the bulging straps hanging just above the bricks. The men stay safely seated and smiling. Ambient sound only: creaking metal frame, stretching straps, sparrows, courtyard air. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      1
     ]
@@ -283,5 +283,6 @@
    "surprise": "The bridge is hollow inside, with only tall thin aluminium walls and ribs under the tank",
    "arrows": "The hollow box girder visible through the opening directly beneath the tank tracks"
   }
- }
+ },
+ "hook_rewritten": "2026-12-28"
 }

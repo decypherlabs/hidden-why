@@ -12,7 +12,7 @@
   "ok": true,
   "why": "",
   "score": 7,
-  "weak": "The middle drags: the parachute myth detour and the separate drag, freewheel and tail-rotor lines delay the main payoff (falling air itself spins the rotor) and are a lot to follow on one listen. Cut the parachute lines and the tail-rotor line, and bring autorotation and the फिरकी image earlier. The closing 'सुरक्षित उतर सकता है' would be more precise with 'सही ऊँचाई, रफ़्तार और जगह मिले तो'.",
+  "weak": "The middle drags: the parachute myth, the 'villain' drag and the freewheel clutch delay the real payoff (air from below spins the rotor like a mele ki firki, which the hook only teases as a 'toy'). Cut the parachute lines and bring autorotation in earlier. The 40,000-foot Lama story is a strong repeatable fact but arrives only at the very end.",
   "match": [
    9,
    8,
@@ -47,10 +47,10 @@
    "card": null,
    "shots": [
     {
-     "vo": "सोचो यार, सेना का चीता हेलीकॉप्टर पहाड़ों के ऊपर पाँच हज़ार फीट पर उड़ रहा है और अचानक इकलौता इंजन बंद हो जाता है।"
+     "vo": "सोचो यार, पहाड़ों के ऊपर सेना के चीता हेलीकॉप्टर का इकलौता इंजन हवा में बंद हो गया, फिर भी वो पत्थर सा गिरता क्यों नहीं?"
     },
     {
-     "vo": "घर में बिजली जाते ही छत का पंखा धीमा होकर रुक जाता है, फिर ये हेलीकॉप्टर पत्थर की तरह नीचे गिरता क्यों नहीं?"
+     "vo": "बिजली जाते ही घर का पंखा धीमा होकर रुक जाता है, पर इस हेलीकॉप्टर को बचाने वाला राज़ मेले के एक खिलौने में छुपा है।"
     },
     {
      "vo": "सीधा साइंस तो यही कहेगा कि इंजन रुका तो ऊपर का पंखा रुकेगा, और करीब दो टन की मशीन सीधी ज़मीन से जा टकराएगी।"
@@ -116,15 +116,15 @@
    {
     "id": "c1",
     "label": "Helicopter engine dies above Himalayan valley",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One huge olive-green Indian Army light helicopter with a clear bubble cockpit, an open lattice tail boom, an exposed engine behind the cabin and three whirling rotor blades fills the whole frame in side view, flying close beside jagged brown Himalayan rocks in Ladakh, India. From the very first frame its engine coughs thick black smoke and the whole machine jolts and drops sharply past the rock face. The camera drops with it in one fast push toward the smoking engine, staying outside the helicopter, ending close on the engine as the last black smoke tears away in the wind with the deep valley far below. Ambient sound only: an engine coughing and cutting out, rushing wind, rotor blades beating. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Exactly one olive-green Indian Army light helicopter with a bubble cockpit, open lattice tail boom and three whirling rotor blades fills the frame beside jagged brown rocks in Ladakh, India. From the very first frame thick black smoke bursts from the exposed engine behind its cabin and the whole machine jolts hard and sinks. The camera, always outside, makes one fast push toward the smoking engine, ending close on it with the deep empty valley far below. Ambient sound only: a loud engine bang, coughing engine cutting out, rushing wind, rotor blades beating. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      0
     ]
    },
    {
     "id": "c2",
-    "label": "Ceiling fan stops in Indian home",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. A brown three-blade ceiling fan whirls fast in a sunlit Indian living room with pale green walls as the ceiling lamp beside it goes dark. The camera rises from below straight toward the fan hub while the blurred blades lose speed and become clearly visible, ending close under the three blades as they come to a complete stop. Ambient sound only: fan hum fading, a soft creak, distant street sounds. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Ceiling fan dies in power cut",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One brown three-blade ceiling fan fills the frame from below in an empty Indian living room with pale green walls and warm window light, its blades a fast blur as the lamp beside it goes dark in the very first moment. The camera rises straight toward the fan hub while the blur breaks into three clearly visible, dusty blades losing speed, ending close under them as they come to a dead stop. Ambient sound only: an electric click, fan hum fading, a soft creak, distant street sounds. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      1
     ]
@@ -283,5 +283,6 @@
    "surprise": "Inside the cutaway, the clutch's centre shaft is stopped while its outer ring is still spinning",
    "arrows": "One red arrow points at the hidden steel freewheel clutch between the smoking engine and the rotor"
   }
- }
+ },
+ "hook_rewritten": "2026-12-28"
 }

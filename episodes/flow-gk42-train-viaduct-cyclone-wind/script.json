@@ -12,7 +12,7 @@
   "ok": true,
   "why": "",
   "score": 7,
-  "weak": "The middle is slow and long for a Short. The bucket analogy, the flange myth, English terms like 'Low Centre of Gravity' and 'Anemometer', and long multi-clause lines delay the best payoff (double the wind means four times the push; Pamban stops trains at about 58 km/h). Cut the script and move that payoff earlier. Adding that the wide broad-gauge track also resists tipping would make the 'why it doesn't fall' answer more complete.",
+  "weak": "The middle drags: the flange myth, two 'secrets' and the bucket analogy make it long for one listen, and the Amarube fall, the most gripping fact, comes late. The Pamban payoff is soft and says 'अट्ठावन की हवा' with no unit, so say '58 किलोमीटर प्रति घंटा'.",
   "match_first": [
    6,
    8,
@@ -47,10 +47,10 @@
    "card": null,
    "shots": [
     {
-     "vo": "सोचो यार, तूफान में आपकी ट्रेन बीस मंज़िल ऊंचे पुल पर है, और हवा सीधा डिब्बे की दीवार को धक्का मार रही है।"
+     "vo": "सोचो यार, तूफान में आपकी ट्रेन बीस मंज़िल ऊंचे पुल पर है, हवा डिब्बे को धक्का मार रही है, फिर ट्रेन गिरती क्यों नहीं?"
     },
     {
-     "vo": "घर की छत से तो ऐसी आंधी पानी की खाली टंकी तक उड़ा देती है, फिर ये डिब्बा पुल से गिरता क्यों नहीं?"
+     "vo": "ऐसी आंधी छत से पानी की खाली टंकी उड़ा देती है, और एक देश में तो हवा सच में डिब्बे पुल से गिरा चुकी है।"
     },
     {
      "vo": "सीधा साइंस तो यही कहेगा कि इतनी लंबी सपाट दीवार नाव के पाल की तरह हवा पकड़ेगी, और डिब्बा पलटकर सीधा खाई में जाएगा।"
@@ -115,16 +115,16 @@
   "clips": [
    {
     "id": "c1",
-    "label": "Storm viaduct to bare wheel",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot: from the very first frame a huge red Indian passenger coach fills the upper frame high on a very tall concrete viaduct in the green Konkan hills of India, already jolting and leaning on its springs as a wall of wind and rain slams into its long side, the deep misty valley dropping away directly below it in the same frame; the camera makes one fast continuous push-in toward the leaning coach and ends very close on its shuddering steel wheels, still on the wet rail at the edge of the huge drop, rain blasting sideways between them. All wheels stay on the rails. No people visible. Ambient sound only: howling wind, rain slamming on metal, groaning springs, rattling steel wheels. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Storm slams red coach on high viaduct",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot: from the very first frame a violent sheet of wind and rain smashes into the long side of exactly one huge red Indian passenger coach, stopped on a very tall concrete viaduct in the green Konkan hills of India, the coach jolting and leaning hard on its springs, the deep misty valley dropping away directly below it; the camera makes one fast continuous push-in and ends very close on the shuddering steel wheels on the wet rail, the enormous drop gaping right beneath them. All wheels stay on the rails. No people visible. Ambient sound only: howling wind, rain slamming on metal, groaning springs, rattling steel wheels. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      0
     ]
    },
    {
     "id": "c2",
-    "label": "Empty tank blown off roof",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot: one empty black plastic water tank rocks on the flat roof of a pale yellow house in a small town in India under a dusty orange storm sky; a gust tips it over, it rolls across the roof and drops over the edge into an empty mud yard, the camera tracking it all the way to its bouncing landing. No people anywhere. Ambient sound only: roaring gusts, hollow plastic thuds, rattling tin. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Gale hurls empty water tank off roof",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot: from the very first frame one empty black plastic water tank, already torn loose by a fierce gust, tumbles across the flat roof of a pale yellow house in a small town in India under a dusty orange storm sky, and flies off the edge toward an empty mud yard, the camera tracking alongside it all the way to its hard, bouncing landing in a burst of dust. No people anywhere. Ambient sound only: roaring gusts, hollow plastic thuds, rattling tin sheets. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      1
     ]
@@ -283,5 +283,6 @@
    "surprise": "A thin line of daylight between the wheel rim and the rail, showing that nothing clamps the coach down",
    "arrows": "One red arrow points at the spot where the bare steel wheel simply rests on the rail"
   }
- }
+ },
+ "hook_rewritten": "2026-12-28"
 }

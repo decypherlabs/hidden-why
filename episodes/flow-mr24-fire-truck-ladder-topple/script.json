@@ -12,7 +12,7 @@
   "ok": true,
   "why": "",
   "score": 7,
-  "weak": "The counterweight 'myth' section slows the story and has the shakiest logic: few viewers believe a stone is tied to the back, and 'it would reach the fire late' is a thin rebuttal. Some aerial trucks also carry built-in counterweight or ballast. Cut it, or say 'सिर्फ़ भारी वज़न से ये काम नहीं चलता, असली सहारा चौड़े पैर हैं' and go straight to the outriggers. 'सीधा साइंस तो यही कहेगा' also wrongly suggests science predicts a tip-over; 'पहली नज़र में लगेगा' is better.",
+  "weak": "बीच का भारी पत्थर (counterweight) वाला हिस्सा रफ़्तार तोड़ता है। कोई आम दर्शक शायद ही ऐसा सोचता है, और 'पत्थर लादकर ट्रक देर से पहुँचेगा' वाला तर्क कमज़ोर है, क्योंकि कुछ aerial गाड़ियों में counterweight होता भी है। इसे काट दें। दूसरी लाइन भी एक बार सुनने में उलझती है, क्योंकि कपड़ों के स्टैंड से सीधे 'सड़क की मामूली चीज़' पर छलांग लगती है। उसे सीधा करें: 'और सड़क पर खड़ी एक कार इस बांह की पहुँच घटा सकती है।'",
   "match_first": [
    6,
    7,
@@ -47,10 +47,10 @@
    "card": null,
    "shots": [
     {
-     "vo": "सोचो यार, तीसवीं मंज़िल जल रही है और नीचे Fire Truck अपनी क्रेन जैसी लंबी बांह, यानी Aerial Platform, आसमान में तान देता है।"
+     "vo": "सोचो यार, तीसवीं मंज़िल जल रही है और Fire Truck क्रेन जैसी लंबी बांह वहाँ तक तान देता है, फिर भी पलटता क्यों नहीं?"
     },
     {
-     "vo": "घर की छोटी सीढ़ी भी कोई नीचे से न पकड़े तो डगमगा जाती है, फिर ये ट्रक इतनी ऊँची बांह लेकर पलटता क्यों नहीं?"
+     "vo": "एक तरफ़ गीले कपड़े टाँगो तो स्टैंड धड़ाम से गिरता है, पर इस बांह की पहुँच सड़क की एक मामूली चीज़ घटा सकती है।"
     },
     {
      "vo": "सीधा साइंस तो यही कहेगा कि बांह ज़रा सी बाहर झुकी, तो उसका वज़न ट्रक को एक तरफ़ से उठाकर सड़क पर पटक देगा।"
@@ -115,16 +115,16 @@
   "clips": [
    {
     "id": "c1",
-    "label": "Burning tower, plunge down the ladder",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Low angle on a wet Mumbai street, one huge plain red Indian fire truck fills the frame, its long grey steel telescopic boom with a small empty metal rescue cage at the tip already swinging up fast from the truck's roof, flames bursting from an empty upper floor of a very tall apartment tower high above, the camera tilting upward in one unbroken move that follows the rising cage past dozens of balconies, ending with the cage high in the sky beside the roaring orange fire and black smoke. No people in view. Ambient sound only: roaring fire, hydraulic whine, diesel engine, wind. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Fire blasts cage high above tiny truck",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. High beside the thirtieth floor of a Mumbai apartment tower, huge orange flames are already bursting from an empty flat's broken windows and slamming against the small empty metal rescue cage of a fire truck's boom, which shudders in the black smoke. The camera tilts down in one fast unbroken move along the long, thin grey steel boom, ending on a dizzying view straight down to one tiny red fire truck on the wet street far below. No people in view. Ambient sound only: roaring fire, cracking glass, creaking steel, strong wind. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      0
     ]
    },
    {
     "id": "c2",
-    "label": "Household ladder wobbles and slides",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. In the sunny courtyard of an Indian home with a pale blue wall and tulsi pot, a tall narrow bamboo ladder with nobody on it or near it is already wobbling against the wall, its top scraping sideways along the plaster as the camera follows it down, ending as the ladder slaps flat on the stone floor in a puff of dust. Ambient sound only: scraping bamboo, a loud clatter, sparrows. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Overloaded clothes stand crashes over",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Close, low view on a small sunlit Indian home balcony with a pale green wall and a potted tulsi, a light folding steel clothes-drying stand is already tipping over, heavy dripping yellow and white wet clothes all bunched along one edge, its opposite legs lifting off the tiles. The camera holds steady at floor level as the stand crashes down towards the lens, ending with wet cloth slapping the floor and water splashing across the tiles. No people in view. Ambient sound only: dripping water, scraping steel, a loud metallic clatter, wet cloth slapping tiles, sparrows. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      1
     ]
@@ -284,5 +284,6 @@
    "surprise": "The truck's huge black tyre is hanging clear of the road, with a visible strip of daylight under it",
    "arrows": "The gap of daylight between the lifted tyre and the road, right beside the yellow steel leg"
   }
- }
+ },
+ "hook_rewritten": "2026-12-28"
 }

@@ -12,7 +12,7 @@
   "ok": true,
   "why": "",
   "score": 7,
-  "weak": "The middle drags: after the half-load reveal, the quarter-weight, jerk and steel explanations pile up and are harder to follow on one listen. 'सीधा साइंस तो यही कहेगा' is also a misleading setup, since science predicts no such thing; 'पहली नज़र में लगता है' would be better. The accident line arrives abruptly and lands weaker than the 'check both chains' takeaway."
+  "weak": "The opening. 'ट्रेन के झटके से ठीक ऊपर सौ किलो का आदमी उछला' is hard to parse on one listen, and the clothesline comparison plus the early 'गलती' tease delay the question and partly give away the ending. Open with 'आपके ठीक ऊपर 100 किलो का आदमी सो रहा है, सिर्फ़ दो पतली चेन के सहारे... फिर बर्थ गिरती क्यों नहीं?' and drop the clothesline line. The middle section (load sharing, jerk, safety factor) is also long, so trim it to keep the half-weight reveal and the hook check as the clear payoffs."
  },
  "slate": "gk37",
  "publish_day": "2027-01-10",
@@ -26,10 +26,10 @@
    "card": null,
    "shots": [
     {
-     "vo": "सोचो यार, ट्रेन में आप नीचे लेटे हो, ठीक ऊपर बीच वाली बर्थ पर सौ किलो का आदमी पतली चेनों पर सो रहा है।"
+     "vo": "सोचो यार, ट्रेन के झटके से ठीक ऊपर सौ किलो का आदमी उछला, फिर पतली चेन पर टिकी मिडिल बर्थ आप पर गिरती क्यों नहीं?"
     },
     {
-     "vo": "घर में कपड़े सुखाने वाली रस्सी पर बच्चा भी लटक जाए तो टूट सकती है, फिर ये बर्थ नीचे वाले पर गिरती क्यों नहीं?"
+     "vo": "कपड़े सुखाने वाली रस्सी भारी बोझ से टूट जाती है, पर इस बर्थ का असली खतरा वो गलती है, जो यात्री खुद करते हैं।"
     },
     {
      "vo": "सीधा साइंस तो यही कहेगा कि ट्रेन के एक ज़ोरदार झटके में चेन टूटेगी और पूरी बर्थ धड़ाम से नीचे आ गिरेगी।"
@@ -94,16 +94,16 @@
   "clips": [
    {
     "id": "c1",
-    "label": "Sagging berth, dive into chain",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot inside an Indian Railways sleeper coach at dusk, camera low beside the face of a slim Indian man of about 25 with short black hair, plain navy blue t-shirt and grey track pants lying wide-eyed on the lower berth: from frame 0 a huge blue middle berth sags just above him and fills the frame, its cushion bulging under a sleeping heavy-set Indian man in his forties with a thick black moustache, cream kurta and white pyjama; a hard jolt drops the berth a few centimetres, exactly two steel chains snap taut and hold it, the camera pushing in from the same low view and ending on the berth quivering above the young man's face, both men unharmed. Ambient sound only: train wheels clattering, a loud metal clank, chains rattling. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Loaded middle berth slams against its chains",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot inside an Indian Railways sleeper coach in late daylight, seen from an empty lower berth looking steeply up: from the very first frame a huge blue middle berth fills the view and jolts hard, its cushion bulging under a sleeping heavy-set Indian man with a thick black moustache, cream kurta and white pyjama, who bounces slightly and stays safely on it. Exactly two thin steel chains at its front edge snap taut and shake off dust. The camera pushes straight up towards the berth, ending with its sagging blue underside quivering very close to the lens. Ambient sound only: train wheels clattering, a loud metal clank, chains rattling. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      0
     ]
    },
    {
     "id": "c2",
-    "label": "Clothesline snaps under heavy sack",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot on a sunny Indian house rooftop in Jaipur: a thin cotton clothesline bows sharply under one swinging jute sack of rice, the camera pushes in along the fraying rope as its strands pop, ending as the rope snaps and the sack thuds onto the terrace floor in a puff of dust. No people. Ambient sound only: rope creaking, a snap, a heavy thud, distant birds. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Rooftop clothesline snaps under heavy sack",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken close shot on a sunny house rooftop in Jaipur, bright yellow walls and open blue sky behind: from the very first frame a thin white cotton clothesline is bent into a deep V under one heavy jute sack of rice, its strands already popping and curling apart. The camera pushes in slowly on the fraying rope until it snaps, the loose ends whipping away as the sack thuds onto the terrace floor and dust bursts up around it. No people anywhere. Ambient sound only: rope creaking, strands popping, a sharp snap, a heavy thud, distant birds. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      1
     ]
@@ -262,5 +262,6 @@
    "surprise": "The hidden steel hinge inside the wall that quietly carries about half the load",
    "arrows": "The slim taut steel chain at the front edge of the bulging upper berth"
   }
- }
+ },
+ "hook_rewritten": "2026-12-28"
 }

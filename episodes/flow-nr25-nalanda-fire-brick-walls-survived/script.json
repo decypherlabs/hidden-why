@@ -11,8 +11,8 @@
  "check": {
   "ok": true,
   "why": "",
-  "score": 7,
-  "weak": "The middle drags. The 'people think the walls were solid stone' myth feels invented, and the thermal expansion and Sintering explanation slows a script that is already long for a Short, so the best payoff (the buried mound protected the walls like a रजाई) arrives late. Cut the stone-myth lines, say 'भट्ठे में पकी ईंट' before naming Sintering, and replace 'सीधा साइंस तो यही कहेगा' with 'आम तौर पर लगेगा', since science does not say a thick brick wall must collapse in a fire.",
+  "score": 6,
+  "weak": "दूसरी लाइन सबसे कमज़ोर है: कांच का गिलास, खुदाई और रसोई की पहेली एक साथ आने से हुक उलझ जाता है, और जवाब (जले चावल) आखिर में आता है जो 'दीवारें कैसे बचीं' से जुड़ता नहीं। 'लोग सोचते हैं दीवारें पत्थर की थीं' वाला हिस्सा गढ़ा हुआ मिथक लगता है और रफ़्तार तोड़ता है। इसे काटें और असली पेऑफ 'टूटे मलबे और मिट्टी ने ही दीवारों को रजाई की तरह बचाया' पहले और साफ़ रखें।",
   "match_first": [
    8,
    8,
@@ -47,10 +47,10 @@
    "card": null,
    "shots": [
     {
-     "vo": "सोचो यार, करीब आठ सौ साल पहले नालंदा यूनिवर्सिटी लपटों में घिरी है, और माना जाता है कि ये आग महीनों तक जलती रही।"
+     "vo": "सोचो यार, नालंदा यूनिवर्सिटी लपटों में घिरी है, माना जाता है आग महीनों तक जली, फिर इतनी तबाही में इसकी दीवारें बचीं कैसे?"
     },
     {
-     "vo": "घर के चूल्हे पर कांच का गिलास रख दो तो चटक जाता है, फिर इतनी तबाही के बाद भी नालंदा की दीवारें बचीं कैसे?"
+     "vo": "चूल्हे पर रखा कांच का गिलास चटक जाता है, पर नालंदा की खुदाई में आग की गवाह ऐसी चीज निकली, जो आपकी रसोई में है।"
     },
     {
      "vo": "सीधा साइंस तो यही कहेगा कि दीवार गर्म होकर फैलेगी, चटकेगी और ढह जाएगी, पर ये ईंटें पहले ही आग से गुजर चुकी थीं।"
@@ -115,16 +115,16 @@
   "clips": [
    {
     "id": "c1",
-    "label": "Burning Nalanda into the brick wall",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. The huge red-brick monastery of ancient Nalanda in Bihar, India, fills the frame with its timber roof already roaring in tall orange flames against a daytime sky, no people anywhere; in one unbroken forward move the camera flies through the smoke of the open gateway, along a glowing courtyard, straight toward a massive red-brick wall and into a dark crack between its bricks, ending on tightly stacked, solid, unbroken bricks deep inside the wall. Ambient sound only: roaring fire, crackling timber, rushing wind. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Burning Nalanda model, roof crashes in",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. From the very first frame, tall orange flames burst through the timber roof of a large, detailed scale model of the ancient red-brick Nalanda monastery, clearly a model on a raised wooden platform in an open field in Bihar, India, no people present. The camera pushes in fast and low toward its courtyard as the blazing roof beams crash down in a burst of sparks, ending close on thick red-brick walls ringed by roaring fire. Ambient sound only: roaring fire, cracking timber, crashing beams. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      0
     ]
    },
    {
     "id": "c2",
-    "label": "Glass cracks on Indian stove",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. In a bright Indian home kitchen, one empty clear drinking glass stands on the burner of a steel gas stove with blue flames licking its base, nobody near it; the camera pushes in quickly from the whole stove to the glass as a crack races up its side, ending close on the glass split into two large pieces resting on the burner. Ambient sound only: hissing gas flame, a sharp glass crack. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Glass cracks on kitchen gas stove",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Extreme close view in a bright, white-tiled Indian home kitchen: one empty clear drinking glass stands on the burner of a steel gas stove, blue flames already licking its base, nobody near it. The camera pushes in quickly as a sharp crack races up the side of the glass, ending on the glass split into two large pieces resting on the burner above the blue flames. Ambient sound only: hissing gas flame, a sharp glass crack. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      1
     ]
@@ -283,5 +283,6 @@
    "surprise": "A small heap of jet-black charred rice grains lying at the foot of the wall",
    "arrows": "One red arrow points at the unbroken bricks inside the cutaway of the burning wall"
   }
- }
+ },
+ "hook_rewritten": "2026-12-28"
 }

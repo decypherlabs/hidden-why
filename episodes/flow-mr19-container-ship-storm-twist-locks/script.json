@@ -12,7 +12,7 @@
   "ok": true,
   "why": "",
   "score": 7,
-  "weak": "The middle drags. 'सीधा साइंस तो यही कहेगा' and the 'बहुत से लोग सोचते हैं' weight myth feel like a made-up setup and delay the Twist Lock reveal. 'सीधा साइंस' also wrongly suggests that science predicts collapse. Merge the two into one line, such as 'झुकते ही वज़न डिब्बे को बगल में खींचता है', and reach the lock sooner. The rubber-duck story is the most repeatable payoff but gets only one late line, and the closing subscribe pitch weakens the ending.",
+  "weak": "दूसरी लाइन हुक तोड़ती है: थाली-गिलास की मिसाल के साथ बत्तख वाला अधूरा टीज़र जुड़ा है, और 'डिब्बे से ऐसी चीज़ बही' एक बार सुनने में समझ नहीं आता। इसे थाली वाली बात पर ही खत्म करें और बत्तख वाला किस्सा आखिर के लिए रखें। 'सबसे ऊपर वाले डिब्बे बंधे ही नहीं होते' भी उलझाता है; 'ऊपर वाले सीधे जहाज़ से नहीं, बस नीचे वाले डिब्बे से लॉक होते हैं' ज़्यादा साफ़ है।",
   "match_first": [
    9,
    9,
@@ -47,10 +47,10 @@
    "card": null,
    "shots": [
     {
-     "vo": "सोचो यार, समुद्री तूफान में एक विशाल जहाज़ झुक रहा है और उसके ऊपर लोहे के डिब्बे दस मंज़िल ऊँचे रखे हैं।"
+     "vo": "सोचो यार, तूफान में जहाज़ झुक चुका है, उस पर लोहे के डिब्बे दस मंज़िल ऊँचे रखे हैं, फिर ये समुद्र में गिरते क्यों नहीं?"
     },
     {
-     "vo": "घर में थाली ज़रा टेढ़ी हो जाए तो उस पर रखे गिलास फिसल जाते हैं, फिर ये डिब्बे समुद्र में गिरते क्यों नहीं?"
+     "vo": "घर में थाली ज़रा टेढ़ी हो तो गिलास फिसल जाते हैं, पर एक बार डिब्बे से ऐसी चीज़ बही, जिसने वैज्ञानिकों को समुद्र समझाया।"
     },
     {
      "vo": "सीधा साइंस तो यही कहेगा कि जहाज़ झुकते ही सबसे ऊपर वाला डिब्बा फिसलेगा और पूरी दीवार ताश के पत्तों की तरह ढह जाएगी।"
@@ -115,16 +115,16 @@
   "clips": [
    {
     "id": "c1",
-    "label": "Tilting ship to hidden corner lock",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot: a huge container ship is already heeled steeply to one side as a towering grey-green wave smashes against its wall of red, blue and orange containers stacked ten high, white spray exploding upward; the camera dives through the spray straight toward the stack, slides into the narrow dark gap between two containers, ending tight on a wet steel lock gripping their corners. No people visible. Ambient sound only: crashing wave, howling wind, groaning steel. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Giant wave slams leaning container wall",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot: from the very first frame a towering grey-green wave smashes into the side of one huge container ship already heeled steeply over, white spray exploding up its wall of plain red, blue and orange containers stacked ten high; the camera, low over the water, rises steadily along the streaming wall, ending looking up at the topmost containers leaning far out over the churning dark sea, the whole stack still holding. No people visible. Ambient sound only: crashing wave, howling wind, groaning steel. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      0
     ]
    },
    {
     "id": "c2",
-    "label": "Steel glasses slide off thali",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot in a bright Indian home kitchen: exactly four empty steel glasses stand on a shiny steel thali on a wooden table; one Indian woman's hand lifts one edge of the thali, the glasses slide across the tilting metal and tumble onto a folded cotton cloth, the camera following them down and ending on the last glass rolling to a stop. Ambient sound only: sliding metal, steel glasses clattering. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Steel glasses slide off tilted thali",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken close shot in a bright, warm Indian home kitchen: a shiny steel thali is already tilting on a wooden table, one edge lifted by one Indian woman's hand, and exactly four empty steel glasses are sliding fast across the slanted metal; they tumble over the low rim onto a folded yellow cotton cloth, the camera following them down and ending tight on the last glass rolling towards the lens. Ambient sound only: sliding metal, steel glasses clattering. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      1
     ]
@@ -283,5 +283,6 @@
    "surprise": "A small galvanised steel twist-lock with its cone turned and hooked inside the container corner",
    "arrows": "The small steel twist-lock visible in the cutaway between the two container corners"
   }
- }
+ },
+ "hook_rewritten": "2026-12-28"
 }

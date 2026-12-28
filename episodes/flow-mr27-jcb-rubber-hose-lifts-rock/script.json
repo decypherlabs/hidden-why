@@ -12,7 +12,7 @@
   "ok": true,
   "why": "",
   "score": 7,
-  "weak": "The second half loses pace: after the steel-wire payoff, Pascal's Law, the relief valve and the Hose Burst Valve arrive as three extra ideas with English terms, which is hard to follow on one listen. Cut the Pascal line and shorten the burst-valve part. The 'स्टील की परतें भी टूट सकती हैं' line would also be clearer as 'अगर Relief Valve न हो, तो...', so viewers don't think this happens in normal use.",
+  "weak": "दूसरी लाइन ('नल तेज़ खोलो... तरकीब आपकी रसोई में भी छुपी है') दो अलग बातें जोड़ती है और एक बार सुनने में उलझाती है। यह hook के तुरंत बाद रफ़्तार तोड़ती है, और 'सीधा साइंस तो यही कहेगा' भी अटपटा है। इन दोनों लाइनों को हटाकर सीधे 'रबर दबाव रोकती ही नहीं' पर आएँ। स्क्रिप्ट लंबी भी है: Pascal's Law और Hose Burst Valve वाले हिस्से मुख्य payoff (छुपा स्टील) को कमज़ोर करते हैं।",
   "match_first": [
    7,
    9,
@@ -47,10 +47,10 @@
    "card": null,
    "shots": [
     {
-     "vo": "सोचो यार, JCB मशीन ने कई टन की चट्टान हवा में उठा रखी है, और सारी ताकत पतले रबर पाइप से गुज़र रही है।"
+     "vo": "सोचो यार, JCB के पंजे में कई टन की चट्टान झूल रही है, सारा ज़ोर पतले रबर पाइप पर है, फिर वो फटता क्यों नहीं?"
     },
     {
-     "vo": "घर में नल थोड़ा तेज़ खोलो तो बगीचे वाला पाइप नल से उछलकर निकल जाता है, फिर ये रबर का पाइप फटता क्यों नहीं?"
+     "vo": "नल तेज़ खोलो तो बगीचे का पाइप उछलकर निकल जाता है, पर JCB का पाइप बचाने वाली एक तरकीब आपकी रसोई में भी छुपी है।"
     },
     {
      "vo": "सीधा साइंस तो यही कहेगा कि इतना दबाव पड़ते ही रबर गुब्बारे की तरह फूलेगी, फटेगी, और चट्टान धड़ाम से नीचे आ गिरेगी।"
@@ -115,16 +115,16 @@
   "clips": [
    {
     "id": "c1",
-    "label": "Boulder ripped up, into the hose",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot in an Indian stone quarry in Rajasthan under a bright sky: in the very first frame a huge yellow tracked excavator already holds one car-sized boulder high overhead in its bucket, the raised arm jerking and dipping under the load while grit and dust pour off the rock, and the camera rushes in one move from the swaying boulder down along the shaking yellow arm to one thin black rubber hose, ending very close on its dusty unbroken outer surface as it twitches, stretched tight, with the boulder's shadow swinging across it. The hose stays whole and closed, only its black rubber outside is seen. No people visible. Ambient sound only: roaring diesel engine, groaning steel, falling gravel, creaking rubber. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Giant boulder jolts above thin hose",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken low-angle shot in an Indian stone quarry in Rajasthan: from the very first frame a car-sized boulder fills the top of the picture, lurching in the steel bucket of one huge yellow excavator, its edge cracking and shedding chunks and thick dust as the arm jolts under the load. The camera makes one fast push in toward the arm, ending close on a single thin black rubber hose, twitching and stretched tight, with the massive boulder still swaying right above it. The hose stays whole and closed. No people visible. Ambient sound only: roaring diesel engine, groaning steel, cracking rock, falling gravel. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      0
     ]
    },
    {
     "id": "c2",
-    "label": "Garden hose leaps off tap",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot in a sunny Indian home courtyard with a tulsi planter and red floor tiles: a green garden hose on a brass wall tap swells and trembles with water, pops off the tap with a hard splash, and the camera follows the hose as it whips across the wet tiles and comes to rest in a spreading puddle. No people visible. Ambient sound only: hissing tap, a wet pop, splashing water. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Garden hose blasts off brass tap",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken close shot in a sunny Indian home courtyard with red floor tiles and a tulsi planter behind: a bright green garden hose pushed onto a small brass wall tap is already swollen and shuddering in the first frame, water spraying from its loose edge, as it blasts off the tap with a hard burst of water and whips across the wet tiles. The camera holds steady near the tap while water gushes toward the lens. No people visible. Ambient sound only: hissing tap, a wet pop, gushing and splashing water. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      1
     ]
@@ -284,5 +284,6 @@
    "surprise": "A shining woven steel wire jacket hidden inside the ordinary-looking black rubber hose",
    "arrows": "The exposed steel wire weave inside the cut window of the thin rubber hose"
   }
- }
+ },
+ "hook_rewritten": "2026-12-28"
 }

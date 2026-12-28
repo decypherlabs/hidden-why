@@ -12,7 +12,7 @@
   "ok": true,
   "why": "",
   "score": 7,
-  "weak": "The payoff comes late and then splits in two. After the green night-vision reveal, the thermal camera, sensor pixels and germanium lens add a dense second lesson that is hard to follow on one listen. The germanium fact also lands as a technical aside rather than a line people would repeat. Cut the pixel-heating sentence, shorten the thermal section, and end on a clear image such as 'घुप अंधेरे में भी गरम इंजन चमकता दिखता है'. The hook would also be stronger if it opened on the truck running beside the खाई with its headlights off, instead of the generic 'बिना Torch' question.",
+  "weak": "दूसरी लाइन ('जवान की एक मशीन साधारण काँच के आगे ही अंधी हो जाती है') एक बार सुनकर उलझाती है, क्योंकि अभी किसी मशीन का ज़िक्र नहीं हुआ और यह बात थर्मल कैमरे की है जो बहुत बाद में आता है। इससे हुक की रफ़्तार टूटती है। इसे हटाएँ या काँच वाला ट्विस्ट अंत में ही रखें, और बीच का इमेज इंटेन्सिफ़ायर व थर्मल सेंसर वाला हिस्सा भी छोटा करें।",
   "match_first": [
    8,
    6,
@@ -47,10 +47,10 @@
    "card": null,
    "shots": [
     {
-     "vo": "सोचो यार, अमावस की रात है, पहाड़ी सड़क के किनारे गहरी खाई है, और सेना का ट्रक बिना हेडलाइट जलाए चला जा रहा है।"
+     "vo": "सोचो यार, अमावस की रात है, सेना का ट्रक बिना हेडलाइट खाई के किनारे दौड़ रहा है, फिर जवान बिना टॉर्च रास्ता कैसे देखता है?"
     },
     {
-     "vo": "हमारे घर में बत्ती जाते ही हम मेज़ से टकरा जाते हैं, फिर इस जवान का ट्रक खाई में गिरता क्यों नहीं?"
+     "vo": "बत्ती जाते ही हम घर की मेज़ से टकरा जाते हैं, पर जवान की एक मशीन साधारण काँच के आगे ही अंधी हो जाती है।"
     },
     {
      "vo": "सीधा साइंस तो यही कहेगा कि आँख को रोशनी नहीं मिली, तो मोड़ दिखेगा ही नहीं और ट्रक सीधा खाई में जाएगा।"
@@ -115,16 +115,16 @@
   "clips": [
    {
     "id": "c1",
-    "label": "Dark truck into goggle tube",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Bright, clearly exposed blue night on a narrow Himalayan mountain road in Ladakh, India, every rock and the road edge easy to see, no moon in the sky. From the very first frame one huge olive-green Indian Army truck with its headlights off fills the picture, rushing towards the camera with its outer front tyre right on the crumbling edge of a deep gorge, stones breaking loose under it. The camera tracks backwards low beside that outer tyre in one smooth move, the drop always visible next to it, and ends on the big wheel rolling along the very lip as loose stones tumble far down into the gorge. The truck stays on the road. Ambient sound only: roaring diesel engine, gravel crunching, stones clattering down rock. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Army truck tyre crumbling gorge edge",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Clearly exposed moonless blue night on a narrow mountain road in Ladakh, India. From the very first frame the huge front tyre of one olive-green Indian Army truck, headlights off, fills the picture, crushing the crumbling road edge as rocks burst loose beneath it. The camera tracks backwards low beside the tyre in one smooth move, the deep gorge always visible next to it, and ends on the wheel rolling along the very lip while stones plunge into the black drop. The truck stays on the road. Ambient sound only: roaring diesel engine, gravel crunching, stones clattering down rock. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      0
     ]
    },
    {
     "id": "c2",
-    "label": "Power cut, table bumped",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. A modest Indian family living room during a night power cut, lit only by clear blue light from the window. From the very first frame one Indian man in a plain white kurta is already walking briskly through the dark with his palms out, and within the first second his hip bumps hard into a wooden table, sending three steel tumblers flying off it in a big splash of water. The camera stays low and close at table height, follows the tumblers down and ends on them bouncing and rolling across the wet floor. The man stays standing, safe and steady. Ambient sound only: a loud wooden thud, steel tumblers clanging, water splashing. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Dark room table bump, tumblers fly",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. A modest Indian family living room during a power cut, clearly visible in the warm orange glow of one small oil lamp on a far shelf. From the very first frame the hip of one Indian man in a plain white kurta bumps a wooden table, and three full steel tumblers fly off it in a big splash of water. The camera stays close at table height, follows the tumblers down and ends on them bouncing across the wet, shining floor. The man stays standing, safe and steady. Ambient sound only: a loud wooden thud, steel tumblers clanging, water splashing. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      1
     ]
@@ -283,5 +283,6 @@
    "surprise": "Inside the cut-open tube, a thin glass plate pierced by countless tiny slanted holes sits just in front of the green screen",
    "arrows": "The small round green screen inside the cut-open goggle tube, showing the road that is invisible outside"
   }
- }
+ },
+ "hook_rewritten": "2026-12-28"
 }

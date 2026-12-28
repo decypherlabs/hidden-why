@@ -12,7 +12,7 @@
   "ok": true,
   "why": "",
   "score": 7,
-  "weak": "The middle loses the main question. The satellite myth delays the pressure answer, and after the 'no air space' payoff the script moves on to anchors, burial, faults and repair, so it feels long for one listen. Cut the satellite lines and shorten the repair part. 'सीधा साइंस तो यही कहेगा' also wrongly suggests that science predicts crushing; 'पहली नज़र में लगता है' would be better.",
+  "weak": "Line 2 teases the farm-like plough as what protects the cable, right after asking why it isn't crushed. The plough guards against anchors and fishing gear near shore, not pressure, so the hook splits into two questions. The satellite myth, faults and repair sections then stretch the script well past the core payoff (full sealed bottle vs empty bottle). Fix: tease the water bottle or 'लगभग कोई खाली हवा नहीं' up front, move the plough tease to just before the anchor section, and cut the satellite detour.",
   "match_first": [
    9,
    7,
@@ -47,10 +47,10 @@
    "card": null,
    "shots": [
     {
-     "vo": "सोचो यार, तूफानी समंदर में जहाज का भारी लंगर नीचे गिर रहा है, और वहीं तल पर तुम्हारे इंटरनेट की पतली केबल पड़ी है।"
+     "vo": "सोचो यार, तूफानी समुद्र के किलोमीटरों नीचे तुम्हारे इंटरनेट की पतली केबल पानी के भारी वजन से दब रही है, फिर वो पिचकती क्यों नहीं?"
     },
     {
-     "vo": "प्लास्टिक की खाली बोतल पैर के नीचे आते ही पिचक जाती है, तो फिर किलोमीटरों गहरे पानी के नीचे ये केबल पिचकती क्यों नहीं?"
+     "vo": "खाली बोतल पैर पड़ते ही पिचक जाती है, पर इस केबल को बचाने समुद्र तल पर वो चीज चलती है, जो खेतों में दिखती है।"
     },
     {
      "vo": "सीधा साइंस तो यही कहेगा कि इतने पानी का वजन केबल को कुचल देगा, अंदर का कांच टूटेगा और एक झटके में इंटरनेट बंद।"
@@ -115,16 +115,16 @@
   "clips": [
    {
     "id": "c1",
-    "label": "Anchor plunges toward the internet cable",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot off the coast of Mumbai, India: a gigantic rusty ship anchor is already smashing into violent grey monsoon waves beside the towering red bow of one cargo ship, huge white splash filling the frame; the camera plunges through the surface alongside the falling anchor and its heavy chain, races down through green water full of bubbles, and ends close on the sandy seabed where the anchor slams down in a cloud of sand right beside one thin black cable. Ambient sound only: crashing waves, rattling chain, deep underwater thud. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Sea crushes steel drum beside cable",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken underwater shot on the dark blue seabed of the Arabian Sea off India: from the very first frame one huge sealed rusty red steel oil drum fills the frame, its walls violently caving inward under the crushing water, metal folding, silver bubbles bursting out, sand jumping off the seabed. The camera pushes in low and fast, ending close on the crumpled drum with one thin black cable lying perfectly round and unharmed right beside it. Nobody is present. Ambient sound only: groaning steel, deep metallic crunch, rushing bubbles. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      0
     ]
    },
    {
     "id": "c2",
-    "label": "Empty plastic bottle crushed underfoot",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken low shot in a sunny courtyard of an Indian home with red stone tiles: one empty clear unlabelled plastic bottle rolls quickly across the floor toward the camera, one foot in a brown leather Indian sandal presses down on it, and the bottle buckles completely flat as the camera pushes in to the crumpled plastic. Ambient sound only: rolling plastic, loud crunch, sparrows. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Sandal flattens empty plastic bottle",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken floor-level close shot in a sunny courtyard of an Indian home with warm red stone tiles: from the very first frame one foot in a brown leather Indian sandal is already pressing down on one empty clear unlabelled plastic bottle, its sides buckling and folding sharply until it lies completely flat, sunlight flashing through the creased plastic, as the camera pushes in to the crumpled bottle filling the frame under the sandal. Ambient sound only: loud plastic crunch, sandal scraping stone, sparrows. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      1
     ]
@@ -283,5 +283,6 @@
    "surprise": "A machined window in the thin black cable reveals hair-thin glass fibres glowing with white light inside clear jelly, ringed by steel wires",
    "arrows": "The thin black cable on the seabed, right under the falling anchor"
   }
- }
+ },
+ "hook_rewritten": "2026-12-28"
 }

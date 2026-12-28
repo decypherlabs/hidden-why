@@ -12,7 +12,7 @@
   "ok": true,
   "why": "",
   "score": 7,
-  "weak": "The escape order is confusing on one listen. The emergency window is called 'पहला रास्ता' and vestibule 'दूसरा रास्ता', but the script later says to use the window only if the doors and vestibule are both blocked. Say up front: doors or vestibule first, emergency window if both are blocked. The middle also drags, with too many analogies (रसोई, जार, कंचे, गुब्बारा, मिश्री, कुकर), so trim them and bring the automatic-brake surprise earlier.",
+  "weak": "The second line, right after the hook, mixes a pressure-cooker lid with a mystery 'non-human guard'. It is hard to follow on one listen and delays the answer. Replace it with a direct tease such as 'इन्हीं बंद खिड़कियों में कुछ छिपे हुए दरवाज़े हैं।' The middle also has too many analogies (jar, marbles, balloon, mishri, cooker), and the script never says to pull the alarm chain or alert staff at the first sign of smoke, which is the most useful action to repeat.",
   "match_first": [
    6,
    7,
@@ -47,10 +47,10 @@
    "card": null,
    "shots": [
     {
-     "vo": "सोचो यार, आप AC डिब्बे में सो रहे हो, अचानक धुआं भरने लगता है और सामने वाली कांच की खिड़की खुलती ही नहीं।"
+     "vo": "सोचो यार, ट्रेन के AC डिब्बे में तेज़ी से धुआं भर रहा है, कांच की बंद खिड़की खुलती ही नहीं, फिर आप बाहर निकलोगे कैसे?"
     },
     {
-     "vo": "घर की रसोई में धुआं भरे तो हम झट से खिड़की खोल देते हैं, फिर इस बंद डिब्बे से लोग बाहर निकलते कैसे हैं?"
+     "vo": "भाप भरे कुकर का ढक्कन ज़ोर लगाने से नहीं खुलता, पर कई नए डिब्बों में एक पहरेदार ट्रेन रोक सकता है, और वो इंसान नहीं।"
     },
     {
      "vo": "सीधा साइंस तो यही कहेगा कि ये बंद डिब्बा धुएं से ऐसे भरेगा जैसे ढक्कन लगा जार, और रास्ता दिखना ही बंद हो जाएगा।"
@@ -115,16 +115,16 @@
   "clips": [
    {
     "id": "c1",
-    "label": "Smoking coach into sealed window",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot: a huge red Indian Railways AC coach races through sunlit green Indian countryside, thick grey smoke already pouring from its roof and streaming backward; the camera flies alongside at train speed, passes straight through one sealed window into the hazy cabin, ending close on a young Indian man, about 25, short black hair, trimmed beard, mustard yellow kurta, blue jeans, jolting upright from a blue berth and shoving both palms hard against the plain grey-framed sealed glass, which does not move at all. He is alert and unhurt, with clear air around his face and grey smoke gathering along the ceiling. No red border and no hammer anywhere. Ambient sound only: fast train wheels, rushing smoke, palms thudding on thick glass. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Smoke floods sealed AC train coach",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot inside an empty Indian Railways AC sleeper coach with blue berths: from the very first frame a huge wall of thick dark grey smoke surges down the aisle straight at the camera, rolling along the ceiling and swallowing berth after berth. The camera pulls steadily backward just ahead of it, keeping one wide sealed glass window in view, ending as the smoke slams against that shut window and blots out the bright daylight. The coach is completely empty, no people, no flames. Ambient sound only: deep rushing smoke, rattling berth chains, train wheels rumbling. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      0
     ]
    },
    {
     "id": "c2",
-    "label": "Kitchen window releases smoke",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot in a small Indian home kitchen: light grey smoke rises from a steel tawa on a switched-off stove, the camera pushes past it toward a green wooden window as an Indian woman in an orange cotton saree swings the shutters open, ending on the smoke streaming out into a sunny Indian lane. She is calm and safe. Ambient sound only: sizzling pan, wooden shutter creak, street birds. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Pressure cooker shakes, lid stays locked",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken extreme close shot in a sunny yellow-walled Indian home kitchen: a shiny silver aluminium pressure cooker shudders hard on a blue gas flame, a fierce jet of white steam blasting upward from the dancing weight on top, water droplets bubbling around the rim. The camera pushes in low toward the tightly locked lid, ending on the lid and black handle trembling under the pressure yet staying firmly shut. No people. Ambient sound only: sharp cooker whistle, hissing steam, metal rattling on the stove. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      1
     ]
@@ -283,5 +283,6 @@
    "surprise": "A small pointed red hammer mounted beside the red-bordered window, half hidden by smoke",
    "arrows": "One red arrow points at the red-bordered emergency window"
   }
- }
+ },
+ "hook_rewritten": "2026-12-28"
 }

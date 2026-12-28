@@ -12,7 +12,7 @@
   "ok": true,
   "why": "",
   "score": 7,
-  "weak": "बहुत लंबा और भरा हुआ है: arch, bolts, shotcrete, membrane, drains, ढलान और deformation एक साथ सुनकर याद रखना मुश्किल है, और पानी वाला हिस्सा 'पहाड़ गिरता क्यों नहीं' वाले सवाल से भटकता है। पानी और ढलान वाली लाइनें छोटी करें, और 'पहाड़ को जानबूझकर खिसकने देते हैं' वाला सबसे चौंकाने वाला तथ्य पहले लाएँ। 'सीधा साइंस तो यही कहेगा' की जगह 'सीधी सोच तो यही कहेगी' बेहतर रहेगा।",
+  "weak": "The 'पागलपन' tease in line 2 is paid off only in the second-last line, after a long run of arch, bolts, concrete and water details, so many viewers may drop before it. The water and drainage section (5 lines) drifts from the 'पहाड़ गिरता क्यों नहीं' question and is the hardest to follow on one listen. Cut it to 2 lines and bring the controlled-movement twist earlier. 'सीधा साइंस तो यही कहेगा' also wrongly suggests science disagrees with what happens; 'पहली नज़र में लगेगा' is better.",
   "match_first": [
    8,
    8,
@@ -47,10 +47,10 @@
    "card": null,
    "shots": [
     {
-     "vo": "सोचो यार, आपकी ट्रेन सुरंग में घुसती है, खिड़की काली पड़ जाती है, और सिर के ऊपर करीब एक किलोमीटर ऊँचा पहाड़ खड़ा है।"
+     "vo": "सोचो यार, आपकी ट्रेन सुरंग में है और करीब एक किलोमीटर ऊँचा पहाड़ छत को नीचे दबा रहा है, फिर वो गिरता क्यों नहीं?"
     },
     {
-     "vo": "घर के बाहर सूखी रेत के ढेर में छेद करो तो वो तुरंत बैठ जाता है, फिर ये पहाड़ ट्रेन पर गिरता क्यों नहीं?"
+     "vo": "सूखी रेत में छेद करो तो वो तुरंत बैठ जाता है, पर सुरंग खोदते वक्त इंजीनियर कई बार ऐसा काम करते हैं, जो पागलपन लगेगा।"
     },
     {
      "vo": "सीधा साइंस तो यही कहेगा कि नीचे से पत्थर निकालते ही ऊपर की चट्टान का सहारा खत्म, और छत टूटकर पटरी पर आ जाएगी।"
@@ -115,15 +115,15 @@
   "clips": [
    {
     "id": "c1",
-    "label": "Train plunges under giant mountain",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One red Indian electric passenger train races toward a small dark tunnel mouth at the foot of a colossal cracked Himalayan mountain in Kashmir, India, storm clouds above; the camera flies beside the train through the tunnel mouth in one unbroken move, rises to the curved ceiling and passes into the rock, ending on massive jagged boulders wedged together directly above the train roof. Ambient sound only: train rumble, wind, deep tunnel echo. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Boulders smash above train tunnel mouth",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. From the very first frame, huge boulders smash and burst on the thick concrete hood of a railway tunnel mouth in the Himalayas of Kashmir, India, grey dust and rock chips exploding toward the camera; the hood holds firm and the track stays clear. Exactly one red Indian electric train sits untouched inside the dark mouth, headlight glowing. The camera pulls back and up in one fast move, ending on the colossal cracked mountain towering directly over the tiny tunnel. Ambient sound only: crashing boulders, cracking rock, falling gravel, wind. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      0
     ]
    },
    {
     "id": "c2",
-    "label": "Dry sand hole collapses",
+    "label": "Hole in dry sand heap collapses",
     "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Bright sunny courtyard of an Indian village house, a heap of dry golden sand fills the frame; one Indian hand pulls straight out of a hole in its side, the roof of the hole crumbles at once, and the sand slides down until the hole has vanished completely, camera pushing close to the collapsing sand. Ambient sound only: hissing sand, distant birds. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      1
@@ -283,5 +283,6 @@
    "surprise": "Long steel rods hidden inside the rock, stitching the cracked layers together above the tunnel arch",
    "arrows": "The wedged boulders hanging directly above the train roof"
   }
- }
+ },
+ "hook_rewritten": "2026-12-28"
 }

@@ -12,7 +12,7 @@
   "ok": true,
   "why": "",
   "score": 7,
-  "weak": "The ending loses momentum. After the main answer (the Apex Vent), the Short moves on to Ripstop fabric, vent reinforcement and Paris history, then repeats that the hole helps the parachute open before going into the subscribe line. This buries the repeatable payoff and makes it harder to follow on one listen. Cut the reinforcement line and the repeat, shorten the Ripstop part, and close on 'छेद कमज़ोरी नहीं, झटका और झूलना घटाने का इंतज़ाम है'. The cooker-सीटी analogy is also loose, since a सीटी releases steam in bursts while the vent stays open all the time.",
+  "weak": "The middle and end drag. The second topic (Ripstop, rip, reinforced band) and the Paris history pull focus from the main payoff, 'the hole is deliberate and softens the opening jerk', so it is harder to follow and repeat on one listen. Cut or shorten those parts. 'सीधा साइंस तो यही कहेगा' wrongly suggests science predicts a collapse; say 'पहली नज़र में लगता है' instead. Optional: 'पांच-छह मीटर' suits newer canopies, but several round military parachutes descend nearer 7 m/s, so 'करीब पांच से सात मीटर' is safer.",
   "match_first": [
    6,
    6,
@@ -47,10 +47,10 @@
    "card": null,
    "shots": [
     {
-     "vo": "सोचो यार, भारतीय सेना का पैराट्रूपर करीब हज़ार फुट ऊपर हवा में लटका है और उसके पैराशूट के ठीक बीच में एक छेद है।"
+     "vo": "सोचो यार, करीब हज़ार फुट ऊपर जवान पैराशूट से लटका है, और कपड़े के बीचोंबीच छेद है, फिर वो तेज़ी से गिरता क्यों नहीं?"
     },
     {
-     "vo": "घर में बाल्टी के तले में छोटा सा छेद हो तो पानी नहीं टिकता, फिर इस छेद से जवान तेज़ी से गिरता क्यों नहीं?"
+     "vo": "बाल्टी के तले में छेद हो तो सारा पानी बह जाता है, पर इस कपड़े में खेत की मेड़ जैसा एक राज़ भी छिपा है।"
     },
     {
      "vo": "सीधा साइंस तो यही कहेगा कि सारी हवा उस छेद से निकल जाएगी, पैराशूट पिचक जाएगा और नीचे बंधा वज़न पत्थर जैसा गिरेगा।"
@@ -115,15 +115,15 @@
   "clips": [
    {
     "id": "c1",
-    "label": "Up through the parachute hole",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Seen from directly above, the crown of one huge olive green round military parachute fills the whole frame, its fabric whipping and rippling hard in the wind, with one large round open hole dead centre. Through the hole, one Indian Army paratrooper is visible hanging tiny and far below, high above the green and brown farm fields of Agra, India. The camera pushes fast straight down towards the hole in one unbroken move and stops just above it, never passing through, ending with the fluttering rim of the hole framing the small paratrooper and the distant fields. The paratrooper is an Indian man about 28 years old, medium brown skin, short black moustache, olive green helmet with chin strap, Indian Army camouflage uniform, olive green harness, black boots, calm and steady. Ambient sound only: roaring wind, hard fabric flapping. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Wind slams parachute with open hole",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Seen from directly above, one huge olive green round military parachute fills the frame, already being slammed by hard wind, its crown fabric buckling and whipping around one round open hole dead centre. The camera pushes fast straight down in one unbroken move and stops just above the hole, ending with its shuddering rim framing one tiny Indian Army paratrooper in camouflage uniform and olive green helmet, hanging steady in his harness far below, high above the green and brown farm fields of Agra, India. Ambient sound only: roaring wind, hard fabric flapping. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      0
     ]
    },
    {
     "id": "c2",
-    "label": "Bucket leaking through its hole",
+    "label": "Blue bucket gushing from bottom hole",
     "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. In a sunny Indian courtyard with a red stone floor, one translucent blue plastic bucket hangs from a rope, seen close from below, with a thick stream of water already gushing from one round hole in its bottom and splashing past the lens. The water level, visible through the translucent side, drops fast as the camera makes one quick tilt up the bucket, ending on the nearly empty bucket swaying on its rope against the bright sky. No people. Ambient sound only: water gushing and splashing on stone, creaking rope. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      1
@@ -283,5 +283,6 @@
    "surprise": "Thin strong cords cross the hole and a thick stitched band reinforces its rim, showing that the hole was made on purpose",
    "arrows": "One red arrow points at the round hole in the centre of the parachute canopy"
   }
- }
+ },
+ "hook_rewritten": "2026-12-28"
 }

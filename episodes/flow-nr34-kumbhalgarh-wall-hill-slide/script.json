@@ -12,7 +12,7 @@
   "ok": true,
   "why": "",
   "score": 7,
-  "weak": "बीच का हिस्सा लंबा और दोहराव वाला है: 'Ridge Line पर दीवार' वाली बात तीन-चार बार आती है, इसलिए payoff देर से और बिखरा हुआ लगता है; 'बहुत से लोग सोचते हैं... दुश्मन की फौज' वाली दो लाइनें काटी जा सकती हैं। 'सीधा साइंस तो यही कहेगा कि गीली ढलान दीवार समेत खिसकेगी' भी ज़रूरत से ज़्यादा सामान्य दावा है; बेहतर होगा: 'पहली नज़र में लगता है कि गीली ढलान दीवार समेत खिसक जाएगी'. आख़िरी payoff को एक छोटी, दोहराने लायक लाइन बनाएँ, जैसे 'पानी रुकेगा ही नहीं, तो धक्का देगा कैसे?'"
+  "weak": "The 'घड़े' teaser pays off only near the end, and only as the shape of the bastions. Before that, the middle repeats the ridge-drains-water point over several lines, including the retaining-wall explanation and the umbrella analogy. The payoff is spread across ridge, rock, contours, base and bastions, so there is no single line a viewer would repeat. 'सीधा साइंस तो यही कहेगा' also wrongly suggests that science predicts the wall should slide. Fix: cut the middle, bring the घड़ा reveal earlier, change that line to 'पहली नज़र में लगेगा', and end on one crisp takeaway such as 'पानी को रुकने ही मत दो'."
  },
  "slate": "nr34",
  "publish_day": "2027-01-13",
@@ -26,10 +26,10 @@
    "card": null,
    "shots": [
     {
-     "vo": "सोचो यार, कुंभलगढ़ की करीब छत्तीस किलोमीटर लंबी दीवार खड़ी पहाड़ियों पर टिकी है, और अगर उस पर घंटों मूसलाधार बारिश टूट पड़े तो?"
+     "vo": "सोचो यार, मूसलाधार बारिश में पहाड़ की मिट्टी बह रही है, फिर कुंभलगढ़ की करीब छत्तीस किलोमीटर लंबी दीवार उसी पहाड़ से फिसलती क्यों नहीं?"
     },
     {
-     "vo": "घर के पीछे मिट्टी के ढेर पर रखी ईंटें तो एक तेज़ बारिश में खिसक जाती हैं, फिर ये पहाड़ी दीवार फिसलती क्यों नहीं?"
+     "vo": "मिट्टी के ढेर पर रखी ईंटें तेज़ बारिश में खिसक जाती हैं, पर इस दीवार का एक राज़ आपके घर के घड़े में छिपा है।"
     },
     {
      "vo": "सीधा साइंस तो यही कहेगा कि गीली ढलान दीवार समेत खिसकेगी, पर दीवार का पहाड़ की चोटी पर चलना ही इसका पहला कवच है।"
@@ -94,16 +94,16 @@
   "clips": [
    {
     "id": "c1",
-    "label": "Storm wall down to hidden footing",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Low and very close at the base of the enormous stone wall of Kumbhalgarh Fort in Rajasthan, India, a violent brown monsoon torrent is already racing down the steep rocky slope right beside the foot of the wall, spraying against its lowest stones, which stay firmly in place; in one fast unbroken tilt the camera sweeps up the wet wall face, ending on the gigantic wall towering overhead on the steep green Aravalli hill in pouring rain. Ambient sound only: roaring water, heavy rain, strong wind. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Muddy torrent slams Kumbhalgarh wall",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. From the very first frame a violent brown torrent thick with mud and torn bushes slams into the foot of the enormous stone wall of Kumbhalgarh Fort in Rajasthan, India, exploding into spray higher than a house, while every stone of the wall stays firmly in place. No people are present. The camera pulls back fast and low over the water in one unbroken move, ending on the gigantic wet wall looming above a terrifyingly steep Aravalli slope streaming with muddy floodwater under a black storm sky. Ambient sound only: roaring floodwater, heavy rain, rumbling thunder. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      0
     ]
    },
    {
     "id": "c2",
-    "label": "Bricks slide off muddy heap",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. A short row of loose red bricks sits on a heap of brown soil in the backyard of a village house in Rajasthan, India, as hard rain hits it; the camera pushes in while the soil turns to mud and the bricks slide down together, ending on the bricks lying in a brown puddle. Ambient sound only: hard rain, wet mud slipping, bricks knocking. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Backyard bricks slide off mud heap",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Extreme close view at ground level in the small backyard of a village house in Rajasthan, India, with a bright blue painted wall behind and no people present: a short stack of loose orange-red bricks is already tilting on a waist-high heap of soft soil as hard rain pounds it. The soil turns to mud and gives way, and the whole stack slides down towards the lens as the camera pushes in steadily, ending on the bricks half sunk in a splashing puddle. Ambient sound only: hard rain, wet mud slipping, bricks knocking together. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      1
     ]
@@ -262,5 +262,6 @@
    "surprise": "The wall's hidden wide footing is fitted into notches of solid bedrock beneath only a thin layer of mud",
    "arrows": "One red arrow points at the hidden footing where the wall meets the solid rock"
   }
- }
+ },
+ "hook_rewritten": "2026-12-28"
 }

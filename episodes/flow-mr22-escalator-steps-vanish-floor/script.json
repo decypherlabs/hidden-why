@@ -12,7 +12,7 @@
   "ok": true,
   "why": "",
   "score": 7,
-  "weak": "The middle drags and the payoff arrives late. The 'steps fold flat and pile up' myth is a weak strawman, and the 'मोटर का खिंचाव विलन' line adds little. Cut both and reach the comb plate sooner, since that answers the shoelace fear set up in the hook. The last fact, that a missing step stops the machine, is the most repeatable and could get more punch. Optional precision: escalators normally use two step chains, one on each side, so 'दोनों तरफ़ साइकिल जैसी चेन' is more exact than a single chain.",
+  "weak": "दूसरी लाइन ('सिलाई मशीन... वो गड्ढा भी पकड़ता है, जो अभी दिखा ही नहीं') एक बार सुनने में समझ नहीं आती, क्योंकि दुपट्टा, नया एस्केलेटर और बिना बताया 'गड्ढा' एक साथ आ जाते हैं। इसके बाद मिथक और 'विलन' वाली लाइनें असली जवाब (कंघी जैसी कॉम्ब प्लेट) को बहुत देर तक टालती हैं। दूसरी लाइन हटाएं, 'विलन' वाली लाइन काटें और कॉम्ब प्लेट को पहले लाएं।",
   "match_first": [
    8,
    8,
@@ -47,10 +47,10 @@
    "card": null,
    "shots": [
     {
-     "vo": "सोचो यार, मॉल के एस्केलेटर की सीढ़ियां एक-एक करके फर्श में गायब हो रही हैं, और तुम्हारे जूते का फीता खुला है।"
+     "vo": "सोचो यार, मॉल के एस्केलेटर पर तुम्हारे जूते का खुला फीता दरार में खिंच रहा है, पर फर्श में घुसती सीढ़ियां खुद फंसती क्यों नहीं?"
     },
     {
-     "vo": "घर की सिलाई मशीन में दुपट्टे का कोना फंसे तो पूरा कपड़ा खिंच जाता है, फिर ये सीढ़ियां हमारा जूता क्यों नहीं निगलतीं?"
+     "vo": "सिलाई मशीन में दुपट्टा फंसे तो पूरा कपड़ा खिंच जाता है, पर नया एस्केलेटर वो गड्ढा भी पकड़ता है, जो अभी दिखा ही नहीं।"
     },
     {
      "vo": "सीधा साइंस तो यही कहेगा कि चलती सीढ़ी फीते को दरार में खींचेगी, जूता पीछे-पीछे जाएगा और मशीन उसे चबा डालेगी।"
@@ -115,16 +115,16 @@
   "clips": [
    {
     "id": "c1",
-    "label": "Shoe slams comb, camera dives under floor",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One continuous floor-level shot at the top landing of a moving escalator in a sunlit Indian shopping mall: in the very first frame one huge empty red canvas shoe fills the frame, its loose white lace already pulled taut into the metal comb teeth where the grooved steps slide under the floor, the shoe jerking and bucking hard against the teeth, as the camera makes one short push-in along the tight white lace to end close on the thin dark gap swallowing the moving steps. No people. Ambient sound only: shoe thudding on metal, lace straining, deep escalator rumble. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Red shoe yanked into escalator gap",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One continuous floor-level shot at the top landing of a moving escalator in a sunlit Indian shopping mall: from the very first frame one huge empty red canvas shoe fills the frame, bucking and slamming hard against the metal comb, its loose white lace pulled tight into the thin gap where grooved steel steps keep sliding under the floor. The camera makes one short, fast push-in along the shaking lace, ending very close on the dark gap as step after step vanishes into it. No people. Ambient sound only: shoe thudding on metal, lace straining, deep escalator rumble. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      0
     ]
    },
    {
     "id": "c2",
-    "label": "Sewing machine drags in dupatta",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One continuous close shot on a wooden table beside a bright window in an Indian home: a black hand-crank sewing machine is running fast with its wheel spinning, the corner of a bright yellow dupatta is caught under the presser foot, the whole cloth is dragged across the table in quick pulls, and the shot ends on the yellow fabric bunched tight against the machine. No people, no hands. Ambient sound only: rapid sewing machine clatter, cloth rustling. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Sewing machine swallows yellow dupatta",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One continuous close shot at table height beside a bright window in an Indian home: a black electric sewing machine is already running fast, its needle hammering and its wheel spinning, with the corner of a bright yellow dupatta jammed under the presser foot. The long cloth is dragged across the wooden table in hard, quick pulls, crumpling into tight folds, and the shot ends close on the yellow fabric bunched thick against the needle. No people, no hands. Ambient sound only: rapid sewing machine clatter, cloth rustling, table rattling. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      1
     ]
@@ -283,5 +283,6 @@
    "surprise": "The metal steps hanging upside down on their chain as they travel back beneath the escalator",
    "arrows": "One red arrow points at the thin gap where the shoe's white lace meets the comb teeth"
   }
- }
+ },
+ "hook_rewritten": "2026-12-28"
 }

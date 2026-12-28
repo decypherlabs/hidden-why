@@ -12,7 +12,7 @@
   "ok": true,
   "why": "",
   "score": 7,
-  "weak": "The Ratneshwar temple hook is a detour that never pays off. 'असली बात क्या है जानते हो?' promises the answer to why the ghats survive but gives a leaning temple instead, and never explains why it leans or still stands. This delays the real payoff (a wide stone retaining wall holding up the bank). Cut it or move it after that reveal, and drop 'सीधा साइंस तो यही कहेगा', since science does not actually predict that a well-built ghat will collapse."
+  "weak": "The middle drags and splits the focus. रत्नेश्वर मंदिर is billed as 'असली बात' but how it survives is never explained, and the सिंधिया घाट answer comes much later, after a run of repeated questions, the Gravity Retaining Wall jargon and the sudden-drawdown detour. Cut the temple to one line or pay it off, drop 'सीधा साइंस तो यही कहेगा' (it is a common assumption, not science) for 'आपको लगेगा', and land one repeatable line: घाट सीढ़ी नहीं, किनारे को थामने वाली दीवार है।"
  },
  "slate": "nr24",
  "publish_day": "2027-01-03",
@@ -26,10 +26,10 @@
    "card": null,
    "shots": [
     {
-     "vo": "सोचो यार, गंगा की बाढ़ बनारस के चौरासी घाट निगल रही है, और जहां कल आरती थी, वहां आज मटमैला पानी दौड़ रहा है।"
+     "vo": "सोचो यार, गंगा की बाढ़ बनारस के चौरासी घाट निगल रही है, सीढ़ियां गायब हैं, फिर हर बार डूबकर भी ये घाट बहते क्यों नहीं?"
     },
     {
-     "vo": "आंगन की मिट्टी पर रखी ईंटें तो एक बारिश में खिसक जाती हैं, फिर हर साल डूबने वाली ये सीढ़ियां बहती क्यों नहीं?"
+     "vo": "कच्चे आंगन की ईंटें एक बारिश में खिसक जाती हैं, पर बनारस का एक घाट शायद उसी चीज से धंसा, जिसे आप मजबूती समझते हो।"
     },
     {
      "vo": "सीधा साइंस तो यही कहेगा कि धार नीचे की मिट्टी काटेगी, सीढ़ियां एक-एक करके झुकेंगी और पूरा घाट नदी में ढह जाएगा।"
@@ -94,8 +94,8 @@
   "clips": [
    {
     "id": "c1",
-    "label": "Flood swallows ghat, dive below",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Raging brown Ganga floodwater races across the huge sandstone steps of a Varanasi ghat in India, with tall old riverfront palaces and temple spires rising directly behind; in one unbroken downward move the camera drops toward the steps, passes through the churning waterline, glides down the submerged stone stairs in murky amber water, ending close on the lowest stone step where the current pulls at the soil beneath it. No people. Ambient sound only: roaring river, water slapping stone, muffled underwater rumble. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Ganga flood swallows Varanasi ghat steps",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. From the very first frame, a massive surge of muddy brown Ganga floodwater slams into the giant sandstone steps of a Varanasi ghat in India, bursting into heavy spray that fills the lower half of the frame. Tall old riverfront palaces stand intact and solid behind under dark monsoon clouds. The camera rises steadily in one move as the torrent covers step after step, ending on a high view of the wide staircase almost entirely swallowed, only its top few steps showing above the racing river. No people, no boats. Ambient sound only: roaring river, heavy waves slapping stone, distant thunder. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      0
     ]
@@ -103,7 +103,7 @@
    {
     "id": "c2",
     "label": "Courtyard bricks slide in rain",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. In the muddy courtyard of a village home in Uttar Pradesh, India, one short row of loose red bricks sits on wet earth in pouring rain; a stream of rainwater runs under the row, the mud softens, and the bricks slide sideways down the small slope, ending as they rest crooked in a brown puddle. The camera pushes in low beside the bricks. No people. Ambient sound only: heavy rain, trickling water, bricks scraping mud. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Ground-level close-up in the small earthen courtyard of a village home in Uttar Pradesh, India, with a green-painted wall and a tulsi planter softly blurred behind. One short row of loose bright red bricks is already slipping on wet earth in pouring rain as a thin stream of rainwater washes the mud from beneath it; the bricks tilt, scrape down the small slope and settle crooked in a puddle. The camera pushes in low beside the bricks. No people. Ambient sound only: heavy rain, trickling water, bricks scraping mud. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      1
     ]
@@ -263,5 +263,6 @@
    "surprise": "A dark hollow being scoured in the soil right beside the lowest submerged step, while the step itself stays firm",
    "arrows": "The lowest submerged stone step where it meets the riverbank soil"
   }
- }
+ },
+ "hook_rewritten": "2026-12-28"
 }

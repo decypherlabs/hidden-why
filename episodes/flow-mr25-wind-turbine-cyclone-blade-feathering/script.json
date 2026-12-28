@@ -12,7 +12,7 @@
   "ok": true,
   "why": "",
   "score": 7,
-  "weak": "The brake myth and the cube law delay the real payoff (feathering), and the script runs long for one listen, with battery, yaw and foundation stacked after the main answer. The ending also goes flat on the 'कभी-कभी टूट भी जाती हैं' caveat just before the CTA. Cut the brake lines, shorten yaw and foundation, and end on 'तूफान से लड़ती नहीं, उसे रास्ता दे देती है'. Optional precision: not every turbine pitches with motors (some use hydraulics), so 'जड़ का सिस्टम' is safer than 'जड़ की मोटरें'.",
+  "weak": "दूसरी लाइन हुक को भटकाती है: छाते के बाद अचानक नींव की गहराई का टीज़र आता है, जिसका जवाब (करीब 3 मीटर) बिल्कुल आखिर में मिलता है, इसलिए सुनने वाला दो सवालों में उलझता है। इसे हटाएं या 'टूटती क्यों नहीं' वाले सवाल से सीधे 'तूफान आते ही बिजली बनाना बंद' वाले जवाब पर आएं। बीच में ब्रेक वाला मिथक, बैटरी और Yaw System के कारण रफ्तार भी धीमी पड़ती है; Yaw वाली लाइन एक बार सुनकर समझने में सबसे भारी है।",
   "match_first": [
    8,
    8,
@@ -47,10 +47,10 @@
    "card": null,
    "shots": [
     {
-     "vo": "सोचो यार, समंदर किनारे चक्रवात आया है, पेड़ उखड़ रहे हैं, और करीब सौ मीटर ऊंची पवनचक्की उसी तूफान के सामने खड़ी है।"
+     "vo": "सोचो यार, चक्रवात में पेड़ जड़ से उखड़ रहे हैं, पर उसी तूफान में खड़ी करीब सौ मीटर ऊंची पवनचक्की टूटती क्यों नहीं?"
     },
     {
-     "vo": "तेज हवा में तो छाता भी झटके में उलटकर टूट जाता है, फिर इतने लंबे पंखों वाली ज्यादातर पवनचक्कियां तूफान झेल कैसे लेती हैं?"
+     "vo": "तेज हवा में छाता एक झटके में उलटकर टूट जाता है, पर इतनी ऊंची मशीन की नींव जमीन में कितनी गहरी है, सुनकर चौंक जाओगे।"
     },
     {
      "vo": "सीधा साइंस तो यही कहेगा कि जितनी तेज हवा, उतने तेज घूमेंगे पंख, और आखिर में वो टूटकर उड़ेंगे और खंभा गिर जाएगा।"
@@ -115,16 +115,16 @@
   "clips": [
    {
     "id": "c1",
-    "label": "Cyclone hits turbine, dive to foundation",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. A violent cyclone on the Gujarat coast in India: in the very first frame a huge white wind turbine blade sweeps close past the lens while a coconut palm is already ripping out of the wet ground beside the tower; the camera makes one low, fast push-in toward the base of the giant turbine, its tall white tower and exactly three long flexing blades staying in frame the whole time, sea spray exploding around it, ending looking steeply up the shuddering tower at the blades against black storm clouds. No people. Ambient sound only: roaring wind, crashing waves, heavy blade whoosh, tearing roots. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Cyclone rips palm beside giant wind turbine",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. A violent cyclone on the Gujarat coast in India: from the very first frame a tall coconut palm is tearing out of the flooded ground close to the lens, roots bursting up through mud and spray. Directly behind it stands one colossal white wind turbine with exactly three long blades, battered by the same wind and rain. The camera makes one fast upward tilt from the ripping roots along the shuddering tower, ending on the huge blades visibly bending against black storm clouds. No people, no buildings. Ambient sound only: roaring wind, lashing rain, tearing roots, heavy blade whoosh. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      0
     ]
    },
    {
     "id": "c2",
-    "label": "Umbrella snaps inside out in wind",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One open black umbrella tied to an iron gate on a rainy street in Mumbai, India, shakes in a strong gust, flips inside out with its thin metal ribs snapping, and ends as torn black cloth flapping from a bent frame while the camera pushes in close. No people. Ambient sound only: gusting wind, rain, snapping metal ribs. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Red umbrella flips and snaps",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Close-up in a narrow, rainy old lane in Mumbai, India: one open bright red umbrella, its handle tied firmly to a green iron gate, is already buckling in a hard gust from the very first frame. It flips inside out with a violent jerk, its thin metal ribs snapping and raindrops flying off the cloth, as the camera pushes in close and ends on the bent, broken ribs and torn red cloth flapping wildly. No people. Ambient sound only: gusting wind, rain on cloth, snapping metal ribs, rattling gate. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      1
     ]
@@ -283,5 +283,6 @@
    "surprise": "The buried concrete foundation is very wide but surprisingly shallow, with a ring of thick steel bolts holding the tower to it",
    "arrows": "The wide buried concrete foundation directly beneath the tower"
   }
- }
+ },
+ "hook_rewritten": "2026-12-28"
 }

@@ -12,7 +12,7 @@
   "ok": true,
   "why": "",
   "score": 7,
-  "weak": "The load-alleviation part (sensors and पल्ले) slows the story just before the payoff. Its setup, 'ऐसा झटका जो पहले झेला ही न हो, तब पंख कैसे बचेगा', also suggests these surfaces are what save the wing, when they only reduce the load and the structural strength margin is the main protection. Cut it to one line or drop it, and go straight to the 150% test and the 24-foot 777 break, which is the most repeatable fact.",
+  "weak": "The middle drags: the solid-wing myth, bending force, cardboard box and sensor/flap detour delay the 24-foot payoff promised in line two, and several ideas are hard to follow on one listen. Cut the sensor section or shrink it to one line, and make the payoff easier to picture and repeat: 'पंख करीब 24 फुट, यानी लगभग दो मंज़िल जितना, ऊपर मुड़ने के बाद टूटा'.",
   "match_first": [
    7,
    8,
@@ -47,10 +47,10 @@
    "card": null,
    "shots": [
     {
-     "vo": "सोचो यार, तूफान में प्लेन की खिड़की के बाहर उसका विशाल पंख पतली टहनी की तरह कई फुट ऊपर मुड़ता जा रहा है।"
+     "vo": "सोचो यार, तूफान का झटका लगते ही खिड़की के बाहर प्लेन का पंख टहनी की तरह ऊपर मुड़ गया, फिर भी टूटता क्यों नहीं?"
     },
     {
-     "vo": "घर में प्लास्टिक की स्केल ज्यादा मोड़ दो तो वो चट से टूट जाती है, फिर प्लेन का पंख टूटता क्यों नहीं?"
+     "vo": "प्लास्टिक की स्केल ज्यादा मोड़ो तो चट से टूट जाती है, पर इंजीनियरों ने एक असली पंख जानबूझकर तोड़ा, वो कितना मुड़ा, यकीन नहीं होगा।"
     },
     {
      "vo": "सीधा साइंस तो यही कहेगा कि पूरा प्लेन इन्हीं दो पंखों पर लटका है, तो तेज झटका लगते ही पंख जड़ से टूट जाएगा।"
@@ -115,16 +115,16 @@
   "clips": [
    {
     "id": "c1",
-    "label": "Storm bends wing, camera enters it",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. View from a passenger seat through one oval airliner window during a violent monsoon storm over the Mumbai coast, India, the huge plain white wing filling the window in heavy rain. From the very first frame a gust hits and the wing whips from level to far upward, its tip climbing high above the window line, lightning flashing in the black clouds behind it, as the camera pushes in one straight move toward the rain-streaked glass and ends very close on the steeply bent wing shuddering under the load. Ambient sound only: roaring wind, hammering rain, thunder, straining jet engines, rattling cabin panels. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Storm gust bends airliner wing upward",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. View through one oval airliner window in a violent monsoon storm over the Mumbai coast, India, one huge plain white wing filling the glass. From the very first frame the wing is already bending hard under a brutal gust, rain exploding off its surface, its tip whipping far above the window line as lightning flashes in the black clouds behind it. The camera pushes in one straight move toward the rain-streaked glass, ending very close on the steeply curved wing shuddering at its highest bend. Ambient sound only: roaring wind, hammering rain, thunder, straining jet engines, rattling cabin panels. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      0
     ]
    },
    {
     "id": "c2",
-    "label": "Plastic ruler snaps on table",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Close view of a bright wooden study table in an Indian home in Pune, morning sun from a window. One transparent plain plastic ruler without markings is clamped at the table edge, and one Indian hand presses its free end steadily downward; the ruler curves sharply, turns white at the bend and cracks in two, the loose half dropping onto the floor tiles as the camera tilts down to follow it. Ambient sound only: plastic creaking, a sharp snap, a light clatter, a ceiling fan. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Plastic ruler bends and snaps",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Very close view of a bright wooden study table in an Indian home in Pune, warm morning sun from a window. One transparent plain plastic ruler without markings is clamped at the table edge, already sharply curved from the very first frame as one Indian hand presses its free end down; the bend turns milky white and the ruler snaps in two, the loose half dropping onto the floor tiles as the camera tilts down to follow it. Ambient sound only: plastic creaking, a sharp snap, a light clatter, a ceiling fan. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      1
     ]
@@ -283,5 +283,6 @@
    "surprise": "The wing is hollow inside, with a long silver beam curving like bamboo between the ribs",
    "arrows": "The curved silver beam visible inside the opened wing at its most sharply bent point"
   }
- }
+ },
+ "hook_rewritten": "2026-12-28"
 }

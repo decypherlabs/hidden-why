@@ -12,7 +12,7 @@
   "ok": true,
   "why": "",
   "score": 7,
-  "weak": "The best payoff (the fort's bigger threat today is leaking tap and pipe water, not rain) comes very late, after a long, repetitive middle on dry stones, the retaining wall and bastions. The opening line 'रेगिस्तान में तूफ़ानी बारिश हो रही है' sounds like a live news event and is slow to reach the question. Cut the 'जादुई गोंद' myth, which feels made up to be knocked down, open on 'ढाई सौ फुट ऊंची नरम पहाड़ी पर टिका किला फिसलता क्यों नहीं?', and tease the नल वाला खतरा early.",
+  "weak": "बीच का हिस्सा लंबा और धीमा है: मसाले वाला मिथक, रिटेनिंग वॉल, बुर्ज और नाली एक के बाद एक आते हैं, जिससे सबसे दमदार बात (घर के नल का रिसता पानी) बहुत देर से मिलती है। बुर्ज वाली पंक्तियाँ काटी जा सकती हैं; 'दीवार को बॉडीगार्ड की तरह सहारा' मुख्य रूप से संरचनात्मक अनुमान है, इसलिए इसे हटाना या 'कुछ सहारा भी मिलता है' कहना बेहतर है। गेहूं के ढेर के चारों तरफ़ ईंटों वाली मिसाल भी कमज़ोर है, क्योंकि ढीली ईंटें खुद खिसक सकती हैं; 'बोरी अनाज को फैलने से रोकती है' ज़्यादा साफ़ रहेगी।",
   "match_first": [
    8,
    9,
@@ -47,10 +47,10 @@
    "card": null,
    "shots": [
     {
-     "vo": "सोचो यार, रेगिस्तान में तूफ़ानी बारिश हो रही है और जैसलमेर का किला करीब ढाई सौ फुट ऊंची नरम पहाड़ी के किनारे खड़ा है।"
+     "vo": "सोचो यार, रेगिस्तान में तूफ़ानी बारिश जैसलमेर किले के नीचे की नरम पहाड़ी काट रही है, फिर ये भारी किला उससे फिसलता क्यों नहीं?"
     },
     {
-     "vo": "घर के बाहर रेत के गीले ढेर पर चार ईंटें रख दो तो वो खिसक जाती हैं, फिर ये भारी किला फिसलता क्यों नहीं?"
+     "vo": "गीली रेत पर रखी ईंटें खिसक जाती हैं, पर इस किले को आज बड़ा खतरा ऐसी चीज़ से है, जो आपके घर में भी है।"
     },
     {
      "vo": "सीधा साइंस तो यही कहेगा कि पानी पहाड़ी को नरम करेगा, किनारे टूटेंगे और ऊपर की पूरी दीवार भरभराकर नीचे आ जाएगी।"
@@ -115,16 +115,16 @@
   "clips": [
    {
     "id": "c1",
-    "label": "Storm fort into soft hill",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Low view from the steep hillside of Jaisalmer Fort in Rajasthan, India, in a violent rainstorm, a giant round golden sandstone bastion looming at the top of the frame while a muddy brown torrent tears stones and chunks of yellow clay off the slope directly beneath it, the debris tumbling past close to the lens, the camera tilting up in one fast unbroken move from the raw broken edge to the huge fort still standing right above it against dark storm clouds. No people. Ambient sound only: roaring muddy water, tumbling stones, heavy rain, wind. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Torrent rips hillside below Jaisalmer Fort",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. From the very first frame, a violent muddy torrent rips a huge slab of yellow clay and loose stones off the steep hillside directly below Jaisalmer Fort in Rajasthan, India, the debris crashing down close to the lens in heavy rain. The camera tilts up in one fast unbroken move from the collapsing slope to the giant round golden sandstone bastions, whole and undamaged, towering right above the raw broken edge against black storm clouds. No people. Ambient sound only: roaring muddy water, crashing stones, heavy rain, wind. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      0
     ]
    },
    {
     "id": "c2",
-    "label": "Bricks slide off wet sand",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Close view in a bright Indian home courtyard of exactly four red bricks sitting on top of a steep wet sand pile, water from a steel lota pours over the sand, the side of the pile slumps and the four bricks slide down to the floor. Ambient sound only: pouring water, sliding sand, bricks thudding. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Four bricks slide off wet sand",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Close low view in a bright sunny Indian home courtyard with a blue painted wall, exactly four red bricks sitting on top of a steep pile of wet sand. Water from a shiny steel lota is already splashing onto the sand from the first frame, the side of the pile slumps under the weight, and the four bricks slide down together and thud onto the wet floor close to the camera. Ambient sound only: splashing water, sliding sand, bricks thudding. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      1
     ]
@@ -283,5 +283,6 @@
    "surprise": "Bare dry gaps between the wall's sandstone blocks, with no mortar in them",
    "arrows": "One red arrow points at the wet grey clay layer directly under the bastion"
   }
- }
+ },
+ "hook_rewritten": "2026-12-28"
 }

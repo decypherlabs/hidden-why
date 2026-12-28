@@ -11,8 +11,8 @@
  "check": {
   "ok": true,
   "why": "",
-  "score": 7,
-  "weak": "The middle piles up too many reasons (harbour shelter, sea wall, basalt, concrete), so there is no single payoff to repeat. The hook promises a sea battering the Gateway, then 'it faces the sheltered harbour' deflates it, and the sand-bucket, salt-damage and rod-stitching lines slow one-listen clarity. Lead with 'it isn't even facing the open sea', trim the concrete and salt lines, and keep the cardboard-model fact as the closing kicker.",
+  "score": 6,
+  "weak": "The second line jumps to the king who never got the real Gateway before the sea question is answered. This splits the hook and gives away the most repeatable fact, so the ending repeats it. Move it wholly to the end. Also: 'पहला पहरेदार कोई दीवार नहीं, कोलाबा की ज़मीन' seems to clash with the later 'लहर का पहला धक्का' being taken by the wall; say Colaba blocks the open sea's big waves and the wall stops the harbour's waves. 'करीब सौ की रफ्तार' needs 'किलोमीटर प्रति घंटा'. The salt-damage and reinforced-concrete lines drag and don't answer why the sea doesn't swallow it, so cut them to tighten a script that is long for a Short.",
   "match_first": [
    9,
    7,
@@ -47,10 +47,10 @@
    "card": null,
    "shots": [
     {
-     "vo": "सोचो यार, गेटवे ऑफ इंडिया के सामने समंदर उफन रहा है, और करीब सौ की रफ्तार वाला तूफान लहरें इसकी तरफ फेंक रहा है।"
+     "vo": "सोचो यार, करीब सौ की रफ्तार वाला तूफान गेटवे ऑफ इंडिया की तरफ उफनती लहरें फेंक रहा है, फिर भी समंदर इसे निगलता क्यों नहीं?"
     },
     {
-     "vo": "समंदर किनारे बना रेत का घर तो एक ही लहर में बह जाता है, फिर सौ साल से खड़ा ये गेटवे ढहता क्यों नहीं?"
+     "vo": "रेत का घर एक लहर में बह जाता है, पर जिस राजा के स्वागत की याद में गेटवे बना, उसे असली गेटवे मिला ही नहीं!"
     },
     {
      "vo": "सीधा साइंस तो यही कहेगा कि लहरें नीचे की मिट्टी चुरा लेंगी और गेटवे धंस जाएगा, क्योंकि ये ज़मीन समंदर भरकर बनी है।"
@@ -115,16 +115,16 @@
   "clips": [
    {
     "id": "c1",
-    "label": "Storm waves, dive to hidden foundation",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. The Gateway of India in Mumbai, a huge honey-coloured stone arch with four turrets, towers in the frame as a grey storm wave taller than the stone sea wall is already exploding against that wall, throwing white spray up to the arch, with rain blowing sideways and palm trees bent by the wind; the camera makes one fast low push above the churning water, straight through the flying spray, and ends close on the great wet arch standing firm as seawater streams down its stone. The camera stays above water the whole time and the waterfront is empty of people. Ambient sound only: exploding wave, howling wind, driving rain. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Storm wave explodes before Gateway of India",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. From the very first frame a huge grey storm wave is already exploding against the stone sea wall in front of the Gateway of India in Mumbai, the honey-coloured basalt arch with four turrets towering behind the white spray, rain blowing sideways under a dark sky. The camera makes one fast low push above the churning water towards the arch, ending as an even taller wave rears up in front of it, filling the lower half of the frame. The arch stays whole, the waterfront is empty of people, and the camera stays above water. Ambient sound only: exploding wave, howling wind, driving rain. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      0
     ]
    },
    {
     "id": "c2",
-    "label": "Sand house washed away by wave",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Low close view on a sunny Mumbai beach in India: a small arched sand house stands on wet golden sand, one foamy wave rushes in and strikes it, the walls slump and dissolve, and the water slides back leaving only a smooth bump of sand. Ambient sound only: small wave rushing, foam fizzing, distant gulls. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Small wave dissolves arched sand house",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Very low close view on a bright sunny Mumbai beach in India: a knee-high sand house with a small arched doorway stands on wet golden sand as a foamy turquoise wave is already striking its base. The arch slumps, the walls dissolve into the rushing foam, and the water slides back, leaving only a smooth bump of sand. The camera holds steady at sand level, with warm sunlight sparkling on the water and no people in view. Ambient sound only: small wave rushing, foam fizzing, distant gulls. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      1
     ]
@@ -283,5 +283,6 @@
    "surprise": "The ground under the monument is packed fill where the sea used to be, held in place by the sea wall",
    "arrows": "One red arrow points at the hidden foundation in the packed earth behind the sea wall"
   }
- }
+ },
+ "hook_rewritten": "2026-12-28"
 }

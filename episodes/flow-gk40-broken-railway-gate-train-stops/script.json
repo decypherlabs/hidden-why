@@ -12,7 +12,7 @@
   "ok": true,
   "why": "",
   "score": 7,
-  "weak": "The G-marker line near the end, billed as 'सबसे हैरानी की बात', is a niche rule that muddies the payoff and can sound like the train may just carry on into the truck. Cut it, or say 'रुककर, इंतज़ार करके, धीरे-धीरे फाटक तक जाता है और रास्ता साफ़ व सुरक्षित होने पर ही पार करता है'. The oncoming-train question is also raised but never clearly answered. Smaller points: 'टूटा फाटक खुद रुकवा सकता है' holds only if the hit actually disturbs the lock detection, so say that early. The momentum explanation is really a description of inertia (जड़त्व). 'दूसरा कवच' can be confused with the Kavach system, so use 'दूसरी सुरक्षा'.",
+  "weak": "The payoff 'वही टूटा फाटक आपकी ट्रेन को बचा सकता है' is the softest link. A broken boom turns the signal red only if the damage breaks the closed-and-locked detection, and only if the train can still stop before that signal. Change it to 'अगर टक्कर से लॉक का संपर्क टूटा और ट्रेन अभी दूर है, तो इंटरलॉकिंग उसे रोक सकती है'. For easier listening, cut the washing machine, momentum and G-signal detours, which delay the detonator reveal (the most repeatable bit). Also replace 'दूसरा कवच', which can be confused with the Kavach system, with 'दूसरी सुरक्षा'.",
   "match_first": [
    5,
    8,
@@ -47,10 +47,10 @@
    "card": null,
    "shots": [
     {
-     "vo": "सोचो यार, आप ट्रेन में सौ की रफ़्तार से जा रहे हो और आगे एक ट्रक फाटक तोड़कर पटरी पर ही अटक गया है।"
+     "vo": "सोचो यार, सौ की रफ़्तार से दौड़ती आपकी ट्रेन के आगे ट्रक फाटक तोड़कर पटरी पर अटक गया है, अब टक्कर कैसे टल सकती है?"
     },
     {
-     "vo": "गली में साइकिल के आगे अचानक बाल्टी लुढ़क आए तो ब्रेक कम पड़ जाता है, फिर इस ट्रेन की टक्कर कैसे टल सकती है?"
+     "vo": "साइकिल के आगे बाल्टी लुढ़क आए तो ब्रेक कम पड़ जाता है, पर ट्रेन बचाने के लिए पटरी पर जानबूझकर धमाका भी किया जाता है।"
     },
     {
      "vo": "सीधा साइंस तो यही कहेगा कि इतनी भारी ट्रेन को रुकने में करीब एक किलोमीटर लगता है, तो ट्रक के परखच्चे उड़ना तय है।"
@@ -115,16 +115,16 @@
   "clips": [
    {
     "id": "c1",
-    "label": "Truck stuck, camera enters gate lock",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken low shot at a rural level crossing in India: from the very first frame one huge empty orange Indian truck fills the frame, lurching through a red and white gate boom that snaps across its bumper, and it jolts to a dead stop across the railway track, its body rocking and dust bursting from its wheels, while the bright headlight of exactly one electric train rushes closer down the straight track behind it. The camera makes one fast low push-in toward the truck, ending with the stuck truck huge in frame and the headlight glaring larger beyond it, still a clear distance away. No people visible. Ambient sound only: wood and metal snapping, truck engine shuddering, urgent train horn. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Truck smashes gate, stuck on track",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken low shot at a rural level crossing in India: from the very first frame the red and white gate boom is already splintering across the bumper of one huge orange Indian truck that fills the frame, its cab clearly empty. The truck jolts to a dead stop across the railway track, body rocking, dust bursting from its wheels. The camera makes one fast low push-in, ending on the stuck truck with the glaring headlight of exactly one electric train growing larger down the straight track behind it, still a clear distance away. No people visible. Ambient sound only: wood and metal snapping, truck body rattling, urgent train horn. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      0
     ]
    },
    {
     "id": "c2",
-    "label": "Bicycle brakes, bucket rolls into lane",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken low shot in a sunny narrow residential lane in Jaipur, India: the front wheel of a black Indian bicycle rolls quickly toward the camera, a bright blue plastic bucket tumbles into its path, the brake pads grip the rim and the tyre skids on dust, ending with the wheel gently nudging the bucket, which spins away. The rider's feet land safely on the ground, only the lower legs visible. Ambient sound only: brake squeal, plastic bucket clatter, sparrows. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Bicycle brakes fail, wheel hits bucket",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken ground-level close shot in a narrow, sunlit, pink-walled residential lane in Jaipur, India: a bright blue plastic bucket is already tumbling into the path of the front wheel of exactly one black Indian bicycle. The brake pads clamp the rim, yet the locked tyre keeps skidding across the dusty stone and knocks the bucket, splashing its water toward the camera, ending on the dripping wheel stopped just past the spot where the bucket was. Only the rider's lower legs are visible, both feet planted safely on the ground. Ambient sound only: brake squeal, tyre scraping, plastic bucket clatter, water splash. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      1
     ]
@@ -282,5 +282,6 @@
    "surprise": "A tall railway signal beside the track glowing bright red between the train and the truck",
    "arrows": "The two separated copper contacts inside the cut-open gate lock post"
   }
- }
+ },
+ "hook_rewritten": "2026-12-28"
 }

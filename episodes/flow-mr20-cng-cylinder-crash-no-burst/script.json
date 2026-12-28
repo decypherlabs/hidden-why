@@ -12,7 +12,7 @@
   "ok": true,
   "why": "",
   "score": 7,
-  "weak": "The hook asks why the cylinder doesn't burst in a collision, but the main reveal (the Pressure Relief Device) mainly protects against fire and excess heat or pressure, not impact. The closing 'तभी पिचकी डिक्की में भी…' therefore joins two things the script never connects. Add one line early in the explanation: 'टक्कर झेलता है इसकी मोटी, मज़बूत स्टील की गोल बनावट और कसकर कसे हुए ब्रैकेट; आग के लिए अलग इंतज़ाम है।' The two English terms (Pressure Relief Device, Excess Flow Valve) and the stacked second half also make it harder to follow on one listen, and the 'कमज़ोर जगह' tease takes too long to pay off.",
+  "weak": "टक्कर वाले सवाल का सीधा जवाब साफ़ नहीं मिलता: बीच का बड़ा हिस्सा आग और PRD पर चला जाता है, और 'रसोई वाली चीज़' (पानी) का खुलासा बिल्कुल आखिर में होता है, तब तक कई दर्शक उसे भूल चुके होंगे। 'आप जानते हो?' वाले दोहराव और 'सिली थैली' वाली उपमा एक बार में सुनने की रफ़्तार धीमी करते हैं। सुधार: शुरू में ही कहें कि टक्कर झेलने का काम बिना जोड़ वाला मज़बूत स्टील करता है, और 'कमज़ोर जगह' को साफ़ तौर पर सिलेंडर के वाल्व में बताएं, ताकि कोई उसे दीवार का कमज़ोर हिस्सा न समझे।",
   "match_first": [
    9,
    8,
@@ -47,10 +47,10 @@
    "card": null,
    "shots": [
     {
-     "vo": "सोचो यार, कार को पीछे से ज़ोरदार टक्कर लगी, डिक्की पिचक गई, और पिछली सीट के पीछे गैस से भरा CNG सिलेंडर रखा है।"
+     "vo": "सोचो यार, कार को पीछे से ज़ोरदार टक्कर लगी, डिक्की पिचक गई, और अंदर गैस से भरा CNG सिलेंडर है, फिर वो फटता क्यों नहीं?"
     },
     {
-     "vo": "घर में गुब्बारा ज़रा ज़्यादा फूल जाए तो पट से फट जाता है, फिर इतनी टक्कर और गर्मी में ये सिलेंडर फटता क्यों नहीं?"
+     "vo": "गुब्बारा ज़्यादा फूले तो पट से फट जाता है, पर इस सिलेंडर की जांच जिस चीज़ से होती है, वो आपकी रसोई में है।"
     },
     {
      "vo": "सीधा साइंस तो यही कहेगा कि टक्कर लगते ही सिलेंडर में दरार पड़ेगी, गैस एक झटके में बाहर निकलेगी और पूरी कार उड़ जाएगी।"
@@ -115,16 +115,16 @@
   "clips": [
    {
     "id": "c1",
-    "label": "Rear crash into hidden CNG cylinder",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Mid-impact from the very first frame: a heavy steel crash-test barrier smashes into the back of one empty silver Indian hatchback on an outdoor crash-test track in India, the tailgate crumpling and glass bursting outward. In one unbroken move the camera pushes through the broken rear window into the crushed boot and ends close on one thick grey steel gas cylinder strapped firmly behind the empty rear seat, dust and glass bits settling on it. No people. Ambient sound only: a huge metal crunch, breaking glass, falling debris. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Barrier crushes hatchback boot, cylinder exposed",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Mid-impact from the very first frame: a massive steel crash-test barrier is already smashing into the back of one empty silver Indian hatchback, filling the frame on an outdoor crash-test track in India. The tailgate folds like paper and tears away, glass bursting outward and the rear bumper snapping. The camera makes one fast, steady push toward the crushed boot and ends close on one thick grey steel gas cylinder strapped inside the mangled metal, glass bits bouncing off it. The car is completely empty and no people are anywhere. Ambient sound only: a huge metal crunch, shattering glass, falling debris. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      0
     ]
    },
    {
     "id": "c2",
-    "label": "Overfilled balloon pops on table",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. On a bright wooden table in a sunny Indian home, one red balloon fixed on the nozzle of a small hand air pump swells quickly as one Indian hand presses the pump, the rubber stretching thin and almost transparent, until it bursts and red scraps scatter across the table beside a steel tumbler. The camera pushes in steadily and ends on the torn scraps. Ambient sound only: air pumping, stretching rubber, one sharp pop. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Overfilled red balloon bursts at home",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Extreme close-up in a sunny Indian home: one huge red balloon, already stretched thin and almost transparent from the very first frame, fills nearly the whole picture as it swells on the nozzle of a small hand pump on a wooden table. Warm window light glows through the tight, trembling rubber. It suddenly bursts, and torn red scraps scatter across the table around one steel tumbler. The camera pushes in slightly and steadily, ending on the shredded rubber. No people visible. Ambient sound only: creaking stretched rubber, one sharp pop, scraps slapping on wood. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      1
     ]
@@ -283,5 +283,6 @@
    "surprise": "A tiny silver plug in the side of the brass valve, the deliberate weak spot that melts in a fire",
    "arrows": "The intact grey steel CNG cylinder behind the rear seat"
   }
- }
+ },
+ "hook_rewritten": "2026-12-28"
 }

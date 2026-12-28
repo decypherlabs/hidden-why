@@ -12,7 +12,7 @@
   "ok": true,
   "why": "",
   "score": 7,
-  "weak": "बीच का 'रस्सी ठोस छड़ है' वाला हिस्सा बनावटी मिथक लगता है, क्योंकि ज़्यादातर लोग जानते हैं कि रोपवे में तारों वाली रस्सी होती है। इससे असली जवाब देर से आता है और रफ़्तार गिरती है; इसे काटकर सीधे थकान और झाड़ू वाली मिसाल पर जाएँ। 'सीधा साइंस तो यही कहेगा' की जगह 'आपको लगेगा' कहें। Track Rope Brake वाला हिस्सा एक बार सुनने में थोड़ा भारी है, और साफ़ कह दें कि यह ब्रेक दो अलग रस्सियों वाले कुछ रोपवे में होता है, हर रोपवे में नहीं।",
+  "weak": "'सीधा साइंस तो यही कहेगा…' वाली लाइन कमजोर और भ्रामक है, क्योंकि साइंस ऐसा नहीं कहता; इसे 'आपको लगेगा रोज के वजन से रस्सी घिसकर एक दिन टूट जाएगी' करें। Short लंबा और भारी भी है: थकान, ठोस छड़, ब्रेक और चुंबक जांच एक साथ आने से फ्रिज-चुंबक वाले hook का payoff बहुत देर से मिलता है। ठोस छड़ वाला हिस्सा छोटा करें। ब्रेक वाली बात सिर्फ अलग track और haul रस्सी वाले रोपवे पर लागू है, और script में 'कई बड़े रोपवे' कहना सही है, इसे 'हर रोपवे' न बनाएं।",
   "match_first": [
    8,
    9,
@@ -47,10 +47,10 @@
    "card": null,
    "shots": [
     {
-     "vo": "सोचो यार, गहरी खाई के ऊपर लोगों से भरा रोपवे का केबिन हवा में झूल रहा है, सिर्फ लोहे की रस्सी के सहारे।"
+     "vo": "सोचो यार, तेज तूफान में लोगों से भरा रोपवे का केबिन गहरी खाई के ऊपर झटके खा रहा है, फिर इसकी रस्सी टूटती क्यों नहीं?"
     },
     {
-     "vo": "घर में कपड़ों की रस्सी तो गीले कंबल से ही टूट जाती है, फिर कई टन का केबिन उठाकर ये टूटती क्यों नहीं?"
+     "vo": "कपड़ों की रस्सी गीले कंबल से ही टूट जाती है, पर रोपवे की छुपी टूटन वो चीज पकड़ती है, जो आपके फ्रिज पर चिपकी है।"
     },
     {
      "vo": "सीधा साइंस तो यही कहेगा कि रोज वजन पड़ने से रस्सी घिसेगी, एक दिन चटकेगी और केबिन सीधा खाई में जा गिरेगा।"
@@ -115,16 +115,16 @@
   "clips": [
    {
     "id": "c1",
-    "label": "Lurching cabin into the cable core",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One huge red ropeway cabin, already lurching hard sideways in a violent gust, fills the frame above a very deep green Himalayan gorge in Uttarakhand, India, with a white river far below; the camera climbs in one continuous move up the cabin's steel hanger arm, past the rolling wheels, straight to the thick steel cable, and ends inside a clean machined cutaway of that cable where many tightly packed bright steel wires strain together. No people visible. Ambient sound only: roaring wind, creaking steel, rumbling wheels. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Storm slams red ropeway cabin over gorge",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. From the very first frame, a violent storm gust slams one huge red ropeway cabin sideways, filling the frame, rainwater exploding off its steel side as it lurches hard on its single hanger arm beneath a thick, shaking steel cable. Dark, rain-streaked windows reflect the storm clouds, no people visible. The camera rises in one smooth move above the cabin roof, looking steeply down, ending on the tilted cabin hanging over a terrifyingly deep green Himalayan gorge in Uttarakhand, India, a thin white river far below. Ambient sound only: roaring wind, lashing rain, creaking steel. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      0
     ]
    },
    {
     "id": "c2",
-    "label": "Wet blanket snaps the clothesline",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. On a sunny rooftop in Jaipur, India, one heavy dripping maroon blanket swings on a thin worn jute clothesline; the camera pushes along the sagging line to its fraying middle as the fibres pop, the line snaps, and the blanket slaps down onto the wet terrace floor in a splash. No people. Ambient sound only: dripping water, fibres popping, a wet slap, distant pigeons. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Wet blanket snaps rooftop clothesline",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Extreme close-up on a sunny rooftop in Jaipur, India, warm pink walls behind: a thin, worn jute clothesline sags under one heavy, dripping bright blue blanket, its frayed middle already unravelling, fibres popping loose in the first frame. The line snaps, and the camera tilts down with the blanket as it slaps onto the wet terrace floor, throwing up a wide splash of sparkling water towards the lens. No people. Ambient sound only: dripping water, jute fibres popping, a sharp snap, a heavy wet slap. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      1
     ]
@@ -284,5 +284,6 @@
    "surprise": "One single broken copper-coloured wire inside the cable, gripped tightly by the silver wires around it",
    "arrows": "The single broken wire inside the cable's cutaway"
   }
- }
+ },
+ "hook_rewritten": "2026-12-28"
 }

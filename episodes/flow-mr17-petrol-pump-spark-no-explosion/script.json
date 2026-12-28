@@ -12,7 +12,7 @@
   "ok": true,
   "why": "",
   "score": 7,
-  "weak": "The middle is slow and muddled for one listen: the underground-concrete myth, the 'petrol vapour is the villain' line right after calling it the protector, and three 'secrets' dilute the best payoff (too much vapour means no fire). Cut the myth and reach that payoff sooner. The diya-glass analogy is also loose, because there the flame uses up the oxygen, while in the tank vapour crowds out the air before any flame. The truck-spark opening also never gets a direct answer: the three safeguards don't make sparks safe around an open refuelling point.",
+  "weak": "The diya-under-glass analogy shows a flame dying as oxygen is used up, but the tank is safe because vapour has already crowded out enough air before any spark, so it can confuse on one listen. A tighter line would be: 'जैसे चूल्हे में गैस बहुत ज़्यादा और हवा बहुत कम हो तो आग ठीक से नहीं पकड़ती'. The middle is also slow (the underground-concrete myth plus three 'राज़'), and the ending never clearly returns to the truck's sparks: they are still a real danger near spilled petrol or open vapour.",
   "match_first": [
    8,
    8,
@@ -47,10 +47,10 @@
    "card": null,
    "shots": [
     {
-     "vo": "सोचो यार, पेट्रोल पंप पर एक ट्रक का टूटा साइलेंसर चिंगारियां उड़ाता आ रहा है, और ठीक नीचे हज़ारों लीटर पेट्रोल भरा है।"
+     "vo": "सोचो यार, पेट्रोल पंप पर ट्रक का टूटा साइलेंसर चिंगारियां उड़ा रहा है, नीचे हज़ारों लीटर पेट्रोल भरा है, फिर पंप फटता क्यों नहीं?"
     },
     {
-     "vo": "घर में पेट्रोल की एक छोटी कटोरी भी ज़रा सी चिंगारी से भड़क जाती है, तो फिर इतना बड़ा पेट्रोल पंप फटता क्यों नहीं?"
+     "vo": "घर में कटोरी भर पेट्रोल भी चिंगारी से भड़क जाता है, पर यहां आसमानी बिजली की आग को भी छेदों से भरी चीज़ रोकती है।"
     },
     {
      "vo": "सीधा साइंस तो यही कहेगा कि एक चिंगारी पाइप से नीचे उतरेगी, टैंक का पेट्रोल पकड़ेगी और पूरा पंप आग का गोला बन जाएगा।"
@@ -115,16 +115,16 @@
   "clips": [
    {
     "id": "c1",
-    "label": "Sparks above the buried petrol tank",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Already in motion at the first frame, one huge orange Indian truck rolls into a petrol pump in India, its broken exhaust pipe scraping the concrete and throwing a roaring shower of bright orange sparks beside one red fuel dispenser; in one unbroken move the camera drops from the sparks straight down through the concrete and brown soil in a clean cutaway, ending on a giant buried steel tank with an open window showing golden petrol sloshing inside. Ambient sound only: metal scraping, crackling sparks, diesel engine, deep liquid slosh. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Truck exhaust sparks hit petrol pump",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. From the very first frame, the broken exhaust pipe of one huge orange Indian truck grinds hard against the concrete of a petrol pump in India, blasting a thick shower of bright orange sparks straight toward the lens. The camera stays at ground level and slides quickly backward ahead of the scraping pipe, ending on sparks bouncing across a round steel underground-tank cover in the concrete, one red fuel dispenser towering right behind it. Exactly one truck, no people visible. Ambient sound only: harsh metal scraping, crackling sparks, heavy diesel engine. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      0
     ]
    },
    {
     "id": "c2",
-    "label": "Small petrol bowl bursts into flame",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One small steel katori of golden liquid sits alone on a brick in the middle of an empty open dirt yard in an Indian village, no people anywhere; a single orange spark drops toward it, a tall yellow flame whooshes up from the bowl, and the camera pulls back quickly to end on the flame towering many times higher than the tiny bowl. Ambient sound only: a sharp whoosh, crackling flame, light wind. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Tiny petrol bowl bursts into flame",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Extreme close-up of one small steel katori of pale golden petrol sitting on a single brick in an empty, open mud courtyard of an Indian village at deep blue dusk, no people anywhere. One tiny orange spark lands at the rim in the first instant, and the whole surface bursts into a tall yellow flame. The camera pulls straight back quickly, ending on the bright flame standing far taller than the tiny bowl against the dark blue courtyard. Ambient sound only: a sharp whoosh, crackling flame, light evening wind. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      1
     ]
@@ -283,5 +283,6 @@
    "surprise": "A slim vent pipe rises from the buried tank to the open air with a fine metal mesh glinting at its mouth",
    "arrows": "The golden petrol inside the buried tank directly beneath the falling sparks"
   }
- }
+ },
+ "hook_rewritten": "2026-12-28"
 }

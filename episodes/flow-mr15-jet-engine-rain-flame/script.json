@@ -11,8 +11,8 @@
  "check": {
   "ok": true,
   "why": "",
-  "score": 8,
-  "weak": "The steam-myth section (lines 5-7) slows the Short just after the hook: it raises a theory only to reject it, and 'पानी की गर्मी चुराने की आदत' is hard to catch on one listen. Cut it to one line, or go straight from the water-spray test to the Bypass.",
+  "score": 7,
+  "weak": "The second line crowds the hook: a stove analogy and a vague 'flew again from a place you can't imagine' tease come before the viewer gets any answer, and the tease pays off only at the very end. The steam-myth lines that follow are abstract and hard to catch on one listen. Cut the myth and move from 'engineers spray water into a running engine' straight to the spinning-umbrella Bypass explanation.",
   "match_first": [
    8,
    9,
@@ -47,10 +47,10 @@
    "card": null,
    "shots": [
     {
-     "vo": "सोचो यार, मूसलाधार बारिश में हवाई जहाज़ उड़ रहा है, और जिस इंजन में आग जल रही है, उसी में पानी घुस रहा है।"
+     "vo": "सोचो यार, मूसलाधार बारिश में उड़ते जहाज़ के इंजन में पानी की बौछार घुस रही है, फिर भी अंदर जलती आग बुझती क्यों नहीं?"
     },
     {
-     "vo": "घर में जलते चूल्हे पर एक गिलास पानी गिर जाए तो आग बुझ जाती है, फिर जेट इंजन की ये आग बुझती क्यों नहीं?"
+     "vo": "चूल्हे पर पानी गिरे तो आग बुझ जाती है, पर तूफान में फँसा एक जहाज़ ऐसी जगह से दोबारा उड़ा, जो आप सोच नहीं सकते।"
     },
     {
      "vo": "सीधा साइंस तो यही कहेगा कि पानी आग पर गिरेगा, लपट बुझेगी, पंखा धीमा पड़ेगा और जहाज़ बिना ताकत के रह जाएगा।"
@@ -115,8 +115,8 @@
   "clips": [
    {
     "id": "c1",
-    "label": "Rain slams engine, dive to flame",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. From the very first frame one huge airliner jet engine fills the frame in side view, flying through a dark monsoon storm over the Mumbai coast, a thick sheet of rainwater slamming into its front intake while a fierce orange flame burns in plain sight through a wide open cutaway in the engine's metal side; the camera makes one short, fast push-in from the drenched engine to the cutaway opening, water streaming across the metal all around it, and ends close on the roaring orange flame still burning just behind the rushing water. Ambient sound only: roaring jet engine, hammering rain, rushing wind. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Rain slams into burning jet engine",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. From the very first frame a thick wall of rainwater slams into the front intake of one huge airliner jet engine filling the frame in side view, flying through a dark monsoon storm over the Mumbai coast, while a fierce orange flame burns in plain sight through a wide cutaway opening in its metal side; the camera makes one short, fast push-in and ends close on the roaring flame, water streaming across the metal all around it. Ambient sound only: roaring jet engine, hammering rain, rushing wind. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      0
     ]
@@ -124,7 +124,7 @@
    {
     "id": "c2",
     "label": "Water kills kitchen stove flame",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. In a bright Indian home kitchen, a blue and orange flame burns strongly on a steel gas stove; one Indian hand tips a steel glass and water splashes straight onto the burner, the flame collapses in a hiss, and the camera pushes in to end on the dark dripping burner with a wisp of steam. Ambient sound only: burning gas, water splash, sharp hiss. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. In a bright, warm Indian home kitchen, close on a small steel gas stove with a strong blue flame, water from a tipped steel glass in one Indian hand is already splashing straight onto the burner from the very first frame; the flame collapses in a burst of white steam as the camera pushes in, ending on the dark, dripping, dead burner. Ambient sound only: burning gas, water splash, sharp hiss. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      1
     ]
@@ -283,5 +283,6 @@
    "surprise": "A small open bleed door in the inner engine wall with a jet of water escaping through it before the flame",
    "arrows": "The orange flame still burning inside the core just behind the incoming water"
   }
- }
+ },
+ "hook_rewritten": "2026-12-28"
 }

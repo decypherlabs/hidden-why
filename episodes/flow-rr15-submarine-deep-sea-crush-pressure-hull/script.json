@@ -12,7 +12,7 @@
   "ok": true,
   "why": "",
   "score": 7,
-  "weak": "The opening is slow. The INS Kalvari setup, the bottle comparison and the 'सीधा साइंस' line all ask the same question before anything new arrives, and that last line wrongly suggests science predicts collapse. Open on the squeeze ('300 मीटर नीचे पनडुब्बी सच में सिकुड़ती है, फिर भी टूटती क्यों नहीं?'), cut the repeats, and move the string-goes-slack demo up, as it is the most repeatable payoff. The carrom board figure (200+ टन) holds only for the whole board including its frame (the playing surface alone takes about 170 टन), so '150 टन से ज़्यादा' would be safe either way.",
+  "weak": "The second line jumps from the plastic bottle to an unexplained thread 'inside the submarine', which is hard to follow on one listen, and the thread payoff only comes at the very end. Open with one clear image, e.g. 'गहराई में पनडुब्बी के अंदर कसकर बंधा धागा ढीला क्यों पड़ जाता है?'. Also, 'सीधा साइंस तो यही कहेगा' presents a naive intuition as science; 'पहली नज़र में लगेगा' would be better. The middle (air-pressure myth, well analogy, ring frames) is dense and slows the pace.",
   "match_first": [
    6,
    9,
@@ -47,10 +47,10 @@
    "card": null,
    "shots": [
     {
-     "vo": "सोचो यार, हमारी पनडुब्बी INS कलवरी समंदर में करीब तीन सौ मीटर नीचे है और चारों तरफ से पानी उसे भींच रहा है।"
+     "vo": "सोचो यार, पनडुब्बी INS कलवरी तीन सौ मीटर नीचे है, चारों तरफ से समंदर उसे भींच रहा है, फिर उसे कुचलता क्यों नहीं?"
     },
     {
-     "vo": "प्लास्टिक की खाली बोतल से थोड़ी हवा खींचो तो वो तुरंत पिचक जाती है, फिर इतनी गहराई में ये पनडुब्बी पिचकती क्यों नहीं?"
+     "vo": "प्लास्टिक की बोतल से हवा खींचो तो वो तुरंत पिचक जाती है, पर पनडुब्बी के अंदर कसकर बंधा धागा गहराई में कुछ अजीब करता है।"
     },
     {
      "vo": "सीधा साइंस तो यही कहेगा कि अंदर से खोखला लोहे का डिब्बा इतने पानी के नीचे कागज़ के कप जैसा मुड़कर चपटा हो जाएगा।"
@@ -115,16 +115,16 @@
   "clips": [
    {
     "id": "c1",
-    "label": "Submarine squeezed, camera enters the hull",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One huge black Indian Navy submarine fills the frame from the first instant, already plunging steeply nose-down in the Indian Ocean from sunlit blue water into near-black depths; hard jets of silt and bubbles slam into the hull from every side, its steel plates shudder under the squeeze, and the camera chases it downward in one fast push, ending very close on the dark curved hull trembling as the water presses in. Exterior view only, no people in frame. Ambient sound only: deep water roar, heavy steel groans, bursting bubbles. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Deep sea squeezing one black submarine",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. From the very first frame one huge black Indian Navy submarine fills the frame in deep blue-black sea water, its whole hull already shuddering as heavy surges of dark water slam into it from every side, tearing white bubbles and silt off the curved steel. The camera makes one fast push straight toward the rounded bow, ending extremely close on the wet black steel trembling under the squeeze, with near-black water closing in all around. The hull stays whole. Exterior view only, no people in frame. Ambient sound only: deep water roar, heavy steel groans, bursting bubbles. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      0
     ]
    },
    {
     "id": "c2",
-    "label": "Plastic bottle collapses as air leaves",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Bright tabletop in a sunny Indian home kitchen: one empty clear plastic water bottle stands upright with a thin rubber tube sealed in its mouth, and one Indian hand pulls the plunger of a large plastic syringe attached to the tube; the bottle walls buckle inward with sharp dents as the camera pushes in, ending close on the flattened, twisted bottle. Ambient sound only: plastic crackling, faint kitchen sounds. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Plastic bottle crumples as air leaves",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Bright tabletop in a sunny Indian home kitchen with warm yellow walls: one empty clear plastic water bottle with no label stands upright, a thin rubber tube sealed in its mouth, its walls already buckling inward from the first frame as one Indian hand pulls the plunger of a large plastic syringe attached to the tube. Sharp dents snap across the plastic as the camera pushes in, ending close on the flattened, twisted bottle. Ambient sound only: loud plastic crackling, faint kitchen sounds. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      1
     ]
@@ -283,5 +283,6 @@
    "surprise": "A bright orange thread sagging between the two inner walls of the hull",
    "arrows": "The thick circular steel rib visible through the opening in the hull"
   }
- }
+ },
+ "hook_rewritten": "2026-12-28"
 }

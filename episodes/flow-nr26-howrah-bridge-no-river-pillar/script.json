@@ -12,7 +12,7 @@
   "ok": true,
   "why": "",
   "score": 7,
-  "weak": "The ending. The paan-spit twist is the most repeatable fact, but it comes very late and is followed by 'इसीलिए उसी भीड़ में भी हावड़ा ब्रिज टिका है', which doesn't follow from paan damage. Close on the paan payoff and its fix, then go straight to the CTA. The middle (myth of a hidden pillar, cantilever, rivets, expansion joints) is also long and dense for one listen, so cut the expansion-joint beat or shorten it. The title's 'बिना खंभे' would be clearer as 'नदी के बीच बिना खंभे', since the bridge does stand on two towers.",
+  "weak": "दूसरी लाइन ('दो स्टूलों पर रखी पट्टी एक ईंट से टूट जाती है, पर इस पुल के स्टील कवर जिसने गलाए...') दो अलग बातें जोड़ देती है, एक बार सुनकर समझ नहीं आती और हुक के ठीक बाद पकड़ ढीली करती है। पट्टी का हर बार एक ईंट से टूटना भी पक्का नहीं है। बेहतर: 'स्टूलों पर रखी लंबी पट्टी बीच से झुक जाती है, फिर 1,500 फ़ुट का ये पुल कैसे टिका है?' और पान वाला सस्पेंस आख़िर के लिए बचाएँ। बीच का cantilever वाला हिस्सा भी लंबा है और rivets व expansion joints से payoff बिखरता है।",
   "match_first": [
    8,
    9,
@@ -47,10 +47,10 @@
    "card": null,
    "shots": [
     {
-     "vo": "सोचो यार, हावड़ा ब्रिज पर बसों और लोगों की भीड़ है, नीचे उफनती हुगली में करीब पंद्रह सौ फुट तक एक भी खंभा नहीं।"
+     "vo": "सोचो यार, हावड़ा ब्रिज भीड़ और बसों से ठसाठस भरा है, नीचे उफनती हुगली में एक भी खंभा नहीं, फिर ये गिरता क्यों नहीं?"
     },
     {
-     "vo": "घर में दो स्टूलों पर पतली पट्टी रखकर बीच में ईंट रखो, तो वो टूट जाती है, फिर ये पुल टूटता क्यों नहीं?"
+     "vo": "दो स्टूलों पर रखी पट्टी एक ईंट से टूट जाती है, पर इस पुल के स्टील कवर जिसने गलाए, वो आप सोच भी नहीं सकते।"
     },
     {
      "vo": "पहली नज़र में तो यही लगता है कि इतना लंबा पुल अपने ही वज़न से बीच में झुकेगा और टूटकर नदी में जा गिरेगा।"
@@ -115,16 +115,16 @@
   "clips": [
    {
     "id": "c1",
-    "label": "Crowded bridge, no pillar below",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, stormy monsoon daylight, brisk real-time speed, never slow motion. One unbroken shot in Kolkata, India: from the first frame the giant silver-grey steel Howrah Bridge fills the frame, seen from just outside the edge of its deck, with exactly three packed red buses already rolling across, the steel deck visibly shuddering under their weight, a dense Indian crowd walking safely on the inner walkway, and swollen brown Hooghly water surging violently right below in the same frame; the camera makes one fast straight drop from deck level to just under the span, ending on the long dark steel underside stretching away over wide open raging water with no pillar anywhere. The bridge stays intact and everyone is safe. Ambient sound only: roaring floodwater, heavy bus rumble, shuddering steel. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Storm slams packed Howrah Bridge",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot in Kolkata, India, under dark monsoon clouds: from the very first frame a violent gust of rain slams the giant silver-grey steel Howrah Bridge, seen close from just outside its deck, which shudders under exactly three packed red buses and a dense Indian crowd safe behind the walkway railing. The camera drops straight down in one fast move to just below the deck, ending on the huge dark steel underside stretching over raging brown water with no pillar anywhere. The bridge stays intact. Ambient sound only: slamming rain, roaring river, heavy bus rumble, shuddering steel. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      0
     ]
    },
    {
     "id": "c2",
-    "label": "Wooden strip snaps under brick",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot in a sunny Indian home courtyard: a thin wooden strip rests across two small wooden stools, one Indian hand sets a single red brick on its middle and withdraws, the strip bows deeply and snaps in half, and the camera follows the brick down to the dusty floor between the stools. Ambient sound only: wood creaking, a sharp crack, brick thud, sparrows. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Brick snaps strip across two stools",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken low close-up in a sunny Indian home courtyard with a warm yellow wall: a thin wooden strip rests across two small wooden stools, already bowing deeply under a single red brick at its middle. The strip splinters and snaps in half, dropping the brick hard onto the dry floor between the stools in a burst of dust, as the camera follows it straight down to the broken ends. No people in frame. Ambient sound only: creaking wood, a sharp crack, a heavy brick thud, sparrows. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      1
     ]
@@ -284,5 +284,6 @@
    "surprise": "A row of round rivet heads on the nearest steel beam, with no nut or bolt anywhere",
    "arrows": "The empty stretch of river under the middle of the bridge where a pillar should be"
   }
- }
+ },
+ "hook_rewritten": "2026-12-28"
 }

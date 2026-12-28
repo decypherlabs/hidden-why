@@ -12,7 +12,7 @@
   "ok": true,
   "why": "",
   "score": 7,
-  "weak": "The opening setup is slow and the answer arrives late. The cat-and-ball line adds nothing and muddles the question, and the 'science says it will hit' line repeats it. Cut both and go from the Tejas-missile image straight to 'पायलट अपने पीछे और आग फेंक देता है'. The laser line is a side detour that dilutes the stronger −200°C payoff.",
+  "weak": "The second line (सूरज से मोबाइल कैमरा चौंधियाना, then मिसाइल की आंख बर्फ़ से ठंडी) jumps between two ideas and confuses on one listen. It opens a cold-eye teaser that pays off only at the very end, after the laser detour. Cut the camera comparison, drop or shorten the laser line, and trim the 'सीधा साइंस' and 'बहुत से लोग सोचते हैं' build-up so the flare trick arrives sooner.",
   "match_first": [
    8,
    7,
@@ -47,10 +47,10 @@
    "card": null,
    "shots": [
     {
-     "vo": "सोचो यार, आसमान में तेजस फाइटर जेट पूरी रफ़्तार से भाग रहा है और उसकी गर्मी सूंघती एक मिसाइल ठीक पीछे लगी है।"
+     "vo": "सोचो यार, तेजस फाइटर जेट पूरी रफ़्तार से भाग रहा है, गर्मी सूंघती मिसाइल ठीक पीछे लगी है, फिर वो हर बार टकराती क्यों नहीं?"
     },
     {
-     "vo": "घर की बिल्ली लुढ़कती गेंद के पीछे भागकर उसे दबोच लेती है, फिर इस गर्म जेट से मिसाइल हर बार टकराती क्यों नहीं?"
+     "vo": "सूरज सामने आते ही मोबाइल का कैमरा चौंधिया जाता है, पर मिसाइल की आंख बर्फ़ से भी ठंडी रखी जाती है, वजह हैरान कर देगी।"
     },
     {
      "vo": "सीधा साइंस तो यही कहेगा कि मिसाइल जेट से कहीं तेज़ है, तो वो गर्म इंजन तक पहुंचेगी और जेट के टुकड़े कर देगी।"
@@ -115,16 +115,16 @@
   "clips": [
    {
     "id": "c1",
-    "label": "Jet chased, into missile's glass eye",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Side-rear view over the golden Rajasthan desert in India: one huge grey delta-wing Indian Tejas fighter jet with a glowing orange engine nozzle banks hard in the upper half of the frame, while one large white missile, clearly visible in the lower half from the very first frame, closes in on the nozzle with a thick white smoke trail; the camera races forward alongside the missile in one fast tracking move toward the hot exhaust and ends close on the shrinking gap between the missile's nose and the glowing nozzle, still not touching. Exactly one jet and one missile. Ambient sound only: jet roar, rocket hiss, rushing wind. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Missile closing on Tejas jet's exhaust",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Very low over golden Rajasthan dunes in India, one huge grey delta-wing Indian Tejas fighter jet fills the upper half of the frame from the very first frame, shuddering in a hard bank, white vapour tearing off its wings and its exhaust blasting up a wall of sand. One large white missile with a thick smoke trail bursts through that sand close behind it. The camera races forward beside the missile in one fast tracking move and ends tight on the tiny gap between its nose and the glowing orange nozzle, still not touching. Exactly one jet and one missile. Ambient sound only: jet roar, rocket hiss, blasting sand, rushing wind. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      0
     ]
    },
    {
     "id": "c2",
-    "label": "Moth flies into glowing bulb",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One red rubber ball rolls fast across the sunlit stone courtyard of a village home in India with one ginger cat sprinting right behind it, the camera tracks low beside them in one move past clay pots and a string cot, and the shot ends with the cat pouncing and pinning the ball firmly under its front paws. No people. Ambient sound only: bouncing rubber ball, quick paw taps, courtyard birds. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "label": "Sunlight blinds a phone camera",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Extreme close view on a home balcony in India: one plain black mobile phone leans against a steel tumbler among bright orange marigolds and wet green leaves, its screen facing us and showing a clean live camera picture of the same flowers and blue morning sky beyond. The fierce sun breaks out from behind a dark cloud straight into the phone's lens, and the picture on the screen instantly flares and washes out to blank glaring white as the camera pushes in quickly until the white screen fills the frame. Exactly one phone, no icons on its screen, no people. Ambient sound only: morning birds, rustling leaves, distant street hum. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      1
     ]
@@ -283,5 +283,6 @@
    "surprise": "The orange glow of the jet's engine reflected in the tiny mirror sensor inside the missile's glass nose",
    "arrows": "One red arrow points at the round mirror sensor inside the missile's glass nose"
   }
- }
+ },
+ "hook_rewritten": "2026-12-28"
 }
