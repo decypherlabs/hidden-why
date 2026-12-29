@@ -74,6 +74,9 @@ def niche(slug):
     (owner, 31 Oct 2026)."""
     if slug.startswith("ll-"):  # Logos & Legends episodes (owner, 7 Nov 2026)
         return "logos-and-legends"
+    radar = {"nr-": "nirmaan-rahasya", "br-": "body-radar", "mr-": "machinery-radar", "rr-": "raksha-radar"}  # 29 Dec 2026
+    if slug[:3] in radar:
+        return radar[slug[:3]]
     if slug.startswith(("por-", "tsm-")):  # Story of Giants, The State Maps (kit/build.py, 13 Nov 2026)
         return "point-of-ruin" if slug.startswith("por-") else "the-state-maps"
     return "devlok-katha" if slug.startswith("dk-") else "hidden-why-hindi" if slug.endswith("-hi") or slug.startswith("gk-") \
