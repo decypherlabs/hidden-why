@@ -70,11 +70,7 @@
     },
     {
      "vo": "ह्वेनसांग लिखते हैं, बाहर से आने वाले दस में से सात-आठ यहीं से लौट जाते थे।",
-     "prompt": "Ten young Indian travellers in simple cream robes standing in a row before a tall ancient red brick gateway, seen from behind, 7th century",
-     "more": [
-      "Two young Indian men in cream robes walking through a tall ancient brick gateway, seen from behind, 7th century",
-      "Eight young travellers with cloth bundles walking away on a dusty road, seen from behind, 7th century"
-     ],
+     "prompt": "EXACTLY TEN young Indian travellers in plain cream robes standing in ONE straight row with equal gaps. In front of ONE long high red brick campus wall in ancient eastern India, dry earth ground",
      "move": "pan_left",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
     },
@@ -86,20 +82,14 @@
     },
     {
      "vo": "ये नालंदा है। ऑक्सफ़ोर्ड से क़रीब छह सौ साल पुराना।",
-     "prompt": "An ancient Indian brick campus of square two-storey monasteries and tall stepped temples at golden hour, 7th century",
-     "more": [
-      "Close view of old warm red bricks in a wall in low golden sun"
-     ],
+     "prompt": "ONE row of four tall stepped red brick temples with cream plaster, facing ONE row of square two-storey red brick monasteries. On a flat green plain in ancient eastern India, square ponds beyond",
      "title": "नालंदा",
      "move": "pan_right",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
     },
     {
      "vo": "इसकी आग की कहानी सबने सुनी है। पर इससे बड़ा सवाल कोई नहीं पूछता।",
-     "prompt": "A huge silent red brick ruin of an ancient monastery under a grey sky, no people",
-     "more": [
-      "Thin smoke drifting over old red brick walls at dusk"
-     ],
+     "prompt": "ONE long roofless red brick ruin with ONE dark empty doorway in its middle. On neat short green grass in eastern India, grey sky",
      "move": "pull",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
     },
@@ -117,46 +107,13 @@
    "shots": [
     {
      "vo": "जगह है आज का बिहार, पटना से क़रीब नब्बे किलोमीटर, राजगीर के पास। पाँचवीं सदी में गुप्त राजा कुमारगुप्त के वक़्त इसकी शुरुआत हुई।",
-     "map": {
-      "center": [
-       24.6,
-       85.0
-      ],
-      "span": 9,
-      "from_span": 30,
-      "countries": [
-       {
-        "iso": "IND",
-        "color": "teal"
-       }
-      ],
-      "points": [
-       {
-        "lat": 25.14,
-        "lon": 85.44,
-        "label": "नालंदा"
-       },
-       {
-        "lat": 25.61,
-        "lon": 85.14,
-        "label": "पटना"
-       },
-       {
-        "lat": 24.7,
-        "lon": 84.99,
-        "label": "बोधगया"
-       }
-      ]
-     },
      "move": "push",
-     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects",
+     "prompt": "ONE new red brick wall, waist high and perfectly straight, with THREE Indian masons in plain white waistcloths standing beside it, seen from behind. On a wide flat green plain, ONE line of low rocky green hills far behind, ancient eastern India"
     },
     {
      "vo": "ज़्यादातर पुराने शहर धीरे-धीरे, जहाँ जगह मिली वहाँ फैलते हैं। नालंदा वैसा नहीं दिखता।",
-     "prompt": "A crowded old Indian town of crooked narrow lanes and uneven mud houses seen from above, ancient times",
-     "more": [
-      "A perfectly straight wide avenue between ancient red brick buildings seen from above"
-     ],
+     "prompt": "ONE dense old Indian town of plain mud houses with ONE narrow crooked lane twisting through it. On flat dry ground in ancient India, no straight street anywhere",
      "move": "pan_right",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
     },
@@ -168,21 +125,14 @@
     },
     {
      "vo": "ह्वेनसांग सातवीं सदी में चीन से यहाँ आए और क़रीब दो साल रहे। वो लिखते हैं कि पूरे परिसर के चारों तरफ़ ईंट की दीवार थी, और बड़ा दरवाज़ा एक।",
-     "prompt": "One Chinese Buddhist pilgrim monk with a tall bamboo backpack frame seen from behind walking towards a distant Indian brick campus, 7th century",
-     "more": [
-      "A long high red brick wall with a single tall gateway in its middle, ancient India",
-      "Close view of a brush writing on a blank paper scroll beside an oil lamp"
-     ],
+     "prompt": "ONE Chinese Buddhist monk in a plain brown robe with ONE tall bamboo frame pack on his back, seen from behind. On ONE straight dry earth road leading to ONE tall open red brick gateway with cream plaster far ahead, green plain, ancient eastern India",
      "label": "ह्वेनसांग · 637 ईस्वी",
      "move": "pan_left",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
     },
     {
      "vo": "एक दरवाज़े का फ़ायदा सीधा है। कौन आया, कौन गया, सब पता। और जो सवाल का जवाब न दे पाए, वो भीड़ अंदर बने ही नहीं।",
-     "prompt": "A busy open space outside a single tall ancient brick gateway with travellers waiting in small groups, seen from high above",
-     "more": [
-      "A quiet empty brick-paved avenue inside an ancient campus"
-     ],
+     "prompt": "ONE tall open red brick gateway with cream plaster with ONE older Indian monk with a shaved head in a plain dark red robe seated beside it, and THREE travellers in cream robes standing in one line before him. In ONE long high red brick wall in ancient eastern India, dry earth in front",
      "move": "push",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
     },
@@ -194,16 +144,13 @@
     },
     {
      "vo": "इनमें ग्यारह विहार मिले हैं। और एक पुराना यात्री लिखता है, एक देख लिया, तो समझो सब देख लिए। सबका नक़्शा लगभग एक था।",
-     "prompt": "A row of six identical ancient square red brick monasteries seen from above, each with an open courtyard",
-     "more": [
-      "One ancient square brick monastery with an open courtyard seen straight from above"
-     ],
+     "prompt": "EXACTLY SIX identical square two-storey red brick monasteries in ONE straight row, each with ONE open square courtyard in its middle. On a flat green plain in ancient eastern India",
      "move": "pull",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
     },
     {
      "vo": "यानी किसी ने एक बार बहुत सोचकर एक डिज़ाइन बनाया, और फिर उसे सदियों तक दोहराया। तो उस डिज़ाइन में ऐसा था क्या?",
-     "prompt": "Close view of an Indian mason's hands placing one red brick on a straight new wall with lime mortar, ancient India",
+     "prompt": "ONE Indian mason's right hand resting flat on ONE red brick in a new straight brick course. On top of ONE unfinished red brick wall in ancient eastern India, plain sky behind",
      "move": "pan_left",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
     }
@@ -227,30 +174,19 @@
     },
     {
      "vo": "कमरे में एक या दो लोग। सामान रखने के लिए अलमारी नहीं, दीवार में ही बने आले। और दीवार? कई फ़ीट मोटी।",
-     "prompt": "A small bare ancient Indian monk's cell with thick plastered walls and a deep wall niche holding palm-leaf books and a clay lamp",
-     "more": [
-      "Close view of a deep square niche cut in a very thick brick wall with a brass bowl inside",
-      "A rolled thin cotton mattress and a low wooden seat in a small plain ancient room"
-     ],
+     "prompt": "ONE small bare room with ONE deep square niche in its thick plastered wall, holding ONE tied bundle of long narrow palm leaves. Inside an ancient Indian brick monastery, smooth earthen floor, ONE thin mat on the floor",
      "move": "pull",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
     },
     {
      "vo": "और सबसे अच्छा कमरा किसे मिलेगा? इसका भी नियम था। हर साल बारिश से पहले कमरे दोबारा बँटते, और सबसे बुज़ुर्ग पहले चुनते।",
-     "prompt": "An old Indian monk with a walking stick choosing a doorway along a pillared veranda, younger monks waiting behind, ancient times",
-     "more": [
-      "Dark monsoon clouds gathering over an ancient red brick campus",
-      "A small bright corner room with one window in an ancient brick monastery"
-     ],
+     "prompt": "ONE very old Indian monk with a shaved head in a plain dark red robe and a wooden walking stick, standing before THREE identical wooden doors. On the pillared veranda of an ancient Indian brick monastery",
      "move": "pan_left",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
     },
     {
      "vo": "यिजिंग तो तकिए तक का हिसाब लिख गए। उसमें ऊन, सन के टुकड़े, सरकंडा या सूखे पत्ते भरे जाते थे।",
-     "prompt": "Close view of a plain rough cloth pillow with dry reed and wool showing at its open end on a brick floor",
-     "more": [
-      "Two hands stuffing soft wool into a small plain cloth pillow, ancient India"
-     ],
+     "prompt": "ONE plain cream cloth pillow with dry reeds showing at its ONE open end. On ONE thin mat on a smooth earthen floor in an ancient Indian room",
      "move": "push",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
     },
@@ -262,10 +198,7 @@
     },
     {
      "vo": "फ़र्श पर गोबर और भूसे का लेप। सुनने में मामूली, पर ये दीमक को दूर रखता था और पैरों के नीचे ठंडा रहता था।",
-     "prompt": "Close view of two Indian hands smoothing a brown earthen coating over a floor in neat curved strokes",
-     "more": [
-      "A clean smooth brown earthen floor in a small sunlit ancient room"
-     ],
+     "prompt": "ONE bare Indian foot stepping on ONE smooth brown earthen floor with fine straw in it. In the shaded veranda of an ancient Indian brick monastery, ONE patch of hard sunlight beyond",
      "move": "pull",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
     },
@@ -277,17 +210,13 @@
     },
     {
      "vo": "मतलब पानी अंदर, खाना अंदर, सफ़ाई अंदर। एक विहार अपने आप में पूरा मोहल्ला था। बीमारी हो या बाढ़, एक रुके तो बाक़ी चलते रहें।",
-     "prompt": "An ancient square brick monastery seen from above with its own well, courtyard and small kitchen smoke",
-     "more": [
-      "Clay cooking pots on a long brick stove in an ancient Indian courtyard",
-      "A neat covered brick drain running along a courtyard wall"
-     ],
+     "prompt": "ONE square two-storey red brick monastery with ONE open courtyard, ONE eight-sided well in its corner and ONE thin line of kitchen smoke. On a flat green plain in ancient eastern India",
      "move": "push",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
     },
     {
      "vo": "पर हज़ारों लोग एक साथ नहाएँगे कहाँ? आठ कोने वाले कुएँ से तो नहीं।",
-     "prompt": "A long line of Indian monks in plain dark red robes waiting beside one small brick well, seen from behind, ancient times",
+     "prompt": "EXACTLY EIGHT Indian monks with shaved heads in plain dark red robes, standing in ONE straight line beside ONE small eight-sided red brick well. In a square brick-paved courtyard with a pillared veranda, ancient eastern India",
      "move": "pan_right",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
     }
@@ -305,10 +234,7 @@
     },
     {
      "vo": "यिजिंग नाम के एक और चीनी यात्री यहाँ दस साल रहे। वो लिखते हैं, सुबह नहाने की घंटी बजती थी।",
-     "prompt": "Close view of one large plain bronze bell hanging from a wooden beam in an ancient Indian courtyard at dawn",
-     "more": [
-      "One Chinese monk in a plain brown robe seen from behind writing beside a window over an Indian courtyard, 7th century"
-     ],
+     "prompt": "ONE large plain bronze bell hanging from ONE thick wooden beam. In an open brick courtyard of an ancient Indian monastery, pale dawn sky behind",
      "label": "यिजिंग · नालंदा में 10 साल",
      "move": "pan_left",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
@@ -321,10 +247,7 @@
     },
     {
      "vo": "अब एक दिक़्क़त और। बिना घड़ी के, हज़ारों लोगों को एक ही वक़्त पर कैसे चलाओगे?",
-     "prompt": "A sundial-like long shadow of one stone pillar on a brick courtyard floor",
-     "more": [
-      "Heavy monsoon clouds covering the sun above an ancient brick campus"
-     ],
+     "prompt": "ONE single round stone pillar casting ONE long straight dark shadow across a brick floor. In a square brick-paved courtyard with a pillared veranda, ancient eastern India",
      "move": "pan_right",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
     },
@@ -337,11 +260,7 @@
     },
     {
      "vo": "ताँबे की एक छोटी कटोरी, तले में बारीक छेद। पानी पर रखो, धीरे-धीरे भरती है, और एक तय वक़्त पर डूब जाती है। कटोरी डूबी, ढोल बजा।",
-     "prompt": "Close view of the underside of a small copper bowl with one tiny pinhole letting in light",
-     "more": [
-      "A small copper bowl lying at the bottom of a basin of clear water",
-      "One Indian monk in a dark red robe striking one large plain drum, seen from behind, ancient courtyard"
-     ],
+     "prompt": "ONE small plain round copper bowl floating on calm clear water, ONE thin thread of water rising inside it from the middle of its floor. In ONE wide copper basin on a stone stand, plain plastered wall behind, ancient India",
      "move": "pan_left",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
     },
@@ -365,10 +284,7 @@
     },
     {
      "vo": "ह्वेनसांग के मुताबिक़ रोज़ क़रीब सौ जगह पढ़ाई होती थी। और छात्र एक मिनट भी छोड़ना नहीं चाहते थे।",
-     "prompt": "Four separate small groups of ancient Indian students sitting around teachers in a large brick campus seen from above",
-     "more": [
-      "Close view of a young Indian monk's focused eyes above a palm-leaf book, ancient times"
-     ],
+     "prompt": "EXACTLY FOUR separate circles of seated Indian monks with shaved heads in plain dark red robes, each circle around ONE seated teacher, with wide empty space between circles. On ONE very large brick-paved courtyard between two-storey red brick buildings, ancient eastern India",
      "move": "pull",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
     },
@@ -381,21 +297,13 @@
     },
     {
      "vo": "कहानी ये है कि शीलभद्र बीमार थे और जीना नहीं चाहते थे। फिर उन्हें सपना आया, कि चीन से एक छात्र आएगा, उसे पढ़ाना है। वो रुके रहे।",
-     "prompt": "A very old Indian monk lying awake on a thin mat in a dim ancient room with moonlight on the wall",
-     "more": [
-      "An empty moonlit road leading to an ancient brick gateway",
-      "One small distant figure with a tall backpack frame walking under stars"
-     ],
+     "prompt": "ONE very old thin Indian monk with white eyebrows in a dark red robe, lying on his back on ONE thin mat, eyes open. In a quiet plain ancient Indian room with thick plastered walls, ONE small window",
      "move": "push",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
     },
     {
      "vo": "सिर्फ़ बौद्ध धर्म नहीं। व्याकरण, तर्क, चिकित्सा, वेद भी। और पढ़ाई का असली तरीक़ा रटना नहीं, बहस था।",
-     "prompt": "Two ancient Indian scholars in plain robes facing each other in debate in a courtyard, one with a raised hand",
-     "more": [
-      "Dried herbs and a small stone mortar on a wooden board, ancient India",
-      "Two hands holding a long narrow palm-leaf manuscript tied with string, writing not visible"
-     ],
+     "prompt": "TWO young Indian monks with shaved heads in plain dark red robes, standing face to face two steps apart, the left one with one open hand raised. In a square brick-paved courtyard with a pillared veranda, ancient eastern India",
      "move": "pan_right",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
     },
@@ -407,19 +315,13 @@
     },
     {
      "vo": "पर जितने कमरे खुदाई में मिले हैं, उनमें इतने लोग समा ही नहीं सकते। यिजिंग, जो बाद में आए, तीन हज़ार से ऊपर लिखते हैं।",
-     "prompt": "An ancient excavated row of small empty brick cells seen from above in bright daylight",
-     "more": [
-      "One small empty ancient brick cell seen from its doorway"
-     ],
+     "prompt": "ONE long straight row of small roofless square red brick cells, all the same size and empty. In the excavated ruins at Nalanda in eastern India, short green grass around",
      "move": "pan_left",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
     },
     {
      "vo": "तीन हज़ार भी छोटी बात नहीं। हर रोज़ तीन हज़ार लोगों का खाना, बिना फ़ीस के। तो पैसा कौन देता था?",
-     "prompt": "A huge heap of steaming white rice on a clean cloth beside large brass pots in an ancient Indian kitchen yard",
-     "more": [
-      "A long row of clean leaf plates laid on a brick floor"
-     ],
+     "prompt": "ONE huge heap of steaming white rice on ONE clean cream cloth, with TWO large plain brass pots beside it. On the brick floor of an ancient Indian kitchen yard, brick wall behind",
      "move": "push",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
     }
@@ -437,79 +339,27 @@
     },
     {
      "vo": "ह्वेनसांग के वक़्त सौ गाँव। यिजिंग के वक़्त तक दो सौ से ज़्यादा। चावल, दूध और घी, रोज़ के रोज़।",
-     "prompt": "A wide green plain dotted with small ancient Indian mud villages seen from above",
-     "more": [
-      "Brass pots of milk and a clay bowl of golden ghee on a wooden cart, ancient India"
-     ],
+     "prompt": "EXACTLY FIVE small villages of mud houses with thatched roofs, far apart from each other. On a wide flat green plain of rice fields in ancient eastern India",
      "move": "pull",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
     },
     {
      "vo": "उन गाँवों के दो सौ परिवार बारी-बारी से हर दिन सामान पहुँचाते थे। पढ़ने वाले को खाना, कपड़ा, बिस्तर या दवा, कुछ भी माँगने बाहर नहीं जाना पड़ता था।",
-     "prompt": "An Indian farming family loading grain sacks onto a wooden bullock cart at dawn, ancient times",
-     "more": [
-      "Folded plain cotton robes stacked on a wooden bench",
-      "Clay jars of dried herbs on a shelf in an ancient Indian store room"
-     ],
+     "prompt": "ONE wooden bullock cart with TWO white oxen, loaded with plain sacks and clay pots, and ONE Indian farmer in a white waistcloth standing beside it. In front of ONE tall open red brick gateway with cream plaster in ancient eastern India, dry earth ground",
      "move": "pan_left",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
     },
     {
      "vo": "सोना एक बार ख़र्च होता है। गाँव हर साल फ़सल देता है। आज इसी चीज़ को बड़ी यूनिवर्सिटी अपना एंडाउमेंट फ़ंड कहती हैं।",
-     "prompt": "A small open wooden chest of gold coins beside a large heap of golden rice grain",
-     "more": [
-      "Close view of ripe golden rice heads moving in a green field",
-      "An empty wooden chest with one last gold coin"
-     ],
+     "prompt": "ONE large heap of golden unhusked rice grain beside ONE small open wooden box with a thin layer of plain gold coins. On a clean cloth on a brick floor in ancient eastern India",
      "move": "push",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
     },
     {
      "vo": "और नाम कहाँ तक पहुँचा था? समंदर पार, सुमात्रा तक।",
-     "map": {
-      "center": [
-       13.0,
-       92.0
-      ],
-      "span": 36,
-      "from_span": 60,
-      "countries": [
-       {
-        "iso": "IND",
-        "color": "teal"
-       },
-       {
-        "iso": "IDN",
-        "color": "yellow"
-       }
-      ],
-      "points": [
-       {
-        "lat": 25.14,
-        "lon": 85.44,
-        "label": "नालंदा"
-       },
-       {
-        "lat": -2.98,
-        "lon": 104.76,
-        "label": "सुमात्रा"
-       }
-      ],
-      "lines": [
-       {
-        "from": [
-         25.14,
-         85.44
-        ],
-        "to": [
-         -2.98,
-         104.76
-        ]
-       }
-      ]
-     },
      "move": "pan_right",
-     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects",
+     "prompt": "ONE old wooden sailing ship with TWO plain cream sails, facing right. On a calm open blue sea, ONE thin green tropical coast far away"
     },
     {
      "vo": "वहाँ के राजा बालपुत्रदेव ने नौवीं सदी में यहाँ अपने ख़र्च पर एक विहार बनवाया। इसका सबूत है ताँबे की एक प्लेट, जो खुदाई में मिली।",
@@ -519,10 +369,7 @@
     },
     {
      "vo": "जैसे आज कोई विदेशी सरकार किसी दूसरे देश की यूनिवर्सिटी में अपने छात्रों के लिए हॉस्टल बनवाए। बारह सौ साल पहले।",
-     "prompt": "Ancient masons building a new square brick monastery with bamboo scaffolding, eastern India, 9th century",
-     "more": [
-      "Two Southeast Asian students in simple robes entering an ancient Indian brick gateway, seen from behind, 9th century"
-     ],
+     "prompt": "ONE square two-storey red brick monastery under construction, its lower storey finished, with ONE neat bamboo scaffold along its front and FOUR Indian masons standing on the ground, seen from behind. On flat ground in ancient eastern India, green trees far behind",
      "move": "pan_left",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
     }
@@ -546,10 +393,7 @@
     },
     {
      "vo": "सबसे ऊँचा ढाँचा, जिसे आज मंदिर नंबर तीन कहते हैं, ऐसे ही बढ़ा। खुदाई में पता चला कि वो सात बार बड़ा किया गया है।",
-     "prompt": "The tall stepped red brick ruin of an ancient temple with wide stairs on a green lawn, eastern India",
-     "more": [
-      "A small ancient brick shrine inside a larger brick shell shown in a clean cutaway"
-     ],
+     "prompt": "ONE tall stepped red brick temple ruin with ONE wide flight of brick stairs up its front. On a neat green lawn at Nalanda in eastern India, open sky",
      "title": "सात परतें",
      "move": "pull",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
@@ -562,16 +406,13 @@
     },
     {
      "vo": "इसका मतलब, नालंदा आठ सौ साल चला क्योंकि वो मज़बूत था, ऐसा नहीं है। वो चला क्योंकि उसे हर बार दोबारा बनाया गया।",
-     "prompt": "Ancient Indian masons repairing a brick wall beside a finished new wall, seen from behind",
-     "more": [
-      "Fresh red bricks stacked in neat rows beside old worn bricks"
-     ],
+     "prompt": "ONE long brick wall, its left half old dark weathered brick and its right half bright new red brick, with TWO Indian masons standing at the join, seen from behind. In an open yard in ancient eastern India, plain sky behind",
      "move": "push",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
     },
     {
      "vo": "पर एक चीज़ ऐसी थी, जो दोबारा नहीं बन सकती थी।",
-     "prompt": "One dark wooden shelf of tightly tied palm-leaf manuscripts in a dim ancient room",
+     "prompt": "ONE dark wooden shelf holding EXACTLY EIGHT tied bundles of long narrow palm-leaf manuscripts. In a dim ancient Indian room with a thick plastered wall",
      "move": "pan_right",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
     }
@@ -590,19 +431,13 @@
     },
     {
      "vo": "कहते हैं एक इमारत नौ मंज़िल ऊँची थी। उस दौर की ईंट से ये मुमकिन था या नहीं, इस पर जानकार आज भी शक करते हैं।",
-     "prompt": "One very tall tapering ancient brick building with nine rows of small windows, hazy like a legend",
-     "more": [
-      "Close view of thick lower brick walls carrying a heavy building"
-     ],
+     "prompt": "ONE very tall square tapering brick building with NINE rows of small dark windows. Rising out of thick white morning mist on flat ground in ancient eastern India",
      "move": "pan_left",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
     },
     {
      "vo": "किताबघर ठीक कहाँ था, ये भी आज तक पक्का नहीं पता। पर उसमें क्या था, इसका अंदाज़ा लग सकता है।",
-     "prompt": "An empty green lawn between ancient brick ruins, nothing standing on it",
-     "more": [
-      "Close view of dry palm leaves being trimmed into long narrow pages by two hands"
-     ],
+     "prompt": "ONE wide empty green lawn between TWO long low rows of red brick ruins. At Nalanda in eastern India, trees along the far edge",
      "move": "push",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
     },
@@ -620,10 +455,7 @@
     },
     {
      "vo": "और यही वजह है, कि जो यहाँ बाद में खो गया, उसका एक हिस्सा चीन और तिब्बत की भाषाओं में आज भी पढ़ा जाता है।",
-     "prompt": "Shelves of old wrapped manuscripts in a quiet Himalayan monastery library, warm lamp light",
-     "more": [
-      "Old folded paper scrolls stacked in a wooden cabinet, East Asian temple"
-     ],
+     "prompt": "TWO tall dark wooden shelves filled with neat cloth-wrapped manuscripts, with ONE empty aisle between them. In the quiet library of a Himalayan Buddhist monastery with plain wooden beams and brick floor",
      "move": "pan_left",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
     }
@@ -647,19 +479,13 @@
     },
     {
      "vo": "पर उस वक़्त का जो लिखा हुआ ब्योरा सबसे ज़्यादा सुनाया जाता है, वो ध्यान से पढ़ो तो पास के एक और विहार का लगता है, ओदंतपुरी।",
-     "prompt": "An old closed handwritten book beside an oil lamp on a wooden table, no readable text",
-     "more": [
-      "Two ancient brick monasteries far apart on a hazy plain seen from above"
-     ],
+     "prompt": "ONE closed old handwritten book with a plain brown leather cover beside ONE small lit clay oil lamp. On ONE plain wooden table in a dark quiet room",
      "move": "pull",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
     },
     {
      "vo": "इसलिए इतिहासकार हमले को मानते हैं, पर उसकी एक-एक बात पर आज भी बहस करते हैं। किसने, किस दिन, कितनी बार।",
-     "prompt": "Scattered broken red bricks and grey ash on a courtyard floor in dull light",
-     "more": [
-      "An excavated brick doorway blackened by old fire"
-     ],
+     "prompt": "ONE brick courtyard floor covered with broken red bricks and a thin layer of grey ash. Between low damaged red brick walls in eastern India, no roof",
      "move": "pan_left",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
     },
@@ -678,11 +504,7 @@
     },
     {
      "vo": "छत जा चुकी थी, किताबें जा चुकी थीं, पैसा जा चुका था। क्लास फिर भी चल रही थी।",
-     "prompt": "One old teacher's worn wooden seat on a brick platform in a roofless courtyard with a soft beam of light",
-     "more": [
-      "One single palm-leaf book on a broken brick wall",
-      "A small clay lamp burning on a cracked brick floor at dusk"
-     ],
+     "prompt": "ONE very old Indian monk in a worn dark red robe seated on ONE low brick platform, with ONE single palm leaf resting on his knees. In a roofless damaged brick courtyard in eastern India, small weeds along the wall",
      "move": "pull",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
     }
@@ -700,21 +522,13 @@
     },
     {
      "vo": "अठारह सौ ग्यारह के आसपास एक अंग्रेज़ सर्वेयर, बुकानन, यहाँ से गुज़रा भी। उसने टीले देखे, मूर्तियाँ देखीं, पर ये नहीं समझ पाया कि वो नालंदा के ऊपर खड़ा है।",
-     "prompt": "An early 19th century European surveyor in a dark coat and hat seen from behind standing on a grassy mound in Bihar",
-     "more": [
-      "An old weathered stone statue half buried in grass, face worn smooth",
-      "Two red bricks showing through dry soil beside a pair of old leather boots"
-     ],
+     "prompt": "ONE surveyor in a plain dark long coat and a tall black hat, seen from behind, face not visible, standing still. On top of ONE large grassy mound on a flat green plain in eastern India",
      "move": "push",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
     },
     {
      "vo": "अठारह सौ इकसठ में अलेक्ज़ेंडर कनिंघम ह्वेनसांग की किताब लेकर यहाँ आए। उस यात्री ने जो दूरियाँ और दिशाएँ लिखी थीं, वो इन टीलों पर ठीक बैठ रही थीं।",
-     "prompt": "An open old travel book with blurred unreadable pages on a camp table beside a brass compass, grassy mounds behind, 19th century India",
-     "more": [
-      "A 19th century surveyor in a pale coat and hat seen from behind looking at a grassy mound in India",
-      "A long measuring chain lying straight across short dry grass"
-     ],
+     "prompt": "ONE plain round brass compass beside ONE closed old brown book. On ONE wooden camp table in the open, grassy mounds soft in the background, eastern India",
      "label": "अलेक्ज़ेंडर कनिंघम · 1861",
      "move": "pan_right",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
@@ -727,10 +541,7 @@
     },
     {
      "vo": "और दो हज़ार चौदह में, यहाँ से कुछ ही किलोमीटर दूर, नई नालंदा यूनिवर्सिटी में क्लास शुरू हुई। पहले बैच में बस पंद्रह छात्र थे।",
-     "prompt": "Fifteen modern Indian college students walking together on a path towards new brick buildings, seen from behind, today",
-     "more": [
-      "A modern brick university building beside a calm square pond at sunrise, Bihar, today"
-     ],
+     "prompt": "EXACTLY FIFTEEN young Indian college students in plain modern clothes with small backpacks, seen from behind, walking in FIVE rows of three. On ONE wide paved path leading to ONE new low red brick university building, green lawns in eastern India",
      "move": "pan_left",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
     }
@@ -748,19 +559,13 @@
     },
     {
      "vo": "दीवार में एक आला दिखेगा। वहाँ किसी ने अपनी किताब रखी थी, अपना दीया रखा था, और दूर कहीं अपना घर छोड़कर आया था।",
-     "prompt": "A clay lamp glowing beside a tied palm-leaf book in a deep brick wall niche, ancient times",
-     "more": [
-      "The same deep brick niche empty today with sunlight on it"
-     ],
+     "prompt": "ONE small lit clay lamp beside ONE tied bundle of palm leaves. Inside ONE deep square niche in a thick red brick wall, ancient eastern India",
      "move": "pan_right",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
     },
     {
      "vo": "और फिर बड़े दरवाज़े की तरफ़ देखना, और ख़ुद से पूछना, वो आदमी अगर आज वहाँ बैठा होता, तो क्या हम अंदर जा पाते?",
-     "prompt": "A tall ancient brick gateway with an empty low wooden seat beside it in golden light",
-     "more": [
-      "A long empty path leading out through an ancient brick gateway at sunset"
-     ],
+     "prompt": "ONE tall open red brick gateway with cream plaster with ONE empty low wooden seat beside it. In ONE long high red brick wall in ancient eastern India, dry earth road in front",
      "move": "pull",
      "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
     }
@@ -837,6 +642,38 @@
    },
    {
     "id": "f03",
+    "label": "Seven of ten turned back",
+    "shots": [
+     3
+    ],
+    "hook": true,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "seven or eight of every ten were turned away",
+       "view": "Static level view from the front",
+       "subject": "EXACTLY TEN young Indian travellers in plain cream robes standing in ONE straight row with equal gaps",
+       "condition": "Dusty but clean whole clothes, new smooth brickwork",
+       "place": "In front of ONE long high red brick campus wall in ancient eastern India, dry earth ground",
+       "motion": "The first man in the row slowly lowers his head while all ten stay standing in their places the whole time",
+       "light": "Bright clear Indian morning, sun from the left",
+       "keep_out": [
+        "modern clothes",
+        "European faces",
+        "guards with weapons",
+        "letters",
+        "other people"
+       ],
+       "line_id": "e4673cc35e"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level view from the front. EXACTLY TEN young Indian travellers in plain cream robes standing in ONE straight row with equal gaps. Dusty but clean whole clothes, new smooth brickwork. In front of ONE long high red brick campus wall in ancient eastern India, dry earth ground. The first man in the row slowly lowers his head while all ten stay standing in their places the whole time. Bright clear Indian morning, sun from the left. There is no modern clothes, no European faces, no guards with weapons, no letters, no other people anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered surfaces: no inscriptions, signs or banners. Photorealistic, cinematic historical reconstruction, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f04",
     "label": "Nalanda from above",
     "shots": [
      4
@@ -869,7 +706,71 @@
     ]
    },
    {
-    "id": "f04",
+    "id": "f05",
+    "label": "Older than Oxford",
+    "shots": [
+     5
+    ],
+    "hook": true,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "this is Nalanda, about six hundred years older than Oxford",
+       "view": "Slow forward glide high above the ground",
+       "subject": "ONE row of four tall stepped red brick temples with cream plaster, facing ONE row of square two-storey red brick monasteries",
+       "condition": "Finished, neat, whole and clean",
+       "place": "On a flat green plain in ancient eastern India, square ponds beyond",
+       "motion": "The view glides slowly forward between the two rows the whole time while all the buildings stay still",
+       "light": "Clear early morning, low sun from the right",
+       "keep_out": [
+        "domes",
+        "minarets",
+        "modern buildings",
+        "letters",
+        "people close up"
+       ],
+       "line_id": "491d3d072a"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow forward glide high above the ground. ONE row of four tall stepped red brick temples with cream plaster, facing ONE row of square two-storey red brick monasteries. Finished, neat, whole and clean. On a flat green plain in ancient eastern India, square ponds beyond. The view glides slowly forward between the two rows the whole time while all the buildings stay still. Clear early morning, low sun from the right. There is no domes, no minarets, no modern buildings, no letters, no people close up anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered surfaces: no inscriptions, signs or banners. Photorealistic, cinematic historical reconstruction, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f06",
+    "label": "The question nobody asks",
+    "shots": [
+     6
+    ],
+    "hook": true,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "all know its fire, no one asks the bigger question",
+       "view": "Very slow push-in at eye level",
+       "subject": "ONE long roofless red brick ruin with ONE dark empty doorway in its middle",
+       "condition": "Old, worn but clean, dry bricks",
+       "place": "On neat short green grass in eastern India, grey sky",
+       "motion": "The view glides slowly towards the dark doorway while the ruin stays completely still the whole time",
+       "light": "Soft grey daylight, thin cloud",
+       "keep_out": [
+        "people",
+        "fire",
+        "smoke",
+        "signs",
+        "modern buildings"
+       ],
+       "line_id": "4b6dcc4b91"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Very slow push-in at eye level. ONE long roofless red brick ruin with ONE dark empty doorway in its middle. Old, worn but clean, dry bricks. On neat short green grass in eastern India, grey sky. The view glides slowly towards the dark doorway while the ruin stays completely still the whole time. Soft grey daylight, thin cloud. There is no people, no fire, no smoke, no signs, no modern buildings anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered surfaces: no inscriptions, signs or banners. Photorealistic, cinematic historical reconstruction, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f07",
     "label": "Inside the courtyard",
     "shots": [
      7
@@ -901,7 +802,71 @@
     ]
    },
    {
-    "id": "f05",
+    "id": "f08",
+    "label": "Bihar, fifth century",
+    "shots": [
+     8
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "began in the fifth century near Rajgir, in today's Bihar",
+       "view": "Static wide level view",
+       "subject": "ONE new red brick wall, waist high and perfectly straight, with THREE Indian masons in plain white waistcloths standing beside it, seen from behind",
+       "condition": "New, unfinished, neat clean edges",
+       "place": "On a wide flat green plain, ONE line of low rocky green hills far behind, ancient eastern India",
+       "motion": "The three masons stay standing beside the wall looking along it the whole time while white clouds drift slowly over the hills",
+       "light": "Bright clear Indian morning, sun from the left",
+       "keep_out": [
+        "fourth person",
+        "modern tools",
+        "machines",
+        "letters",
+        "animals"
+       ],
+       "line_id": "3c62f705d8"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static wide level view. ONE new red brick wall, waist high and perfectly straight, with THREE Indian masons in plain white waistcloths standing beside it, seen from behind. New, unfinished, neat clean edges. On a wide flat green plain, ONE line of low rocky green hills far behind, ancient eastern India. The three masons stay standing beside the wall looking along it the whole time while white clouds drift slowly over the hills. Bright clear Indian morning, sun from the left. There is no fourth person, no modern tools, no machines, no letters, no animals anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered surfaces: no inscriptions, signs or banners. Photorealistic, cinematic historical reconstruction, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f09",
+    "label": "Towns that just grow",
+    "shots": [
+     9
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "most old towns grew wherever there was room",
+       "view": "Static high view looking down",
+       "subject": "ONE dense old Indian town of plain mud houses with ONE narrow crooked lane twisting through it",
+       "condition": "Old, dry, worn but whole",
+       "place": "On flat dry ground in ancient India, no straight street anywhere",
+       "motion": "Thin cooking smoke rises slowly from ONE roof the whole time while the houses stay still",
+       "light": "Late afternoon, soft low sun from the right",
+       "keep_out": [
+        "straight roads",
+        "modern buildings",
+        "wires",
+        "vehicles",
+        "people close up"
+       ],
+       "line_id": "bd2d8c238d"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static high view looking down. ONE dense old Indian town of plain mud houses with ONE narrow crooked lane twisting through it. Old, dry, worn but whole. On flat dry ground in ancient India, no straight street anywhere. Thin cooking smoke rises slowly from ONE roof the whole time while the houses stay still. Late afternoon, soft low sun from the right. There is no straight roads, no modern buildings, no wires, no vehicles, no people close up anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered surfaces: no inscriptions, signs or banners. Photorealistic, cinematic historical reconstruction, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f10",
     "label": "The thirty metre avenue",
     "shots": [
      10
@@ -935,7 +900,92 @@
     ]
    },
    {
-    "id": "f06",
+    "id": "f11",
+    "label": "Xuanzang arrives",
+    "shots": [
+     11
+    ],
+    "hook": false,
+    "secs": 16,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "Xuanzang came from China in the seventh century and stayed about two years",
+       "view": "Static level view from behind",
+       "subject": "ONE Chinese Buddhist monk in a plain brown robe with ONE tall bamboo frame pack on his back, seen from behind",
+       "condition": "Dusty travel clothes, whole pack",
+       "place": "On ONE straight dry earth road leading to ONE tall open red brick gateway with cream plaster far ahead, green plain, ancient eastern India",
+       "motion": "The monk walks slowly away from us towards the gateway at constant speed the whole time",
+       "light": "Bright clear Indian morning, sun from the left",
+       "keep_out": [
+        "second person",
+        "horse",
+        "modern objects",
+        "letters",
+        "other people"
+       ],
+       "line_id": "e7f37ac670"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level view from behind. ONE Chinese Buddhist monk in a plain brown robe with ONE tall bamboo frame pack on his back, seen from behind. Dusty travel clothes, whole pack. On ONE straight dry earth road leading to ONE tall open red brick gateway with cream plaster far ahead, green plain, ancient eastern India. The monk walks slowly away from us towards the gateway at constant speed the whole time. Bright clear Indian morning, sun from the left. There is no second person, no horse, no modern objects, no letters, no other people anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered surfaces: no inscriptions, signs or banners. Photorealistic, cinematic historical reconstruction, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "brief": {
+       "says": "a brick wall all round and one big gate",
+       "view": "Static high view from the front",
+       "subject": "ONE huge rectangular campus enclosed by ONE continuous high red brick wall with ONE single tall gateway in its front side",
+       "condition": "Finished, neat, whole and clean",
+       "place": "On a flat green plain in ancient eastern India, square brick buildings inside the wall",
+       "motion": "White cloud shadow slides slowly across the campus from the left to the right the whole time while the wall stays still",
+       "light": "Bright clear Indian morning, sun from the left",
+       "keep_out": [
+        "second gateway",
+        "towers with domes",
+        "modern buildings",
+        "roads with vehicles",
+        "people close up"
+       ],
+       "line_id": "e7f37ac670"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static high view from the front. ONE huge rectangular campus enclosed by ONE continuous high red brick wall with ONE single tall gateway in its front side. Finished, neat, whole and clean. On a flat green plain in ancient eastern India, square brick buildings inside the wall. White cloud shadow slides slowly across the campus from the left to the right the whole time while the wall stays still. Bright clear Indian morning, sun from the left. There is no second gateway, no towers with domes, no modern buildings, no roads with vehicles, no people close up anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered surfaces: no inscriptions, signs or banners. Photorealistic, cinematic historical reconstruction, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f12",
+    "label": "One gate, all known",
+    "shots": [
+     12
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "one gate: who came and who left was always known",
+       "view": "Static level side view",
+       "subject": "ONE tall open red brick gateway with cream plaster with ONE older Indian monk with a shaved head in a plain dark red robe seated beside it, and THREE travellers in cream robes standing in one line before him",
+       "condition": "Finished, clean, whole brickwork",
+       "place": "In ONE long high red brick wall in ancient eastern India, dry earth in front",
+       "motion": "The three travellers stay standing in line the whole time while the seated monk slowly raises one open palm",
+       "light": "Bright clear Indian morning, sun from the left",
+       "keep_out": [
+        "fifth person",
+        "weapons",
+        "modern objects",
+        "letters",
+        "other people"
+       ],
+       "line_id": "bb013252f6"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level side view. ONE tall open red brick gateway with cream plaster with ONE older Indian monk with a shaved head in a plain dark red robe seated beside it, and THREE travellers in cream robes standing in one line before him. Finished, clean, whole brickwork. In ONE long high red brick wall in ancient eastern India, dry earth in front. The three travellers stay standing in line the whole time while the seated monk slowly raises one open palm. Bright clear Indian morning, sun from the left. There is no fifth person, no weapons, no modern objects, no letters, no other people anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered surfaces: no inscriptions, signs or banners. Photorealistic, cinematic historical reconstruction, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f13",
     "label": "The ruins today",
     "shots": [
      13
@@ -968,7 +1018,71 @@
     ]
    },
    {
-    "id": "f07",
+    "id": "f14",
+    "label": "See one, seen all",
+    "shots": [
+     14
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "eleven monasteries, almost one plan",
+       "view": "Slow forward glide high above the ground",
+       "subject": "EXACTLY SIX identical square two-storey red brick monasteries in ONE straight row, each with ONE open square courtyard in its middle",
+       "condition": "Finished, neat, whole and clean",
+       "place": "On a flat green plain in ancient eastern India",
+       "motion": "The view glides slowly along the row at constant speed the whole time while the buildings stay still",
+       "light": "Bright clear Indian morning, sun from the left",
+       "keep_out": [
+        "seventh building",
+        "domes",
+        "modern buildings",
+        "roads",
+        "people close up"
+       ],
+       "line_id": "2336479ddf"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow forward glide high above the ground. EXACTLY SIX identical square two-storey red brick monasteries in ONE straight row, each with ONE open square courtyard in its middle. Finished, neat, whole and clean. On a flat green plain in ancient eastern India. The view glides slowly along the row at constant speed the whole time while the buildings stay still. Bright clear Indian morning, sun from the left. There is no seventh building, no domes, no modern buildings, no roads, no people close up anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered surfaces: no inscriptions, signs or banners. Photorealistic, cinematic historical reconstruction, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f15",
+    "label": "One design, repeated",
+    "shots": [
+     15
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "someone thought hard once and repeated it for centuries",
+       "view": "Static close view from the side",
+       "subject": "ONE Indian mason's right hand resting flat on ONE red brick in a new straight brick course",
+       "condition": "New clean brick, neat even joints",
+       "place": "On top of ONE unfinished red brick wall in ancient eastern India, plain sky behind",
+       "motion": "The hand slides the one brick slowly to the right until it sits in line and stays there in the last second",
+       "light": "Bright clear Indian morning, sun from the left",
+       "keep_out": [
+        "second person",
+        "second hand",
+        "modern tools",
+        "gloves",
+        "letters"
+       ],
+       "line_id": "adc364c577"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static close view from the side. ONE Indian mason's right hand resting flat on ONE red brick in a new straight brick course. New clean brick, neat even joints. On top of ONE unfinished red brick wall in ancient eastern India, plain sky behind. The hand slides the one brick slowly to the right until it sits in line and stays there in the last second. Bright clear Indian morning, sun from the left. There is no second person, no second hand, no modern tools, no gloves, no letters anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered surfaces: no inscriptions, signs or banners. Photorealistic, cinematic historical reconstruction, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f16",
     "label": "Through the corridor",
     "shots": [
      16
@@ -1000,7 +1114,7 @@
     ]
    },
    {
-    "id": "f08",
+    "id": "f17",
     "label": "Two storeys of rooms",
     "shots": [
      17
@@ -1032,7 +1146,103 @@
     ]
    },
    {
-    "id": "f09",
+    "id": "f18",
+    "label": "A room with a niche",
+    "shots": [
+     18
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "one or two people a room, a niche for a cupboard",
+       "view": "Very slow push-in at eye level",
+       "subject": "ONE small bare room with ONE deep square niche in its thick plastered wall, holding ONE tied bundle of long narrow palm leaves",
+       "condition": "Clean, whole, simple and tidy",
+       "place": "Inside an ancient Indian brick monastery, smooth earthen floor, ONE thin mat on the floor",
+       "motion": "The view glides slowly towards the niche while everything in the room stays still the whole time",
+       "light": "Soft daylight from one window on the left",
+       "keep_out": [
+        "people",
+        "furniture",
+        "paper books",
+        "glass window",
+        "electric lamp"
+       ],
+       "line_id": "adec16dfa3"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Very slow push-in at eye level. ONE small bare room with ONE deep square niche in its thick plastered wall, holding ONE tied bundle of long narrow palm leaves. Clean, whole, simple and tidy. Inside an ancient Indian brick monastery, smooth earthen floor, ONE thin mat on the floor. The view glides slowly towards the niche while everything in the room stays still the whole time. Soft daylight from one window on the left. There is no people, no furniture, no paper books, no glass window, no electric lamp anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered surfaces: no inscriptions, signs or banners. Photorealistic, cinematic historical reconstruction, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f19",
+    "label": "The eldest chooses first",
+    "shots": [
+     19
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "rooms were given out again each year, the eldest first",
+       "view": "Static level view from the front",
+       "subject": "ONE very old Indian monk with a shaved head in a plain dark red robe and a wooden walking stick, standing before THREE identical wooden doors",
+       "condition": "Clean whole robe, clean plastered wall",
+       "place": "On the pillared veranda of an ancient Indian brick monastery",
+       "motion": "The old monk raises one hand slowly towards the middle door and stays standing in his place the whole time",
+       "light": "Bright clear Indian morning, sun from the left",
+       "keep_out": [
+        "second person",
+        "modern doors",
+        "letters",
+        "numbers",
+        "other people"
+       ],
+       "line_id": "3079b689fa"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level view from the front. ONE very old Indian monk with a shaved head in a plain dark red robe and a wooden walking stick, standing before THREE identical wooden doors. Clean whole robe, clean plastered wall. On the pillared veranda of an ancient Indian brick monastery. The old monk raises one hand slowly towards the middle door and stays standing in his place the whole time. Bright clear Indian morning, sun from the left. There is no second person, no modern doors, no letters, no numbers, no other people anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered surfaces: no inscriptions, signs or banners. Photorealistic, cinematic historical reconstruction, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f20",
+    "label": "Even the pillows",
+    "shots": [
+     20
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "Yijing recorded even what pillows were filled with",
+       "view": "Very slow push-in from slightly above",
+       "subject": "ONE plain cream cloth pillow with dry reeds showing at its ONE open end",
+       "condition": "Clean, whole, rough hand-woven cloth",
+       "place": "On ONE thin mat on a smooth earthen floor in an ancient Indian room",
+       "motion": "The view glides slowly towards the open end while the pillow stays completely still the whole time",
+       "light": "Soft daylight from one window on the left",
+       "keep_out": [
+        "people",
+        "hands",
+        "printed cloth",
+        "letters",
+        "modern bed"
+       ],
+       "line_id": "6294758f71"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Very slow push-in from slightly above. ONE plain cream cloth pillow with dry reeds showing at its ONE open end. Clean, whole, rough hand-woven cloth. On ONE thin mat on a smooth earthen floor in an ancient Indian room. The view glides slowly towards the open end while the pillow stays completely still the whole time. Soft daylight from one window on the left. There is no people, no hands, no printed cloth, no letters, no modern bed anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered surfaces: no inscriptions, signs or banners. Photorealistic, cinematic historical reconstruction, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f21",
     "label": "The thick wall",
     "shots": [
      21
@@ -1064,7 +1274,39 @@
     ]
    },
    {
-    "id": "f10",
+    "id": "f22",
+    "label": "Dung and straw floor",
+    "shots": [
+     22
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "dung and straw plaster kept the floor cool",
+       "view": "Static close view from slightly above",
+       "subject": "ONE bare Indian foot stepping on ONE smooth brown earthen floor with fine straw in it",
+       "condition": "Fresh, smooth, dry and clean floor",
+       "place": "In the shaded veranda of an ancient Indian brick monastery, ONE patch of hard sunlight beyond",
+       "motion": "The foot comes down slowly onto the cool floor and stays there until the last second",
+       "light": "Cool shade, bright sun behind",
+       "keep_out": [
+        "second person",
+        "shoes",
+        "tiles",
+        "cement",
+        "letters"
+       ],
+       "line_id": "f159610d1a"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static close view from slightly above. ONE bare Indian foot stepping on ONE smooth brown earthen floor with fine straw in it. Fresh, smooth, dry and clean floor. In the shaded veranda of an ancient Indian brick monastery, ONE patch of hard sunlight beyond. The foot comes down slowly onto the cool floor and stays there until the last second. Cool shade, bright sun behind. There is no second person, no shoes, no tiles, no cement, no letters anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered surfaces: no inscriptions, signs or banners. Photorealistic, cinematic historical reconstruction, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f23",
     "label": "The eight-sided well",
     "shots": [
      23
@@ -1098,7 +1340,71 @@
     ]
    },
    {
-    "id": "f11",
+    "id": "f24",
+    "label": "A colony in itself",
+    "shots": [
+     24
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "water, food and cleaning all inside one monastery",
+       "view": "Static high view looking down",
+       "subject": "ONE square two-storey red brick monastery with ONE open courtyard, ONE eight-sided well in its corner and ONE thin line of kitchen smoke",
+       "condition": "Finished, whole, neat and clean",
+       "place": "On a flat green plain in ancient eastern India",
+       "motion": "The thin smoke rises slowly and leans to the right the whole time while the building stays still",
+       "light": "Bright clear Indian morning, sun from the left",
+       "keep_out": [
+        "second building close by",
+        "fire",
+        "modern roofs",
+        "vehicles",
+        "people close up"
+       ],
+       "line_id": "abfd4cc4ea"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static high view looking down. ONE square two-storey red brick monastery with ONE open courtyard, ONE eight-sided well in its corner and ONE thin line of kitchen smoke. Finished, whole, neat and clean. On a flat green plain in ancient eastern India. The thin smoke rises slowly and leans to the right the whole time while the building stays still. Bright clear Indian morning, sun from the left. There is no second building close by, no fire, no modern roofs, no vehicles, no people close up anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered surfaces: no inscriptions, signs or banners. Photorealistic, cinematic historical reconstruction, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f25",
+    "label": "Where do thousands bathe",
+    "shots": [
+     25
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "where will thousands bathe together",
+       "view": "Static level side view",
+       "subject": "EXACTLY EIGHT Indian monks with shaved heads in plain dark red robes, standing in ONE straight line beside ONE small eight-sided red brick well",
+       "condition": "Clean whole robes, clean brickwork",
+       "place": "In a square brick-paved courtyard with a pillared veranda, ancient eastern India",
+       "motion": "All eight stay standing in line in their places the whole time, each looking towards the well",
+       "light": "Bright clear Indian morning, sun from the left",
+       "keep_out": [
+        "ninth monk",
+        "buckets flying",
+        "modern taps",
+        "letters",
+        "other people"
+       ],
+       "line_id": "bd0e4722ae"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level side view. EXACTLY EIGHT Indian monks with shaved heads in plain dark red robes, standing in ONE straight line beside ONE small eight-sided red brick well. Clean whole robes, clean brickwork. In a square brick-paved courtyard with a pillared veranda, ancient eastern India. All eight stay standing in line in their places the whole time, each looking towards the well. Bright clear Indian morning, sun from the left. There is no ninth monk, no buckets flying, no modern taps, no letters, no other people anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered surfaces: no inscriptions, signs or banners. Photorealistic, cinematic historical reconstruction, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f26",
     "label": "The great ponds",
     "shots": [
      26
@@ -1131,7 +1437,39 @@
     ]
    },
    {
-    "id": "f12",
+    "id": "f27",
+    "label": "The bathing bell",
+    "shots": [
+     27
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "a bell rang each morning for the bath",
+       "view": "Static view looking slightly up",
+       "subject": "ONE large plain bronze bell hanging from ONE thick wooden beam",
+       "condition": "Old, polished, whole, smooth and plain",
+       "place": "In an open brick courtyard of an ancient Indian monastery, pale dawn sky behind",
+       "motion": "The one bell swings slowly and gently from side to side at an even pace the whole time while the beam stays still",
+       "light": "First pale dawn light from the left",
+       "keep_out": [
+        "people",
+        "second bell",
+        "letters on the bell",
+        "ropes flying",
+        "church tower"
+       ],
+       "line_id": "757bf1bec2"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static view looking slightly up. ONE large plain bronze bell hanging from ONE thick wooden beam. Old, polished, whole, smooth and plain. In an open brick courtyard of an ancient Indian monastery, pale dawn sky behind. The one bell swings slowly and gently from side to side at an even pace the whole time while the beam stays still. First pale dawn light from the left. There is no people, no second bell, no letters on the bell, no ropes flying, no church tower anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered surfaces: no inscriptions, signs or banners. Photorealistic, cinematic historical reconstruction, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f28",
     "label": "Walk to the pond",
     "shots": [
      28
@@ -1165,7 +1503,39 @@
     ]
    },
    {
-    "id": "f13",
+    "id": "f29",
+    "label": "No clocks",
+    "shots": [
+     29
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "how do you run thousands on one time without clocks",
+       "view": "Static level view from slightly above",
+       "subject": "ONE single round stone pillar casting ONE long straight dark shadow across a brick floor",
+       "condition": "Clean, whole, smooth stone",
+       "place": "In a square brick-paved courtyard with a pillared veranda, ancient eastern India",
+       "motion": "The long shadow slides slowly across the bricks from the left to the right the whole time while the pillar stays still",
+       "light": "Hard clear afternoon sun from the right",
+       "keep_out": [
+        "people",
+        "sundial numbers",
+        "letters",
+        "second shadow",
+        "modern clock"
+       ],
+       "line_id": "5e4e13623e"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level view from slightly above. ONE single round stone pillar casting ONE long straight dark shadow across a brick floor. Clean, whole, smooth stone. In a square brick-paved courtyard with a pillared veranda, ancient eastern India. The long shadow slides slowly across the bricks from the left to the right the whole time while the pillar stays still. Hard clear afternoon sun from the right. There is no people, no sundial numbers, no letters, no second shadow, no modern clock anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered surfaces: no inscriptions, signs or banners. Photorealistic, cinematic historical reconstruction, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f30",
     "label": "The water clock",
     "shots": [
      30
@@ -1197,7 +1567,39 @@
     ]
    },
    {
-    "id": "f14",
+    "id": "f31",
+    "label": "A hole in a bowl",
+    "shots": [
+     31
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "a copper bowl with a fine hole fills and sinks on time",
+       "view": "Static close view from the side",
+       "subject": "ONE small plain round copper bowl floating on calm clear water, ONE thin thread of water rising inside it from the middle of its floor",
+       "condition": "Polished, whole, plain copper",
+       "place": "In ONE wide copper basin on a stone stand, plain plastered wall behind, ancient India",
+       "motion": "The water level inside the bowl climbs slowly and evenly the whole time and the bowl settles lower while staying upright",
+       "light": "Soft daylight from one window on the left",
+       "keep_out": [
+        "people",
+        "hands",
+        "second bowl",
+        "letters",
+        "glass"
+       ],
+       "line_id": "b25dac8e3e"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static close view from the side. ONE small plain round copper bowl floating on calm clear water, ONE thin thread of water rising inside it from the middle of its floor. Polished, whole, plain copper. In ONE wide copper basin on a stone stand, plain plastered wall behind, ancient India. The water level inside the bowl climbs slowly and evenly the whole time and the bowl settles lower while staying upright. Soft daylight from one window on the left. There is no people, no hands, no second bowl, no letters, no glass anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered surfaces: no inscriptions, signs or banners. Photorealistic, cinematic historical reconstruction, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f32",
     "label": "Drum in the courtyard",
     "shots": [
      32
@@ -1230,7 +1632,7 @@
     ]
    },
    {
-    "id": "f15",
+    "id": "f33",
     "label": "A lesson in the courtyard",
     "shots": [
      33
@@ -1264,7 +1666,40 @@
     ]
    },
    {
-    "id": "f16",
+    "id": "f34",
+    "label": "A hundred classes a day",
+    "shots": [
+     34
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "about a hundred places of teaching each day",
+       "view": "Static high view looking down",
+       "subject": "EXACTLY FOUR separate circles of seated Indian monks with shaved heads in plain dark red robes, each circle around ONE seated teacher, with wide empty space between circles",
+       "condition": "Clean whole robes, neat brick paving",
+       "place": "On ONE very large brick-paved courtyard between two-storey red brick buildings, ancient eastern India",
+       "motion": "White cloud shadow slides slowly over the four circles the whole time while everyone stays seated",
+       "light": "Bright clear Indian morning, sun from the left",
+       "keep_out": [
+        "fifth circle",
+        "desks",
+        "chairs",
+        "modern clothes",
+        "letters",
+        "other people"
+       ],
+       "line_id": "505c3e4b2e"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static high view looking down. EXACTLY FOUR separate circles of seated Indian monks with shaved heads in plain dark red robes, each circle around ONE seated teacher, with wide empty space between circles. Clean whole robes, neat brick paving. On ONE very large brick-paved courtyard between two-storey red brick buildings, ancient eastern India. White cloud shadow slides slowly over the four circles the whole time while everyone stays seated. Bright clear Indian morning, sun from the left. There is no fifth circle, no desks, no chairs, no modern clothes, no letters, no other people anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered surfaces: no inscriptions, signs or banners. Photorealistic, cinematic historical reconstruction, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f35",
     "label": "Meeting the master",
     "shots": [
      35
@@ -1297,7 +1732,71 @@
     ]
    },
    {
-    "id": "f17",
+    "id": "f36",
+    "label": "The dream",
+    "shots": [
+     36
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "he dreamed a student would come from China, and held on",
+       "view": "Very slow push-in from the side",
+       "subject": "ONE very old thin Indian monk with white eyebrows in a dark red robe, lying on his back on ONE thin mat, eyes open",
+       "condition": "Clean simple room, whole robe",
+       "place": "In a quiet plain ancient Indian room with thick plastered walls, ONE small window",
+       "motion": "Moonlight grows slowly brighter on the wall above him the whole time while the old monk lies still",
+       "light": "Dark room, soft pale moonlight from the window on the right",
+       "keep_out": [
+        "second person",
+        "ghost figures",
+        "modern bed",
+        "electric lamp",
+        "other people"
+       ],
+       "line_id": "722eb08653"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Very slow push-in from the side. ONE very old thin Indian monk with white eyebrows in a dark red robe, lying on his back on ONE thin mat, eyes open. Clean simple room, whole robe. In a quiet plain ancient Indian room with thick plastered walls, ONE small window. Moonlight grows slowly brighter on the wall above him the whole time while the old monk lies still. Dark room, soft pale moonlight from the window on the right. There is no second person, no ghost figures, no modern bed, no electric lamp, no other people anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered surfaces: no inscriptions, signs or banners. Photorealistic, cinematic historical reconstruction, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f37",
+    "label": "Debate, not rote",
+    "shots": [
+     37
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "learning here meant open debate, not learning by heart",
+       "view": "Static level side view",
+       "subject": "TWO young Indian monks with shaved heads in plain dark red robes, standing face to face two steps apart, the left one with one open hand raised",
+       "condition": "Clean whole robes, healthy faces",
+       "place": "In a square brick-paved courtyard with a pillared veranda, ancient eastern India",
+       "motion": "The left monk lowers his raised hand slowly while the right one slowly nods, both stay in their places the whole time",
+       "light": "Bright clear Indian morning, sun from the left",
+       "keep_out": [
+        "third person",
+        "books",
+        "weapons",
+        "modern clothes",
+        "letters"
+       ],
+       "line_id": "6d0d46cd9e"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level side view. TWO young Indian monks with shaved heads in plain dark red robes, standing face to face two steps apart, the left one with one open hand raised. Clean whole robes, healthy faces. In a square brick-paved courtyard with a pillared veranda, ancient eastern India. The left monk lowers his raised hand slowly while the right one slowly nods, both stay in their places the whole time. Bright clear Indian morning, sun from the left. There is no third person, no books, no weapons, no modern clothes, no letters anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered surfaces: no inscriptions, signs or banners. Photorealistic, cinematic historical reconstruction, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f38",
     "label": "A huge crowd",
     "shots": [
      38
@@ -1329,7 +1828,71 @@
     ]
    },
    {
-    "id": "f18",
+    "id": "f39",
+    "label": "The rooms do not fit",
+    "shots": [
+     39
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "the rooms found cannot hold ten thousand",
+       "view": "Slow forward glide above the walls",
+       "subject": "ONE long straight row of small roofless square red brick cells, all the same size and empty",
+       "condition": "Old, worn, clean and dry",
+       "place": "In the excavated ruins at Nalanda in eastern India, short green grass around",
+       "motion": "The view glides slowly along the row of cells at constant speed the whole time while the walls stay still",
+       "light": "Bright clear Indian morning, sun from the left",
+       "keep_out": [
+        "people",
+        "roofs",
+        "signs",
+        "fences",
+        "modern buildings"
+       ],
+       "line_id": "a1b49ecbad"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow forward glide above the walls. ONE long straight row of small roofless square red brick cells, all the same size and empty. Old, worn, clean and dry. In the excavated ruins at Nalanda in eastern India, short green grass around. The view glides slowly along the row of cells at constant speed the whole time while the walls stay still. Bright clear Indian morning, sun from the left. There is no people, no roofs, no signs, no fences, no modern buildings anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered surfaces: no inscriptions, signs or banners. Photorealistic, cinematic historical reconstruction, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f40",
+    "label": "Food for three thousand",
+    "shots": [
+     40
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "food for three thousand every day, without fees",
+       "view": "Very slow push-in from slightly above",
+       "subject": "ONE huge heap of steaming white rice on ONE clean cream cloth, with TWO large plain brass pots beside it",
+       "condition": "Fresh, clean, whole pots",
+       "place": "On the brick floor of an ancient Indian kitchen yard, brick wall behind",
+       "motion": "Soft steam rises slowly from the rice the whole time while the heap and pots stay still",
+       "light": "Bright clear Indian morning, sun from the left",
+       "keep_out": [
+        "people",
+        "hands",
+        "steel vessels",
+        "gas stove",
+        "letters"
+       ],
+       "line_id": "98b4566714"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Very slow push-in from slightly above. ONE huge heap of steaming white rice on ONE clean cream cloth, with TWO large plain brass pots beside it. Fresh, clean, whole pots. On the brick floor of an ancient Indian kitchen yard, brick wall behind. Soft steam rises slowly from the rice the whole time while the heap and pots stay still. Bright clear Indian morning, sun from the left. There is no people, no hands, no steel vessels, no gas stove, no letters anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered surfaces: no inscriptions, signs or banners. Photorealistic, cinematic historical reconstruction, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f41",
     "label": "Carts of rice",
     "shots": [
      41
@@ -1363,7 +1926,135 @@
     ]
    },
    {
-    "id": "f19",
+    "id": "f42",
+    "label": "Two hundred villages",
+    "shots": [
+     42
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "a hundred villages, later over two hundred",
+       "view": "Slow forward glide high above the ground",
+       "subject": "EXACTLY FIVE small villages of mud houses with thatched roofs, far apart from each other",
+       "condition": "Neat, whole, well kept",
+       "place": "On a wide flat green plain of rice fields in ancient eastern India",
+       "motion": "The view glides slowly forward above the fields at constant speed the whole time while the villages stay still",
+       "light": "Clear early morning, low sun from the right",
+       "keep_out": [
+        "modern roads",
+        "vehicles",
+        "wires",
+        "animals close up",
+        "people close up"
+       ],
+       "line_id": "fd9898cd8b"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow forward glide high above the ground. EXACTLY FIVE small villages of mud houses with thatched roofs, far apart from each other. Neat, whole, well kept. On a wide flat green plain of rice fields in ancient eastern India. The view glides slowly forward above the fields at constant speed the whole time while the villages stay still. Clear early morning, low sun from the right. There is no modern roads, no vehicles, no wires, no animals close up, no people close up anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered surfaces: no inscriptions, signs or banners. Photorealistic, cinematic historical reconstruction, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f43",
+    "label": "Families take turns",
+    "shots": [
+     43
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "two hundred families brought supplies in turn",
+       "view": "Static level side view",
+       "subject": "ONE wooden bullock cart with TWO white oxen, loaded with plain sacks and clay pots, and ONE Indian farmer in a white waistcloth standing beside it",
+       "condition": "Old but whole cart, healthy oxen",
+       "place": "In front of ONE tall open red brick gateway with cream plaster in ancient eastern India, dry earth ground",
+       "motion": "The farmer stays standing beside the oxen the whole time while the oxen slowly swing their tails",
+       "light": "Bright clear Indian morning, sun from the left",
+       "keep_out": [
+        "second cart",
+        "second person",
+        "modern clothes",
+        "letters",
+        "other animals"
+       ],
+       "line_id": "7fb235ddd7"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level side view. ONE wooden bullock cart with TWO white oxen, loaded with plain sacks and clay pots, and ONE Indian farmer in a white waistcloth standing beside it. Old but whole cart, healthy oxen. In front of ONE tall open red brick gateway with cream plaster in ancient eastern India, dry earth ground. The farmer stays standing beside the oxen the whole time while the oxen slowly swing their tails. Bright clear Indian morning, sun from the left. There is no second cart, no second person, no modern clothes, no letters, no other animals anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered surfaces: no inscriptions, signs or banners. Photorealistic, cinematic historical reconstruction, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f44",
+    "label": "Gold is spent once",
+    "shots": [
+     44
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "gold runs out; a village gives a harvest every year",
+       "view": "Very slow push-in from slightly above",
+       "subject": "ONE large heap of golden unhusked rice grain beside ONE small open wooden box with a thin layer of plain gold coins",
+       "condition": "Clean, dry, whole",
+       "place": "On a clean cloth on a brick floor in ancient eastern India",
+       "motion": "Grain slides softly down the front of the heap, touching it all the way, the whole time while the box stays still",
+       "light": "Late afternoon, soft low sun from the right",
+       "keep_out": [
+        "people",
+        "hands",
+        "letters on coins",
+        "paper money",
+        "second box"
+       ],
+       "line_id": "9398744132"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Very slow push-in from slightly above. ONE large heap of golden unhusked rice grain beside ONE small open wooden box with a thin layer of plain gold coins. Clean, dry, whole. On a clean cloth on a brick floor in ancient eastern India. Grain slides softly down the front of the heap, touching it all the way, the whole time while the box stays still. Late afternoon, soft low sun from the right. There is no people, no hands, no letters on coins, no paper money, no second box anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered surfaces: no inscriptions, signs or banners. Photorealistic, cinematic historical reconstruction, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f45",
+    "label": "As far as Sumatra",
+    "shots": [
+     45
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "its name had crossed the sea to Sumatra",
+       "view": "Static level side view",
+       "subject": "ONE old wooden sailing ship with TWO plain cream sails, facing right",
+       "condition": "Whole, well kept, plain wood",
+       "place": "On a calm open blue sea, ONE thin green tropical coast far away",
+       "motion": "The ship sails slowly from the left towards the right at constant speed the whole time while the coast stays still",
+       "light": "Late afternoon, soft low sun from the right",
+       "keep_out": [
+        "second ship",
+        "people close up",
+        "flags",
+        "bridge",
+        "engine smoke"
+       ],
+       "line_id": "6782ced910"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level side view. ONE old wooden sailing ship with TWO plain cream sails, facing right. Whole, well kept, plain wood. On a calm open blue sea, ONE thin green tropical coast far away. The ship sails slowly from the left towards the right at constant speed the whole time while the coast stays still. Late afternoon, soft low sun from the right. There is no second ship, no people close up, no flags, no bridge, no engine smoke anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered surfaces: no inscriptions, signs or banners. Photorealistic, cinematic historical reconstruction, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f46",
     "label": "The copperplate",
     "shots": [
      46
@@ -1396,7 +2087,39 @@
     ]
    },
    {
-    "id": "f20",
+    "id": "f47",
+    "label": "A foreign hostel",
+    "shots": [
+     47
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "like a foreign government building a hostel abroad today",
+       "view": "Static wide level view",
+       "subject": "ONE square two-storey red brick monastery under construction, its lower storey finished, with ONE neat bamboo scaffold along its front and FOUR Indian masons standing on the ground, seen from behind",
+       "condition": "New, unfinished, neat clean edges",
+       "place": "On flat ground in ancient eastern India, green trees far behind",
+       "motion": "The four masons stay standing looking up at the building the whole time while light clouds drift slowly behind it",
+       "light": "Bright clear Indian morning, sun from the left",
+       "keep_out": [
+        "fifth person",
+        "machines",
+        "helmets",
+        "cement",
+        "letters"
+       ],
+       "line_id": "c02b3d67ed"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static wide level view. ONE square two-storey red brick monastery under construction, its lower storey finished, with ONE neat bamboo scaffold along its front and FOUR Indian masons standing on the ground, seen from behind. New, unfinished, neat clean edges. On flat ground in ancient eastern India, green trees far behind. The four masons stay standing looking up at the building the whole time while light clouds drift slowly behind it. Bright clear Indian morning, sun from the left. There is no fifth person, no machines, no helmets, no cement, no letters anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered surfaces: no inscriptions, signs or banners. Photorealistic, cinematic historical reconstruction, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f48",
     "label": "A worn old wall",
     "shots": [
      48
@@ -1428,7 +2151,7 @@
     ]
    },
    {
-    "id": "f21",
+    "id": "f49",
     "label": "Built on top",
     "shots": [
      49
@@ -1460,7 +2183,39 @@
     ]
    },
    {
-    "id": "f22",
+    "id": "f50",
+    "label": "Enlarged seven times",
+    "shots": [
+     50
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "Temple 3 was enlarged seven times",
+       "view": "Slow forward glide from low ground",
+       "subject": "ONE tall stepped red brick temple ruin with ONE wide flight of brick stairs up its front",
+       "condition": "Old, worn but clean and solid",
+       "place": "On a neat green lawn at Nalanda in eastern India, open sky",
+       "motion": "The view glides slowly towards the stairs while the ruin stays completely still the whole time",
+       "light": "Clear morning, sun from the left",
+       "keep_out": [
+        "people",
+        "signs",
+        "fences",
+        "domes",
+        "modern buildings"
+       ],
+       "line_id": "1abfc2535f"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow forward glide from low ground. ONE tall stepped red brick temple ruin with ONE wide flight of brick stairs up its front. Old, worn but clean and solid. On a neat green lawn at Nalanda in eastern India, open sky. The view glides slowly towards the stairs while the ruin stays completely still the whole time. Clear morning, sun from the left. There is no people, no signs, no fences, no domes, no modern buildings anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered surfaces: no inscriptions, signs or banners. Photorealistic, cinematic historical reconstruction, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f51",
     "label": "Onion of brick",
     "shots": [
      51
@@ -1492,7 +2247,71 @@
     ]
    },
    {
-    "id": "f23",
+    "id": "f52",
+    "label": "Rebuilt every time",
+    "shots": [
+     52
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "it lasted because it was rebuilt each time",
+       "view": "Static level side view",
+       "subject": "ONE long brick wall, its left half old dark weathered brick and its right half bright new red brick, with TWO Indian masons standing at the join, seen from behind",
+       "condition": "The old half worn but solid, the new half clean and neat",
+       "place": "In an open yard in ancient eastern India, plain sky behind",
+       "motion": "The two masons stay standing with one hand each on the wall the whole time while sunlight slowly spreads along the new half",
+       "light": "Bright clear Indian morning, sun from the left",
+       "keep_out": [
+        "third person",
+        "machines",
+        "rubble",
+        "cement mixer",
+        "letters"
+       ],
+       "line_id": "6a5d950381"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level side view. ONE long brick wall, its left half old dark weathered brick and its right half bright new red brick, with TWO Indian masons standing at the join, seen from behind. The old half worn but solid, the new half clean and neat. In an open yard in ancient eastern India, plain sky behind. The two masons stay standing with one hand each on the wall the whole time while sunlight slowly spreads along the new half. Bright clear Indian morning, sun from the left. There is no third person, no machines, no rubble, no cement mixer, no letters anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered surfaces: no inscriptions, signs or banners. Photorealistic, cinematic historical reconstruction, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f53",
+    "label": "What could not be rebuilt",
+    "shots": [
+     53
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "one thing could not be made again",
+       "view": "Very slow push-in at eye level",
+       "subject": "ONE dark wooden shelf holding EXACTLY EIGHT tied bundles of long narrow palm-leaf manuscripts",
+       "condition": "Old but whole, dry and tidy",
+       "place": "In a dim ancient Indian room with a thick plastered wall",
+       "motion": "The view glides slowly towards the bundles, which stay completely still the whole time while dust floats in the light",
+       "light": "Dim room, one thin beam of daylight from the right",
+       "keep_out": [
+        "people",
+        "printed books",
+        "paper covers",
+        "letters",
+        "flames"
+       ],
+       "line_id": "ff9706c2d3"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Very slow push-in at eye level. ONE dark wooden shelf holding EXACTLY EIGHT tied bundles of long narrow palm-leaf manuscripts. Old but whole, dry and tidy. In a dim ancient Indian room with a thick plastered wall. The view glides slowly towards the bundles, which stay completely still the whole time while dust floats in the light. Dim room, one thin beam of daylight from the right. There is no people, no printed books, no paper covers, no letters, no flames anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered surfaces: no inscriptions, signs or banners. Photorealistic, cinematic historical reconstruction, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f54",
     "label": "Three library buildings",
     "shots": [
      54
@@ -1525,7 +2344,71 @@
     ]
    },
    {
-    "id": "f24",
+    "id": "f55",
+    "label": "Nine storeys, says legend",
+    "shots": [
+     55
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "one is said to have been nine storeys high; experts doubt it",
+       "view": "Static view looking up from the ground",
+       "subject": "ONE very tall square tapering brick building with NINE rows of small dark windows",
+       "condition": "Finished, whole, faint in the mist",
+       "place": "Rising out of thick white morning mist on flat ground in ancient eastern India",
+       "motion": "The white mist drifts slowly across the upper storeys the whole time while the building stays still",
+       "light": "Pale misty dawn, soft light from the left",
+       "keep_out": [
+        "people",
+        "domes",
+        "second tower",
+        "modern windows",
+        "letters"
+       ],
+       "line_id": "24e7aa8f0b"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static view looking up from the ground. ONE very tall square tapering brick building with NINE rows of small dark windows. Finished, whole, faint in the mist. Rising out of thick white morning mist on flat ground in ancient eastern India. The white mist drifts slowly across the upper storeys the whole time while the building stays still. Pale misty dawn, soft light from the left. There is no people, no domes, no second tower, no modern windows, no letters anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered surfaces: no inscriptions, signs or banners. Photorealistic, cinematic historical reconstruction, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f56",
+    "label": "No one knows where",
+    "shots": [
+     56
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "where the library stood is still not known",
+       "view": "Slow forward glide low over the grass",
+       "subject": "ONE wide empty green lawn between TWO long low rows of red brick ruins",
+       "condition": "Neat, clean, quiet and empty",
+       "place": "At Nalanda in eastern India, trees along the far edge",
+       "motion": "The view glides slowly forward over the empty grass the whole time while the ruins stay still",
+       "light": "Late afternoon, soft low sun from the right",
+       "keep_out": [
+        "people",
+        "buildings on the lawn",
+        "signs",
+        "animals",
+        "benches"
+       ],
+       "line_id": "907b596c7b"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow forward glide low over the grass. ONE wide empty green lawn between TWO long low rows of red brick ruins. Neat, clean, quiet and empty. At Nalanda in eastern India, trees along the far edge. The view glides slowly forward over the empty grass the whole time while the ruins stay still. Late afternoon, soft low sun from the right. There is no people, no buildings on the lawn, no signs, no animals, no benches anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered surfaces: no inscriptions, signs or banners. Photorealistic, cinematic historical reconstruction, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f57",
     "label": "Copying a book",
     "shots": [
      57
@@ -1560,7 +2443,7 @@
     ]
    },
    {
-    "id": "f25",
+    "id": "f58",
     "label": "Twenty horses of books",
     "shots": [
      58
@@ -1592,7 +2475,39 @@
     ]
    },
    {
-    "id": "f26",
+    "id": "f59",
+    "label": "It survives abroad",
+    "shots": [
+     59
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "part of what was lost is still read in Chinese and Tibetan",
+       "view": "Slow forward glide at eye level",
+       "subject": "TWO tall dark wooden shelves filled with neat cloth-wrapped manuscripts, with ONE empty aisle between them",
+       "condition": "Old, well kept, clean and whole",
+       "place": "In the quiet library of a Himalayan Buddhist monastery with plain wooden beams and brick floor",
+       "motion": "The view glides slowly forward along the aisle at constant speed the whole time while the manuscripts stay still",
+       "light": "Warm lamp light, soft white daylight from ahead",
+       "keep_out": [
+        "people",
+        "letters",
+        "printed books",
+        "electric signs",
+        "flames"
+       ],
+       "line_id": "f6416eb697"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow forward glide at eye level. TWO tall dark wooden shelves filled with neat cloth-wrapped manuscripts, with ONE empty aisle between them. Old, well kept, clean and whole. In the quiet library of a Himalayan Buddhist monastery with plain wooden beams and brick floor. The view glides slowly forward along the aisle at constant speed the whole time while the manuscripts stay still. Warm lamp light, soft white daylight from ahead. There is no people, no letters, no printed books, no electric signs, no flames anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered surfaces: no inscriptions, signs or banners. Photorealistic, cinematic historical reconstruction, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f60",
     "label": "Smoke over the campus",
     "shots": [
      60
@@ -1624,7 +2539,7 @@
     ]
    },
    {
-    "id": "f27",
+    "id": "f61",
     "label": "The ash layer",
     "shots": [
      61
@@ -1656,7 +2571,71 @@
     ]
    },
    {
-    "id": "f28",
+    "id": "f62",
+    "label": "Perhaps another place",
+    "shots": [
+     62
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "read closely, the account fits nearby Odantapuri better",
+       "view": "Very slow push-in from slightly above",
+       "subject": "ONE closed old handwritten book with a plain brown leather cover beside ONE small lit clay oil lamp",
+       "condition": "Old, worn but whole",
+       "place": "On ONE plain wooden table in a dark quiet room",
+       "motion": "The small flame flickers gently the whole time while the closed book stays completely still",
+       "light": "Dark room, warm glow from the lamp on the right",
+       "keep_out": [
+        "people",
+        "hands",
+        "letters on the cover",
+        "second book",
+        "modern lamp"
+       ],
+       "line_id": "a744022620"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Very slow push-in from slightly above. ONE closed old handwritten book with a plain brown leather cover beside ONE small lit clay oil lamp. Old, worn but whole. On ONE plain wooden table in a dark quiet room. The small flame flickers gently the whole time while the closed book stays completely still. Dark room, warm glow from the lamp on the right. There is no people, no hands, no letters on the cover, no second book, no modern lamp anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered surfaces: no inscriptions, signs or banners. Photorealistic, cinematic historical reconstruction, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f63",
+    "label": "Still debated",
+    "shots": [
+     63
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "historians accept the attack and argue the details",
+       "view": "Slow forward glide low over the ground",
+       "subject": "ONE brick courtyard floor covered with broken red bricks and a thin layer of grey ash",
+       "condition": "Broken, dry, old and cold",
+       "place": "Between low damaged red brick walls in eastern India, no roof",
+       "motion": "Thin grey ash dust drifts slowly along the floor from the left to the right the whole time while the bricks stay still",
+       "light": "Dull grey daylight",
+       "keep_out": [
+        "people",
+        "flames",
+        "bodies",
+        "weapons",
+        "modern objects"
+       ],
+       "line_id": "157476283f"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow forward glide low over the ground. ONE brick courtyard floor covered with broken red bricks and a thin layer of grey ash. Broken, dry, old and cold. Between low damaged red brick walls in eastern India, no roof. Thin grey ash dust drifts slowly along the floor from the left to the right the whole time while the bricks stay still. Dull grey daylight. There is no people, no flames, no bodies, no weapons, no modern objects anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered surfaces: no inscriptions, signs or banners. Photorealistic, cinematic historical reconstruction, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f64",
     "label": "The witness",
     "shots": [
      64
@@ -1688,7 +2667,7 @@
     ]
    },
    {
-    "id": "f29",
+    "id": "f65",
     "label": "The last class",
     "shots": [
      65
@@ -1720,7 +2699,39 @@
     ]
    },
    {
-    "id": "f30",
+    "id": "f66",
+    "label": "Class went on",
+    "shots": [
+     66
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "roof, books and money gone; the class went on",
+       "view": "Very slow push-in at eye level",
+       "subject": "ONE very old Indian monk in a worn dark red robe seated on ONE low brick platform, with ONE single palm leaf resting on his knees",
+       "condition": "Worn whole robe, broken upper walls around",
+       "place": "In a roofless damaged brick courtyard in eastern India, small weeds along the wall",
+       "motion": "ONE soft beam of sunlight widens slowly over the seated teacher the whole time while he stays still",
+       "light": "Morning sun through the open roof from the left",
+       "keep_out": [
+        "second person",
+        "fire",
+        "books",
+        "modern objects",
+        "other people"
+       ],
+       "line_id": "a414e6e889"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Very slow push-in at eye level. ONE very old Indian monk in a worn dark red robe seated on ONE low brick platform, with ONE single palm leaf resting on his knees. Worn whole robe, broken upper walls around. In a roofless damaged brick courtyard in eastern India, small weeds along the wall. ONE soft beam of sunlight widens slowly over the seated teacher the whole time while he stays still. Morning sun through the open roof from the left. There is no second person, no fire, no books, no modern objects, no other people anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered surfaces: no inscriptions, signs or banners. Photorealistic, cinematic historical reconstruction, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f67",
     "label": "Grass over the bricks",
     "shots": [
      67
@@ -1752,7 +2763,114 @@
     ]
    },
    {
-    "id": "f31",
+    "id": "f68",
+    "label": "Buchanan walks past",
+    "shots": [
+     68
+    ],
+    "hook": false,
+    "secs": 16,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "about 1811 Buchanan saw the mounds and statues",
+       "view": "Static level view from behind",
+       "subject": "ONE surveyor in a plain dark long coat and a tall black hat, seen from behind, face not visible, standing still",
+       "condition": "Clean whole early nineteenth century clothes",
+       "place": "On top of ONE large grassy mound on a flat green plain in eastern India",
+       "motion": "The long grass sways gently around his boots the whole time while he stays standing in his place",
+       "light": "Late afternoon, soft low sun from the right",
+       "keep_out": [
+        "second person",
+        "modern clothes",
+        "vehicles",
+        "flags",
+        "animals",
+        "other people"
+       ],
+       "line_id": "dd53dee1cb"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level view from behind. ONE surveyor in a plain dark long coat and a tall black hat, seen from behind, face not visible, standing still. Clean whole early nineteenth century clothes. On top of ONE large grassy mound on a flat green plain in eastern India. The long grass sways gently around his boots the whole time while he stays standing in his place. Late afternoon, soft low sun from the right. There is no second person, no modern clothes, no vehicles, no flags, no animals, no other people anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered surfaces: no inscriptions, signs or banners. Photorealistic, cinematic historical reconstruction, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "brief": {
+       "says": "he never knew he stood on Nalanda",
+       "view": "Static level cutaway view from the side",
+       "subject": "ONE grassy mound cut straight open from the side, showing ONE long red brick wall with ONE doorway buried in brown soil inside it",
+       "condition": "Old, whole brickwork, dry soil",
+       "place": "On a flat plain in eastern India, open sky above",
+       "motion": "Soft light grows slowly over the buried brick wall the whole time while the mound stays still",
+       "light": "Late afternoon, soft low sun from the right",
+       "keep_out": [
+        "people",
+        "skeletons",
+        "treasure",
+        "second wall",
+        "letters"
+       ],
+       "line_id": "dd53dee1cb"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level cutaway view from the side. ONE grassy mound cut straight open from the side, showing ONE long red brick wall with ONE doorway buried in brown soil inside it. Old, whole brickwork, dry soil. On a flat plain in eastern India, open sky above. Soft light grows slowly over the buried brick wall the whole time while the mound stays still. Late afternoon, soft low sun from the right. There is no people, no skeletons, no treasure, no second wall, no letters anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered surfaces: no inscriptions, signs or banners. Photorealistic, cinematic historical reconstruction, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f69",
+    "label": "Cunningham's clue",
+    "shots": [
+     69
+    ],
+    "hook": false,
+    "secs": 16,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "in 1861 Cunningham came with Xuanzang's book",
+       "view": "Very slow push-in from slightly above",
+       "subject": "ONE plain round brass compass beside ONE closed old brown book",
+       "condition": "Old, polished, whole, blank compass face",
+       "place": "On ONE wooden camp table in the open, grassy mounds soft in the background, eastern India",
+       "motion": "The thin compass needle turns slowly to the right and stays there in the last second while the book stays still",
+       "light": "Bright clear Indian morning, sun from the left",
+       "keep_out": [
+        "people",
+        "hands",
+        "letters",
+        "numbers",
+        "map"
+       ],
+       "line_id": "2b7a3f9988"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Very slow push-in from slightly above. ONE plain round brass compass beside ONE closed old brown book. Old, polished, whole, blank compass face. On ONE wooden camp table in the open, grassy mounds soft in the background, eastern India. The thin compass needle turns slowly to the right and stays there in the last second while the book stays still. Bright clear Indian morning, sun from the left. There is no people, no hands, no letters, no numbers, no map anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered surfaces: no inscriptions, signs or banners. Photorealistic, cinematic historical reconstruction, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "brief": {
+       "says": "distances and directions fitted these mounds",
+       "view": "Slow forward glide high above the ground",
+       "subject": "EXACTLY FIVE large grassy mounds in ONE straight row",
+       "condition": "Natural, dry, grass covered",
+       "place": "On a wide flat green plain in eastern India, no buildings",
+       "motion": "The view glides slowly along the straight row at constant speed the whole time while the mounds stay still",
+       "light": "Bright clear Indian morning, sun from the left",
+       "keep_out": [
+        "people",
+        "buildings",
+        "roads",
+        "vehicles",
+        "animals"
+       ],
+       "line_id": "2b7a3f9988"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow forward glide high above the ground. EXACTLY FIVE large grassy mounds in ONE straight row. Natural, dry, grass covered. On a wide flat green plain in eastern India, no buildings. The view glides slowly along the straight row at constant speed the whole time while the mounds stay still. Bright clear Indian morning, sun from the left. There is no people, no buildings, no roads, no vehicles, no animals anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered surfaces: no inscriptions, signs or banners. Photorealistic, cinematic historical reconstruction, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f70",
     "label": "Walls return",
     "shots": [
      70
@@ -1784,7 +2902,39 @@
     ]
    },
    {
-    "id": "f32",
+    "id": "f71",
+    "label": "Fifteen new students",
+    "shots": [
+     71
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "in 2014 the new Nalanda University began with fifteen students",
+       "view": "Static level view from behind",
+       "subject": "EXACTLY FIFTEEN young Indian college students in plain modern clothes with small backpacks, seen from behind, walking in FIVE rows of three",
+       "condition": "Clean modern clothes",
+       "place": "On ONE wide paved path leading to ONE new low red brick university building, green lawns in eastern India",
+       "motion": "All fifteen walk slowly away from us at the same constant speed the whole time, the building stays still",
+       "light": "Bright clear Indian morning, sun from the left",
+       "keep_out": [
+        "sixteenth student",
+        "signs",
+        "letters",
+        "vehicles",
+        "other people"
+       ],
+       "line_id": "e6ab5db17f"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level view from behind. EXACTLY FIFTEEN young Indian college students in plain modern clothes with small backpacks, seen from behind, walking in FIVE rows of three. Clean modern clothes. On ONE wide paved path leading to ONE new low red brick university building, green lawns in eastern India. All fifteen walk slowly away from us at the same constant speed the whole time, the building stays still. Bright clear Indian morning, sun from the left. There is no sixteenth student, no signs, no letters, no vehicles, no other people anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered surfaces: no inscriptions, signs or banners. Photorealistic, cinematic historical reconstruction, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f72",
     "label": "One empty cell",
     "shots": [
      72
@@ -1813,6 +2963,70 @@
        "line_id": "a8413d8981"
       },
       "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Very slow push-in at eye level. ONE small square roofless brick cell with ONE deep niche in its back wall, seen through its doorway. Old but whole, clean and dry. In a row of identical red brick cells in the ruins, short green grass outside. The view glides slowly towards the doorway while the bricks stay still the whole time and a soft patch of sunlight rests on the floor. Warm evening light, low sun from the right. There is no modern objects, no electric lights, no people, no animals, no signs, no trees inside the walls anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered surfaces: no inscriptions, signs or banners. Photorealistic, cinematic historical reconstruction, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f73",
+    "label": "Someone's lamp",
+    "shots": [
+     73
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "someone kept a book and lamp here, far from home",
+       "view": "Very slow push-in at eye level",
+       "subject": "ONE small lit clay lamp beside ONE tied bundle of palm leaves",
+       "condition": "Clean, whole, simple",
+       "place": "Inside ONE deep square niche in a thick red brick wall, ancient eastern India",
+       "motion": "The small flame flickers gently the whole time while the bundle stays still and the view glides slowly closer",
+       "light": "Dark evening, warm glow of the one lamp",
+       "keep_out": [
+        "people",
+        "electric light",
+        "printed books",
+        "second lamp",
+        "letters"
+       ],
+       "line_id": "28324e6fa4"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Very slow push-in at eye level. ONE small lit clay lamp beside ONE tied bundle of palm leaves. Clean, whole, simple. Inside ONE deep square niche in a thick red brick wall, ancient eastern India. The small flame flickers gently the whole time while the bundle stays still and the view glides slowly closer. Dark evening, warm glow of the one lamp. There is no people, no electric light, no printed books, no second lamp, no letters anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered surfaces: no inscriptions, signs or banners. Photorealistic, cinematic historical reconstruction, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f74",
+    "label": "Would we get in",
+    "shots": [
+     74
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "if he sat there today, would we get in",
+       "view": "Slow forward glide at eye level",
+       "subject": "ONE tall open red brick gateway with cream plaster with ONE empty low wooden seat beside it",
+       "condition": "Finished, clean, whole and quiet",
+       "place": "In ONE long high red brick wall in ancient eastern India, dry earth road in front",
+       "motion": "The view glides slowly towards the open gateway at constant speed the whole time while the seat and gateway stay still",
+       "light": "Late afternoon, soft low sun from the right",
+       "keep_out": [
+        "people",
+        "guards",
+        "letters",
+        "modern gate",
+        "animals"
+       ],
+       "line_id": "4e19e124af"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow forward glide at eye level. ONE tall open red brick gateway with cream plaster with ONE empty low wooden seat beside it. Finished, clean, whole and quiet. In ONE long high red brick wall in ancient eastern India, dry earth road in front. The view glides slowly towards the open gateway at constant speed the whole time while the seat and gateway stay still. Late afternoon, soft low sun from the right. There is no people, no guards, no letters, no modern gate, no animals anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered surfaces: no inscriptions, signs or banners. Photorealistic, cinematic historical reconstruction, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
      }
     ]
    }
