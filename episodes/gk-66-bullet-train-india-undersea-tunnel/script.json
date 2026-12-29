@@ -966,7 +966,26 @@
     "scenes": [
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean static cutaway of a high-speed track in four clear separate layers: ONE thick grey concrete base at the bottom, brand new with smooth flat faces, no cracks and no broken edges; ONE thin dark cushion layer on it; ONE flat pale concrete slab on top; two parallel steel rails fixed on the slab. Soft even light moves slowly across the layers. Nothing else moves, no people. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level cutaway view, close, from slightly above. ONE block of high-speed track in FOUR clear flat layers: ONE thick grey concrete base at the bottom, ONE thin dark cushion layer on it, ONE flat pale concrete slab on top, and two parallel steel rails fixed on the concrete slab with small steel clips. Brand new, every face smooth, flat and undamaged, every edge straight. The block stands alone on a plain pale floor with an empty soft grey background. A soft band of light moves slowly across the layers; the block stays completely still the whole time. Soft even daylight from the front. There is no cracks, no broken edges, no loose stones, no stains, no tools, no people, no train anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "brief": {
+       "says": "a solid concrete layer, a cushion and a slab carry the rails",
+       "view": "Static level cutaway view, close, from slightly above",
+       "subject": "ONE block of high-speed track in FOUR clear flat layers: ONE thick grey concrete base at the bottom, ONE thin dark cushion layer on it, ONE flat pale concrete slab on top, and two parallel steel rails fixed on the concrete slab with small steel clips",
+       "condition": "brand new, every face smooth, flat and undamaged, every edge straight",
+       "place": "the block stands alone on a plain pale floor with an empty soft grey background",
+       "motion": "a soft band of light moves slowly across the layers; the block stays completely still the whole time",
+       "light": "soft even daylight from the front",
+       "keep_out": [
+        "cracks",
+        "broken edges",
+        "loose stones",
+        "stains",
+        "tools",
+        "people",
+        "train"
+       ],
+       "line_id": "1bf794da33"
+      }
      },
      {
       "secs": 8,
@@ -1011,7 +1030,27 @@
     "scenes": [
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static view of a quiet small Japanese hillside village with traditional tiled roofs beside ONE round dark railway tunnel opening, calm grey morning, 1970s look. The tunnel opening and the track in front of it stay completely empty the whole time. Light mist drifts slowly over the roofs. No train, no lights in the tunnel, no smoke, no people. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static wide view from a hillside path. ONE small Japanese village of TEN wooden houses with dark tiled roofs, and beside it ONE round dark railway tunnel opening in a green hillside, facing us. 1970s village, old but whole and tidy; the tunnel opening is empty. One straight empty track, two steel rails on grey stones, leads out of the tunnel past the houses; wooded hills behind. Thin mist drifts slowly over the roofs; the tunnel opening and the track stay empty the whole time. Calm grey early morning, soft light. There is no train, no lights inside the tunnel, no smoke, no steam, no people, no cars, no second tunnel, no animals anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "brief": {
+       "says": "people near a quiet Japanese tunnel hear a bang but see no train",
+       "view": "Static wide view from a hillside path",
+       "subject": "ONE small Japanese village of TEN wooden houses with dark tiled roofs, and beside it ONE round dark railway tunnel opening in a green hillside, facing us",
+       "condition": "1970s village, old but whole and tidy; the tunnel opening is empty",
+       "place": "one straight empty track, two steel rails on grey stones, leads out of the tunnel past the houses; wooded hills behind",
+       "motion": "thin mist drifts slowly over the roofs; the tunnel opening and the track stay empty the whole time",
+       "light": "calm grey early morning, soft light",
+       "keep_out": [
+        "train",
+        "lights inside the tunnel",
+        "smoke",
+        "steam",
+        "people",
+        "cars",
+        "second tunnel",
+        "animals"
+       ],
+       "line_id": "d8af9be133"
+      }
      },
      {
       "secs": 8,
@@ -1069,7 +1108,26 @@
      },
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static exact side view of ONE long concrete tunnel hood wall filling the frame from the left edge to the right edge, with ONE row of identical square open windows. Behind the windows the plain white side of ONE very long train passes from left to right at constant speed and fills every window the whole time. A soft blue glow drifts gently out of the windows and fades upward. The concrete stays solid. No train nose in the frame, no people. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static exact side view at window height. ONE long pale concrete tunnel hood wall that fills the frame from the left edge to the right edge, with ONE straight row of TEN identical square openings; behind the openings the plain white side of ONE long train. Brand new hood, smooth clean concrete, undamaged. The wall stands on level grass, pale sky above it. The white train side moves from left to right behind the openings at constant speed and fills every opening the whole time, while a soft blue glow drifts gently out of the openings and fades upward; the wall stays still. Bright soft overcast daylight. There is no train nose, no train tail, no gaps between trains, no cracks, no people, no second tunnel, no smoke anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "brief": {
+       "says": "the squeezed air escapes little by little through the hood's windows",
+       "view": "Static exact side view at window height",
+       "subject": "ONE long pale concrete tunnel hood wall that fills the frame from the left edge to the right edge, with ONE straight row of TEN identical square openings; behind the openings the plain white side of ONE long train",
+       "condition": "brand new hood, smooth clean concrete, undamaged",
+       "place": "the wall stands on level grass, pale sky above it",
+       "motion": "the white train side moves from left to right behind the openings at constant speed and fills every opening the whole time, while a soft blue glow drifts gently out of the openings and fades upward; the wall stays still",
+       "light": "bright soft overcast daylight",
+       "keep_out": [
+        "train nose",
+        "train tail",
+        "gaps between trains",
+        "cracks",
+        "people",
+        "second tunnel",
+        "smoke"
+       ],
+       "line_id": "ce24610c46"
+      }
      }
     ],
     "secs": 21.7
@@ -1086,7 +1144,26 @@
     "scenes": [
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Front three-quarter view of ONE finished pale concrete tunnel hood at the foot of a green Maharashtra hill, a long concrete tube with ONE long row of many identical square open windows along its side. In front of it: two steel rails fixed directly on a smooth flat pale concrete slab bed, no loose stones and no wooden or separate sleepers. The view glides very slowly forward towards the subject; everything seen in the first frame stays in frame and nothing new enters. No train, no people. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Very slow push-in, three-quarter view from the front and one side. ONE long pale concrete tube, a tunnel hood, standing out from a hillside, with ONE long straight row of TWENTY identical square openings along the side we see. Brand new, smooth clean concrete, undamaged. At the foot of ONE green Maharashtra hill; in front of the tube lie two steel rails fixed on a smooth flat pale concrete slab bed, level and empty. Only the view moves forward very slowly; everything in the first frame stays in frame and still the whole time. Soft daylight after rain, pale cloudy sky. There is no train, no loose stones, no wooden sleepers, no cracks, no stains, no second tunnel, no people anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "brief": {
+       "says": "a 30-45 metre hood with a long row of windows stands at the tunnel",
+       "view": "Very slow push-in, three-quarter view from the front and one side",
+       "subject": "ONE long pale concrete tube, a tunnel hood, standing out from a hillside, with ONE long straight row of TWENTY identical square openings along the side we see",
+       "condition": "brand new, smooth clean concrete, undamaged",
+       "place": "at the foot of ONE green Maharashtra hill; in front of the tube lie two steel rails fixed on a smooth flat pale concrete slab bed, level and empty",
+       "motion": "only the view moves forward very slowly; everything in the first frame stays in frame and still the whole time",
+       "light": "soft daylight after rain, pale cloudy sky",
+       "keep_out": [
+        "train",
+        "loose stones",
+        "wooden sleepers",
+        "cracks",
+        "stains",
+        "second tunnel",
+        "people"
+       ],
+       "line_id": "23a89eb5ba"
+      }
      },
      {
       "secs": 8,
@@ -1110,11 +1187,50 @@
     "scenes": [
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. ONE finished clean new concrete railway tunnel mouth in a green Western Ghats hillside after rain. In front of it: two steel rails fixed directly on a smooth flat pale concrete slab bed, no loose stones and no wooden or separate sleepers. The view glides very slowly forward towards the subject; everything seen in the first frame stays in frame and nothing new enters. No train, no people. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Very slow push-in, straight view from the front. ONE round concrete tunnel mouth with a smooth plain concrete face, dark and empty inside, facing us. Brand new and finished, clean pale concrete, undamaged. Set in ONE green Western Ghats hillside; in front lie two steel rails fixed on a smooth flat pale concrete slab bed, straight, level and empty. Only the view moves forward very slowly; everything in the first frame stays in frame and still the whole time. Fresh light after rain, thin mist on the hilltop. There is no train, no loose stones, no wooden sleepers, no cracks, no stains, no fallen rocks, no second tunnel, no people anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "brief": {
+       "says": "four of the eight mountain tunnels are finished",
+       "view": "Very slow push-in, straight view from the front",
+       "subject": "ONE round concrete tunnel mouth with a smooth plain concrete face, dark and empty inside, facing us",
+       "condition": "brand new and finished, clean pale concrete, undamaged",
+       "place": "set in ONE green Western Ghats hillside; in front lie two steel rails fixed on a smooth flat pale concrete slab bed, straight, level and empty",
+       "motion": "only the view moves forward very slowly; everything in the first frame stays in frame and still the whole time",
+       "light": "fresh light after rain, thin mist on the hilltop",
+       "keep_out": [
+        "train",
+        "loose stones",
+        "wooden sleepers",
+        "cracks",
+        "stains",
+        "fallen rocks",
+        "second tunnel",
+        "people"
+       ],
+       "line_id": "bd95693083"
+      }
      },
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static wide view across a very broad tidal creek near Mumbai: open still water from edge to edge, low green mangroves along the far shore, grey evening sky. Small ripples move slowly on the water. Only water, mangroves and sky in the frame. No bridge, no train, no boats, no buildings, no people. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static wide view from the shore. ONE very broad tidal creek, open grey-green water from the left edge to the right edge, with ONE low line of green mangroves along the far shore. Calm water, natural and empty. A little wet dark mud and ONE low mangrove bush at the near shore; only sky above the far shore. Small ripples move slowly towards us; the shore, the mangroves and the horizon stay still the whole time. Grey evening, soft light through even cloud. There is no bridge, no train, no boats, no buildings, no pillars, no people, no birds anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "brief": {
+       "says": "near Mumbai it is water that blocks the way",
+       "view": "Static wide view from the shore",
+       "subject": "ONE very broad tidal creek, open grey-green water from the left edge to the right edge, with ONE low line of green mangroves along the far shore",
+       "condition": "calm water, natural and empty",
+       "place": "a little wet dark mud and ONE low mangrove bush at the near shore; only sky above the far shore",
+       "motion": "small ripples move slowly towards us; the shore, the mangroves and the horizon stay still the whole time",
+       "light": "grey evening, soft light through even cloud",
+       "keep_out": [
+        "bridge",
+        "train",
+        "boats",
+        "buildings",
+        "pillars",
+        "people",
+        "birds"
+       ],
+       "line_id": "4b089bcec1"
+      }
      }
     ],
     "secs": 11.5
@@ -1139,7 +1255,27 @@
      },
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean static cutaway of a wide creek: calm water across the top and a thick solid layered seabed below it. Deep in the seabed is ONE single large round concrete tunnel seen exactly from the front, as ONE plain grey ring with a dark empty inside. Soft light ripples through the water; the ground and the ring stay still. No second tunnel, no track, no train, no people. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static flat cutaway view, exactly from the front. ONE large round tunnel seen end-on, as ONE plain grey concrete ring with an empty dark inside, deep in the ground at the centre of the frame. Brand new smooth ring, whole and undamaged. The ring sits in thick solid layers of brown and grey seabed; calm grey-green sea water fills the top quarter of the frame. Soft light ripples through the water; the ground and the ring stay completely still the whole time. Soft daylight from above through the water. There is no second tunnel, no long side tunnel, no track, no train, no boats, no bridge, no cracks, no people anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "brief": {
+       "says": "India's first rail tunnel under the sea, one single tunnel",
+       "view": "Static flat cutaway view, exactly from the front",
+       "subject": "ONE large round tunnel seen end-on, as ONE plain grey concrete ring with an empty dark inside, deep in the ground at the centre of the frame",
+       "condition": "brand new smooth ring, whole and undamaged",
+       "place": "the ring sits in thick solid layers of brown and grey seabed; calm grey-green sea water fills the top quarter of the frame",
+       "motion": "soft light ripples through the water; the ground and the ring stay completely still the whole time",
+       "light": "soft daylight from above through the water",
+       "keep_out": [
+        "second tunnel",
+        "long side tunnel",
+        "track",
+        "train",
+        "boats",
+        "bridge",
+        "cracks",
+        "people"
+       ],
+       "line_id": "95a20b3806"
+      }
      }
     ],
     "secs": 20.1
@@ -1255,7 +1391,27 @@
      },
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow steady forward glide along the empty deck of ONE new elevated viaduct with ONE continuous low pale concrete wall along each side. On the deck are two straight parallel tracks, each with two steel rails fixed directly on a smooth flat pale concrete slab bed, no loose stones and no wooden or separate sleepers. Clear sky, no train, no people. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow forward glide along the centre, at standing height. ONE straight empty viaduct deck with ONE continuous low pale concrete wall along each edge and TWO straight parallel tracks between the walls, each of two steel rails fixed on a smooth flat pale concrete slab bed. Brand new, clean smooth concrete, undamaged. The deck runs straight to the horizon, high above green farmland, open sky ahead. Only the view moves forward at slow constant speed the whole time; the deck, walls and tracks stay straight and still. Clear morning, low sun from the left. There is no train, no loose stones, no wooden sleepers, no cracks, no stains, no people, no animals, no second viaduct anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "brief": {
+       "says": "two-metre walls run along both edges of the bridge",
+       "view": "Slow forward glide along the centre, at standing height",
+       "subject": "ONE straight empty viaduct deck with ONE continuous low pale concrete wall along each edge and TWO straight parallel tracks between the walls, each of two steel rails fixed on a smooth flat pale concrete slab bed",
+       "condition": "brand new, clean smooth concrete, undamaged",
+       "place": "the deck runs straight to the horizon, high above green farmland, open sky ahead",
+       "motion": "only the view moves forward at slow constant speed the whole time; the deck, walls and tracks stay straight and still",
+       "light": "clear morning, low sun from the left",
+       "keep_out": [
+        "train",
+        "loose stones",
+        "wooden sleepers",
+        "cracks",
+        "stains",
+        "people",
+        "animals",
+        "second viaduct"
+       ],
+       "line_id": "813daf82b6"
+      }
      },
      {
       "secs": 8,
@@ -1280,11 +1436,50 @@
      },
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Steady monsoon rain falls on ONE newly built empty concrete viaduct above dark green fields in Maharashtra. The concrete is smooth, pale and clean, brand new, with no stains, no cracks and no plants on it. The view glides very slowly forward towards the subject; everything seen in the first frame stays in frame and nothing new enters. No train, no people. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Very slow push-in, level view from a field. ONE straight concrete viaduct on evenly spaced round pillars, crossing the frame from left to right, its deck empty. Brand new, smooth pale concrete, clean and undamaged, only wet from the rain. Above flat dark green rice fields in Maharashtra, low hills far behind. Steady rain falls straight down the whole time; the viaduct, pillars and fields stay still while the view moves forward very slowly. Grey monsoon daylight, even cloud. There is no train, no stains, no cracks, no moss, no plants on the concrete, no lightning, no people, no animals anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "brief": {
+       "says": "rain is watched along the line because it weakens the ground",
+       "view": "Very slow push-in, level view from a field",
+       "subject": "ONE straight concrete viaduct on evenly spaced round pillars, crossing the frame from left to right, its deck empty",
+       "condition": "brand new, smooth pale concrete, clean and undamaged, only wet from the rain",
+       "place": "above flat dark green rice fields in Maharashtra, low hills far behind",
+       "motion": "steady rain falls straight down the whole time; the viaduct, pillars and fields stay still while the view moves forward very slowly",
+       "light": "grey monsoon daylight, even cloud",
+       "keep_out": [
+        "train",
+        "stains",
+        "cracks",
+        "moss",
+        "plants on the concrete",
+        "lightning",
+        "people",
+        "animals"
+       ],
+       "line_id": "bd21b279a2"
+      }
      },
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean static side cutaway: solid layered ground fills the lower two thirds of the frame, and ONE new concrete viaduct stands on the flat surface at the right. Low on the left inside the ground is ONE small soft glowing point. ONE thin pale blue curved line of light travels from the point through the ground towards the right, with ONE thicker amber curved line following far behind it. Both lines stay inside the ground. No full circles, no straight beams, no people. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static flat cutaway view, exactly from the side. ONE wide block of solid layered ground filling the lower two thirds of the frame, with ONE small glowing point low near the left edge, and ONE concrete viaduct on four round pillars on the surface near the right edge. Brand new viaduct, whole and undamaged; solid unbroken ground. Flat green surface on top of the ground, plain pale sky above. ONE thin pale blue curved line travels through the ground from the point to the right edge, with ONE thick amber curved line following far behind it at constant speed; the ground and the viaduct stay still the whole time. Soft even daylight. There is no full circles, no straight beams, no cracks, no falling pieces, no train, no people, no animals anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "brief": {
+       "says": "first a light wave arrives, then the real shock behind it",
+       "view": "Static flat cutaway view, exactly from the side",
+       "subject": "ONE wide block of solid layered ground filling the lower two thirds of the frame, with ONE small glowing point low near the left edge, and ONE concrete viaduct on four round pillars on the surface near the right edge",
+       "condition": "brand new viaduct, whole and undamaged; solid unbroken ground",
+       "place": "flat green surface on top of the ground, plain pale sky above",
+       "motion": "ONE thin pale blue curved line travels through the ground from the point to the right edge, with ONE thick amber curved line following far behind it at constant speed; the ground and the viaduct stay still the whole time",
+       "light": "soft even daylight",
+       "keep_out": [
+        "full circles",
+        "straight beams",
+        "cracks",
+        "falling pieces",
+        "train",
+        "people",
+        "animals"
+       ],
+       "line_id": "f53b9bcb4d"
+      }
      }
     ],
     "secs": 23.9
@@ -1325,11 +1520,50 @@
      },
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. View from behind ONE Indian train driver about 40 in a plain navy uniform seated still in a modern high-speed train cabin with softly glowing blank panels. Through the wide front window ONE straight elevated track, two steel rails on a smooth flat pale concrete bed with no loose stones, flows towards the view at constant speed. Hands rest still, no other train. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static view from behind the driver's right shoulder. ONE Indian train driver, a man about 40 in a plain navy uniform, seated, with ONE wide desk of softly glowing blank panels in front of him and ONE wide front window. Modern clean cabin, everything new and tidy. Through the window ONE straight empty elevated track, two steel rails fixed on a smooth flat pale concrete slab bed, leads to the horizon between low pale walls. The track flows towards us smoothly at constant speed the whole time; the driver sits still with both hands resting on the desk. Clear daylight outside, soft light in the cabin. There is no second person, no other train, no loose stones, no signal posts, no text on the panels, no hands moving, no cracks anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "brief": {
+       "says": "the signal is shown inside the cabin, not on a post",
+       "view": "Static view from behind the driver's right shoulder",
+       "subject": "ONE Indian train driver, a man about 40 in a plain navy uniform, seated, with ONE wide desk of softly glowing blank panels in front of him and ONE wide front window",
+       "condition": "modern clean cabin, everything new and tidy",
+       "place": "through the window ONE straight empty elevated track, two steel rails fixed on a smooth flat pale concrete slab bed, leads to the horizon between low pale walls",
+       "motion": "the track flows towards us smoothly at constant speed the whole time; the driver sits still with both hands resting on the desk",
+       "light": "clear daylight outside, soft light in the cabin",
+       "keep_out": [
+        "second person",
+        "other train",
+        "loose stones",
+        "signal posts",
+        "text on the panels",
+        "hands moving",
+        "cracks"
+       ],
+       "line_id": "37012abc55"
+      }
      },
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean static side cutaway of ONE high-speed train wheel, a plain smooth solid steel disc with no teeth and no spokes, on ONE rail, with ONE round grey electric motor fixed beside it. The wheel turns in its place and slows down smoothly while a soft golden glow travels from the motor upward through ONE cable. Everything stays solid and separate, no sparks. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static flat cutaway view, exactly from the side, close. ONE train wheel, a plain smooth solid steel disc with no teeth and no spokes, resting on ONE steel rail, and ONE round grey electric motor fixed directly beside it, joined to ONE thick cable that goes straight up. Clean new machine parts, undamaged. The rail lies on a smooth pale concrete slab; plain dark grey background. The wheel turns in its place and slows down smoothly until it stops, while a soft golden glow travels from the motor up the cable; the motor, rail and cable stay fixed. Soft studio-like light from the front. There is no sparks, no smoke, no second wheel, no gear teeth, no loose cables, no people, no moving train, no cracks anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "brief": {
+       "says": "the motor that drives the wheel also brakes it and makes electricity",
+       "view": "Static flat cutaway view, exactly from the side, close",
+       "subject": "ONE train wheel, a plain smooth solid steel disc with no teeth and no spokes, resting on ONE steel rail, and ONE round grey electric motor fixed directly beside it, joined to ONE thick cable that goes straight up",
+       "condition": "clean new machine parts, undamaged",
+       "place": "the rail lies on a smooth pale concrete slab; plain dark grey background",
+       "motion": "the wheel turns in its place and slows down smoothly until it stops, while a soft golden glow travels from the motor up the cable; the motor, rail and cable stay fixed",
+       "light": "soft studio-like light from the front",
+       "keep_out": [
+        "sparks",
+        "smoke",
+        "second wheel",
+        "gear teeth",
+        "loose cables",
+        "people",
+        "moving train",
+        "cracks"
+       ],
+       "line_id": "8c9a4544c4"
+      }
      }
     ],
     "secs": 24.9
@@ -1346,15 +1580,72 @@
     "scenes": [
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. One steady paper cup of tea on a small tray table beside a bright high-speed train window, landscape softly blurred outside. The view glides very slowly forward towards the subject; everything seen in the first frame stays in frame and nothing new enters. No people. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static close view at table height. ONE plain white paper cup of tea, full to just below the rim, standing at the centre of ONE small fold-out table beside ONE wide train window. Clean new table and window, the cup dry on the outside. Inside a bright modern high-speed coach; green fields outside the window, softly blurred. The fields outside move past slowly in one direction at constant speed; the cup and the tea stay still the whole time. Warm late-morning light through the window. There is no spilled tea, no hands, no people, no second cup, no text on the cup, no other train, no animals anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "brief": {
+       "says": "four kilometres of braking and your tea does not spill",
+       "view": "Static close view at table height",
+       "subject": "ONE plain white paper cup of tea, full to just below the rim, standing at the centre of ONE small fold-out table beside ONE wide train window",
+       "condition": "clean new table and window, the cup dry on the outside",
+       "place": "inside a bright modern high-speed coach; green fields outside the window, softly blurred",
+       "motion": "the fields outside move past slowly in one direction at constant speed; the cup and the tea stay still the whole time",
+       "light": "warm late-morning light through the window",
+       "keep_out": [
+        "spilled tea",
+        "hands",
+        "people",
+        "second cup",
+        "text on the cup",
+        "other train",
+        "animals"
+       ],
+       "line_id": "4c1e5d5308"
+      }
      },
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Immense deep underground station excavation in Mumbai with several concrete floor levels, floodlights, tiny machines standing still far below. The view stays completely still; only light, air and small natural movement change. No people. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static high view looking down from the edge. ONE immense rectangular pit with straight vertical concrete walls and FIVE bare concrete floor levels stepping down inside it, open to the sky. Unfinished but new and solid, neat clean concrete. In Mumbai, plain glass office towers standing well behind the far edge; TWO tiny yellow excavators parked on the floor of the pit. Soft cloud shadow moves slowly across the pit; the walls, floors and excavators stay still the whole time. Early evening, even soft light with small white work lamps on. There is no people, no moving machines, no water, no fallen walls, no cracks, no text on buildings, no train anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "brief": {
+       "says": "the station is being built 32 metres below ground, ten storeys upside down",
+       "view": "Static high view looking down from the edge",
+       "subject": "ONE immense rectangular pit with straight vertical concrete walls and FIVE bare concrete floor levels stepping down inside it, open to the sky",
+       "condition": "unfinished but new and solid, neat clean concrete",
+       "place": "in Mumbai, plain glass office towers standing well behind the far edge; TWO tiny yellow excavators parked on the floor of the pit",
+       "motion": "soft cloud shadow moves slowly across the pit; the walls, floors and excavators stay still the whole time",
+       "light": "early evening, even soft light with small white work lamps on",
+       "keep_out": [
+        "people",
+        "moving machines",
+        "water",
+        "fallen walls",
+        "cracks",
+        "text on buildings",
+        "train"
+       ],
+       "line_id": "1e6f1d112e"
+      }
      },
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow steady forward glide along ONE extremely long, clean, empty modern underground railway platform with smooth pale floor and evenly spaced columns. EXACTLY ONE sleek plain white high-speed train with a long smooth pointed nose, all coaches joined in one unbroken line, no separate locomotive stands completely still beside the platform with all doors closed. No people. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow forward glide along the middle of the platform, at eye level. ONE extremely long straight underground platform with a pale shining floor and ONE even row of round white columns, and beside it EXACTLY ONE sleek plain white high-speed train, all its coaches joined in one unbroken line, long smooth pointed nose, no separate locomotive, standing along the platform. Brand new, clean and empty; every train door closed. A high smooth white ceiling with one straight line of lamps; the platform runs on to a far vanishing point. Only the view moves forward at slow constant speed the whole time; the train, columns and floor stay still. Bright even white station light. There is no people, no second train, no open doors, no signs, no clocks, no benches, no tracks crossing the platform anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "brief": {
+       "says": "each platform is about 415 metres long, four football fields",
+       "view": "Slow forward glide along the middle of the platform, at eye level",
+       "subject": "ONE extremely long straight underground platform with a pale shining floor and ONE even row of round white columns, and beside it EXACTLY ONE sleek plain white high-speed train, all its coaches joined in one unbroken line, long smooth pointed nose, no separate locomotive, standing along the platform",
+       "condition": "brand new, clean and empty; every train door closed",
+       "place": "a high smooth white ceiling with one straight line of lamps; the platform runs on to a far vanishing point",
+       "motion": "only the view moves forward at slow constant speed the whole time; the train, columns and floor stay still",
+       "light": "bright even white station light",
+       "keep_out": [
+        "people",
+        "second train",
+        "open doors",
+        "signs",
+        "clocks",
+        "benches",
+        "tracks crossing the platform"
+       ],
+       "line_id": "d41a771b0a"
+      }
      }
     ],
     "secs": 23.6
@@ -1369,7 +1660,25 @@
     "scenes": [
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. One plain white high-speed train standing at a bright modern platform, doors open, three Indian passengers standing still well behind the platform edge. The view glides very slowly forward towards the subject; everything seen in the first frame stays in frame and nothing new enters. People stay in their places and move only slightly and naturally. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Very slow push-in, level view along the platform edge. EXACTLY ONE sleek plain white high-speed train, all its coaches joined in one unbroken line, long smooth pointed nose, no separate locomotive, standing at a straight platform, with ONE door open in the nearest coach, exactly in line with ONE plain yellow marking on the platform floor. New, clean and parked, standing completely still. A bright modern station with a high white roof; THREE Indian passengers, one woman in a green sari and two men in shirts, stand still well behind the platform edge. Only the view moves forward very slowly; everything in the first frame stays in frame and still the whole time. Bright soft morning light from the side. There is no second train, no moving train, no signs, no crowd, no gap in the train, no luggage carts anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "brief": {
+       "says": "a sixteen-coach train has to stop at exactly the right place",
+       "view": "Very slow push-in, level view along the platform edge",
+       "subject": "EXACTLY ONE sleek plain white high-speed train, all its coaches joined in one unbroken line, long smooth pointed nose, no separate locomotive, standing at a straight platform, with ONE door open in the nearest coach, exactly in line with ONE plain yellow marking on the platform floor",
+       "condition": "new, clean and parked, standing completely still",
+       "place": "a bright modern station with a high white roof; THREE Indian passengers, one woman in a green sari and two men in shirts, stand still well behind the platform edge",
+       "motion": "only the view moves forward very slowly; everything in the first frame stays in frame and still the whole time",
+       "light": "bright soft morning light from the side",
+       "keep_out": [
+        "second train",
+        "moving train",
+        "signs",
+        "crowd",
+        "gap in the train",
+        "luggage carts"
+       ],
+       "line_id": "050a7db6c1"
+      }
      }
     ],
     "secs": 6.6
@@ -1386,15 +1695,73 @@
     "scenes": [
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Bright new empty elevated railway station hall in Gujarat with a high curved roof and shining floor, morning light. The view glides slowly and steadily straight forward. No people. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow forward glide along the centre at eye level. ONE large empty station hall with ONE high curved white roof, a pale shining floor and ONE straight row of round columns on each side. Brand new, clean and never used. In Gujarat, tall windows along both sides with only plain sky outside. Only the view moves forward at slow constant speed the whole time; the hall stays still. Soft morning sun falling through the windows onto the floor. There is no people, no train, no signs, no shops, no cracks, no escalators, no text anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "brief": {
+       "says": "when will this train run? the answer is: in pieces",
+       "view": "Slow forward glide along the centre at eye level",
+       "subject": "ONE large empty station hall with ONE high curved white roof, a pale shining floor and ONE straight row of round columns on each side",
+       "condition": "brand new, clean and never used",
+       "place": "in Gujarat, tall windows along both sides with only plain sky outside",
+       "motion": "only the view moves forward at slow constant speed the whole time; the hall stays still",
+       "light": "soft morning sun falling through the windows onto the floor",
+       "keep_out": [
+        "people",
+        "train",
+        "signs",
+        "shops",
+        "cracks",
+        "escalators",
+        "text"
+       ],
+       "line_id": "35a330e861"
+      }
      },
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level view from an empty bright elevated station platform in Gujarat with a wide curved roof, straight across to ONE track running perfectly horizontally, parallel to the platform edge. EXACTLY ONE sleek plain white high-speed train with a long smooth pointed nose, all coaches joined in one unbroken line, no separate locomotive slides along this track from left to right at slow constant speed, seen exactly from the side. It stays behind the platform edge the whole time and never crosses onto the platform. Clean morning light, no people, no second train. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level view from an empty platform straight across to the track. EXACTLY ONE sleek plain white high-speed train, all its coaches joined in one unbroken line, long smooth pointed nose, no separate locomotive, seen exactly from the side. New and clean, every door closed. ONE straight track of two steel rails fixed on a smooth flat pale concrete slab bed runs perfectly horizontally across the frame, parallel to the platform edge; a wide curved station roof above, open sky behind. The train moves along this track from left to right at slow constant speed the whole time and stays behind the platform edge; the platform and the roof stay still. Clear morning light from the left. There is no people, no second train, no loose stones, no train on the platform, no signs, no second track, no cracks anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "brief": {
+       "says": "the Surat section opens first, trials start before that",
+       "view": "Static level view from an empty platform straight across to the track",
+       "subject": "EXACTLY ONE sleek plain white high-speed train, all its coaches joined in one unbroken line, long smooth pointed nose, no separate locomotive, seen exactly from the side",
+       "condition": "new and clean, every door closed",
+       "place": "ONE straight track of two steel rails fixed on a smooth flat pale concrete slab bed runs perfectly horizontally across the frame, parallel to the platform edge; a wide curved station roof above, open sky behind",
+       "motion": "the train moves along this track from left to right at slow constant speed the whole time and stays behind the platform edge; the platform and the roof stay still",
+       "light": "clear morning light from the left",
+       "keep_out": [
+        "people",
+        "second train",
+        "loose stones",
+        "train on the platform",
+        "signs",
+        "second track",
+        "cracks"
+       ],
+       "line_id": "29316fd4b8"
+      }
      },
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Finished elevated high-speed line in south Gujarat with new steel rails fixed on a smooth flat pale concrete slab bed, no loose stones, slim overhead masts and low side walls, empty and clean, early morning. The view glides very slowly forward towards the subject; everything seen in the first frame stays in frame and nothing new enters. No train, no people. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow forward glide along the centre, at standing height. ONE straight empty viaduct deck with TWO parallel tracks, each of two steel rails fixed on a smooth flat pale concrete slab bed, ONE low pale wall along each edge, and ONE even row of slim steel masts holding ONE straight wire above each track. Brand new, clean and undamaged. High above green farmland in south Gujarat, the deck running straight to the horizon. Only the view moves forward at slow constant speed the whole time; masts, wires and tracks stay straight and still. Clear early morning, low golden sun from the right. There is no train, no loose stones, no wooden sleepers, no workers, no people, no animals, no cracks, no hanging wires anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "brief": {
+       "says": "about 100 km of bridge is ready, now come rails, wire and signals",
+       "view": "Slow forward glide along the centre, at standing height",
+       "subject": "ONE straight empty viaduct deck with TWO parallel tracks, each of two steel rails fixed on a smooth flat pale concrete slab bed, ONE low pale wall along each edge, and ONE even row of slim steel masts holding ONE straight wire above each track",
+       "condition": "brand new, clean and undamaged",
+       "place": "high above green farmland in south Gujarat, the deck running straight to the horizon",
+       "motion": "only the view moves forward at slow constant speed the whole time; masts, wires and tracks stay straight and still",
+       "light": "clear early morning, low golden sun from the right",
+       "keep_out": [
+        "train",
+        "loose stones",
+        "wooden sleepers",
+        "workers",
+        "people",
+        "animals",
+        "cracks",
+        "hanging wires"
+       ],
+       "line_id": "1d9a7f83d8"
+      }
      }
     ],
     "secs": 21.0
@@ -1411,15 +1778,74 @@
     "scenes": [
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. One plain unlettered Indian-built white and orange high-speed train with a pointed nose standing inside a large bright factory hall. The view stays completely still; only light, air and small natural movement change. No people. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Very slow push-in, three-quarter view from the front. EXACTLY ONE plain white and orange high-speed train, long pointed nose, coaches joined in one unbroken line, no separate locomotive, standing in the centre of ONE large factory hall. Just finished, brand new and polished, parked. On level rails set flush into a smooth pale concrete slab floor; high steel roof with skylights, empty floor around it. Only the view moves forward very slowly; everything in the first frame stays in frame and still the whole time. Bright daylight from the skylights. There is no people, no second train, no sparks, no cranes moving, no text on the train, no smoke, no tools on the floor, no cracks anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "brief": {
+       "says": "the first train will be built in India and designed for 280",
+       "view": "Very slow push-in, three-quarter view from the front",
+       "subject": "EXACTLY ONE plain white and orange high-speed train, long pointed nose, coaches joined in one unbroken line, no separate locomotive, standing in the centre of ONE large factory hall",
+       "condition": "just finished, brand new and polished, parked",
+       "place": "on level rails set flush into a smooth pale concrete slab floor; high steel roof with skylights, empty floor around it",
+       "motion": "only the view moves forward very slowly; everything in the first frame stays in frame and still the whole time",
+       "light": "bright daylight from the skylights",
+       "keep_out": [
+        "people",
+        "second train",
+        "sparks",
+        "cranes moving",
+        "text on the train",
+        "smoke",
+        "tools on the floor",
+        "cracks"
+       ],
+       "line_id": "f5bb879ce3"
+      }
      },
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static side view against a wide sunrise sky: the smooth new deck of ONE concrete viaduct ends in ONE clean straight vertical edge on top of ONE round pillar, and a straight line of identical finished bare round pillars continues to the right. Neat and undamaged, not broken, no rubble, no loose steel. The light grows slowly warmer. No train, no people. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level side view. ONE elevated concrete viaduct on round pillars whose smooth deck comes from the left edge and ends in ONE clean straight vertical edge on top of ONE pillar; beyond it FIVE identical bare round pillars stand in one straight line to the right edge. Brand new and unfinished, neat, clean and undamaged. Over flat green farmland in Gujarat, wide open sky behind. The light grows slowly warmer; the deck, the pillars and the fields stay completely still the whole time. Sunrise, clear sky, low sun behind the pillars. There is no train, no rubble, no broken edges, no loose steel bars, no cranes, no people, no animals, no cracks anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "brief": {
+       "says": "targets run to 2029 and the dates have slipped before",
+       "view": "Static level side view",
+       "subject": "ONE elevated concrete viaduct on round pillars whose smooth deck comes from the left edge and ends in ONE clean straight vertical edge on top of ONE pillar; beyond it FIVE identical bare round pillars stand in one straight line to the right edge",
+       "condition": "brand new and unfinished, neat, clean and undamaged",
+       "place": "over flat green farmland in Gujarat, wide open sky behind",
+       "motion": "the light grows slowly warmer; the deck, the pillars and the fields stay completely still the whole time",
+       "light": "sunrise, clear sky, low sun behind the pillars",
+       "keep_out": [
+        "train",
+        "rubble",
+        "broken edges",
+        "loose steel bars",
+        "cranes",
+        "people",
+        "animals",
+        "cracks"
+       ],
+       "line_id": "986fdb6907"
+      }
      },
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Front view in dim blue light inside a wide concrete tunnel: ONE gigantic tunnel machine cutter head fills the end of the tunnel, facing forward, a solid thick round grey steel disc with a flat face, wide openings between broad spokes and small steel cutting discs set into it, the front of a tunnel boring machine, not a gear and not a water wheel, rotating slowly around its fixed centre. Soft water-like reflections move on the walls. No people. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static view straight from the front. ONE gigantic round steel cutter head that fills the end of a tunnel, facing us: a solid thick flat grey disc with EIGHT broad spokes, wide openings between them and small steel cutting discs set into the spokes; it is not a gear, not a fan and not a water wheel. Clean working machine, whole and undamaged. Inside ONE wide round tunnel with smooth new concrete walls, plain dry floor in front. The disc turns slowly around its fixed centre at constant speed the whole time; the tunnel stays still. Dim blue light with ONE soft white lamp on each side. There is no water on the floor, no people, no second tunnel, no train, no sparks, no falling rock, no cracks anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "brief": {
+       "says": "the last lock is the giant wheel turning under the water",
+       "view": "Static view straight from the front",
+       "subject": "ONE gigantic round steel cutter head that fills the end of a tunnel, facing us: a solid thick flat grey disc with EIGHT broad spokes, wide openings between them and small steel cutting discs set into the spokes; it is not a gear, not a fan and not a water wheel",
+       "condition": "clean working machine, whole and undamaged",
+       "place": "inside ONE wide round tunnel with smooth new concrete walls, plain dry floor in front",
+       "motion": "the disc turns slowly around its fixed centre at constant speed the whole time; the tunnel stays still",
+       "light": "dim blue light with ONE soft white lamp on each side",
+       "keep_out": [
+        "water on the floor",
+        "people",
+        "second tunnel",
+        "train",
+        "sparks",
+        "falling rock",
+        "cracks"
+       ],
+       "line_id": "4af2c02799"
+      }
      }
     ],
     "secs": 26.5
@@ -1436,21 +1862,113 @@
     "scenes": [
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Perfectly straight new elevated high-speed track, two steel rails on a smooth flat pale concrete bed with no loose stones, crossing open green land under a wide clear sky. The view glides very slowly forward towards the subject; everything seen in the first frame stays in frame and nothing new enters. No train, no people. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow forward glide along the centre, at standing height. ONE perfectly straight elevated track of two steel rails fixed on a smooth flat pale concrete slab bed, between ONE low pale concrete wall on each side. Brand new, clean and undamaged. A high viaduct over open green land, running straight to the horizon under a wide sky. Only the view moves forward at slow constant speed the whole time; the track and walls stay straight and still. Clear bright morning, soft shadows. There is no train, no loose stones, no wooden sleepers, no curves, no people, no animals, no cracks anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "brief": {
+       "says": "building a bullet train means building a path with no surprises",
+       "view": "Slow forward glide along the centre, at standing height",
+       "subject": "ONE perfectly straight elevated track of two steel rails fixed on a smooth flat pale concrete slab bed, between ONE low pale concrete wall on each side",
+       "condition": "brand new, clean and undamaged",
+       "place": "a high viaduct over open green land, running straight to the horizon under a wide sky",
+       "motion": "only the view moves forward at slow constant speed the whole time; the track and walls stay straight and still",
+       "light": "clear bright morning, soft shadows",
+       "keep_out": [
+        "train",
+        "loose stones",
+        "wooden sleepers",
+        "curves",
+        "people",
+        "animals",
+        "cracks"
+       ],
+       "line_id": "542fa2c843"
+      }
      },
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. One young Indian woman sitting by the window of an ordinary Indian train, one side of her face lit softly as the light outside turns dark. The view stays completely still; only light, air and small natural movement change. People stay in their places and move only slightly and naturally. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static close view from the opposite seat. ONE young Indian woman about 25 in a plain yellow kurta, sitting by ONE closed window of an ordinary Indian train, her face half turned to the window. Calm and still, hair neatly tied; a clean older blue coach. Blue cushioned seat behind her; outside the window only green hillside. The light on her face changes smoothly from daylight to darkness as it turns dark outside, and stays dark until the end; she only blinks and breathes. Soft daylight from the window, then only the warm coach lamp. There is no other passengers, no phone, no open window, no hands moving, no text, no other train anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "brief": {
+       "says": "next time your train enters a tunnel, notice your ears",
+       "view": "Static close view from the opposite seat",
+       "subject": "ONE young Indian woman about 25 in a plain yellow kurta, sitting by ONE closed window of an ordinary Indian train, her face half turned to the window",
+       "condition": "calm and still, hair neatly tied; a clean older blue coach",
+       "place": "blue cushioned seat behind her; outside the window only green hillside",
+       "motion": "the light on her face changes smoothly from daylight to darkness as it turns dark outside, and stays dark until the end; she only blinks and breathes",
+       "light": "soft daylight from the window, then only the warm coach lamp",
+       "keep_out": [
+        "other passengers",
+        "phone",
+        "open window",
+        "hands moving",
+        "text",
+        "other train"
+       ],
+       "line_id": "01b0fccd99"
+      }
      },
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. One plain unlettered white and blue Indian semi-high-speed train with a smooth sloping nose standing at a bright station at dawn. The view glides very slowly forward towards the subject; everything seen in the first frame stays in frame and nothing new enters. No people. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Very slow push-in, three-quarter view from the front. EXACTLY ONE plain unlettered white and blue Indian semi-high-speed train, sixteen coaches joined in one unbroken line, smooth sloping nose, no separate locomotive, standing beside ONE empty platform. Clean, polished and parked, headlights softly on, every door closed. On ONE straight track of two steel rails on concrete sleepers in clean grey stones; a tidy Indian station with a plain long roof, pink sky behind. Only the view moves forward very slowly; everything in the first frame stays in frame and still the whole time. Dawn, soft pink light, station lamps still on. There is no people, no second train, no signs, no text, no smoke, no garlands, no train on the platform anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "brief": {
+       "says": "tomorrow's story is a train you may have sat in, Vande Bharat",
+       "view": "Very slow push-in, three-quarter view from the front",
+       "subject": "EXACTLY ONE plain unlettered white and blue Indian semi-high-speed train, sixteen coaches joined in one unbroken line, smooth sloping nose, no separate locomotive, standing beside ONE empty platform",
+       "condition": "clean, polished and parked, headlights softly on, every door closed",
+       "place": "on ONE straight track of two steel rails on concrete sleepers in clean grey stones; a tidy Indian station with a plain long roof, pink sky behind",
+       "motion": "only the view moves forward very slowly; everything in the first frame stays in frame and still the whole time",
+       "light": "dawn, soft pink light, station lamps still on",
+       "keep_out": [
+        "people",
+        "second train",
+        "signs",
+        "text",
+        "smoke",
+        "garlands",
+        "train on the platform"
+       ],
+       "line_id": "c8f0baeeb2"
+      }
      }
     ],
     "secs": 26.8
    }
   ],
-  "planned": "2026-12-29 09:16"
+  "planned": "2026-12-29 09:16",
+  "facts": [
+   {
+    "fact": "this line has no stones under its rails, they are fixed on a concrete slab",
+    "when": "\\btracks?\\b|\\brails?\\b",
+    "say": "concrete slab|slab bed",
+    "except": [
+     "3-1",
+     "3-2",
+     "3-3",
+     "4-3",
+     "11-1",
+     "11-2",
+     "14-1",
+     "32-2",
+     "32-3"
+    ]
+   },
+   {
+    "fact": "bridges, hoods and tunnels of this line are brand new",
+    "when": "viaduct|tunnel hood|tunnel mouth",
+    "say": "brand new|newly built"
+   },
+   {
+    "fact": "both tracks run in one single tunnel",
+    "when": "tunnel",
+    "say": "(second|other) tunnel",
+    "except": [
+     "14-1"
+    ]
+   },
+   {
+    "fact": "the train has no separate engine",
+    "when": "high-speed train, ",
+    "say": "no separate locomotive"
+   }
+  ]
  },
  "voice_requested": "voice-gk-66-bullet-train-india-undersea-tunnel-5907cdc3df",
  "released_at": "2026-12-29 09:16",
