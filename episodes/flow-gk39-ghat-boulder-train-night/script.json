@@ -116,146 +116,453 @@
    {
     "id": "c1",
     "label": "Boulder smashes onto ghat railway track",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot in stormy blue twilight in the Western Ghats, India: from the very first frame a car-sized wet black boulder slams onto a single railway track in heavy rain, bending one steel rail and bursting mud and gravel towards the lens. The camera pushes quickly forward, low over the wet rails, towards the boulder now blocking the track, ending on its huge dark shape edged by the bright headlight of one distant Indian train coming around the bend behind it. The train stays far away and never reaches the boulder. No people anywhere. Ambient sound only: a heavy rock impact, clanging steel rail, gravel scattering, pouring rain, a distant train horn. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot in stormy blue twilight in the Western Ghats, India: from the very first frame a car-sized wet black boulder slams onto a single railway track laid on grey stones in heavy rain, bending one steel rail and bursting mud and grey stones towards the lens. The camera pushes quickly forward, low over the wet rails, towards the boulder now blocking the track, ending on its huge dark shape edged by the bright headlight of one distant blue Indian train coming around the bend behind it. The train stays far away and never reaches the boulder. No people anywhere. Exact count: ONE boulder, ONE track, EXACTLY ONE distant train. Condition: One solid wet black rock that stays in one piece; one rail bent under it; the train far off and whole. There is no second boulder, no collision, no second train, no second track, no people, no derailment anywhere in the frame. Ambient sound only: a heavy rock impact, clanging steel rail, gravel scattering, pouring rain, a distant train horn. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      0
-    ]
+    ],
+    "brief": {
+     "says": "a boulder lands on the ghat track on a rainy night while a train comes",
+     "count": "ONE boulder, ONE track, EXACTLY ONE distant train",
+     "condition": "one solid wet black rock that stays in one piece; one rail bent under it; the train far off and whole",
+     "keep_out": [
+      "second boulder",
+      "collision",
+      "second train",
+      "second track",
+      "people",
+      "derailment"
+     ],
+     "look": "Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion.",
+     "scene": "One unbroken shot in stormy blue twilight in the Western Ghats, India: from the very first frame a car-sized wet black boulder slams onto a single railway track laid on grey stones in heavy rain, bending one steel rail and bursting mud and grey stones towards the lens. The camera pushes quickly forward, low over the wet rails, towards the boulder now blocking the track, ending on its huge dark shape edged by the bright headlight of one distant blue Indian train coming around the bend behind it. The train stays far away and never reaches the boulder. No people anywhere.",
+     "sound": "Ambient sound only: a heavy rock impact, clanging steel rail, gravel scattering, pouring rain, a distant train horn.",
+     "line_id": "fc68927d97"
+    }
    },
    {
     "id": "c2",
     "label": "Falling brick dents parked blue scooter",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot in a sunny empty courtyard of a house in Pune, India: a single red clay brick, already in mid-air below the edge of a low flat roof, drops straight onto the front metal panel of one old parked blue scooter, the camera following it down in close-up as the thin metal caves in and the scooter rocks on its stand, ending very close on the deep fresh dent with orange brick dust sliding off it. No people anywhere. Ambient sound only: a loud metal thud, brick crumbs falling, distant sparrows. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot in a sunny empty courtyard of a house in Pune, India: in the first frame a single red clay brick, already in mid-air below the edge of a low flat roof, drops straight onto the front metal panel of one old parked blue scooter, the camera following it down in close-up as the thin metal caves in and the scooter rocks on its stand, ending very close on the deep fresh dent with orange brick dust sliding off it. No people anywhere. Exact count: ONE brick, ONE scooter, ONE roof. Condition: An old but whole blue scooter parked on its stand with no rider; the brick one solid red block. There is no people, no rider, no second brick, no second scooter, no animals, no broken roof falling anywhere in the frame. Ambient sound only: a loud metal thud, brick crumbs falling, distant sparrows. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      1
-    ]
+    ],
+    "brief": {
+     "says": "even one brick falling from a roof dents a scooter",
+     "count": "ONE brick, ONE scooter, ONE roof",
+     "condition": "an old but whole blue scooter parked on its stand with no rider; the brick one solid red block",
+     "keep_out": [
+      "people",
+      "rider",
+      "second brick",
+      "second scooter",
+      "animals",
+      "broken roof falling"
+     ],
+     "look": "Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion.",
+     "scene": "One unbroken shot in a sunny empty courtyard of a house in Pune, India: in the first frame a single red clay brick, already in mid-air below the edge of a low flat roof, drops straight onto the front metal panel of one old parked blue scooter, the camera following it down in close-up as the thin metal caves in and the scooter rocks on its stand, ending very close on the deep fresh dent with orange brick dust sliding off it. No people anywhere.",
+     "sound": "Ambient sound only: a loud metal thud, brick crumbs falling, distant sparrows.",
+     "line_id": "e03b721b6a"
+    }
    },
    {
     "id": "c3",
     "label": "Model train hits a rock",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot of an obvious tabletop scale model in a bright workshop in India: a small empty toy train with one blue engine and three blue coaches runs quickly along a miniature hillside track towards a fist-sized grey rock lying on the rails, the engine striking it and tipping sideways off the track, ending on the three toy coaches toppled in the miniature gravel. Ambient sound only: small wheels clicking, a plastic knock, gravel scattering. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot of an obvious tabletop scale model in a bright workshop in India: already moving in the first frame, a small empty toy train with one blue engine and three blue coaches runs quickly along a miniature hillside track towards a fist-sized brown rock lying on the rails, the engine striking it and tipping sideways off the track, ending on the three toy coaches toppled on the tiny grey stones of the track bed. Exact count: ONE toy engine, THREE toy coaches, ONE rock. Condition: Clearly small painted plastic and metal toys on a table model, empty, tipping gently without breaking. There is no real train, no people, no fire, no fourth coach, no second engine, no explosion anywhere in the frame. Ambient sound only: small wheels clicking, a plastic knock, gravel scattering. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      2
-    ]
+    ],
+    "brief": {
+     "says": "the simple fear: the engine hits the rock, leaves the rails and the coaches topple",
+     "count": "ONE toy engine, THREE toy coaches, ONE rock",
+     "condition": "clearly small painted plastic and metal toys on a table model, empty, tipping gently without breaking",
+     "keep_out": [
+      "real train",
+      "people",
+      "fire",
+      "fourth coach",
+      "second engine",
+      "explosion"
+     ],
+     "look": "Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion.",
+     "scene": "One unbroken shot of an obvious tabletop scale model in a bright workshop in India: already moving in the first frame, a small empty toy train with one blue engine and three blue coaches runs quickly along a miniature hillside track towards a fist-sized brown rock lying on the rails, the engine striking it and tipping sideways off the track, ending on the three toy coaches toppled on the tiny grey stones of the track bed.",
+     "sound": "Ambient sound only: small wheels clicking, a plastic knock, gravel scattering.",
+     "line_id": "db8be77d67"
+    }
    },
    {
     "id": "c4",
     "label": "From hilltop down to the wheel",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken drone shot on a bright cloudy monsoon day in the Konkan hills, India: the camera is already diving fast down a steep brown rock slope covered in steel mesh, racing towards a single wet railway track at its foot where one large steel train wheel is rolling along the rail, ending very close at rail level as the wheel crushes one small flat metal disc on the rail with a sharp bright flash and a burst of white smoke. No people. Ambient sound only: rushing wind, steel wheel rolling, one loud cracker bang. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken high-view shot on a bright cloudy monsoon day in the Konkan hills, India: in the first frame the view is already diving fast down a steep brown rock slope covered in steel mesh, racing towards a single wet railway track on grey stones at its foot where one large steel wheel of a blue locomotive is rolling along the rail, ending very close at rail level as the wheel crushes one small flat metal disc on the rail with a sharp bright flash and a burst of white smoke. No people. Exact count: ONE mesh-covered slope, ONE track, ONE wheel of ONE locomotive, ONE disc. Condition: A sound steel net pinned flat to wet rock; the disc new and flat; wheel and rail stay whole. There is no falling rocks, no second disc, no people, no second train, no derailment, no flames anywhere in the frame. Ambient sound only: rushing wind, steel wheel rolling, one loud cracker bang. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      3
-    ]
+    ],
+    "brief": {
+     "says": "protection starts high up the hill and the last warning bursts under the wheel",
+     "count": "ONE mesh-covered slope, ONE track, ONE wheel of ONE locomotive, ONE disc",
+     "condition": "a sound steel net pinned flat to wet rock; the disc new and flat; wheel and rail stay whole",
+     "keep_out": [
+      "falling rocks",
+      "second disc",
+      "people",
+      "second train",
+      "derailment",
+      "flames"
+     ],
+     "look": "Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion.",
+     "scene": "One unbroken high-view shot on a bright cloudy monsoon day in the Konkan hills, India: in the first frame the view is already diving fast down a steep brown rock slope covered in steel mesh, racing towards a single wet railway track on grey stones at its foot where one large steel wheel of a blue locomotive is rolling along the rail, ending very close at rail level as the wheel crushes one small flat metal disc on the rail with a sharp bright flash and a burst of white smoke. No people.",
+     "sound": "Ambient sound only: rushing wind, steel wheel rolling, one loud cracker bang.",
+     "line_id": "32c4147557"
+    }
    },
    {
     "id": "c5",
     "label": "Headlamp and engine front guard",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot at rainy dusk on a hill railway in Maharashtra, India: one white electric locomotive drives forward through the rain, its blazing headlamp already lighting one large grey rock lying on the track ahead, the camera travelling beside the engine and dropping swiftly from the headlamp to the heavy steel cattle guard just above the rails, ending low on the guard closing in on the rock, which looms bigger than the guard, with a small gap still between them. No people. Ambient sound only: locomotive hum, heavy rain, brakes starting to squeal. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot at rainy dusk on a hill railway in Maharashtra, India: from the first frame one blue electric locomotive drives forward through the rain, its blazing headlamp already lighting one large grey rock lying on the single track on grey stones ahead, the camera travelling beside the engine and dropping swiftly from the headlamp to the heavy steel cattle guard just above the rails, ending low on the guard closing in on the rock, which looms bigger than the guard, with a small gap still between them. No people. Exact count: ONE locomotive, ONE headlamp, ONE cattle guard, ONE rock. Condition: A sound locomotive on the rails; the guard a low sloped steel plate far smaller than the solid rock; they never touch. There is no collision, no second rock, no derailment, no second train, no people, no animals anywhere in the frame. Ambient sound only: locomotive hum, heavy rain, brakes starting to squeal. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      4
-    ]
+    ],
+    "brief": {
+     "says": "many believe the headlight or the engine's front guard will deal with the rock",
+     "count": "ONE locomotive, ONE headlamp, ONE cattle guard, ONE rock",
+     "condition": "a sound locomotive on the rails; the guard a low sloped steel plate far smaller than the solid rock; they never touch",
+     "keep_out": [
+      "collision",
+      "second rock",
+      "derailment",
+      "second train",
+      "people",
+      "animals"
+     ],
+     "look": "Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion.",
+     "scene": "One unbroken shot at rainy dusk on a hill railway in Maharashtra, India: from the first frame one blue electric locomotive drives forward through the rain, its blazing headlamp already lighting one large grey rock lying on the single track on grey stones ahead, the camera travelling beside the engine and dropping swiftly from the headlamp to the heavy steel cattle guard just above the rails, ending low on the guard closing in on the rock, which looms bigger than the guard, with a small gap still between them. No people.",
+     "sound": "Ambient sound only: locomotive hum, heavy rain, brakes starting to squeal.",
+     "line_id": "f9d78ade77"
+    }
    },
    {
     "id": "c6",
     "label": "Headlamp beam misses the curve",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken high aerial shot at deep blue dusk over a sharply curving single railway track on a forested ghat in India: one train moves into the bend, its straight white headlamp beam shooting off over the misty valley instead of following the rails, as the camera sweeps ahead around the dark curve, ending on a large grey boulder sitting unlit beside the track. Ambient sound only: distant train rumble, wind, night insects. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken high-view shot, the train already moving in the first frame, at deep blue dusk over a sharply curving single railway track on grey stones on a forested ghat in India: one blue passenger train moves into the bend, its straight white headlamp beam shooting off over the misty valley instead of following the rails, as the view sweeps ahead around the dark curve, ending on a large grey boulder sitting unlit beside the track. Exact count: ONE train, ONE curving track, ONE light beam, ONE boulder. Condition: A sound train on its rails; the beam straight and white; the boulder dark, unlit and still. There is no collision, no second train, no second boulder, no second track, no people, no derailment anywhere in the frame. Ambient sound only: distant train rumble, wind, night insects. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      5
-    ]
+    ],
+    "brief": {
+     "says": "the guard is for small things, and on a bend the headlight points straight off the track",
+     "count": "ONE train, ONE curving track, ONE light beam, ONE boulder",
+     "condition": "a sound train on its rails; the beam straight and white; the boulder dark, unlit and still",
+     "keep_out": [
+      "collision",
+      "second train",
+      "second boulder",
+      "second track",
+      "people",
+      "derailment"
+     ],
+     "look": "Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion.",
+     "scene": "One unbroken high-view shot, the train already moving in the first frame, at deep blue dusk over a sharply curving single railway track on grey stones on a forested ghat in India: one blue passenger train moves into the bend, its straight white headlamp beam shooting off over the misty valley instead of following the rails, as the view sweeps ahead around the dark curve, ending on a large grey boulder sitting unlit beside the track.",
+     "sound": "Ambient sound only: distant train rumble, wind, night insects.",
+     "line_id": "ec129b3da6"
+    }
    },
    {
     "id": "c7",
     "label": "Cutaway of water inside the crack",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken cutaway shot through a cleanly sliced section of a real brown basalt hillside in the Western Ghats, India, in rainy daylight: rainwater runs over the grassy top and streams down a deep crack, the camera following the water downwards as it fills the gap behind one large boulder, ending on the boulder edging outward with muddy water squirting from beneath it. Ambient sound only: rain, gurgling water, stone creaking. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken cutaway shot through a cleanly sliced section of a real brown basalt hillside in the Western Ghats, India, in rainy daylight: from the first frame rainwater runs over the grassy top and streams down a deep crack, the camera following the water downwards as it fills the gap behind one large boulder, ending on the boulder edging outward with muddy water squirting from beneath it. Exact count: ONE hillside cut, ONE crack, ONE boulder. Condition: Solid wet brown basalt neatly sliced for display; the water muddy and staying against the rock. There is no people, no train, no second boulder, no houses, no animals, no lava anywhere in the frame. Ambient sound only: rain, gurgling water, stone creaking. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      6
-    ]
+    ],
+    "brief": {
+     "says": "rainwater filling the cracks pushes the boulder out of the hill",
+     "count": "ONE hillside cut, ONE crack, ONE boulder",
+     "condition": "solid wet brown basalt neatly sliced for display; the water muddy and staying against the rock",
+     "keep_out": [
+      "people",
+      "train",
+      "second boulder",
+      "houses",
+      "animals",
+      "lava"
+     ],
+     "look": "Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion.",
+     "scene": "One unbroken cutaway shot through a cleanly sliced section of a real brown basalt hillside in the Western Ghats, India, in rainy daylight: from the first frame rainwater runs over the grassy top and streams down a deep crack, the camera following the water downwards as it fills the gap behind one large boulder, ending on the boulder edging outward with muddy water squirting from beneath it.",
+     "sound": "Ambient sound only: rain, gurgling water, stone creaking.",
+     "line_id": "f272eb3c02"
+    }
    },
    {
     "id": "c8",
     "label": "Steel net covering the mountain",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken drone shot in clear morning sunlight on the Konkan railway route, India: starting very close on thick silver steel wire mesh pressed against reddish rock, the camera pulls back and rises quickly to discover that the net covers an entire towering cliff, ending on the wide view with one blue passenger train running safely below it. Ambient sound only: wind through wire, birds, distant train. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken high-view shot in clear morning sunlight on the Konkan railway route, India: starting in the first frame very close on thick silver steel wire mesh pressed against reddish rock, the camera pulls back and rises quickly to discover that the net covers an entire towering cliff, ending on the wide view with one blue passenger train running safely below it on one track on grey stones. Exact count: ONE cliff, ONE steel net, ONE track, ONE train. Condition: A sound silver net pinned tight and flat to the rock, no holes; the train small and steady on the rails. There is no falling rocks, no second train, no torn mesh, no people, no second track, no bridge anywhere in the frame. Ambient sound only: wind through wire, birds, distant train. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      7
-    ]
+    ],
+    "brief": {
+     "says": "a strong steel net is fixed over dangerous slopes",
+     "count": "ONE cliff, ONE steel net, ONE track, ONE train",
+     "condition": "a sound silver net pinned tight and flat to the rock, no holes; the train small and steady on the rails",
+     "keep_out": [
+      "falling rocks",
+      "second train",
+      "torn mesh",
+      "people",
+      "second track",
+      "bridge"
+     ],
+     "look": "Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion.",
+     "scene": "One unbroken high-view shot in clear morning sunlight on the Konkan railway route, India: starting in the first frame very close on thick silver steel wire mesh pressed against reddish rock, the camera pulls back and rises quickly to discover that the net covers an entire towering cliff, ending on the wide view with one blue passenger train running safely below it on one track on grey stones.",
+     "sound": "Ambient sound only: wind through wire, birds, distant train.",
+     "line_id": "d913a98118"
+    }
    },
    {
     "id": "c9",
     "label": "Potatoes held in a net bag",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken tabletop shot in a bright sunny Indian kitchen: one Indian hand briskly shakes a red net bag full of potatoes hanging above a wooden table, the potatoes bouncing and pressing against the mesh, the camera moving in close to the stretched netting, ending on one large potato held firmly behind the strings above the empty table. Ambient sound only: potatoes thudding softly, net rustling, kitchen birdsong. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken tabletop shot in a bright sunny Indian kitchen: from the first frame one Indian hand briskly shakes a red net bag full of potatoes hanging above a wooden table, the potatoes bouncing and pressing against the mesh, the camera moving in close to the stretched netting, ending on one large potato held firmly behind the strings above the empty table. Exact count: ONE net bag, SIX potatoes, ONE hand. Condition: A whole red string net with small holes, tied shut at the top; firm brown potatoes, none falling. There is no face, no second hand, no second bag, no potatoes on the table, no torn net, no train anywhere in the frame. Ambient sound only: potatoes thudding softly, net rustling, kitchen birdsong. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      8
-    ]
+    ],
+    "brief": {
+     "says": "like potatoes in a net bag: they shake but cannot jump out",
+     "count": "ONE net bag, SIX potatoes, ONE hand",
+     "condition": "a whole red string net with small holes, tied shut at the top; firm brown potatoes, none falling",
+     "keep_out": [
+      "face",
+      "second hand",
+      "second bag",
+      "potatoes on the table",
+      "torn net",
+      "train"
+     ],
+     "look": "Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion.",
+     "scene": "One unbroken tabletop shot in a bright sunny Indian kitchen: from the first frame one Indian hand briskly shakes a red net bag full of potatoes hanging above a wooden table, the potatoes bouncing and pressing against the mesh, the camera moving in close to the stretched netting, ending on one large potato held firmly behind the strings above the empty table.",
+     "sound": "Ambient sound only: potatoes thudding softly, net rustling, kitchen birdsong.",
+     "line_id": "0e8d2d75cf"
+    }
    },
    {
     "id": "c10",
     "label": "Cutaway of anchors holding a rock",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken cutaway shot of a sliced rocky slope in India in bright overcast light: long steel anchor rods are visible running deep into solid grey rock, the camera travelling outward along one rod to the steel mesh on the surface, where a broken rock drops against the net and makes it bulge, ending on the rock trapped tightly behind the taut wires. Ambient sound only: rock cracking, wire twanging, pebbles trickling. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken cutaway shot of a sliced rocky slope in India in bright overcast light: from the first frame three long steel anchor rods are visible running deep into solid grey rock, the camera travelling outward along one rod to the steel mesh on the surface, where a broken rock drops against the net and makes it bulge, ending on the rock trapped tightly behind the taut wires. Exact count: THREE anchor rods, ONE steel net, ONE broken rock. Condition: New straight steel rods fixed deep in solid grey rock; the net unbroken, bulging but holding. There is no people, no torn net, no second falling rock, no train, no water, no bent rods anywhere in the frame. Ambient sound only: rock cracking, wire twanging, pebbles trickling. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      9
-    ]
+    ],
+    "brief": {
+     "says": "the net is pinned into the hill with long rods and a broken stone stays trapped behind",
+     "count": "THREE anchor rods, ONE steel net, ONE broken rock",
+     "condition": "new straight steel rods fixed deep in solid grey rock; the net unbroken, bulging but holding",
+     "keep_out": [
+      "people",
+      "torn net",
+      "second falling rock",
+      "train",
+      "water",
+      "bent rods"
+     ],
+     "look": "Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion.",
+     "scene": "One unbroken cutaway shot of a sliced rocky slope in India in bright overcast light: from the first frame three long steel anchor rods are visible running deep into solid grey rock, the camera travelling outward along one rod to the steel mesh on the surface, where a broken rock drops against the net and makes it bulge, ending on the rock trapped tightly behind the taut wires.",
+     "sound": "Ambient sound only: rock cracking, wire twanging, pebbles trickling.",
+     "line_id": "18be0f1ffd"
+    }
    },
    {
     "id": "c11",
     "label": "Rolling rock stopped by catch wall",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot in golden afternoon light on a green ghat hillside in India: a single round rock tumbles down a dusty red slope with the camera chasing it, slamming into the back of a thick stone and concrete retaining wall, the camera rising over the top of the wall to end on a clean empty railway track on its other side. No people, no train. Ambient sound only: rock bouncing, a heavy thud, gravel settling. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot in golden afternoon light on a green ghat hillside in India: from the first frame a single round rock tumbles down a dusty red slope with the camera chasing it, slamming into the back of a thick stone and concrete retaining wall, the camera rising over the top of the wall to end on a clean empty railway track on grey stones on its other side. No people, no train. Exact count: ONE round rock, ONE wall, ONE empty track. Condition: A sound thick wall of stone and concrete that does not crack; the rock stays behind it. There is no train, no people, no rock on the track, no cracked wall, no second rock, no animals anywhere in the frame. Ambient sound only: rock bouncing, a heavy thud, gravel settling. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      10
-    ]
+    ],
+    "brief": {
+     "says": "a thick catch wall by the track stops the rolling stone",
+     "count": "ONE round rock, ONE wall, ONE empty track",
+     "condition": "a sound thick wall of stone and concrete that does not crack; the rock stays behind it",
+     "keep_out": [
+      "train",
+      "people",
+      "rock on the track",
+      "cracked wall",
+      "second rock",
+      "animals"
+     ],
+     "look": "Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion.",
+     "scene": "One unbroken shot in golden afternoon light on a green ghat hillside in India: from the first frame a single round rock tumbles down a dusty red slope with the camera chasing it, slamming into the back of a thick stone and concrete retaining wall, the camera rising over the top of the wall to end on a clean empty railway track on grey stones on its other side. No people, no train.",
+     "sound": "Ambient sound only: rock bouncing, a heavy thud, gravel settling.",
+     "line_id": "06f3aee9c7"
+    }
    },
    {
     "id": "c12",
     "label": "Giant boulder lands on the track",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot on a moonlit rainy night at a ghat railway in India: a car-sized dark boulder crashes through a broken concrete wall trailing torn steel mesh and settles across an empty railway track, the camera circling low around the wet rock, ending on the view past it along the shining rails to a tiny far-off train headlamp glowing in the mist. No people. Ambient sound only: crashing stone, heavy rain, a faraway train horn. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot on a moonlit rainy night at a ghat railway in India: from the first frame a car-sized dark boulder crashes through a broken concrete wall trailing torn steel mesh and settles across one empty railway track on grey stones, the camera circling low around the wet rock, ending on the view past it along the shining rails to a tiny far-off train headlamp glowing in the mist. No people. Exact count: ONE boulder, ONE broken wall, ONE track, ONE tiny headlamp. Condition: A solid wet rock at rest; the wall broken only where it passed; the rails beneath unbroken. There is no collision, no second boulder, no people, no second track, no fire, no second train, no extra cracks in the track anywhere in the frame. Ambient sound only: crashing stone, heavy rain, a faraway train horn. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      11
-    ]
+    ],
+    "brief": {
+     "says": "what if a huge boulder breaks net and wall and sits on the track with a train coming",
+     "count": "ONE boulder, ONE broken wall, ONE track, ONE tiny headlamp",
+     "condition": "a solid wet rock at rest; the wall broken only where it passed; the rails beneath unbroken",
+     "keep_out": [
+      "collision",
+      "second boulder",
+      "people",
+      "second track",
+      "fire",
+      "second train",
+      "extra cracks in the track"
+     ],
+     "look": "Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion.",
+     "scene": "One unbroken shot on a moonlit rainy night at a ghat railway in India: from the first frame a car-sized dark boulder crashes through a broken concrete wall trailing torn steel mesh and settles across one empty railway track on grey stones, the camera circling low around the wet rock, ending on the view past it along the shining rails to a tiny far-off train headlamp glowing in the mist. No people.",
+     "sound": "Ambient sound only: crashing stone, heavy rain, a faraway train horn.",
+     "line_id": "ab54d3a6f3"
+    }
    },
    {
     "id": "c13",
     "label": "Train crawling through monsoon viaduct",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken low tracking shot in grey daylight and heavy monsoon rain on a ghat railway in the Konkan hills, India: one blue passenger train is braking hard from the first frame, brake blocks gripping its turning steel wheels and wet spray flying off them, the camera moving briskly forward along the slowing wheels to the front of the engine, ending on the train halted just short of a small heap of fallen stones on the track. No people. Ambient sound only: brakes squealing, heavy rain, air hissing. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken low tracking shot in grey daylight and heavy monsoon rain on a single ghat railway track on grey stones in the Konkan hills, India: one blue passenger train is braking hard from the first frame, brake blocks gripping its turning steel wheels and wet spray flying off them, the camera moving briskly forward along the slowing wheels to the front of the engine, ending on the train halted just short of a small heap of fallen brown rocks on the track. No people. Exact count: EXACTLY ONE blue train on ONE track, ONE low pile of rocks. Condition: A sound train led by one locomotive, wheels on the rails; small fallen brown rocks lying still. There is no collision, no second train, no derailment, no people, no second track, no flames anywhere in the frame. Ambient sound only: brakes squealing, heavy rain, air hissing. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      12
-    ]
+    ],
+    "brief": {
+     "says": "trains run slowly in heavy rain so they can stop sooner",
+     "count": "EXACTLY ONE blue train on ONE track, ONE low pile of rocks",
+     "condition": "a sound train led by one locomotive, wheels on the rails; small fallen brown rocks lying still",
+     "keep_out": [
+      "collision",
+      "second train",
+      "derailment",
+      "people",
+      "second track",
+      "flames"
+     ],
+     "look": "Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion.",
+     "scene": "One unbroken low tracking shot in grey daylight and heavy monsoon rain on a single ghat railway track on grey stones in the Konkan hills, India: one blue passenger train is braking hard from the first frame, brake blocks gripping its turning steel wheels and wet spray flying off them, the camera moving briskly forward along the slowing wheels to the front of the engine, ending on the train halted just short of a small heap of fallen brown rocks on the track. No people.",
+     "sound": "Ambient sound only: brakes squealing, heavy rain, air hissing.",
+     "line_id": "0ae87a9b7b"
+    }
    },
    {
     "id": "c14",
     "label": "Patrolman walking the wet track",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot on a rainy night on a forested ghat railway in India, no train present: an Indian railway patrolman in his forties with a short black moustache, wearing an orange raincoat, white helmet and black gumboots, walks briskly on the gravel path beside the track sweeping a bright torch ahead, the camera travelling past his shoulder along the beam, ending on fallen rocks lit up beside the rail. Ambient sound only: rain on raincoat, boots on gravel, frogs. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot on a rainy night on a forested ghat railway in India, no train present: from the first frame an Indian railway patrolman in his forties with a short black moustache, wearing an orange raincoat, white helmet and black gumboots, walks briskly on the narrow path beside the single track on grey stones sweeping a bright torch ahead, the camera travelling past his shoulder along the beam, ending on fallen rocks lit up beside the rail. Exact count: ONE patrolman, ONE torch, ONE small pile of fallen rocks. Condition: A healthy man in wet rain gear; the track whole; the rocks dark, wet and still. There is no train, no second man, no man between the rails, no animals, no second torch, no landslide anywhere in the frame. Ambient sound only: rain on raincoat, boots on gravel, frogs. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      13
-    ]
+    ],
+    "brief": {
+     "says": "on rainy nights a patrolman walks the track with a torch looking for fallen rocks",
+     "count": "ONE patrolman, ONE torch, ONE small pile of fallen rocks",
+     "condition": "a healthy man in wet rain gear; the track whole; the rocks dark, wet and still",
+     "keep_out": [
+      "train",
+      "second man",
+      "man between the rails",
+      "animals",
+      "second torch",
+      "landslide"
+     ],
+     "look": "Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion.",
+     "scene": "One unbroken shot on a rainy night on a forested ghat railway in India, no train present: from the first frame an Indian railway patrolman in his forties with a short black moustache, wearing an orange raincoat, white helmet and black gumboots, walks briskly on the narrow path beside the single track on grey stones sweeping a bright torch ahead, the camera travelling past his shoulder along the beam, ending on fallen rocks lit up beside the rail.",
+     "sound": "Ambient sound only: rain on raincoat, boots on gravel, frogs.",
+     "line_id": "a67e9b4a99"
+    }
    },
    {
     "id": "c15",
     "label": "Small detonator strapped on rail",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot at rainy blue dawn on an empty ghat railway track in India, no train present: starting very close on a wet hand pressing one small flat round metal disc with a soft metal strap firmly down onto the top of the shining rail, the camera tilting up quickly with an Indian railway patrolman in his forties with a short black moustache, wearing an orange raincoat, white helmet and black gumboots, as he stands up beside the track, ending on him swinging a glowing red hand lamp from side to side in the rain. Ambient sound only: metal clicking on the rail, rain on raincoat, wind in trees. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot at rainy blue dawn on one empty ghat railway track on grey stones in India, no train present: starting in the first frame very close on a wet hand pressing one small flat round metal disc with a soft metal strap firmly down onto the top of the shining rail, with two more identical discs already strapped farther along it, the camera tilting up quickly with an Indian railway patrolman in his forties with a short black moustache, wearing an orange raincoat, white helmet and black gumboots, as he stands up beside the track, ending on him swinging a glowing red hand lamp from side to side in the rain. Exact count: ONE man, ONE hand lamp, THREE discs on ONE rail. Condition: New flat unfired metal discs with soft straps; the rail wet and whole; the lamp glowing red. There is no explosion, no train, no second man, no fourth disc, no fire, no rocks on the hand anywhere in the frame. Ambient sound only: metal clicking on the rail, rain on raincoat, wind in trees. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      14
-    ]
+    ],
+    "brief": {
+     "says": "he carries a red lamp toward the train and fixes several detonators along the rail",
+     "count": "ONE man, ONE hand lamp, THREE discs on ONE rail",
+     "condition": "new flat unfired metal discs with soft straps; the rail wet and whole; the lamp glowing red",
+     "keep_out": [
+      "explosion",
+      "train",
+      "second man",
+      "fourth disc",
+      "fire",
+      "rocks on the hand"
+     ],
+     "look": "Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion.",
+     "scene": "One unbroken shot at rainy blue dawn on one empty ghat railway track on grey stones in India, no train present: starting in the first frame very close on a wet hand pressing one small flat round metal disc with a soft metal strap firmly down onto the top of the shining rail, with two more identical discs already strapped farther along it, the camera tilting up quickly with an Indian railway patrolman in his forties with a short black moustache, wearing an orange raincoat, white helmet and black gumboots, as he stands up beside the track, ending on him swinging a glowing red hand lamp from side to side in the rain.",
+     "sound": "Ambient sound only: metal clicking on the rail, rain on raincoat, wind in trees.",
+     "line_id": "2eacfde773"
+    }
    },
    {
     "id": "c16",
     "label": "Wheel sets off the detonator",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken ground-level close shot in misty early morning on a railway track in India, no people: a large steel locomotive wheel rolls towards one small flat metal disc strapped on the rail and presses over it with a sharp flash and a small puff of white smoke, the camera tracking beside the wheel, ending on the brake block clamped against the wheel as it grinds towards a halt. Ambient sound only: a loud cracker bang, brakes squealing, air hissing. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken ground-level close shot in misty early morning on one railway track on grey stones in India, no people: in the first frame a large steel wheel of a blue locomotive, seen from the side, rolls towards one small flat metal disc strapped on the rail and presses over it with a sharp flash and a small puff of white smoke, the camera tracking beside the wheel, ending on the brake block clamped against the wheel as it grinds towards a halt. Exact count: ONE wheel, ONE disc, ONE brake block. Condition: A sound steel wheel with its flange inside the rail; the disc bursts harmlessly; the rail stays whole. There is no people, no derailment, no flames, no second disc, no second train, no rocks on the track anywhere in the frame. Ambient sound only: a loud cracker bang, brakes squealing, air hissing. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      15
-    ]
+    ],
+    "brief": {
+     "says": "the wheel sets it off with a loud bang and the driver brakes without seeing the rock",
+     "count": "ONE wheel, ONE disc, ONE brake block",
+     "condition": "a sound steel wheel with its flange inside the rail; the disc bursts harmlessly; the rail stays whole",
+     "keep_out": [
+      "people",
+      "derailment",
+      "flames",
+      "second disc",
+      "second train",
+      "rocks on the track"
+     ],
+     "look": "Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion.",
+     "scene": "One unbroken ground-level close shot in misty early morning on one railway track on grey stones in India, no people: in the first frame a large steel wheel of a blue locomotive, seen from the side, rolls towards one small flat metal disc strapped on the rail and presses over it with a sharp flash and a small puff of white smoke, the camera tracking beside the wheel, ending on the brake block clamped against the wheel as it grinds towards a halt.",
+     "sound": "Ambient sound only: a loud cracker bang, brakes squealing, air hissing.",
+     "line_id": "ce0d019453"
+    }
    },
    {
     "id": "c17",
     "label": "Train halted safely before boulder",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot in thick white morning fog on a green ghat railway in India: starting at rail level as the steel wheel of one moving red locomotive hits a palm-sized flat metal disc on the rail in a bright flash and white smoke, sparks spraying from the clamped brakes as the engine grinds to a halt, the camera sweeping forward low over the empty wet rails ahead, ending on one huge grey boulder blocking the track a long safe distance in front of the stopped train. No people. Ambient sound only: a loud cracker bang, brakes screeching, engine idling. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot in thick white morning fog on one green ghat railway track on grey stones in India: starting in the first frame at rail level as the steel wheel of one moving blue locomotive hits a palm-sized flat metal disc on the rail in a bright flash and white smoke, sparks spraying from the clamped brakes as the engine grinds to a halt, the camera sweeping forward low over the empty wet rails ahead, ending on one huge grey boulder blocking the track a long safe distance in front of the stopped train. No people. Exact count: ONE blue locomotive, ONE disc, ONE boulder, ONE track. Condition: A sound train stopping upright on the rails; the boulder far ahead and motionless. There is no collision, no second boulder, no second train, no derailment, no people, no second disc anywhere in the frame. Ambient sound only: a loud cracker bang, brakes screeching, engine idling. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      16
-    ]
+    ],
+    "brief": {
+     "says": "given enough time, small detonators stop the whole heavy train short of the rock",
+     "count": "ONE blue locomotive, ONE disc, ONE boulder, ONE track",
+     "condition": "a sound train stopping upright on the rails; the boulder far ahead and motionless",
+     "keep_out": [
+      "collision",
+      "second boulder",
+      "second train",
+      "derailment",
+      "people",
+      "second disc"
+     ],
+     "look": "Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion.",
+     "scene": "One unbroken shot in thick white morning fog on one green ghat railway track on grey stones in India: starting in the first frame at rail level as the steel wheel of one moving blue locomotive hits a palm-sized flat metal disc on the rail in a bright flash and white smoke, sparks spraying from the clamped brakes as the engine grinds to a halt, the camera sweeping forward low over the empty wet rails ahead, ending on one huge grey boulder blocking the track a long safe distance in front of the stopped train. No people.",
+     "sound": "Ambient sound only: a loud cracker bang, brakes screeching, engine idling.",
+     "line_id": "1cf160590c"
+    }
    },
    {
     "id": "c18",
     "label": "Sleeping passenger, train passes netted cliff",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One unbroken shot at fresh rainy sunrise in the Western Ghats, India: starting inside a sleeper coach on an adult Indian man sleeping peacefully under a blanket on the lower berth, the camera glides out through the open barred window and rises beside the moving red train, ending on the whole train running safely below a tall cliff covered with steel mesh. Ambient sound only: rhythmic train wheels, light rain, birds. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. From the very first frame, at a fresh rainy sunrise in the Western Ghats, India, seen from just outside a barred window of a slowly moving blue Indian sleeper coach, an adult Indian man sleeps peacefully under a blanket on the lower berth inside. The view draws away from the window and rises high beside the train, ending on the whole blue train led by one locomotive, running safely on one track on grey stones below a tall cliff covered with steel mesh. Exact count: ONE sleeping man, ONE blue train, ONE netted cliff. Condition: A healthy man asleep and safe; a sound rain-washed train; the net whole and pinned flat. There is no second train, no falling rocks, no collision, no animals, no broken window, no second sleeper anywhere in the frame. Ambient sound only: rhythmic train wheels, light rain, birds. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      17
-    ]
+    ],
+    "brief": {
+     "says": "thanks to these guards the ghat journey is fairly safe",
+     "count": "ONE sleeping man, ONE blue train, ONE netted cliff",
+     "condition": "a healthy man asleep and safe; a sound rain-washed train; the net whole and pinned flat",
+     "keep_out": [
+      "second train",
+      "falling rocks",
+      "collision",
+      "animals",
+      "broken window",
+      "second sleeper"
+     ],
+     "scene": "From the very first frame, at a fresh rainy sunrise in the Western Ghats, India, seen from just outside a barred window of a slowly moving blue Indian sleeper coach, an adult Indian man sleeps peacefully under a blanket on the lower berth inside. The view draws away from the window and rises high beside the train, ending on the whole blue train led by one locomotive, running safely on one track on grey stones below a tall cliff covered with steel mesh.",
+     "look": "Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion.",
+     "sound": "Ambient sound only: rhythmic train wheels, light rain, birds.",
+     "line_id": "0117761102"
+    }
    }
   ],
   "captions": false,
@@ -282,7 +589,24 @@
    "scene": "Vertical view of a red Indian passenger train with a blazing headlamp at the foot of a steep wet Western Ghats cliff in stormy blue twilight, a huge loose boulder tilting on the ledge directly above it, with the water-filled crack behind the boulder clearly visible.",
    "surprise": "Muddy rainwater filling the hidden crack behind the boulder and pushing it outward.",
    "arrows": "One red arrow points at the water-filled crack behind the slipping boulder."
-  }
+  },
+  "facts": [
+   {
+    "fact": "every track is laid on grey stones",
+    "when": "\\btracks?\\b",
+    "say": "grey stones"
+   },
+   {
+    "fact": "the Indian train and its locomotive are blue",
+    "when": "\\blocomotive\\b|passenger train|Indian train|moving train",
+    "say": "\\bblue\\b"
+   },
+   {
+    "fact": "the patrolman wears an orange raincoat",
+    "when": "patrolman",
+    "say": "orange raincoat"
+   }
+  ]
  },
  "hook_rewritten": "2026-12-28"
 }

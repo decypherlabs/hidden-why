@@ -116,146 +116,461 @@
    {
     "id": "c1",
     "label": "Passing train blasts water at window",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. From the very first frame, a wall of monsoon rainwater slams into the big sealed window of a red Indian passenger coach as a blue passenger train thunders past in the opposite direction on the next track, very close. Exactly two trains, both filling the frame, spray exploding in the narrow gap between them. The camera pushes steadily in along the red coach and ends tight on the unbroken glass shuddering hard, the blue train streaking across its wet reflection. No people visible. Ambient sound only: roaring wind, thundering wheels, water slapping glass, one deep air thump. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. From the very first frame, a wall of monsoon rainwater slams into the big sealed window of a red Indian passenger coach as a blue passenger train thunders past in the opposite direction on the second of two parallel tracks laid on grey stones, close by with a clear gap that never closes. Exactly two trains, both filling the frame, spray exploding in the narrow gap between them. The camera pushes steadily in along the red coach and ends tight on the unbroken glass shuddering hard, the blue train streaking across its wet reflection. No people visible. Exact count: EXACTLY TWO trains on TWO tracks, ONE big window in close view. Condition: Both coaches freshly painted and sound; the window is one flat sealed pane that shakes but stays whole. There is no third train, no broken glass, no cracks, no people, no trains touching, no open window anywhere in the frame. Ambient sound only: roaring wind, thundering wheels, water slapping glass, one deep air thump. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      0
-    ]
+    ],
+    "brief": {
+     "says": "a train passing right beside the window makes the glass shudder but not break",
+     "count": "EXACTLY TWO trains on TWO tracks, ONE big window in close view",
+     "condition": "both coaches freshly painted and sound; the window is one flat sealed pane that shakes but stays whole",
+     "keep_out": [
+      "third train",
+      "broken glass",
+      "cracks",
+      "people",
+      "trains touching",
+      "open window"
+     ],
+     "look": "Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion.",
+     "scene": "From the very first frame, a wall of monsoon rainwater slams into the big sealed window of a red Indian passenger coach as a blue passenger train thunders past in the opposite direction on the second of two parallel tracks laid on grey stones, close by with a clear gap that never closes. Exactly two trains, both filling the frame, spray exploding in the narrow gap between them. The camera pushes steadily in along the red coach and ends tight on the unbroken glass shuddering hard, the blue train streaking across its wet reflection. No people visible.",
+     "sound": "Ambient sound only: roaring wind, thundering wheels, water slapping glass, one deep air thump.",
+     "line_id": "9646ca2c89"
+    }
    },
    {
     "id": "c2",
     "label": "House window slams and cracks",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Close view of an open wooden window shutter with a single glass pane on the sunlit yellow wall of an empty house in an Indian town, already swinging fast in a dry, dusty pre-monsoon gust. It slams against its frame and one long jagged crack shoots across the whole pane, the glass staying in place, as the camera pushes in to end on the cracked glass trembling in the wind. No people. Ambient sound only: gusting wind, wooden bang, sharp glass crack. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Close view of an open wooden window shutter with a single glass pane on the sunlit yellow wall of an empty house in an Indian town, already swinging shut on its hinges in the first frame in a dry, dusty pre-monsoon gust. It slams against its frame and one long jagged crack shoots across the whole pane, the glass staying in place, as the camera pushes in to end on the cracked glass trembling in the wind. No people. Exact count: ONE window, ONE shutter hinged on its left edge, ONE pane of glass. Condition: An old but sound brown wooden shutter; the thin clear pane is whole until the moment it hits, then carries one crack and no piece falls out. There is no second shutter, no people, no hands, no falling glass, no iron bars, no rain, no train anywhere in the frame. Ambient sound only: gusting wind, wooden bang, sharp glass crack. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      1
-    ]
+    ],
+    "brief": {
+     "says": "at home a gust slams a window shutter and the glass cracks",
+     "count": "ONE window, ONE shutter hinged on its left edge, ONE pane of glass",
+     "condition": "an old but sound brown wooden shutter; the thin clear pane is whole until the moment it hits, then carries one crack and no piece falls out",
+     "keep_out": [
+      "second shutter",
+      "people",
+      "hands",
+      "falling glass",
+      "iron bars",
+      "rain",
+      "train"
+     ],
+     "look": "Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion.",
+     "scene": "Close view of an open wooden window shutter with a single glass pane on the sunlit yellow wall of an empty house in an Indian town, already swinging shut on its hinges in the first frame in a dry, dusty pre-monsoon gust. It slams against its frame and one long jagged crack shoots across the whole pane, the glass staying in place, as the camera pushes in to end on the cracked glass trembling in the wind. No people.",
+     "sound": "Ambient sound only: gusting wind, wooden bang, sharp glass crack.",
+     "line_id": "5f8336a4f1"
+    }
    },
    {
     "id": "c3",
     "label": "Model coaches burst windows and collide",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Exactly two large empty scale-model railway coaches, one red and one blue, race past each other on close parallel tracks in a bright test hall in India; their small windows pop outward in a spray of clear fragments and the two models lurch sideways into each other, scraping to a halt side by side as the camera tracks alongside. Empty models only, no people. Ambient sound only: whirring wheels, popping glass, metal scrape. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. From the very first frame, two small empty scale-model railway coaches, one red and one blue, roll fast towards each other from opposite sides on two close parallel model tracks, each on its own bed of tiny grey stones, on a long table in a bright test hall in India. As they pass, their small windows pop outward in a spray of clear plastic fragments and both models tip sideways, lean against each other and scrape to a halt side by side, as the view glides slowly towards the point where they meet. Exact count: EXACTLY TWO model coaches, one red and one blue, on TWO model tracks. Condition: Clearly tabletop-sized toy-like models of painted metal and plastic on a test bench, empty inside, each a single coach with its wheels on its own rails. There is no real full-size train, no people, no hands, no fire, no smoke, no locomotive, no third model anywhere in the frame. Ambient sound only: whirring wheels, popping glass, metal scrape. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      2
-    ]
+    ],
+    "brief": {
+     "says": "the naive fear: squeezed air bursts the windows and drags the two trains into each other",
+     "count": "EXACTLY TWO model coaches, one red and one blue, on TWO model tracks",
+     "condition": "clearly tabletop-sized toy-like models of painted metal and plastic on a test bench, empty inside, each a single coach with its wheels on its own rails",
+     "keep_out": [
+      "real full-size train",
+      "people",
+      "hands",
+      "fire",
+      "smoke",
+      "locomotive",
+      "third model"
+     ],
+     "scene": "From the very first frame, two small empty scale-model railway coaches, one red and one blue, roll fast towards each other from opposite sides on two close parallel model tracks, each on its own bed of tiny grey stones, on a long table in a bright test hall in India. As they pass, their small windows pop outward in a spray of clear plastic fragments and both models tip sideways, lean against each other and scrape to a halt side by side, as the view glides slowly towards the point where they meet.",
+     "look": "Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion.",
+     "sound": "Ambient sound only: whirring wheels, popping glass, metal scrape.",
+     "line_id": "e27333f34f"
+    }
    },
    {
     "id": "c4",
     "label": "Air punch ripples tea by window",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Close view from just outside a sealed window of a red Indian passenger coach on a dusty double railway line in India, looking along the clear gap beside it: from the very first frame the blunt nose of one blue train rushes in on the neighbouring track, driving a visible wall of pale dust that slaps the red coach's window and bows the glass slightly inward; blue coaches streak past with a wide strip of daylight always open between the two trains, and as the blue tail clears, a second, smaller burst of dust slaps the same window, the camera ending close on the unbroken glass springing flat. The trains never touch. No people. Ambient sound only: one deep air thump, rushing coaches, one softer air thump. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. From the very first frame, seen from just outside one sealed window of a red Indian passenger coach, looking along the wide clear gap beside it: the blunt nose of a short blue train rushes in on the neighbouring track, both tracks laid on grey stones, driving a visible wall of pale dust that slaps the red coach's window and bows the glass very slightly inward. The blue coaches streak past with daylight always open between the two trains, and as the blue tail clears, a second, smaller puff of dust slaps the same window. The view pushes slowly in and ends close on the unbroken glass springing flat. Exact count: EXACTLY TWO trains: the red coach, and ONE short blue train of one electric locomotive and three coaches, on TWO tracks. Condition: Clean sealed coach windows, whole and unbroken; the dust is loose pale powder in the air, not smoke. There is no third train, no broken glass, no trains touching, no people, no smoke, no fire, no steam anywhere in the frame. Ambient sound only: one deep air thump, rushing coaches, one softer air thump. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      3
-    ]
+    ],
+    "brief": {
+     "says": "the thud is air, not iron, and it comes twice: once with the nose, once with the tail",
+     "count": "EXACTLY TWO trains: the red coach, and ONE short blue train of one electric locomotive and three coaches, on TWO tracks",
+     "condition": "clean sealed coach windows, whole and unbroken; the dust is loose pale powder in the air, not smoke",
+     "keep_out": [
+      "third train",
+      "broken glass",
+      "trains touching",
+      "people",
+      "smoke",
+      "fire",
+      "steam"
+     ],
+     "scene": "From the very first frame, seen from just outside one sealed window of a red Indian passenger coach, looking along the wide clear gap beside it: the blunt nose of a short blue train rushes in on the neighbouring track, both tracks laid on grey stones, driving a visible wall of pale dust that slaps the red coach's window and bows the glass very slightly inward. The blue coaches streak past with daylight always open between the two trains, and as the blue tail clears, a second, smaller puff of dust slaps the same window. The view pushes slowly in and ends close on the unbroken glass springing flat.",
+     "look": "Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion.",
+     "sound": "Ambient sound only: one deep air thump, rushing coaches, one softer air thump.",
+     "line_id": "155419d3b2"
+    }
    },
    {
     "id": "c5",
     "label": "Locomotive cab view of oncoming train",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Tight close-up inside an electric locomotive cab in India: from the very first frame the hand of an Indian train driver in a plain navy uniform sleeve yanks a metal brake handle back, the needle on a plain unmarked round dial beside it falls sharply, and the camera pushes past the hand and dial up to the windscreen, where the bright headlight of one oncoming red train on the neighbouring track swells quickly and sweeps safely past the side. Ambient sound only: hiss of air brakes, squealing wheels, passing train roar. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. From the very first frame, in a tight close view inside an electric locomotive cab on a double railway line in India, both tracks on grey stones, the hand of an Indian train driver in a plain navy uniform sleeve yanks a metal brake handle back, the needle on a plain unmarked round dial beside it falls sharply, and the camera pushes past the hand and dial up to the windscreen, where the bright headlight of one oncoming red electric locomotive with red coaches, on the neighbouring track to the right, swells quickly and sweeps safely past the side window. Exact count: ONE driver's hand, ONE brake handle, ONE round dial, EXACTLY ONE oncoming train. Condition: A clean working cab; the dial has plain tick marks and one needle, no numbers; the windscreen is whole. There is no second driver, no second hand, no faces, no second oncoming train, no numbers, no lit screens with text, no collision anywhere in the frame. Ambient sound only: hiss of air brakes, squealing wheels, passing train roar. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      4
-    ]
+    ],
+    "brief": {
+     "says": "the popular belief: the driver brakes and slows when another train comes",
+     "count": "ONE driver's hand, ONE brake handle, ONE round dial, EXACTLY ONE oncoming train",
+     "condition": "a clean working cab; the dial has plain tick marks and one needle, no numbers; the windscreen is whole",
+     "keep_out": [
+      "second driver",
+      "second hand",
+      "faces",
+      "second oncoming train",
+      "numbers",
+      "lit screens with text",
+      "collision"
+     ],
+     "look": "Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion.",
+     "scene": "From the very first frame, in a tight close view inside an electric locomotive cab on a double railway line in India, both tracks on grey stones, the hand of an Indian train driver in a plain navy uniform sleeve yanks a metal brake handle back, the needle on a plain unmarked round dial beside it falls sharply, and the camera pushes past the hand and dial up to the windscreen, where the bright headlight of one oncoming red electric locomotive with red coaches, on the neighbouring track to the right, swells quickly and sweeps safely past the side window.",
+     "sound": "Ambient sound only: hiss of air brakes, squealing wheels, passing train roar.",
+     "line_id": "df9a180e40"
+    }
    },
    {
     "id": "c6",
     "label": "Aerial of trains crossing at full speed",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Side tracking drone shot of one long red passenger train on a double railway line through bright yellow mustard fields in India: from the very first frame its wheels brake hard with orange sparks as one blue train sweeps past on the far track, the red train drops to a crawl, jerks forward again, and brakes with fresh sparks as one green train arrives right behind the blue one, the drone staying level with the red train and ending close on its sparking, nearly stopped wheels. No people. Ambient sound only: screeching brakes, clanking couplings, passing train roar. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. From the very first frame, in a level side view from a low rise, one long red passenger train heading right on the near track of a double railway line, both tracks on grey stones, through bright yellow mustard fields in India, is braking hard, small orange sparks at its wheels, as a blue train sweeps past leftwards on the far track. The red train slows to a crawl; after the blue tail has gone and a stretch of empty far track has shown, the locomotive of a green train arrives on the far track heading left, and the red wheels spark again. The view travels alongside and ends close on the red train's nearly stopped wheels. Exact count: EXACTLY THREE trains: ONE red, ONE blue and ONE green, on TWO tracks; the blue and green never side by side. Condition: Sound, freshly painted passenger coaches, each train led by its own electric locomotive; the sparks come only from the red train's brake blocks on its wheels. There is no fourth train, no third track, no people, no animals, no fire, no smoke, no collision, no derailed wheels anywhere in the frame. Ambient sound only: screeching brakes, clanking couplings, passing train roar. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      5
-    ]
+    ],
+    "brief": {
+     "says": "trains meet so often that slowing every time would make the journey very late",
+     "count": "EXACTLY THREE trains: ONE red, ONE blue and ONE green, on TWO tracks; the blue and green never side by side",
+     "condition": "sound, freshly painted passenger coaches, each train led by its own electric locomotive; the sparks come only from the red train's brake blocks on its wheels",
+     "keep_out": [
+      "fourth train",
+      "third track",
+      "people",
+      "animals",
+      "fire",
+      "smoke",
+      "collision",
+      "derailed wheels"
+     ],
+     "scene": "From the very first frame, in a level side view from a low rise, one long red passenger train heading right on the near track of a double railway line, both tracks on grey stones, through bright yellow mustard fields in India, is braking hard, small orange sparks at its wheels, as a blue train sweeps past leftwards on the far track. The red train slows to a crawl; after the blue tail has gone and a stretch of empty far track has shown, the locomotive of a green train arrives on the far track heading left, and the red wheels spark again. The view travels alongside and ends close on the red train's nearly stopped wheels.",
+     "look": "Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion.",
+     "sound": "Ambient sound only: screeching brakes, clanking couplings, passing train roar.",
+     "line_id": "40f3e6f8f4"
+    }
    },
    {
     "id": "c7",
     "label": "Train nose shoves dust outward, pulls back",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Low trackside view on a dusty railway line in Rajasthan, India: a flat-fronted white electric locomotive charges toward and past the camera, its blunt nose shoving a visible bulge of pale dust outward, and right behind the nose the same dust is sucked sharply back toward the coach sides, the camera panning with the nose to end on dust curling inward along the train. No people. Ambient sound only: air blast, heavy wheels, hissing dust. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. From the very first frame, in a low side view beside a single dusty railway track on grey stones in Rajasthan, India, the blunt nose of a blue flat-fronted electric locomotive slides in from the left edge, already seen from the side, shoving a bulge of pale dust ahead of it. Right behind the nose the same dust is sucked sharply back in toward the sides of the locomotive and the blue coaches that follow. The train keeps moving straight to the right, and the view glides slowly towards the dust curling inward along the coaches. Exact count: EXACTLY ONE train: ONE blue electric locomotive with blue coaches, on ONE track. Condition: A clean flat-fronted locomotive with a blunt vertical face; the dust is loose dry sand lifted from the ground, not smoke or steam. There is no second train, no smoke, no steam, no people, no animals, no derailment anywhere in the frame. Ambient sound only: air blast, heavy wheels, hissing dust. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      6
-    ]
+    ],
+    "brief": {
+     "says": "the villain is air: the nose shoves it ahead and leaves a suction just behind",
+     "count": "EXACTLY ONE train: ONE blue electric locomotive with blue coaches, on ONE track",
+     "condition": "a clean flat-fronted locomotive with a blunt vertical face; the dust is loose dry sand lifted from the ground, not smoke or steam",
+     "keep_out": [
+      "second train",
+      "smoke",
+      "steam",
+      "people",
+      "animals",
+      "derailment"
+     ],
+     "scene": "From the very first frame, in a low side view beside a single dusty railway track on grey stones in Rajasthan, India, the blunt nose of a blue flat-fronted electric locomotive slides in from the left edge, already seen from the side, shoving a bulge of pale dust ahead of it. Right behind the nose the same dust is sucked sharply back in toward the sides of the locomotive and the blue coaches that follow. The train keeps moving straight to the right, and the view glides slowly towards the dust curling inward along the coaches.",
+     "look": "Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion.",
+     "sound": "Ambient sound only: air blast, heavy wheels, hissing dust.",
+     "line_id": "1c7b9b438b"
+    }
    },
    {
     "id": "c8",
     "label": "Empty double track reveals planned spacing",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Low close view across an empty double railway line in India in bright morning sun, no trains: from the very first frame exactly two Indian railway workers in plain orange safety vests, one crouching at the centre of each track, pull a plain unmarked steel measuring tape taut between them; the camera races along the shining tape from the hands at the near track, over the rail and the wide strip of grey stones, and ends on the other worker's hands holding the tape at the centre of the far track. Ambient sound only: metallic snap of the tape, crunching stones, birds. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. From the very first frame, in a low close view across an empty double railway line in India in bright morning sun, no trains, exactly two Indian railway workers in plain orange safety vests, one crouching at the centre of each track, pull a plain unmarked steel measuring tape taut between them; the view moves quickly along the taut tape from the hands at the near track, over the rail and the wide strip of grey stones, and ends on the other worker's hands holding the tape at the centre of the far track. Exact count: EXACTLY TWO workers, ONE measuring tape, TWO tracks with FOUR rails in all. Condition: Two adults in clean orange vests, both kneeling still; the tape is one flat plain yellow steel strip, straight and tight. There is no third worker, no train, no numbers on the tape, no second tape, no third track, no switches anywhere in the frame. Ambient sound only: metallic snap of the tape, crunching stones, birds. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      7
-    ]
+    ],
+    "brief": {
+     "says": "the first secret is a measured distance between the centres of the two tracks",
+     "count": "EXACTLY TWO workers, ONE measuring tape, TWO tracks with FOUR rails in all",
+     "condition": "two adults in clean orange vests, both kneeling still; the tape is one flat plain yellow steel strip, straight and tight",
+     "keep_out": [
+      "third worker",
+      "train",
+      "numbers on the tape",
+      "second tape",
+      "third track",
+      "switches"
+     ],
+     "look": "Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion.",
+     "scene": "From the very first frame, in a low close view across an empty double railway line in India in bright morning sun, no trains, exactly two Indian railway workers in plain orange safety vests, one crouching at the centre of each track, pull a plain unmarked steel measuring tape taut between them; the view moves quickly along the taut tape from the hands at the near track, over the rail and the wide strip of grey stones, and ends on the other worker's hands holding the tape at the centre of the far track.",
+     "sound": "Ambient sound only: metallic snap of the tape, crunching stones, birds.",
+     "line_id": "86e8350103"
+    }
    },
    {
     "id": "c9",
     "label": "Truck blast wobbles a parked bicycle",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. An empty black Indian bicycle stands on its stand on the sandy shoulder of a highway in India; one large orange cargo truck passes in the near lane, the gust jerks the handlebar sideways and shakes the whole bicycle, sand streaming across the wheels, and the camera follows the gust around the bicycle to end on the handlebar settling as the truck shrinks into the distance. No people near the bicycle. Ambient sound only: truck engine, whoosh of air, rattling bicycle. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. From the very first frame, an empty black Indian bicycle stands on its centre stand on the sandy left shoulder of a highway in India in bright afternoon sun, as one large orange cargo truck rushes up in the nearest lane. The truck passes close without touching, its gust jerks the handlebar sideways and shakes the whole bicycle, sand streaming across the wheels, while the view glides slowly towards the handlebar, ending on it settling as the truck shrinks into the distance. Exact count: ONE bicycle, ONE truck. Condition: A sturdy old but whole black roadster bicycle with two round wheels, upright on its centre stand; the truck is loaded, sound and never touches it. There is no second vehicle, no people, no rider, no animals, no bicycle falling over, no collision anywhere in the frame. Ambient sound only: truck engine, whoosh of air, rattling bicycle. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      8
-    ]
+    ],
+    "brief": {
+     "says": "a truck passing very close shakes a bicycle's handlebar, a far one is only a breeze",
+     "count": "ONE bicycle, ONE truck",
+     "condition": "a sturdy old but whole black roadster bicycle with two round wheels, upright on its centre stand; the truck is loaded, sound and never touches it",
+     "keep_out": [
+      "second vehicle",
+      "people",
+      "rider",
+      "animals",
+      "bicycle falling over",
+      "collision"
+     ],
+     "scene": "From the very first frame, an empty black Indian bicycle stands on its centre stand on the sandy left shoulder of a highway in India in bright afternoon sun, as one large orange cargo truck rushes up in the nearest lane. The truck passes close without touching, its gust jerks the handlebar sideways and shakes the whole bicycle, sand streaming across the wheels, while the view glides slowly towards the handlebar, ending on it settling as the truck shrinks into the distance.",
+     "look": "Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion.",
+     "sound": "Ambient sound only: truck engine, whoosh of air, rattling bicycle.",
+     "line_id": "b6d35bebd5"
+    }
    },
    {
     "id": "c10",
     "label": "Air escapes above and below the gap",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. One continuous view at rail level looking straight down the clear gap between exactly two long passenger trains, one red and one blue, rushing past each other in opposite directions on parallel tracks in India in morning mist; the squeezed white mist bursts upward over the roofs and pours downward around the wheels, the camera rising through the gap to end above the roofs where the mist spreads thin in the sunlight. No people. Ambient sound only: rushing air, wheel thunder. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. From the very first frame, one continuous view at rail level looking straight down the clear gap between exactly two long passenger trains, one red and one blue, rushing past each other in opposite directions on two parallel tracks laid on grey stones in India in morning mist; the squeezed white mist bursts upward over the roofs and pours downward around the wheels, the camera rising through the gap to end above the roofs where the mist spreads thin in the sunlight. No people. Exact count: EXACTLY TWO long trains, one red and one blue, on TWO tracks. Condition: Sound coaches with whole closed windows; the gap between them stays about a metre or more wide the whole time; the white is thin morning mist. There is no third train, no trains touching, no people, no smoke, no fire, no platform anywhere in the frame. Ambient sound only: rushing air, wheel thunder. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      9
-    ]
+    ],
+    "brief": {
+     "says": "a metre or more of open gap lets the squeezed air spread up and down",
+     "count": "EXACTLY TWO long trains, one red and one blue, on TWO tracks",
+     "condition": "sound coaches with whole closed windows; the gap between them stays about a metre or more wide the whole time; the white is thin morning mist",
+     "keep_out": [
+      "third train",
+      "trains touching",
+      "people",
+      "smoke",
+      "fire",
+      "platform"
+     ],
+     "look": "Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion.",
+     "scene": "From the very first frame, one continuous view at rail level looking straight down the clear gap between exactly two long passenger trains, one red and one blue, rushing past each other in opposite directions on two parallel tracks laid on grey stones in India in morning mist; the squeezed white mist bursts upward over the roofs and pours downward around the wheels, the camera rising through the gap to end above the roofs where the mist spreads thin in the sunlight. No people.",
+     "sound": "Ambient sound only: rushing air, wheel thunder.",
+     "line_id": "3d5b02cde9"
+    }
    },
    {
     "id": "c11",
     "label": "Cutaway of double glass flexing",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Macro cutaway of a real train window unit with a cleanly machined edge, showing two thick clear glass panes with a sealed air space between them held in black rubber and a steel frame; a gust loaded with fine dust hits the outer pane, which bows inward very slightly and springs back flat while the inner pane stays still, the camera travelling along the cut edge from outside to inside. Bright daylight workshop in India, no people. Ambient sound only: air thud, soft rubber creak. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. From the very first frame, a static close view of one train window unit sliced neatly through as a display piece on a workbench in a bright daylight workshop in India, seen from the cut side: two thick clear glass panes standing upright with a sealed air space between them, held in black rubber and a steel frame. A gust of fine dust blows from the left and strikes the left, outer pane, which bows inward very slightly and springs back flat, while the right, inner pane stays perfectly still; the view does not move. Exact count: ONE window unit with EXACTLY TWO glass panes and ONE sealed air space. Condition: Brand new, clean, a neat factory-made display cut through the frame; both panes stay whole, uncracked. There is no third pane, no cracks, no broken glass, no moving train, no people, no hands, no water, no labels anywhere in the frame. Ambient sound only: air thud, soft rubber creak. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      10
-    ]
+    ],
+    "brief": {
+     "says": "the AC coach's two-layer window glass bends a little and springs straight",
+     "count": "ONE window unit with EXACTLY TWO glass panes and ONE sealed air space",
+     "condition": "brand new, clean, a neat factory-made display cut through the frame; both panes stay whole, uncracked",
+     "keep_out": [
+      "third pane",
+      "cracks",
+      "broken glass",
+      "moving train",
+      "people",
+      "hands",
+      "water",
+      "labels"
+     ],
+     "scene": "From the very first frame, a static close view of one train window unit sliced neatly through as a display piece on a workbench in a bright daylight workshop in India, seen from the cut side: two thick clear glass panes standing upright with a sealed air space between them, held in black rubber and a steel frame. A gust of fine dust blows from the left and strikes the left, outer pane, which bows inward very slightly and springs back flat, while the right, inner pane stays perfectly still; the view does not move.",
+     "look": "Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion.",
+     "sound": "Ambient sound only: air thud, soft rubber creak.",
+     "line_id": "1ae3b68504"
+    }
    },
    {
     "id": "c12",
     "label": "Two trains meet on sharp hill curve",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Exactly two long passenger trains, one red and one blue, meet on a sharply curved double track around a green hillside in the Western Ghats, India, in rain-washed daylight; the camera swoops down from above the curve toward the red coaches, closing in on one coach corner that juts outward over the stones toward the passing blue train, ending on the clear strip of daylight still left between them. Ambient sound only: squealing wheels, wind, dripping rain. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. From the very first frame, exactly two long passenger trains, one red and one blue, run towards each other on a sharply curved double track on grey stones around a green hillside in the Western Ghats, India, in rain-washed daylight; the camera swoops down from above the curve toward the red coaches, closing in on one end corner of a red coach that juts outward over the grey stones toward the passing blue train, ending on the clear strip of daylight still left between them. Exact count: EXACTLY TWO long trains, one red on the inner track and one blue on the outer track. Condition: Sound coaches coupled in line, each train led by one electric locomotive, all wheels on their rails; rain-wet but undamaged. There is no third train, no third track, no trains touching, no collision, no people, no derailment anywhere in the frame. Ambient sound only: squealing wheels, wind, dripping rain. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      11
-    ]
+    ],
+    "brief": {
+     "says": "on a sharp curve the corners of long coaches stick out towards the other train",
+     "count": "EXACTLY TWO long trains, one red on the inner track and one blue on the outer track",
+     "condition": "sound coaches coupled in line, each train led by one electric locomotive, all wheels on their rails; rain-wet but undamaged",
+     "keep_out": [
+      "third train",
+      "third track",
+      "trains touching",
+      "collision",
+      "people",
+      "derailment"
+     ],
+     "look": "Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion.",
+     "scene": "From the very first frame, exactly two long passenger trains, one red and one blue, run towards each other on a sharply curved double track on grey stones around a green hillside in the Western Ghats, India, in rain-washed daylight; the camera swoops down from above the curve toward the red coaches, closing in on one end corner of a red coach that juts outward over the grey stones toward the passing blue train, ending on the clear strip of daylight still left between them.",
+     "sound": "Ambient sound only: squealing wheels, wind, dripping rain.",
+     "line_id": "f985f8011c"
+    }
    },
    {
     "id": "c13",
     "label": "Straight ruler on round steel plate",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Bright tabletop in an Indian kitchen by a sunny window: a round shiny steel thali lies on a wooden table, and one Indian hand lays a plain unmarked straight wooden ruler across the plate near its rim, both ends of the ruler sticking out past the curved edge, as the camera arcs from above down to a low close view of one overhanging end. Ambient sound only: wood tapping steel, faint kitchen sounds. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. From the very first frame, on a bright tabletop in an Indian kitchen by a sunny window, a round shiny steel thali lies on a wooden table, and one Indian hand is already lowering a plain unmarked straight wooden ruler across the plate near its rim, both ends of the ruler sticking out past the curved edge, as the camera arcs from above down to a low close view of one overhanging end. Exact count: ONE steel plate, ONE straight ruler, ONE hand. Condition: A clean flat round thali with a low rim; the ruler is one rigid straight plank-like strip, longer than the line it crosses, never bending. There is no second ruler, no second hand, no face, no food, no bending ruler, no printed marks anywhere in the frame. Ambient sound only: wood tapping steel, faint kitchen sounds. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      12
-    ]
+    ],
+    "brief": {
+     "says": "a straight coach on a curve has ends that overhang, like a straight ruler on a round plate",
+     "count": "ONE steel plate, ONE straight ruler, ONE hand",
+     "condition": "a clean flat round thali with a low rim; the ruler is one rigid straight plank-like strip, longer than the line it crosses, never bending",
+     "keep_out": [
+      "second ruler",
+      "second hand",
+      "face",
+      "food",
+      "bending ruler",
+      "printed marks"
+     ],
+     "look": "Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion.",
+     "scene": "From the very first frame, on a bright tabletop in an Indian kitchen by a sunny window, a round shiny steel thali lies on a wooden table, and one Indian hand is already lowering a plain unmarked straight wooden ruler across the plate near its rim, both ends of the ruler sticking out past the curved edge, as the camera arcs from above down to a low close view of one overhanging end.",
+     "sound": "Ambient sound only: wood tapping steel, faint kitchen sounds.",
+     "line_id": "80b56ccbaf"
+    }
    },
    {
     "id": "c14",
     "label": "Tracks spread wider through the bend",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. High drone view above a sharp railway bend in red-earth countryside in India, where two parallel tracks run close on the straight and visibly spread apart through the curve: from the very first frame exactly two passenger trains, one red and one blue, cross on the bend, the straight coaches' corners swinging outward over the grey stones, and the camera drops quickly toward the widest part of the bend to end close above the passing corners, a clear strip of daylight open between red and blue. The trains never touch. No people. Ambient sound only: squealing wheels, rumbling coaches, wind. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. From the very first frame, a high view above a sharp railway bend in red-earth countryside in India, where two parallel tracks run close on the straight and visibly spread apart through the curve, both on grey stones: exactly two passenger trains, one red and one blue, cross on the bend, the straight coaches' corners swinging outward over the grey stones, and the view drops quickly toward the widest part of the bend to end close above the passing corners, a clear strip of daylight open between red and blue. The trains never touch. No people. Exact count: EXACTLY TWO trains, one red on the inner track and one blue on the outer, on TWO tracks. Condition: Sound coaches, each train led by one electric locomotive, moving in opposite directions, all wheels on the rails. There is no third train, no third track, no switches, no collision, no people, no bridge anywhere in the frame. Ambient sound only: squealing wheels, rumbling coaches, wind. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      13
-    ]
+    ],
+    "brief": {
+     "says": "the sharper the curve, the wider the tracks are spread, so corners never hit",
+     "count": "EXACTLY TWO trains, one red on the inner track and one blue on the outer, on TWO tracks",
+     "condition": "sound coaches, each train led by one electric locomotive, moving in opposite directions, all wheels on the rails",
+     "keep_out": [
+      "third train",
+      "third track",
+      "switches",
+      "collision",
+      "people",
+      "bridge"
+     ],
+     "look": "Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion.",
+     "scene": "From the very first frame, a high view above a sharp railway bend in red-earth countryside in India, where two parallel tracks run close on the straight and visibly spread apart through the curve, both on grey stones: exactly two passenger trains, one red and one blue, cross on the bend, the straight coaches' corners swinging outward over the grey stones, and the view drops quickly toward the widest part of the bend to end close above the passing corners, a clear strip of daylight open between red and blue. The trains never touch. No people.",
+     "sound": "Ambient sound only: squealing wheels, rumbling coaches, wind.",
+     "line_id": "9182a7c611"
+    }
    },
    {
     "id": "c15",
     "label": "Oil damper cutaway calms the sway",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Beneath a moving Indian passenger coach, the camera glides past a spinning steel wheel to a horizontal cylindrical damper with a window machined into its metal side; inside, a piston pushes through thick golden oil that squeezes through small holes, its strokes shrinking from wide to tiny as the coach body above stops swaying, ending close on the calm oil. No people. Ambient sound only: rolling wheels, squelching oil, metal creak. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. From the very first frame, in a static close side view beneath a moving red Indian passenger coach, one horizontal cylindrical steel damper fills the middle of the frame, a spinning steel wheel on its rail at the left edge, the rail on grey stones that blur past. A neat window cut in the damper's side shows a piston pushing back and forth through thick golden oil, squeezing it through small holes, each stroke shorter than the last until the piston and the swaying coach body above come calm in bright daylight. Exact count: ONE damper, ONE piston, ONE steel wheel at the frame edge. Condition: Clean working steel; the damper is a horizontal tube bolted at one end to the wheel frame and at the other to the coach, with a neat display window showing one round piston disc with small holes in golden oil that stays sealed inside. There is no oil leaking, no second damper, no coil spring inside the tube, no people, no hands, no sparks, no second train anywhere in the frame. Ambient sound only: rolling wheels, squelching oil, metal creak. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      14
-    ]
+    ],
+    "brief": {
+     "says": "an oil-filled damper under the coach gently stops the sway",
+     "count": "ONE damper, ONE piston, ONE steel wheel at the frame edge",
+     "condition": "clean working steel; the damper is a horizontal tube bolted at one end to the wheel frame and at the other to the coach, with a neat display window showing one round piston disc with small holes in golden oil that stays sealed inside",
+     "keep_out": [
+      "oil leaking",
+      "second damper",
+      "coil spring inside the tube",
+      "people",
+      "hands",
+      "sparks",
+      "second train"
+     ],
+     "scene": "From the very first frame, in a static close side view beneath a moving red Indian passenger coach, one horizontal cylindrical steel damper fills the middle of the frame, a spinning steel wheel on its rail at the left edge, the rail on grey stones that blur past. A neat window cut in the damper's side shows a piston pushing back and forth through thick golden oil, squeezing it through small holes, each stroke shorter than the last until the piston and the swaying coach body above come calm in bright daylight.",
+     "look": "Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion.",
+     "sound": "Ambient sound only: rolling wheels, squelching oil, metal creak.",
+     "line_id": "cb9815b1c2"
+    }
    },
    {
     "id": "c16",
     "label": "Heavy coach rolls firm on rails",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Extreme low view beside the rail on a sunlit line in India: the heavy steel wheels of a red coach roll toward the lens, pressing the rail and sleepers down slightly into the stones, a sideways gust of dust strikes the coach, which rocks gently while its wheels keep running firmly on the rail, the camera tilting up from the wheel to the massive coach side. No people. Ambient sound only: deep wheel rumble, crunching stones, wind gust. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. From the very first frame, in an extreme low side view beside one railway track on grey stones on a sunlit line in India, two heavy steel wheels of one red coach roll across from left to right, pressing the rail and sleepers very slightly down into the stones. A sideways gust of dust strikes the coach, which rocks gently while the wheels keep running firmly on the rail, and the view tilts up from the wheels to the massive red coach side. Exact count: ONE red coach, TWO of its steel wheels near the view, ONE track. Condition: A massive solid coach in sound repair; both wheels stay seated on top of the rail with their flanges inside it the whole time. There is no wheel lifting, no derailment, no second train, no people, no sparks, no broken rail anywhere in the frame. Ambient sound only: deep wheel rumble, crunching stones, wind gust. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      15
-    ]
+    ],
+    "brief": {
+     "says": "a coach weighs about forty tonnes, so a gust can rock it but not pull it off the rails",
+     "count": "ONE red coach, TWO of its steel wheels near the view, ONE track",
+     "condition": "a massive solid coach in sound repair; both wheels stay seated on top of the rail with their flanges inside it the whole time",
+     "keep_out": [
+      "wheel lifting",
+      "derailment",
+      "second train",
+      "people",
+      "sparks",
+      "broken rail"
+     ],
+     "scene": "From the very first frame, in an extreme low side view beside one railway track on grey stones on a sunlit line in India, two heavy steel wheels of one red coach roll across from left to right, pressing the rail and sleepers very slightly down into the stones. A sideways gust of dust strikes the coach, which rocks gently while the wheels keep running firmly on the rail, and the view tilts up from the wheels to the massive red coach side.",
+     "look": "Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion.",
+     "sound": "Ambient sound only: deep wheel rumble, crunching stones, wind gust.",
+     "line_id": "91b8e3200c"
+    }
    },
    {
     "id": "c17",
     "label": "Train tail passes, curtain flicks",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Fixed low trackside view in golden evening light in India, tall white kans grass filling the foreground beside a railway line: within the first second the blunt nose of one blue train bursts in and its air blast throws the grass flat outward, away from the track, the blue coaches streak by over the trembling grass, and as the tail flashes past the grass whips back toward the track in a smaller, sharp swirl, ending on the swaying grass with the tail shrinking down the line. No people. Ambient sound only: one deep air thump, train roar, one softer air thump, rustling grass. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. From the very first frame, in a fixed low view in golden evening light in India, tall white kans grass fills the foreground beside one railway track on grey stones as the blunt nose of a short blue train bursts in from the left edge. Its air blast throws the grass flat away from the track, the blue coaches streak across over the trembling grass, and as the tail flashes past the grass whips back toward the track in a smaller, sharp swirl. The tail leaves by the right edge and the grass sways. Exact count: EXACTLY ONE short blue train: one electric locomotive and two coaches, on ONE track. Condition: Clean sound train; the grass is tall green stalks with soft white plumes, rooted firmly, bending but never flying off. There is no second train, no people, no animals, no smoke, no grass torn out, no derailment anywhere in the frame. Ambient sound only: one deep air thump, train roar, one softer air thump, rustling grass. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      16
-    ]
+    ],
+    "brief": {
+     "says": "the first thud comes with the other train's nose, a lighter one as its tail passes",
+     "count": "EXACTLY ONE short blue train: one electric locomotive and two coaches, on ONE track",
+     "condition": "clean sound train; the grass is tall green stalks with soft white plumes, rooted firmly, bending but never flying off",
+     "keep_out": [
+      "second train",
+      "people",
+      "animals",
+      "smoke",
+      "grass torn out",
+      "derailment"
+     ],
+     "scene": "From the very first frame, in a fixed low view in golden evening light in India, tall white kans grass fills the foreground beside one railway track on grey stones as the blunt nose of a short blue train bursts in from the left edge. Its air blast throws the grass flat away from the track, the blue coaches streak across over the trembling grass, and as the tail flashes past the grass whips back toward the track in a smaller, sharp swirl. The tail leaves by the right edge and the grass sways.",
+     "look": "Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion.",
+     "sound": "Ambient sound only: one deep air thump, train roar, one softer air thump, rustling grass.",
+     "line_id": "3377075e9f"
+    }
    },
    {
     "id": "c18",
     "label": "Passenger smiles as train passes safely",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Inside an air-conditioned Indian train coach, an Indian man of about 25 with short black hair, a light blue cotton shirt and a thin steel wristwatch sits relaxed at a sealed window; a red train bursts past outside, light flickers over his face, he smiles calmly, and the camera moves past his shoulder to the unbroken glass as the red train clears to reveal wide green Indian fields in sunshine. Ambient sound only: air thump, passing train, quiet coach hum. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. From the very first frame, inside an air-conditioned Indian train coach, an Indian man of about 25 with short black hair, a light blue cotton shirt and a thin steel wristwatch sits relaxed at a sealed window; a blue train is bursting past outside, light flickers over his face, he smiles calmly, and the camera moves past his shoulder to the unbroken glass as the blue train clears to reveal wide green Indian fields in sunshine. Exact count: ONE man, ONE sealed window, ONE blue train outside. Condition: A calm, healthy young man in a clean coach; the window is one whole sealed double pane, unbroken. There is no second passenger, no broken glass, no open window, no phone, no animals, no second train anywhere in the frame. Ambient sound only: air thump, passing train, quiet coach hum. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      17
-    ]
+    ],
+    "brief": {
+     "says": "next time the window thuds, smile: the glass holds",
+     "count": "ONE man, ONE sealed window, ONE blue train outside",
+     "condition": "a calm, healthy young man in a clean coach; the window is one whole sealed double pane, unbroken",
+     "keep_out": [
+      "second passenger",
+      "broken glass",
+      "open window",
+      "phone",
+      "animals",
+      "second train"
+     ],
+     "look": "Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion.",
+     "scene": "From the very first frame, inside an air-conditioned Indian train coach, an Indian man of about 25 with short black hair, a light blue cotton shirt and a thin steel wristwatch sits relaxed at a sealed window; a blue train is bursting past outside, light flickers over his face, he smiles calmly, and the camera moves past his shoulder to the unbroken glass as the blue train clears to reveal wide green Indian fields in sunshine.",
+     "sound": "Ambient sound only: air thump, passing train, quiet coach hum.",
+     "line_id": "914470eca7"
+    }
    }
   ],
   "captions": false,
@@ -282,7 +597,24 @@
    "scene": "Looking straight down the narrow gap between a red and a blue Indian passenger train rushing past each other in opposite directions, dust and leaves blasting through the gap, one large sealed window of the red train close in the foreground with its glass visibly shuddering but unbroken",
    "surprise": "The window's cut edge reveals two separate thick glass panes with a sealed air space between them",
    "arrows": "One red arrow points at the narrow air gap between the two trains, right beside the window glass"
-  }
+  },
+  "facts": [
+   {
+    "fact": "every track is laid on grey stones",
+    "when": "\\btracks?\\b|railway line",
+    "say": "grey stones"
+   },
+   {
+    "fact": "real coach windows never break",
+    "when": "sealed window",
+    "say": "unbroken|broken glass|cracked glass"
+   },
+   {
+    "fact": "two passing trains never touch",
+    "when": "two (long )?(passenger )?trains|exactly two trains",
+    "say": "never touch|clear gap|daylight"
+   }
+  ]
  },
  "hook_rewritten": "2026-12-28"
 }
