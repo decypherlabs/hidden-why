@@ -1,0 +1,983 @@
+{
+ "slug": "gk-68-metro-tunnel-under-city",
+ "format": "long",
+ "brand": "hidden-why-hindi",
+ "build": "github",
+ "lang": "hi",
+ "words_in_edit": true,
+ "approved": true,
+ "paint_hold": true,
+ "review": "auto",
+ "voice_review": true,
+ "title": "ज़मीन के नीचे Metro कैसे बनती है? ऊपर पूरा शहर, नीचे पानी फूटा और इमारतें ढह गईं!",
+ "thumbnail": {
+  "text": "नीचे मशीन / ऊपर *दरारें*",
+  "plane": "Dramatic cutaway: an old Kolkata house with a jagged crack above, and one huge steel tunnel boring machine deep in the soil below it"
+ },
+ "music": {
+  "suspense": [
+   "cold_open",
+   "ch3",
+   "ch4",
+   "ch7"
+  ],
+  "curious": [
+   "ch1",
+   "ch2",
+   "ch5"
+  ],
+  "epic": [
+   "ch6"
+  ],
+  "emotional": [
+   "ch8",
+   "outro"
+  ]
+ },
+ "source": "KMRC/PIB (East-West Metro, TBM Urvi), Swarajya (Hooghly tunnel), The Federal (Bowbazar), TunnelTalk, ThePrint (DMRC Phase 4), Tunneling Online (DMRC TBM), JICA EIA (top-down stations)",
+ "late_intro": true,
+ "playbook": {
+  "topic_type": "system"
+ },
+ "facts_checked": "2026-12-29",
+ "facts": [
+  "No deaths reported at Bowbazar; cause disputed (aquifer / tail seal / soil)",
+  "23 houses demolished Sept 2019 + 3 in 2022; ~1,000 displaced in all",
+  "Hooghly: 520 m, ~13 m below riverbed, Rachna 18 Apr-23 May 2017 (36 days)",
+  "Not claimed: TBM weight, settlement limit in mm, TBM parts left buried"
+ ],
+ "sections": [
+  {
+   "id": "cold_open",
+   "card": null,
+   "shots": [
+    {
+     "vo": "कोलकाता, शनिवार की शाम। एक पुराने घर की दीवार अपने आप फटने लगती है।",
+     "prompt": "Static locked-off shot in a narrow old Kolkata lane at dusk, facing the plain ochre plaster wall of ONE old two-storey house. A single jagged crack runs slowly upward across the wall from the ground to the upper window while fine plaster dust falls straight down. The lane is empty, no people, no vehicles. Dim blue evening light and one warm window, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "भूकंप नहीं आया। ज़मीन के नीचे, मेट्रो की सुरंग में पानी फूट पड़ा है।",
+     "caption": "भूकंप नहीं आया। ज़मीन के नीचे, Metro की सुरंग में पानी फूट पड़ा है।",
+     "prompt": "Static eye-level shot inside ONE round concrete metro tunnel under construction, looking straight along its length. Muddy brown water pours in through one gap low on the curved right wall and spreads steadily across the tunnel floor. Smooth grey concrete ring walls, a single row of white work lights on the ceiling, no people, no machines, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "पानी के साथ मिट्टी बही, और ऊपर खड़े घर बैठने लगे।",
+     "prompt": "Static eye-level shot inside ONE round concrete metro tunnel under construction, looking straight along its length. Muddy brown water pours in through one gap low on the curved right wall and spreads steadily across the tunnel floor. Smooth grey concrete ring walls, a single row of white work lights on the ceiling, no people, no machines, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "फिर भी आज इसी शहर में, मेट्रो नदी के नीचे से गुज़रती है।",
+     "caption": "फिर भी आज इसी शहर में, Metro नदी के नीचे से गुज़रती है।",
+     "prompt": "Static shot from an empty underground platform edge at ONE single metro track: EXACTLY ONE modern silver metro train slides smoothly in from the left edge of frame and moves left to right at constant speed, side-on, out of a round tunnel lit with calm blue light. Bright clean platform, no people, no second train, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "क्योंकि ये सुरंग सिर्फ़ खोदी नहीं जाती, उसी वक़्त पीछे से बनती भी जाती है।",
+     "prompt": "Clean scientific side cutaway through brown underground soil: one huge cylindrical steel tunnel boring machine with a round flat cutter wheel at its front moves slowly left to right through solid earth, its cutter wheel turning steadily. Directly behind it a finished smooth round grey concrete tunnel is already in place. The soil above stays still. Soft amber light on the machine, no people, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "तो फिर उस शाम, ये तरीक़ा हार कैसे गया?",
+     "prompt": "Clean scientific side cutaway through brown underground soil: one huge cylindrical steel tunnel boring machine with a round flat cutter wheel at its front moves slowly left to right through solid earth, its cutter wheel turning steadily. Directly behind it a finished smooth round grey concrete tunnel is already in place. The soil above stays still. Soft amber light on the machine, no people, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    }
+   ]
+  },
+  {
+   "id": "ch1",
+   "card": "ज़मीन में उतरती मशीन",
+   "shots": [
+    {
+     "vo": "कहानी शुरू होती है एक सीधी सी मुश्किल से। शहर भर चुका है, और नई रेल लाइन के लिए ज़मीन के ऊपर जगह बची ही नहीं।",
+     "prompt": "Aerial view of a dense old Indian city neighbourhood, tightly packed low houses and narrow lanes stretching to the horizon, clear morning light, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "घर तोड़ो, तो हज़ारों परिवार उजड़ जाएँगे। सड़क पर खंभे खड़े करो, तो पुरानी तंग गलियों में एक खंभे की भी जगह नहीं।",
+     "prompt": "A very narrow old Indian bazaar lane with old balconies almost touching overhead, a few Indian shoppers walking, no room for any pillar, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "तो रास्ता एक ही बचता है, नीचे। और उसके लिए सबसे पहले शहर के बीच एक बहुत बड़ा, सीधी दीवारों वाला गड्ढा बनाया जाता है।",
+     "prompt": "Slow steady high-angle view into ONE deep rectangular construction shaft in an Indian city, straight smooth concrete walls, steel cross beams near the top, a clean concrete floor far below in shadow. ONE yellow excavator stands still on the floor. Slow downward tilt only. Bright daylight above, no other machines, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "इसी गड्ढे से टनल बोरिंग मशीन नीचे उतरती है। पूरी नहीं, टुकड़ों में, क्योंकि जुड़ने के बाद ये करीब नब्बे मीटर लंबी हो जाती है।",
+     "caption": "इसी गड्ढे से Tunnel Boring Machine नीचे उतरती है। पूरी नहीं, टुकड़ों में, क्योंकि जुड़ने के बाद ये करीब 90 मीटर लंबी हो जाती है।",
+     "prompt": "Static side view of ONE deep concrete construction shaft in India: ONE massive round steel cutter wheel hangs level from four taut steel cables and descends slowly and vertically through the open centre of the shaft, with wide clear space on every side. It never touches the walls. Daylight from above, no people below, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "यानी चार रेल डिब्बों जितनी लंबी। इसके टुकड़े नीचे, गड्ढे की तली में ही जोड़े जाते हैं।",
+     "prompt": "At the floor of a deep concrete shaft, one long assembled cylindrical steel tunnel boring machine resting on a steel cradle, a few Indian engineers in orange vests and white helmets standing well apart looking up at it, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "सबसे आगे होता है एक घूमता हुआ पहिया, साढ़े छह मीटर से भी चौड़ा, यानी दो मंज़िला मकान जितना ऊँचा।",
+     "caption": "सबसे आगे होता है एक घूमता हुआ पहिया, 6.5 मीटर से भी चौड़ा, यानी दो मंज़िला मकान जितना ऊँचा।",
+     "prompt": "Front view of ONE enormous round steel cutter wheel of a tunnel boring machine filling most of the frame, fitted with evenly spaced steel cutting discs, rotating slowly clockwise around its fixed centre. ONE Indian engineer in an orange vest and white helmet stands still far to the left, showing the scale. Bright work lights in a concrete shaft, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "और अजीब बात ये है कि इस विशाल मशीन को चलाने वाला इंसान बाहर कुछ देख ही नहीं सकता। न खिड़की, न सामने रोशनी।",
+     "prompt": "Inside a small steel control cabin of a tunnel machine, one Indian operator about 35 in a white helmet and orange vest seated before blank glowing panels, no windows, concentrated face, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "वो सिर्फ़ मीटर देखकर तय करता है कि शहर के नीचे उसका अगला क़दम कहाँ पड़ेगा। अब असली खुदाई शुरू होती है।",
+     "prompt": "Close view of an Indian operator's calm face lit softly by blank instrument panels in a dark tunnel machine cabin, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    }
+   ]
+  },
+  {
+   "id": "ch2",
+   "card": "मशीन जो सुरंग बनाती है",
+   "shots": [
+    {
+     "vo": "आम गड्ढा खोदिए, तो किनारे की मिट्टी अंदर गिरने लगती है। सुरंग में यही मिट्टी, पूरे शहर का वज़न लेकर नीचे आएगी।",
+     "prompt": "A freshly dug pit in soft brown soil with one edge crumbling and loose earth sliding down into it, bright daylight, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "इसलिए मशीन एक चालाकी करती है। जो मिट्टी वो काटती है, उसी को अपने मुँह के पीछे बने एक बंद कमरे में दबाकर भर लेती है।",
+     "prompt": "Clean scientific side cutaway of the front part of one huge cylindrical steel tunnel boring machine with a round flat cutter wheel at its front: brown soil enters evenly through openings in the slowly turning cutter wheel and fills ONE sealed chamber just behind it. The chamber stays packed full. The machine body is solid steel with warm amber edge light, surrounded by still brown earth, no people, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "ये दबी हुई मिट्टी सामने की ज़मीन को उतने ही ज़ोर से वापस धकेलती है। दबाव बराबर, तो ज़मीन अपनी जगह टिकी रहती है।",
+     "prompt": "Clean scientific side cutaway underground: a flat vertical wall of brown soil on the right stays perfectly still against the front of ONE steel tunnel machine on the left. A soft even amber glow in the packed soil chamber meets a soft even blue glow in the ground, balanced at one straight line. Calm, no soil falling, no people, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "मिट्टी को बाहर निकालता है एक लंबा घूमता पेंच। पेंच तेज़, तो अंदर दबाव कम। पेंच धीमा, तो दबाव ज़्यादा। पूरा शहर इसी संतुलन पर टिका है।",
+     "prompt": "Clean cutaway of one long steel screw conveyor inside a round tube, carrying brown soil upward at a gentle angle, workshop lighting, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "अब पीछे देखिए। कंक्रीट का एक मुड़ा हुआ टुकड़ा उठता है और सुरंग की गोल दीवार पर बैठ जाता है।",
+     "prompt": "Static view inside a round metro tunnel under construction: ONE single curved grey concrete segment, already held firmly by ONE steel lifting arm, moves slowly upward in a straight line towards the curved ceiling and stops just before touching it. All other wall segments are fixed and complete. White work lights, no people, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "पाँच बड़े टुकड़े और एक छोटी चाबी जैसा टुकड़ा। छह मिलकर एक पूरा गोल छल्ला बनाते हैं, सिर्फ़ एक दशमलव चार मीटर चौड़ा।",
+     "caption": "पाँच बड़े टुकड़े और एक छोटी चाबी जैसा टुकड़ा। छह मिलकर एक पूरा गोल छल्ला बनाते हैं, सिर्फ़ 1.4 मीटर चौड़ा।",
+     "prompt": "One complete ring made of six curved grey concrete segments standing upright alone on a clean factory floor in India, one segment clearly smaller than the others, soft daylight, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "फिर मशीन के ताक़तवर जैक इसी नए छल्ले पर पैर टिकाते हैं, और पूरी मशीन को आगे धकेल देते हैं।",
+     "prompt": "Static view inside a round metro tunnel: an evenly spaced circle of thick shiny steel hydraulic rams, already pressed flat against the edge of a finished grey concrete ring, extend slowly and evenly together in one straight direction, pushing ONE steel machine wall away from the ring. Clean white light, no people, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "यानी जो दीवार अभी-अभी बनी, वही अगले क़दम की सीढ़ी है। छल्ला, धक्का, फिर छल्ला, फिर धक्का।",
+     "prompt": "Long straight view through a finished round metro tunnel of identical grey concrete rings receding into the distance, clean floor, a line of white lights, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "मुंबई की एक्वा लाइन पर एक मशीन रोज़ औसतन पाँच से छह मीटर ही बढ़ती थी। लेकिन असली डर आगे था, जहाँ ऊपर लोग सो रहे थे।",
+     "prompt": "Night view of quiet old Mumbai apartment buildings with a few warm lit windows and an empty street, calm mood, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    }
+   ]
+  },
+  {
+   "id": "ch3",
+   "card": "सोते हुए घरों के नीचे",
+   "shots": [
+    {
+     "vo": "मान लीजिए, रात के दो बजे हैं। आप अपने बिस्तर पर सो रहे हैं, और ठीक नीचे से ये मशीन गुज़र रही है।",
+     "prompt": "An Indian family asleep in a simple bedroom at night, soft moonlight through the window, a steel glass of water on a side table, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "आपके गिलास का पानी तक नहीं हिलता। पर ज़मीन के अंदर, मशीन के पीछे एक छोटी सी ख़ाली जगह छूट रही है।",
+     "prompt": "Clean scientific vertical cutaway at night: ONE small Indian house stands still on the surface at the top, deep solid brown soil below it, and far beneath ONE round tunnel with ONE steel tunnel machine moving very slowly left to right. A wide thick layer of untouched soil stays between house and tunnel. No people, calm moonlight, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "वजह सीधी है। मशीन जितना चौड़ा छेद काटती है, कंक्रीट का छल्ला उससे थोड़ा पतला होता है। चारों तरफ़ क़रीब एक हथेली का फ़ासला।",
+     "prompt": "Clean cross-section of one grey concrete tunnel ring inside a slightly larger round hole in brown soil, an even narrow empty gap all around the ring, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "ये फ़ासला ख़ाली रह गया, तो ऊपर की मिट्टी उसमें बैठेगी। मिट्टी बैठी, तो आपका घर भी उसके साथ बैठेगा।",
+     "prompt": "An old Indian house with one corner slightly sunken into the ground and a stair-step crack along its brick wall, cloudy daylight, no people, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "इसलिए मशीन आगे बढ़ते हुए ही, उस ख़ाली जगह में सीमेंट का गाढ़ा घोल भरती चलती है। मिट्टी को गिरने का मौक़ा ही नहीं मिलता।",
+     "prompt": "Clean scientific cross-section, static: ONE round grey concrete tunnel ring sits centred in a slightly larger round hole in brown soil. Smooth light-grey liquid grout rises slowly and evenly in the narrow gap around the ring from the bottom to the top until the gap is completely filled. The ring and soil stay perfectly still, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "और ऊपर, सड़क पर, पहरेदार बैठे होते हैं। इमारतों पर छोटे-छोटे शीशे लगाए जाते हैं, और एक यंत्र उन्हें बार-बार नापता रहता है।",
+     "prompt": "Static documentary shot on a quiet Indian street in early morning: ONE yellow surveying instrument on three fixed legs stands still in the foreground, its upper body turning slowly to face ONE old building across the empty road. A few tiny round glass reflectors fixed on the building wall glint in the sun. No people, no vehicles, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "इमारत बाल बराबर भी झुके, तो नीचे चलाने वाले तक ख़बर पहुँचती है। वो दबाव बदलता है, रफ़्तार बदलता है, या मशीन रोक देता है।",
+     "prompt": "An Indian woman engineer about 30 in a white helmet and orange vest looking up carefully at an old building facade in morning light, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "तो घरों के नीचे से निकलना मुमकिन है। लेकिन अगर ऊपर घर नहीं, बल्कि चलती हुई ट्रेन हो, तब?",
+     "prompt": "Low view of an elevated Indian metro viaduct on tall concrete pillars at sunset, one silver metro train passing on top, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    }
+   ]
+  },
+  {
+   "id": "ch4",
+   "card": "ऊपर ट्रेन, नीचे सुरंग",
+   "shots": [
+    {
+     "vo": "दिल्ली में यही हुआ। पुलबंगश और सदर बाज़ार के बीच नई सुरंग को रेड लाइन के ठीक नीचे से निकलना था।",
+     "prompt": "A busy old Delhi neighbourhood with an elevated metro viaduct on large concrete pillars crossing above low buildings, hazy daylight, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "ऊपर खंभों पर मेट्रो दौड़ रही थी, और उसे रोका नहीं गया। नीचे, क़रीब पंद्रह मीटर गहराई में, मशीन बढ़ रही थी।",
+     "caption": "ऊपर खंभों पर Metro दौड़ रही थी, और उसे रोका नहीं गया। नीचे, क़रीब 15 मीटर गहराई में, मशीन बढ़ रही थी।",
+     "prompt": "Static side-on shot of ONE elevated concrete metro viaduct in Delhi on evenly spaced round pillars under a clear sky. EXACTLY ONE silver metro train moves smoothly left to right along the top at constant speed, staying fully on the viaduct. Empty ground below, no vehicles, no second train, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "अब सोचिए ख़तरा क्या था। अगर एक खंभे के नीचे की मिट्टी ज़रा भी ढीली पड़ी, तो ऊपर की पटरी टेढ़ी हो सकती थी।",
+     "prompt": "Clean cutaway of one large concrete viaduct pillar and its deep foundation standing in layered brown soil, daylight above, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "इसलिए मशीन के आने से पहले ही, खंभे के आसपास एक सौ अस्सी छेद करके ज़मीन में मज़बूती देने वाला घोल भरा गया।",
+     "caption": "इसलिए मशीन के आने से पहले ही, खंभे के आसपास 180 छेद करके ज़मीन में मज़बूती देने वाला घोल भरा गया।",
+     "prompt": "Clean scientific side cutaway, static: ONE large concrete pillar foundation stands in brown soil. Several thin straight vertical pipes, evenly spaced and clearly apart, are already fixed in the soil around it. Light-grey grout spreads slowly outward from the pipe ends and firms up the soil. The pillar stays perfectly still. No people, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "यानी पहले ज़मीन को पत्थर जैसा बनाया गया, फिर उसके नीचे से रास्ता काटा गया। ऊपर बैठे यात्री को पता भी नहीं चला।",
+     "prompt": "Indian commuters sitting calmly inside a bright Delhi metro coach, one woman reading a book, daylight through the windows, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "पर सुरंग तो सिर्फ़ रास्ता है। लोग चढ़ेंगे कहाँ? इसके लिए ज़मीन के अंदर एक पूरी इमारत चाहिए।",
+     "prompt": "Empty bright modern underground metro station hall in India with tall columns and escalators, no people, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    }
+   ]
+  },
+  {
+   "id": "ch5",
+   "card": "सड़क के नीचे स्टेशन",
+   "shots": [
+    {
+     "vo": "स्टेशन बनाने का सीधा तरीक़ा है सड़क खोद दो। पर व्यस्त सड़क को सालों तक बंद रखे कौन?",
+     "prompt": "A crowded Indian city main road with buses, autos and cars in orderly lanes, construction barricades along one edge, daylight, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "तो इंजीनियर घर बनाने का क़ायदा ही उलट देते हैं। पहले नींव नहीं, पहले दीवारें। ज़मीन में गहरी, सीधी कंक्रीट की दीवारें।",
+     "prompt": "Clean scientific cutaway of the ground under an Indian city road: two thick straight vertical grey concrete walls stand parallel and far apart, already set deep in solid brown soil. The soil between them is untouched. Slow steady push-in, daylight on the empty road above, no vehicles, no people, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "फिर दीवारों के ऊपर छत डाल दी जाती है, और छत पर सड़क लौट आती है। शहर ऊपर चलने लगता है, खुदाई नीचे।",
+     "prompt": "Clean cutaway view: a flat concrete roof slab rests on two thick underground walls, with a finished road on top where EXACTLY ONE red city bus drives slowly left to right alone. Below the roof, in a large lit empty space, ONE yellow excavator stands still on brown soil. Clear separation between road and space below, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "अब मज़दूर ऊपर से नीचे की ओर बढ़ते हैं। एक मंज़िल खोदी, उसका फ़र्श डाला, फिर उसके नीचे की मंज़िल।",
+     "prompt": "Large underground station box under construction in India, concrete floor slab with an opening, a few Indian workers in orange vests standing well apart under bright floodlights, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "वही फ़र्श दीवारों को अंदर गिरने से भी रोकते हैं। यानी इमारत बनते-बनते, अपना सहारा ख़ुद बनती जाती है।",
+     "prompt": "Clean cutaway of a three-level underground station, each concrete floor bracing the two thick side walls, soil on both sides, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "दिल्ली का चावड़ी बाज़ार स्टेशन ज़मीन से क़रीब पच्चीस मीटर नीचे है। यानी आठ मंज़िला इमारत, उल्टी गड़ी हुई।",
+     "caption": "दिल्ली का चावड़ी बाज़ार स्टेशन ज़मीन से क़रीब 25 मीटर नीचे है। यानी आठ मंज़िला इमारत, उल्टी गड़ी हुई।",
+     "prompt": "Long empty escalators descending deep into an Indian underground metro station, clean steel and white light, strong sense of depth, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "और जिस दिन सुरंग की मशीन स्टेशन की दीवार फोड़कर बाहर आती है, उस पल का इंतज़ार पूरा शहर करता है।",
+     "prompt": "Static front view inside a large underground station box: ONE round section of a flat grey concrete wall crumbles evenly and ONE huge steel cutter wheel, turning slowly, comes forward a short distance through the round opening. Small concrete pieces fall straight down onto an empty floor. Bright floodlights, no people anywhere near, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "मिट्टी जीत ली गई थी। शहर का वज़न संभल गया था। अब सामने सबसे पुराना दुश्मन था, पानी।",
+     "prompt": "The wide grey-green Hooghly river at Kolkata in early morning mist, the great steel Howrah bridge in the distance, one small wooden boat, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    }
+   ]
+  },
+  {
+   "id": "ch6",
+   "card": "नदी के नीचे",
+   "shots": [
+    {
+     "vo": "हावड़ा और कोलकाता के बीच बहती है हुगली। नई लाइन को इस पार से उस पार, नदी के नीचे से जाना था।",
+     "map": {
+      "center": [
+       22.578,
+       88.346
+      ],
+      "span": 0.08,
+      "from_span": 6,
+      "countries": [
+       {
+        "iso": "IND",
+        "color": "teal"
+       }
+      ],
+      "points": [
+       {
+        "lat": 22.583,
+        "lon": 88.334,
+        "label": "हावड़ा"
+       },
+       {
+        "lat": 22.565,
+        "lon": 88.352,
+        "label": "एस्प्लेनेड"
+       }
+      ]
+     }
+    },
+    {
+     "vo": "नदी वाला हिस्सा पाँच सौ बीस मीटर का था, और सुरंग नदी के तल से भी क़रीब तेरह मीटर नीचे।",
+     "caption": "नदी वाला हिस्सा 520 मीटर का था, और सुरंग नदी के तल से भी क़रीब 13 मीटर नीचे।",
+     "prompt": "Clean scientific side cutaway of a wide river: calm green water on top with ONE small wooden boat floating still, a thick layer of brown riverbed below it, and far beneath, ONE round tunnel with ONE steel tunnel machine moving slowly left to right. The riverbed between water and tunnel is thick, solid and unbroken, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "यहाँ रुकने का सवाल ही नहीं था। बीच नदी में मशीन ख़राब होती, तो ऊपर से गड्ढा खोदकर उसे निकालना लगभग नामुमकिन था।",
+     "prompt": "Middle of the broad Hooghly river under heavy grey clouds, open water in every direction, one distant bank, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "ऊपर से पानी का दबाव। जहाँ कंक्रीट के दो टुकड़े मिलते हैं, वहीं से एक बूँद भी अंदर आई, तो रास्ता ख़ुद चौड़ा करती जाती।",
+     "prompt": "Close view of a joint between two smooth curved grey concrete tunnel segments, one single drop of water on the joint, cool light, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "इसलिए हर जोड़ में दो पहरे लगाए गए। एक रबर की पट्टी, और दूसरी ऐसी पट्टी जो पानी छूते ही फूल जाती है।",
+     "prompt": "Clean scientific close cutaway, static: two flat grey concrete blocks sit side by side with ONE narrow straight joint between them, holding ONE black rubber strip already in place. Clear blue water seeps to the strip and the strip swells slowly and evenly until it fills the joint and the water stops. Nothing else moves, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "यानी पानी जितना अंदर घुसने की कोशिश करे, दरवाज़ा उतना ही कसकर बंद हो जाए।",
+     "prompt": "Extreme detail of a swollen black rubber seal filling a straight joint between two concrete blocks, beads of water held outside it, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "मशीन का नाम था रचना। अप्रैल दो हज़ार सत्रह में वो नदी के नीचे उतरी, और रुकी नहीं।",
+     "caption": "मशीन का नाम था रचना। अप्रैल 2017 में वो नदी के नीचे उतरी, और रुकी नहीं।",
+     "prompt": "Static view inside a round tunnel, looking forward at the rear of ONE large steel tunnel machine as it moves very slowly away along the tunnel in a straight line. Finished grey concrete rings surround the frame, evenly lit by white lamps along the ceiling. Clean dry floor, no people, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "छत्तीस दिन बाद, तेईस मई को, वो दूसरे किनारे के नीचे थी। पीछे आ रही दूसरी मशीन, प्रेरणा, जून में पहुँच गई।",
+     "caption": "36 दिन बाद, 23 मई को, वो दूसरे किनारे के नीचे थी। पीछे आ रही दूसरी मशीन, प्रेरणा, जून में पहुँच गई।",
+     "prompt": "A small group of Indian engineers and workers in orange vests and white helmets smiling and raising their arms inside a bright round concrete tunnel, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "भारत ने पहली बार नदी के नीचे मेट्रो की सुरंग बना ली थी। सबसे मुश्किल हिस्सा पीछे छूट गया था। कम से कम, सबको यही लगा।",
+     "caption": "भारत ने पहली बार नदी के नीचे Metro की सुरंग बना ली थी। सबसे मुश्किल हिस्सा पीछे छूट गया था। कम से कम, सबको यही लगा।",
+     "prompt": "Sunrise over the Hooghly river and Howrah bridge seen from the Kolkata bank, golden light on calm water, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    }
+   ]
+  },
+  {
+   "id": "ch7",
+   "card": "जब पानी फूटा",
+   "shots": [
+    {
+     "vo": "अब लौटते हैं उसी शनिवार पर। इकत्तीस अगस्त, दो हज़ार उन्नीस। कोलकाता का बऊबाज़ार, सदी पुराने मकानों का मोहल्ला।",
+     "caption": "अब लौटते हैं उसी शनिवार पर। 31 अगस्त 2019। कोलकाता का बऊबाज़ार, सदी पुराने मकानों का मोहल्ला।",
+     "prompt": "An old Kolkata neighbourhood lane with century-old brick houses, green wooden shutters and small balconies, soft evening light, a few residents, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "नीचे से गुज़र रही मशीन का नाम था चंडी। उसने नदी नहीं, बस एक मोहल्ला पार करना था।",
+     "prompt": "One long steel tunnel machine seen from behind inside a dim round concrete tunnel, a line of small white lamps, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "लेकिन रास्ते में ज़मीन के अंदर छिपी थी रेत की एक परत, पानी से लबालब भरी हुई।",
+     "prompt": "Clean scientific side cutaway underground: a layer of pale wet sand glistening with trapped blue water lies inside solid brown soil. ONE steel tunnel machine rests still at the left edge of the frame, close to the layer but not touching it. Slow steady push-in towards the wet sand, no people, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "मशीन और सुरंग के बीच की सील से पानी और रेत अंदर आने लगे। पहले धार, फिर सैलाब।",
+     "prompt": "Static view at floor level inside ONE round concrete metro tunnel: muddy water and wet sand flow in steadily from the far end and the brown water level rises slowly and evenly up the curved walls. White ceiling lights reflect on the water. No people, no loose objects, no machines, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "हर बाल्टी रेत जो नीचे आई, उसने ऊपर एक ख़ाली जगह छोड़ी। और उस ख़ाली जगह के ऊपर लोगों के घर थे।",
+     "prompt": "Clean scientific vertical cutaway, static: ONE old brick house stands on brown soil. Deep below it the pale sand drains slowly downward and leaves ONE dark hollow that grows gently wider beneath the ground. The house stays whole while its base sinks very slightly and evenly. No people, evening light, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "दीवारें फटीं। फ़र्श झुक गए। लोगों को जो हाथ में आया, वही लेकर घर से निकलना पड़ा।",
+     "prompt": "Indian families of an old Kolkata lane standing outside at night with a few bags, worried faces turned towards their houses, warm streetlight, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "कुछ मकान ढह गए। अच्छी बात सिर्फ़ इतनी थी कि किसी की जान जाने की ख़बर नहीं आई।",
+     "prompt": "Static shot from a safe distance at the end of an empty old Kolkata lane at dawn: the front wall of ONE empty old brick house slides straight down and settles into a low heap of bricks as a soft cloud of dust spreads. The houses on both sides stay standing and still. No people, no vehicles, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "उस महीने तेईस मकान गिराने पड़े। आगे चलकर, यहाँ क़रीब एक हज़ार लोगों को अपना घर छोड़ना पड़ा।",
+     "caption": "उस महीने 23 मकान गिराने पड़े। आगे चलकर, यहाँ क़रीब 1,000 लोगों को अपना घर छोड़ना पड़ा।",
+     "prompt": "An empty plot between old Kolkata houses with cleared brick rubble, faint marks of old rooms on the neighbouring wall, grey morning, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "यही है शुरुआत वाले सवाल का जवाब। मशीन का सारा खेल दबाव के संतुलन का है, और पानी को बस एक रास्ता चाहिए होता है।",
+     "prompt": "Close view of muddy water trickling through one small gap in a curved concrete tunnel wall, hard side light, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "जाँच में वजह पर एक राय नहीं बनी। किसी ने पानी वाली रेत को कारण माना, किसी ने मशीन की सील को, तो किसी ने पुरानी दलदली मिट्टी को।",
+     "prompt": "Three glass jars on a table in an Indian soil laboratory, one with wet pale sand, one with dark clay, one with brown soil, clean window light, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    }
+   ]
+  },
+  {
+   "id": "ch8",
+   "card": "अधूरी सुरंग",
+   "shots": [
+    {
+     "vo": "अब सुरंग अधूरी थी, मशीन फँसी हुई थी, और ऊपर टूटा हुआ मोहल्ला था। काम रुक गया।",
+     "prompt": "A silent half-built round metro tunnel with still shallow water on the floor and one row of dim lamps, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "फिर बगल की सुरंग से दूसरी मशीन को लाया गया, उर्वी। अपना हिस्सा पूरा करके, उसने चंडी का छूटा हुआ रास्ता उठाया।",
+     "prompt": "Clean scientific top-down cutaway through brown soil: two straight parallel round tunnels lie far apart. In the upper one ONE unfinished tunnel ends in solid soil. From the right side ONE steel tunnel machine moves slowly right to left towards that unfinished end, staying in its own straight path. Nothing touches or crosses, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "जनवरी दो हज़ार इक्कीस में वो सियालदह की तरफ़ से चली। सामने आठ सौ मीटर, उसी डरी हुई ज़मीन के नीचे।",
+     "caption": "जनवरी 2021 में वो सियालदह की तरफ़ से चली। सामने 800 मीटर, उसी डरी हुई ज़मीन के नीचे।",
+     "prompt": "Kolkata's old skyline of low brick houses under a cloudy sky, quiet rooftops with drying clothes, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "पंद्रह मई को उर्वी बऊबाज़ार के गड्ढे में बाहर निकली। जहाँ एक मशीन हारी थी, वहीं दूसरी पहुँच गई।",
+     "caption": "15 मई को उर्वी बऊबाज़ार के गड्ढे में बाहर निकली। जहाँ एक मशीन हारी थी, वहीं दूसरी पहुँच गई।",
+     "prompt": "Static front view at the bottom of ONE deep concrete shaft: ONE huge round steel cutter wheel, turning slowly, comes forward a short distance through a round opening in a flat wall as small pieces of soil fall straight down. Daylight pours from above. A few Indian engineers in orange vests stand still far to the left, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "मुश्किलें तब भी ख़त्म नहीं हुईं। दो हज़ार बाईस में यहाँ फिर दरारें आईं, दो-दो बार।",
+     "caption": "मुश्किलें तब भी ख़त्म नहीं हुईं। 2022 में यहाँ फिर दरारें आईं, दो-दो बार।",
+     "prompt": "A fresh thin crack along the corner of an old plaster wall inside a simple Kolkata home, soft window light, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "आख़िरकार अगस्त दो हज़ार पच्चीस में, हावड़ा से साल्ट लेक तक पूरी लाइन खुल गई।",
+     "caption": "आख़िरकार अगस्त 2025 में, हावड़ा से साल्ट लेक तक पूरी लाइन खुल गई।",
+     "prompt": "Static side-on shot at a bright new underground platform in Kolkata: EXACTLY ONE silver metro train slides smoothly in from the right edge of frame and moves right to left at constant speed on ONE track. A few Indian commuters stand still well behind the platform edge. No second train, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "आज वही नदी, जिसके नीचे छत्तीस दिन लगे थे, मेट्रो क़रीब पैंतालीस सेकंड में पार कर लेती है।",
+     "caption": "आज वही नदी, जिसके नीचे 36 दिन लगे थे, Metro क़रीब 45 सेकंड में पार कर लेती है।",
+     "prompt": "Indian passengers inside a metro coach looking out in wonder at a round tunnel wall glowing with calm blue light, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "card": null,
+   "shots": [
+    {
+     "vo": "तो ज़मीन के नीचे मेट्रो कैसे बनती है? हर क़दम पर दबाव बराबर रखकर, और हर क़दम के साथ पीछे एक दीवार छोड़कर।",
+     "caption": "तो ज़मीन के नीचे Metro कैसे बनती है? हर क़दम पर दबाव बराबर रखकर, और हर क़दम के साथ पीछे एक दीवार छोड़कर।",
+     "prompt": "Straight view down a finished lit metro tunnel with shining rails and even concrete rings, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "अगली बार मेट्रो में बैठें, तो खिड़की के बाहर सुरंग की दीवार देखिए। वहाँ आपको छल्लों के जोड़ दिखेंगे, हर डेढ़ मीटर पर एक।",
+     "caption": "अगली बार Metro में बैठें, तो खिड़की के बाहर सुरंग की दीवार देखिए। वहाँ आपको छल्लों के जोड़ दिखेंगे, हर डेढ़ मीटर पर एक।",
+     "prompt": "View through the clean front window of ONE metro train moving slowly and steadily forward through a straight round tunnel: identical grey concrete rings with thin even joints pass by at constant speed, two shining rails ahead, soft white lamps along the wall. No other train, no people, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "हर जोड़ का मतलब है, यहाँ एक दिन मशीन रुकी थी, किसी ने एक छल्ला जोड़ा था, और ऊपर शहर सोता रहा।",
+     "prompt": "Quiet Indian city at night from above, thousands of warm windows, one curving empty road, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    },
+    {
+     "vo": "अगली कहानी समंदर के नीचे की है, जहाँ भारत की पहली बुलेट ट्रेन के लिए सुरंग बन रही है। देखना न भूलें, और चैनल को सब्सक्राइब कर लीजिए।",
+     "caption": "अगली कहानी समंदर के नीचे की है, जहाँ भारत की पहली Bullet Train के लिए सुरंग बन रही है। देखना न भूलें, और चैनल को सब्सक्राइब कर लीजिए।",
+     "prompt": "One sleek white high-speed train with a long pointed nose standing on an elevated track beside the sea at dawn, plain and unlettered, photorealistic modern documentary photograph, neutral white balance, wide 16:9 composition, natural true-to-life colour, sharp detail",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, globe, chart, screen, poster, cartoon, gore, overlapping objects, merged objects, duplicated objects, distorted wheels, extra tracks"
+    }
+   ]
+  }
+ ],
+ "flow": {
+  "clips": [
+   {
+    "id": "f01",
+    "label": "Static locked-off shot in a narrow",
+    "shots": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "hook": true,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static locked-off shot in a narrow old Kolkata lane at dusk, facing the plain ochre plaster wall of ONE old two-storey house. A single jagged crack runs slowly upward across the wall from the ground to the upper window while fine plaster dust falls straight down. The lane is empty, no people, no vehicles. Dim blue evening light and one warm window. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Indian setting; plain unlettered machines, trains and walls. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static eye-level shot inside ONE round concrete metro tunnel under construction, looking straight along its length. Muddy brown water pours in through one gap low on the curved right wall and spreads steadily across the tunnel floor. Smooth grey concrete ring walls, a single row of white work lights on the ceiling, no people, no machines. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Indian setting; plain unlettered machines, trains and walls. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static shot from an empty underground platform edge at ONE single metro track: EXACTLY ONE modern silver metro train slides smoothly in from the left edge of frame and moves left to right at constant speed, side-on, out of a round tunnel lit with calm blue light. Bright clean platform, no people, no second train. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Indian setting; plain unlettered machines, trains and walls. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ],
+    "secs": 18.6
+   },
+   {
+    "id": "f02",
+    "label": "Clean scientific side cutaway through br",
+    "shots": [
+     5,
+     6
+    ],
+    "hook": true,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean scientific side cutaway through brown underground soil: one huge cylindrical steel tunnel boring machine with a round flat cutter wheel at its front moves slowly left to right through solid earth, its cutter wheel turning steadily. Directly behind it a finished smooth round grey concrete tunnel is already in place. The soil above stays still. Soft amber light on the machine, no people. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Indian setting; plain unlettered machines, trains and walls. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ],
+    "secs": 8.6
+   },
+   {
+    "id": "f03",
+    "label": "Slow steady high-angle view into ONE",
+    "shots": [
+     9,
+     10
+    ],
+    "hook": false,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow steady high-angle view into ONE deep rectangular construction shaft in an Indian city, straight smooth concrete walls, steel cross beams near the top, a clean concrete floor far below in shadow. ONE yellow excavator stands still on the floor. Slow downward tilt only. Bright daylight above, no other machines. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Indian setting; plain unlettered machines, trains and walls. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static side view of ONE deep concrete construction shaft in India: ONE massive round steel cutter wheel hangs level from four taut steel cables and descends slowly and vertically through the open centre of the shaft, with wide clear space on every side. It never touches the walls. Daylight from above, no people below. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Indian setting; plain unlettered machines, trains and walls. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ],
+    "secs": 17.0
+   },
+   {
+    "id": "f04",
+    "label": "Front view of ONE enormous round",
+    "shots": [
+     12
+    ],
+    "hook": false,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Front view of ONE enormous round steel cutter wheel of a tunnel boring machine filling most of the frame, fitted with evenly spaced steel cutting discs, rotating slowly clockwise around its fixed centre. ONE Indian engineer in an orange vest and white helmet stands still far to the left, showing the scale. Bright work lights in a concrete shaft. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Indian setting; plain unlettered machines, trains and walls. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ],
+    "secs": 6.9
+   },
+   {
+    "id": "f05",
+    "label": "Clean scientific side cutaway of the",
+    "shots": [
+     16,
+     17
+    ],
+    "hook": false,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean scientific side cutaway of the front part of one huge cylindrical steel tunnel boring machine with a round flat cutter wheel at its front: brown soil enters evenly through openings in the slowly turning cutter wheel and fills ONE sealed chamber just behind it. The chamber stays packed full. The machine body is solid steel with warm amber edge light, surrounded by still brown earth, no people. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Indian setting; plain unlettered machines, trains and walls. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean scientific side cutaway underground: a flat vertical wall of brown soil on the right stays perfectly still against the front of ONE steel tunnel machine on the left. A soft even amber glow in the packed soil chamber meets a soft even blue glow in the ground, balanced at one straight line. Calm, no soil falling, no people. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Indian setting; plain unlettered machines, trains and walls. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ],
+    "secs": 17.0
+   },
+   {
+    "id": "f06",
+    "label": "Static view inside a round metro",
+    "shots": [
+     19
+    ],
+    "hook": false,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static view inside a round metro tunnel under construction: ONE single curved grey concrete segment, already held firmly by ONE steel lifting arm, moves slowly upward in a straight line towards the curved ceiling and stops just before touching it. All other wall segments are fixed and complete. White work lights, no people. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Indian setting; plain unlettered machines, trains and walls. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ],
+    "secs": 6.9
+   },
+   {
+    "id": "f07",
+    "label": "Static view inside a round metro",
+    "shots": [
+     21
+    ],
+    "hook": false,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static view inside a round metro tunnel: an evenly spaced circle of thick shiny steel hydraulic rams, already pressed flat against the edge of a finished grey concrete ring, extend slowly and evenly together in one straight direction, pushing ONE steel machine wall away from the ring. Clean white light, no people. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Indian setting; plain unlettered machines, trains and walls. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ],
+    "secs": 6.9
+   },
+   {
+    "id": "f08",
+    "label": "Clean scientific vertical cutaway at nig",
+    "shots": [
+     25
+    ],
+    "hook": false,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean scientific vertical cutaway at night: ONE small Indian house stands still on the surface at the top, deep solid brown soil below it, and far beneath ONE round tunnel with ONE steel tunnel machine moving very slowly left to right. A wide thick layer of untouched soil stays between house and tunnel. No people, calm moonlight. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Indian setting; plain unlettered machines, trains and walls. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ],
+    "secs": 7.5
+   },
+   {
+    "id": "f09",
+    "label": "Clean scientific cross-section static ON",
+    "shots": [
+     28,
+     29
+    ],
+    "hook": false,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean scientific cross-section, static: ONE round grey concrete tunnel ring sits centred in a slightly larger round hole in brown soil. Smooth light-grey liquid grout rises slowly and evenly in the narrow gap around the ring from the bottom to the top until the gap is completely filled. The ring and soil stay perfectly still. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Indian setting; plain unlettered machines, trains and walls. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static documentary shot on a quiet Indian street in early morning: ONE yellow surveying instrument on three fixed legs stands still in the foreground, its upper body turning slowly to face ONE old building across the empty road. A few tiny round glass reflectors fixed on the building wall glint in the sun. No people, no vehicles. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Indian setting; plain unlettered machines, trains and walls. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ],
+    "secs": 16.4
+   },
+   {
+    "id": "f10",
+    "label": "Static side-on shot of ONE elevated",
+    "shots": [
+     33
+    ],
+    "hook": false,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static side-on shot of ONE elevated concrete metro viaduct in Delhi on evenly spaced round pillars under a clear sky. EXACTLY ONE silver metro train moves smoothly left to right along the top at constant speed, staying fully on the viaduct. Empty ground below, no vehicles, no second train. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Indian setting; plain unlettered machines, trains and walls. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ],
+    "secs": 7.5
+   },
+   {
+    "id": "f11",
+    "label": "Clean scientific side cutaway static ONE",
+    "shots": [
+     35
+    ],
+    "hook": false,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean scientific side cutaway, static: ONE large concrete pillar foundation stands in brown soil. Several thin straight vertical pipes, evenly spaced and clearly apart, are already fixed in the soil around it. Light-grey grout spreads slowly outward from the pipe ends and firms up the soil. The pillar stays perfectly still. No people. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Indian setting; plain unlettered machines, trains and walls. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ],
+    "secs": 7.9
+   },
+   {
+    "id": "f12",
+    "label": "Clean scientific cutaway of the ground",
+    "shots": [
+     39,
+     40
+    ],
+    "hook": false,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean scientific cutaway of the ground under an Indian city road: two thick straight vertical grey concrete walls stand parallel and far apart, already set deep in solid brown soil. The soil between them is untouched. Slow steady push-in, daylight on the empty road above, no vehicles, no people. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Indian setting; plain unlettered machines, trains and walls. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean cutaway view: a flat concrete roof slab rests on two thick underground walls, with a finished road on top where EXACTLY ONE red city bus drives slowly left to right alone. Below the roof, in a large lit empty space, ONE yellow excavator stands still on brown soil. Clear separation between road and space below. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Indian setting; plain unlettered machines, trains and walls. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ],
+    "secs": 15.4
+   },
+   {
+    "id": "f13",
+    "label": "Static front view inside a large",
+    "shots": [
+     44
+    ],
+    "hook": false,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static front view inside a large underground station box: ONE round section of a flat grey concrete wall crumbles evenly and ONE huge steel cutter wheel, turning slowly, comes forward a short distance through the round opening. Small concrete pieces fall straight down onto an empty floor. Bright floodlights, no people anywhere near. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Indian setting; plain unlettered machines, trains and walls. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ],
+    "secs": 7.2
+   },
+   {
+    "id": "f14",
+    "label": "Clean scientific side cutaway of a",
+    "shots": [
+     47
+    ],
+    "hook": false,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean scientific side cutaway of a wide river: calm green water on top with ONE small wooden boat floating still, a thick layer of brown riverbed below it, and far beneath, ONE round tunnel with ONE steel tunnel machine moving slowly left to right. The riverbed between water and tunnel is thick, solid and unbroken. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Indian setting; plain unlettered machines, trains and walls. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ],
+    "secs": 6.9
+   },
+   {
+    "id": "f15",
+    "label": "Clean scientific close cutaway static tw",
+    "shots": [
+     50
+    ],
+    "hook": false,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean scientific close cutaway, static: two flat grey concrete blocks sit side by side with ONE narrow straight joint between them, holding ONE black rubber strip already in place. Clear blue water seeps to the strip and the strip swells slowly and evenly until it fills the joint and the water stops. Nothing else moves. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Indian setting; plain unlettered machines, trains and walls. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ],
+    "secs": 7.9
+   },
+   {
+    "id": "f16",
+    "label": "Static view inside a round tunnel",
+    "shots": [
+     52
+    ],
+    "hook": false,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static view inside a round tunnel, looking forward at the rear of ONE large steel tunnel machine as it moves very slowly away along the tunnel in a straight line. Finished grey concrete rings surround the frame, evenly lit by white lamps along the ceiling. Clean dry floor, no people. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Indian setting; plain unlettered machines, trains and walls. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ],
+    "secs": 6.3
+   },
+   {
+    "id": "f17",
+    "label": "Clean scientific side cutaway undergroun",
+    "shots": [
+     57,
+     58,
+     59
+    ],
+    "hook": false,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean scientific side cutaway underground: a layer of pale wet sand glistening with trapped blue water lies inside solid brown soil. ONE steel tunnel machine rests still at the left edge of the frame, close to the layer but not touching it. Slow steady push-in towards the wet sand, no people. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Indian setting; plain unlettered machines, trains and walls. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static view at floor level inside ONE round concrete metro tunnel: muddy water and wet sand flow in steadily from the far end and the brown water level rises slowly and evenly up the curved walls. White ceiling lights reflect on the water. No people, no loose objects, no machines. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Indian setting; plain unlettered machines, trains and walls. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     },
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean scientific vertical cutaway, static: ONE old brick house stands on brown soil. Deep below it the pale sand drains slowly downward and leaves ONE dark hollow that grows gently wider beneath the ground. The house stays whole while its base sinks very slightly and evenly. No people, evening light. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Indian setting; plain unlettered machines, trains and walls. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ],
+    "secs": 19.7
+   },
+   {
+    "id": "f18",
+    "label": "Static shot from a safe distance",
+    "shots": [
+     61
+    ],
+    "hook": false,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static shot from a safe distance at the end of an empty old Kolkata lane at dawn: the front wall of ONE empty old brick house slides straight down and settles into a low heap of bricks as a soft cloud of dust spreads. The houses on both sides stay standing and still. No people, no vehicles. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Indian setting; plain unlettered machines, trains and walls. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ],
+    "secs": 6.3
+   },
+   {
+    "id": "f19",
+    "label": "Clean scientific top-down cutaway throug",
+    "shots": [
+     66
+    ],
+    "hook": false,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Clean scientific top-down cutaway through brown soil: two straight parallel round tunnels lie far apart. In the upper one ONE unfinished tunnel ends in solid soil. From the right side ONE steel tunnel machine moves slowly right to left towards that unfinished end, staying in its own straight path. Nothing touches or crosses. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Indian setting; plain unlettered machines, trains and walls. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ],
+    "secs": 7.5
+   },
+   {
+    "id": "f20",
+    "label": "Static front view at the bottom",
+    "shots": [
+     68
+    ],
+    "hook": false,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static front view at the bottom of ONE deep concrete shaft: ONE huge round steel cutter wheel, turning slowly, comes forward a short distance through a round opening in a flat wall as small pieces of soil fall straight down. Daylight pours from above. A few Indian engineers in orange vests stand still far to the left. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Indian setting; plain unlettered machines, trains and walls. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ],
+    "secs": 6.6
+   },
+   {
+    "id": "f21",
+    "label": "Static side-on shot at a bright",
+    "shots": [
+     70
+    ],
+    "hook": false,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static side-on shot at a bright new underground platform in Kolkata: EXACTLY ONE silver metro train slides smoothly in from the right edge of frame and moves right to left at constant speed on ONE track. A few Indian commuters stand still well behind the platform edge. No second train. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Indian setting; plain unlettered machines, trains and walls. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ],
+    "secs": 5.3
+   },
+   {
+    "id": "f22",
+    "label": "View through the clean front window",
+    "shots": [
+     73
+    ],
+    "hook": false,
+    "scenes": [
+     {
+      "secs": 8,
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. View through the clean front window of ONE metro train moving slowly and steadily forward through a straight round tunnel: identical grey concrete rings with thin even joints pass by at constant speed, two shining rails ahead, soft white lamps along the wall. No other train, no people. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Indian setting; plain unlettered machines, trains and walls. Photorealistic, cinematic documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ],
+    "secs": 8.2
+   }
+  ],
+  "planned": "2026-12-29 09:03"
+ }
+}
