@@ -116,146 +116,455 @@
    {
     "id": "c1",
     "label": "Barrier crushes hatchback boot, cylinder exposed",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Mid-impact from the very first frame: a massive steel crash-test barrier is already smashing into the back of one empty silver Indian hatchback, filling the frame on an outdoor crash-test track in India. The tailgate folds like paper and tears away, glass bursting outward and the rear bumper snapping. The camera makes one fast, steady push toward the crushed boot and ends close on one thick grey steel gas cylinder strapped inside the mangled metal, glass bits bouncing off it. The car is completely empty and no people are anywhere. Ambient sound only: a huge metal crunch, shattering glass, falling debris. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Mid-impact from the very first frame: a massive steel crash-test barrier is already smashing into the back of one empty silver Indian hatchback, filling the frame on an outdoor crash-test track in India. The tailgate folds like paper and tears away, glass bursting outward and the rear bumper snapping. The camera makes one fast, steady push toward the crushed boot and ends close on one thick grey steel gas cylinder strapped inside the mangled metal, glass bits bouncing off it. The car is completely empty and no people are anywhere. Exact count: ONE silver hatchback with FOUR wheels, ONE barrier, ONE grey cylinder. Condition: An empty new silver car; the cylinder is a smooth, whole, unpainted-looking grey steel drum with rounded dome ends, lying across the boot under TWO steel straps. There is no people, no second car, no fire, no explosion, no second cylinder, no cylinder cracking or flying out, no train anywhere in the frame. Ambient sound only: a huge metal crunch, shattering glass, falling debris. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      0
-    ]
+    ],
+    "brief": {
+     "says": "a car is hit hard from behind, the boot crushes and the gas cylinder stays whole",
+     "count": "ONE silver hatchback with FOUR wheels, ONE barrier, ONE grey cylinder",
+     "condition": "an empty new silver car; the cylinder is a smooth, whole, unpainted-looking grey steel drum with rounded dome ends, lying across the boot under TWO steel straps",
+     "keep_out": [
+      "people",
+      "second car",
+      "fire",
+      "explosion",
+      "second cylinder",
+      "cylinder cracking or flying out",
+      "train"
+     ],
+     "look": "Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion.",
+     "scene": "Mid-impact from the very first frame: a massive steel crash-test barrier is already smashing into the back of one empty silver Indian hatchback, filling the frame on an outdoor crash-test track in India. The tailgate folds like paper and tears away, glass bursting outward and the rear bumper snapping. The camera makes one fast, steady push toward the crushed boot and ends close on one thick grey steel gas cylinder strapped inside the mangled metal, glass bits bouncing off it. The car is completely empty and no people are anywhere.",
+     "sound": "Ambient sound only: a huge metal crunch, shattering glass, falling debris.",
+     "line_id": "4abda7cbd3"
+    }
    },
    {
     "id": "c2",
     "label": "Overfilled red balloon bursts at home",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Extreme close-up in a sunny Indian home: one huge red balloon, already stretched thin and almost transparent from the very first frame, fills nearly the whole picture as it swells on the nozzle of a small hand pump on a wooden table. Warm window light glows through the tight, trembling rubber. It suddenly bursts, and torn red scraps scatter across the table around one steel tumbler. The camera pushes in slightly and steadily, ending on the shredded rubber. No people visible. Ambient sound only: creaking stretched rubber, one sharp pop, scraps slapping on wood. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Extreme close-up in a sunny Indian home: one huge red balloon, already stretched thin and almost transparent from the very first frame, fills nearly the whole picture as it swells on the nozzle of a small electric pump on a wooden table. Warm window light glows through the tight, trembling rubber. It suddenly bursts, and torn red scraps scatter across the table around one steel tumbler. The camera pushes in slightly and steadily, ending on the shredded rubber. No people visible. Exact count: ONE red balloon, ONE small electric pump, ONE steel tumbler. Condition: Thin stretched red rubber, then torn scraps; the pump is a small plain clean box with one nozzle. There is no people, no hands, no second balloon, no cylinder, no fire, no children anywhere in the frame. Ambient sound only: creaking stretched rubber, one sharp pop, scraps slapping on wood. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      1
-    ]
+    ],
+    "brief": {
+     "says": "a balloon blown too much bursts",
+     "count": "ONE red balloon, ONE small electric pump, ONE steel tumbler",
+     "condition": "thin stretched red rubber, then torn scraps; the pump is a small plain clean box with one nozzle",
+     "keep_out": [
+      "people",
+      "hands",
+      "second balloon",
+      "cylinder",
+      "fire",
+      "children"
+     ],
+     "look": "Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion.",
+     "scene": "Extreme close-up in a sunny Indian home: one huge red balloon, already stretched thin and almost transparent from the very first frame, fills nearly the whole picture as it swells on the nozzle of a small electric pump on a wooden table. Warm window light glows through the tight, trembling rubber. It suddenly bursts, and torn red scraps scatter across the table around one steel tumbler. The camera pushes in slightly and steadily, ending on the shredded rubber. No people visible.",
+     "sound": "Ambient sound only: creaking stretched rubber, one sharp pop, scraps slapping on wood.",
+     "line_id": "24010bd964"
+    }
    },
    {
     "id": "c3",
     "label": "Empty test car blown apart",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. In a remote empty stone quarry in Rajasthan, India, one old empty white car shell with no people anywhere erupts in a controlled test blast from its boot, the rear doors and bonnet flying off in an orange fireball. The camera pulls back quickly along the ground as dust rolls toward it and ends on the smoking bare frame of the car. Ambient sound only: a deep blast, clattering metal, rushing dust. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. In a remote empty stone quarry in Rajasthan, India, from the very first frame one old empty silver car shell with no people anywhere erupts in a controlled test blast from its boot, the rear doors and bonnet flying off in an orange fireball. The camera pulls back quickly along the ground as dust rolls toward it and ends on the smoking bare frame of the car. Exact count: ONE silver car shell, ONE fireball. Condition: An old empty silver car shell with no engine or seats, standing alone on bare stone. There is no people, no second car, no injured anyone, no buildings, no animals, no vehicles nearby anywhere in the frame. Ambient sound only: a deep blast, clattering metal, rushing dust. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      2
-    ]
+    ],
+    "brief": {
+     "says": "the natural guess: a crash cracks the cylinder and the whole car blows up",
+     "count": "ONE silver car shell, ONE fireball",
+     "condition": "an old empty silver car shell with no engine or seats, standing alone on bare stone",
+     "keep_out": [
+      "people",
+      "second car",
+      "injured anyone",
+      "buildings",
+      "animals",
+      "vehicles nearby"
+     ],
+     "look": "Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion.",
+     "scene": "In a remote empty stone quarry in Rajasthan, India, from the very first frame one old empty silver car shell with no people anywhere erupts in a controlled test blast from its boot, the rear doors and bonnet flying off in an orange fireball. The camera pulls back quickly along the ground as dust rolls toward it and ends on the smoking bare frame of the car.",
+     "sound": "Ambient sound only: a deep blast, clattering metal, rushing dust.",
+     "line_id": "cb7fccf060"
+    }
    },
    {
     "id": "c4",
     "label": "Glide to small brass valve plug",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. From the very first frame, in a sunlit Indian engineering workshop, a strong blue flame licks the brass valve on the neck of one thick grey steel test cylinder, where one small round silver plug sits in the side of the thick brass. In one fast push-in the camera closes on the plug as its dull face turns shiny, sags and begins to drip, while the brass and steel around it stay hard and unchanged. The shot ends in extreme close-up on the drooping soft plug, clearly the one weak spot in all that solid metal. No people. Ambient sound only: a roaring flame, ticking hot metal, one soft drip. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. From the very first frame, in a sunlit Indian engineering workshop, a strong blue flame licks the brass valve on the neck of one thick grey steel test cylinder, where one small round silver plug sits in the side of the thick brass. In one fast push-in the camera closes on the plug as its dull face turns shiny, sags and begins to drip, while the brass and steel around it stay hard and unchanged. The shot ends in extreme close-up on the drooping soft plug, clearly the one weak spot in all that solid metal. No people. Exact count: ONE grey cylinder, ONE brass valve, ONE small silver plug, ONE flame. Condition: A clean, whole thick grey steel cylinder; the plug is a tiny flat round disc of soft silver metal set into the brass, not a screw head. There is no second plug, no crack in the cylinder, no explosion, no people, no hands, no brass valve melting anywhere in the frame. Ambient sound only: a roaring flame, ticking hot metal, one soft drip. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      3
-    ]
+    ],
+    "brief": {
+     "says": "engineers leave one deliberate weak spot to lower the risk of bursting",
+     "count": "ONE grey cylinder, ONE brass valve, ONE small silver plug, ONE flame",
+     "condition": "a clean, whole thick grey steel cylinder; the plug is a tiny flat round disc of soft silver metal set into the brass, not a screw head",
+     "keep_out": [
+      "second plug",
+      "crack in the cylinder",
+      "explosion",
+      "people",
+      "hands",
+      "brass valve melting"
+     ],
+     "look": "Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion.",
+     "scene": "From the very first frame, in a sunlit Indian engineering workshop, a strong blue flame licks the brass valve on the neck of one thick grey steel test cylinder, where one small round silver plug sits in the side of the thick brass. In one fast push-in the camera closes on the plug as its dull face turns shiny, sags and begins to drip, while the brass and steel around it stay hard and unchanged. The shot ends in extreme close-up on the drooping soft plug, clearly the one weak spot in all that solid metal. No people.",
+     "sound": "Ambient sound only: a roaring flame, ticking hot metal, one soft drip.",
+     "line_id": "baed44a421"
+    }
    },
    {
     "id": "c5",
     "label": "Heavy block strikes thick steel cylinder",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. In an open-air testing yard in India, one large concrete block drops from a frame onto one empty thick-walled grey steel cylinder lying on a steel bed, the concrete cracking and breaking into chunks over it. The camera swoops low through the dust and ends close on the cylinder's curved side, scratched and still whole. No people. Ambient sound only: a heavy thud, cracking concrete, rubble falling. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. In an open-air testing yard in India, from the first frame one large old concrete block drops from a frame onto one empty thick-walled grey steel cylinder lying on a steel bed, the concrete cracking and breaking into chunks over it. The camera swoops low through the dust and ends close on the cylinder's curved side, scratched and still whole. No people. Exact count: ONE concrete block, ONE grey cylinder. Condition: A thick-walled grey steel cylinder, scratched but whole; the block is rough old concrete. There is no people, no second block, no explosion, no gas leaking, no second cylinder, no dent through the steel anywhere in the frame. Ambient sound only: a heavy thud, cracking concrete, rubble falling. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      4
-    ]
+    ],
+    "brief": {
+     "says": "people think the steel is so thick that nothing can harm it",
+     "count": "ONE concrete block, ONE grey cylinder",
+     "condition": "a thick-walled grey steel cylinder, scratched but whole; the block is rough old concrete",
+     "keep_out": [
+      "people",
+      "second block",
+      "explosion",
+      "gas leaking",
+      "second cylinder",
+      "dent through the steel"
+     ],
+     "look": "Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion.",
+     "scene": "In an open-air testing yard in India, from the first frame one large old concrete block drops from a frame onto one empty thick-walled grey steel cylinder lying on a steel bed, the concrete cracking and breaking into chunks over it. The camera swoops low through the dust and ends close on the cylinder's curved side, scratched and still whole. No people.",
+     "sound": "Ambient sound only: a heavy thud, cracking concrete, rubble falling.",
+     "line_id": "ccfee59d54"
+    }
    },
    {
     "id": "c6",
     "label": "Red-hot steel bar sags in fire",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. From the very first frame, on an empty open-air fire-testing ground in India in bright daylight, one thick steel test cylinder lies on a metal stand inside roaring orange flames, the middle of its wall already glowing orange. In one fast low rush the camera drives toward the fire as the glowing wall softens and swells outward into a large round bulge, ending close on the stretched, bright orange bulge straining from the pressure inside. No people anywhere. Ambient sound only: roaring fire, groaning metal, a rising deep hiss. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. From the very first frame, on an empty open-air fire-testing ground in India in bright daylight, one thick grey steel test cylinder lies on a metal stand inside roaring orange flames, the middle of its wall already glowing orange. In one fast low rush the camera drives toward the fire as the glowing wall softens and swells outward into a large round bulge, ending close on the stretched, bright orange bulge straining from the pressure inside. No people anywhere. Exact count: ONE grey cylinder, ONE metal stand. Condition: A thick grey steel cylinder whose middle wall glows orange and swells into one smooth bulge without tearing. There is no explosion, no torn metal, no people, no second cylinder, no car, no buildings anywhere in the frame. Ambient sound only: roaring fire, groaning metal, a rising deep hiss. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      5
-    ]
+    ],
+    "brief": {
+     "says": "in fire even thick steel softens while the hot gas pushes harder",
+     "count": "ONE grey cylinder, ONE metal stand",
+     "condition": "a thick grey steel cylinder whose middle wall glows orange and swells into one smooth bulge without tearing",
+     "keep_out": [
+      "explosion",
+      "torn metal",
+      "people",
+      "second cylinder",
+      "car",
+      "buildings"
+     ],
+     "look": "Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion.",
+     "scene": "From the very first frame, on an empty open-air fire-testing ground in India in bright daylight, one thick grey steel test cylinder lies on a metal stand inside roaring orange flames, the middle of its wall already glowing orange. In one fast low rush the camera drives toward the fire as the glowing wall softens and swells outward into a large round bulge, ending close on the stretched, bright orange bulge straining from the pressure inside. No people anywhere.",
+     "sound": "Ambient sound only: roaring fire, groaning metal, a rising deep hiss.",
+     "line_id": "0a27c00b46"
+    }
    },
    {
     "id": "c7",
     "label": "Gas pushing on cylinder walls inside",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. From the very first frame, in a bright Indian engineering test yard, dense white gas surges inside one thick steel cylinder with a clean window cut along its side and drives a heavy steel piston out of its open end, ramming one black rubber car tyre against a solid concrete wall. In a single fast push-in the camera follows the piston as the tyre folds and squashes flat, ending close on the crushed rubber pinned between steel and concrete. No people. Ambient sound only: a violent gas blast, a heavy metal slam, squealing rubber. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. From the very first frame, in a bright Indian engineering test yard, dense white gas surges inside one thick steel test ram, a short open-ended tube with a clean window cut along its side, and drives a heavy steel piston out of its open end, ramming one black rubber car tyre against a solid concrete wall. In a single fast push-in the camera follows the piston as the tyre folds and squashes flat, ending close on the crushed rubber pinned between steel and concrete. No people. Exact count: ONE steel test ram, ONE piston, ONE black car tyre, ONE concrete wall. Condition: A demonstration rig, not the fuel tank: a clean thick short steel tube with a window in its side and one solid steel piston; the wall is old solid concrete that does not break. There is no people, no explosion, no second tyre, no wheels on a car, no wall breaking, no printed numbers anywhere in the frame. Ambient sound only: a violent gas blast, a heavy metal slam, squealing rubber. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      6
-    ]
+    ],
+    "brief": {
+     "says": "the gas pushes about ninety times harder than the air in a car tyre",
+     "count": "ONE steel test ram, ONE piston, ONE black car tyre, ONE concrete wall",
+     "condition": "a demonstration rig, not the fuel tank: a clean thick short steel tube with a window in its side and one solid steel piston; the wall is old solid concrete that does not break",
+     "keep_out": [
+      "people",
+      "explosion",
+      "second tyre",
+      "wheels on a car",
+      "wall breaking",
+      "printed numbers"
+     ],
+     "look": "Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion.",
+     "scene": "From the very first frame, in a bright Indian engineering test yard, dense white gas surges inside one thick steel test ram, a short open-ended tube with a clean window cut along its side, and drives a heavy steel piston out of its open end, ramming one black rubber car tyre against a solid concrete wall. In a single fast push-in the camera follows the piston as the tyre folds and squashes flat, ending close on the crushed rubber pinned between steel and concrete. No people.",
+     "sound": "Ambient sound only: a violent gas blast, a heavy metal slam, squealing rubber.",
+     "line_id": "8688b4f73d"
+    }
    },
    {
     "id": "c8",
     "label": "Glowing seamless cylinder being formed",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. In a large Indian steel factory with daylight falling from roof windows, one glowing orange steel tube spins fast on a forming machine while a roller presses its open end smoothly inward into a rounded dome with a narrow neck, sparks and scale flying off. The camera travels along the spinning tube and ends on the finished smooth dome with no joint line anywhere. No people. Ambient sound only: spinning machinery, roaring heat, grinding metal. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. In a large Indian steel factory with daylight falling from roof windows, from the first frame one glowing orange steel tube spins fast on a forming machine while a roller presses its open end smoothly inward into a rounded dome with a narrow neck, sparks and scale flying off. The camera travels along the spinning tube and ends on the finished smooth dome with no joint line anywhere. No people. Exact count: ONE glowing steel tube, ONE forming roller. Condition: One unbroken piece of hot steel tube, its end closing smoothly into a dome with a narrow neck; no seam, no weld bead. There is no people, no welding torch, no welding sparks arc, no second tube, no joint line, no rivets anywhere in the frame. Ambient sound only: spinning machinery, roaring heat, grinding metal. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      7
-    ]
+    ],
+    "brief": {
+     "says": "the cylinder is made seamless, without a single weld joint",
+     "count": "ONE glowing steel tube, ONE forming roller",
+     "condition": "one unbroken piece of hot steel tube, its end closing smoothly into a dome with a narrow neck; no seam, no weld bead",
+     "keep_out": [
+      "people",
+      "welding torch",
+      "welding sparks arc",
+      "second tube",
+      "joint line",
+      "rivets"
+     ],
+     "look": "Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion.",
+     "scene": "In a large Indian steel factory with daylight falling from roof windows, from the first frame one glowing orange steel tube spins fast on a forming machine while a roller presses its open end smoothly inward into a rounded dome with a narrow neck, sparks and scale flying off. The camera travels along the spinning tube and ends on the finished smooth dome with no joint line anywhere. No people.",
+     "sound": "Ambient sound only: spinning machinery, roaring heat, grinding metal.",
+     "line_id": "91bc1db076"
+    }
    },
    {
     "id": "c9",
     "label": "Stitched pouch splits beside steel lota",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. On a bright kitchen table in an Indian home, one overfilled yellow cloth pouch with a visible side seam sits beside one smooth round steel lota. One Indian hand presses down on the pouch and its side seam rips open, rice grains pouring out across the table. The camera slides past the spilling rice and ends on the smooth jointless curve of the steel lota. Ambient sound only: tearing cloth, rice grains scattering, soft kitchen sounds. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. On a bright kitchen table in an Indian home, one overfilled yellow cloth pouch with a visible side seam sits beside one smooth round steel lota. From the first frame one Indian hand presses down on the pouch and its side seam rips open, rice grains pouring out across the table. The camera glides slowly forward past the spilling rice and ends on the smooth jointless curve of the steel lota. Exact count: ONE yellow cloth pouch, ONE steel lota, ONE hand. Condition: The pouch has one stitched side seam; the lota is one smooth clean round steel pot with no joint. There is no second hand, no second pouch, no face, no lota breaking, no water, no extra fingers anywhere in the frame. Ambient sound only: tearing cloth, rice grains scattering, soft kitchen sounds. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      8
-    ]
+    ],
+    "brief": {
+     "says": "a stitched bag splits at its seam but a lota has no seam",
+     "count": "ONE yellow cloth pouch, ONE steel lota, ONE hand",
+     "condition": "the pouch has one stitched side seam; the lota is one smooth clean round steel pot with no joint",
+     "keep_out": [
+      "second hand",
+      "second pouch",
+      "face",
+      "lota breaking",
+      "water",
+      "extra fingers"
+     ],
+     "look": "Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion.",
+     "scene": "On a bright kitchen table in an Indian home, one overfilled yellow cloth pouch with a visible side seam sits beside one smooth round steel lota. From the first frame one Indian hand presses down on the pouch and its side seam rips open, rice grains pouring out across the table. The camera glides slowly forward past the spilling rice and ends on the smooth jointless curve of the steel lota.",
+     "sound": "Ambient sound only: tearing cloth, rice grains scattering, soft kitchen sounds.",
+     "line_id": "3d690fbc96"
+    }
    },
    {
     "id": "c10",
     "label": "Pressure spreading evenly around round wall",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. From the very first frame, on a sunny workbench in an Indian engineering workshop, a blue rubber bladder inflates hard in the centre of one thick cut steel ring, pushing outward on a full circle of identical short steel springs that line the inside of the ring. The camera makes one quick circling move close along the springs as every one of them squeezes shorter by the same amount at the same moment, ending on a front view of the perfectly round ring with all the springs equally compressed and the steel unbent. No people. Ambient sound only: rushing air, stretching rubber, springs creaking together. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Front view on a sunny workbench in an Indian engineering workshop of one thick round slice of a grey steel cylinder, lined inside with twelve identical short steel springs spaced evenly like clock marks: from the very first frame a blue rubber bladder in the centre is already inflating and pressing on all of them. The camera makes one steady push-in as every spring squeezes shorter by the same amount at the same moment, ending on the perfectly round ring with all the springs equally compressed. Exact count: ONE steel ring, ONE blue rubber bladder, TWELVE identical short springs. Condition: A clean, thick, perfectly round steel ring cut like a slice of a pipe; the twelve springs are evenly spaced like clock marks; nothing has any joint or bend. There is no people, no hands, no bladder bursting, no oval ring, no gear teeth, no second ring anywhere in the frame. Ambient sound only: rushing air, stretching rubber, springs creaking together. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      9
-    ]
+    ],
+    "brief": {
+     "says": "with no seam the pressure spreads evenly over the whole round wall",
+     "count": "ONE steel ring, ONE blue rubber bladder, TWELVE identical short springs",
+     "condition": "a clean, thick, perfectly round steel ring cut like a slice of a pipe; the twelve springs are evenly spaced like clock marks; nothing has any joint or bend",
+     "keep_out": [
+      "people",
+      "hands",
+      "bladder bursting",
+      "oval ring",
+      "gear teeth",
+      "second ring"
+     ],
+     "scene": "Front view on a sunny workbench in an Indian engineering workshop of one thick round slice of a grey steel cylinder, lined inside with twelve identical short steel springs spaced evenly like clock marks: from the very first frame a blue rubber bladder in the centre is already inflating and pressing on all of them. The camera makes one steady push-in as every spring squeezes shorter by the same amount at the same moment, ending on the perfectly round ring with all the springs equally compressed.",
+     "look": "Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion.",
+     "sound": "Ambient sound only: rushing air, stretching rubber, springs creaking together.",
+     "line_id": "318ee1124c"
+    }
    },
    {
     "id": "c11",
     "label": "Sample cylinder split in burst test",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Inside an empty concrete test pit at an Indian cylinder factory, one water-filled red steel sample cylinder bulges in the middle and splits open along its side, a burst of water slamming against the pit walls. The camera drops down into the pit through the spray and ends close on the long torn opening showing the thick steel edge. No people. Ambient sound only: straining metal, a loud crack, water crashing and dripping. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Inside an empty concrete test pit at an Indian cylinder factory, from the first frame one water-filled grey steel sample cylinder bulges in the middle and splits open along its side, water gushing out of the split and running down the steel. The camera drops down into the pit through the spray and ends close on the long torn opening showing the thick steel edge. No people. Exact count: ONE grey sample cylinder, ONE concrete test pit. Condition: A water-filled grey steel sample cylinder that splits once along its side; the pit is old bare concrete. There is no fire, no gas cloud, no people, no second cylinder, no flying fragments, no flames anywhere in the frame. Ambient sound only: straining metal, a loud crack, water crashing and dripping. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      10
-    ]
+    ],
+    "brief": {
+     "says": "factory samples are burst on purpose and must stand twice the daily pressure",
+     "count": "ONE grey sample cylinder, ONE concrete test pit",
+     "condition": "a water-filled grey steel sample cylinder that splits once along its side; the pit is old bare concrete",
+     "keep_out": [
+      "fire",
+      "gas cloud",
+      "people",
+      "second cylinder",
+      "flying fragments",
+      "flames"
+     ],
+     "look": "Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion.",
+     "scene": "Inside an empty concrete test pit at an Indian cylinder factory, from the first frame one water-filled grey steel sample cylinder bulges in the middle and splits open along its side, water gushing out of the split and running down the steel. The camera drops down into the pit through the spray and ends close on the long torn opening showing the thick steel edge. No people.",
+     "sound": "Ambient sound only: straining metal, a loud crack, water crashing and dripping.",
+     "line_id": "d91c375e2e"
+    }
    },
    {
     "id": "c12",
     "label": "Flames reach cylinder in empty car",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. At dusk on an empty fire-testing ground in India, one empty dented orange hatchback burns with tall flames pouring from its rear, no people anywhere near. The camera rushes low along the ground, goes through the open burning boot and ends on one grey steel cylinder with flames wrapping around its belly and its paint blistering. Ambient sound only: roaring fire, crackling paint, popping plastic. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. At dusk on an empty fire-testing ground in India, from the first frame one empty dented silver hatchback burns with tall flames pouring from its rear, no people anywhere near. The camera rushes low along the ground, goes through the open burning boot and ends on one grey steel cylinder with flames wrapping around its belly and its paint blistering. Exact count: ONE silver hatchback with FOUR wheels, ONE grey cylinder. Condition: The empty silver car has a dented rear; the grey steel cylinder is whole with paint blistering. There is no people, no second car, no explosion, no second cylinder, no buildings, no burst cylinder anywhere in the frame. Ambient sound only: roaring fire, crackling paint, popping plastic. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      11
-    ]
+    ],
+    "brief": {
+     "says": "after a crash a fire heats the cylinder directly",
+     "count": "ONE silver hatchback with FOUR wheels, ONE grey cylinder",
+     "condition": "the empty silver car has a dented rear; the grey steel cylinder is whole with paint blistering",
+     "keep_out": [
+      "people",
+      "second car",
+      "explosion",
+      "second cylinder",
+      "buildings",
+      "burst cylinder"
+     ],
+     "look": "Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion.",
+     "scene": "At dusk on an empty fire-testing ground in India, from the first frame one empty dented silver hatchback burns with tall flames pouring from its rear, no people anywhere near. The camera rushes low along the ground, goes through the open burning boot and ends on one grey steel cylinder with flames wrapping around its belly and its paint blistering.",
+     "sound": "Ambient sound only: roaring fire, crackling paint, popping plastic.",
+     "line_id": "5b263d93bb"
+    }
    },
    {
     "id": "c13",
     "label": "Small plug melts inside brass valve",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Extreme close-up of a real brass cylinder valve with a clean machined window cut in its side, orange firelight flickering around it. The camera moves through the window into a narrow channel blocked by one small silver metal plug, which softens, turns shiny and runs out as liquid drops, leaving the channel open. The camera ends looking straight through the open channel as pale gas rushes along it. Ambient sound only: crackling fire, dripping metal, a rising hiss. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. From the first frame, extreme close-up of a real brass valve on a grey steel cylinder with a clean machined window cut in its side, orange firelight flickering around it. The camera moves through the window into a narrow channel blocked by one small silver metal plug, which softens, turns shiny and runs out as liquid drops, leaving the channel open. The camera ends looking straight through the open channel as pale gas rushes along it. Exact count: ONE brass valve, ONE channel, ONE small silver plug. Condition: A clean brass valve cut in half on the neck of the grey cylinder; the plug fills the narrow channel completely before it melts. There is no second plug, no people, no hands, no explosion, no fire inside the channel, no valve melting anywhere in the frame. Ambient sound only: crackling fire, dripping metal, a rising hiss. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      12
-    ]
+    ],
+    "brief": {
+     "says": "the pressure relief device melts open in great heat and lets gas out",
+     "count": "ONE brass valve, ONE channel, ONE small silver plug",
+     "condition": "a clean brass valve cut in half on the neck of the grey cylinder; the plug fills the narrow channel completely before it melts",
+     "keep_out": [
+      "second plug",
+      "people",
+      "hands",
+      "explosion",
+      "fire inside the channel",
+      "valve melting"
+     ],
+     "look": "Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion.",
+     "scene": "From the first frame, extreme close-up of a real brass valve on a grey steel cylinder with a clean machined window cut in its side, orange firelight flickering around it. The camera moves through the window into a narrow channel blocked by one small silver metal plug, which softens, turns shiny and runs out as liquid drops, leaving the channel open. The camera ends looking straight through the open channel as pale gas rushes along it.",
+     "sound": "Ambient sound only: crackling fire, dripping metal, a rising hiss.",
+     "line_id": "38ff150eda"
+    }
    },
    {
     "id": "c14",
     "label": "Pressure cooker releases steam jet",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. In a bright Indian home kitchen, one steel pressure cooker rattles on a gas stove with a blue flame, its whistle weight lifting as a strong white jet of steam shoots straight up. The camera rises with the steam jet toward the sunny window, curves back down and ends on the cooker sitting calm with its whistle settled. No people. Ambient sound only: rattling cooker, one loud whistle, hissing steam. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. In a bright Indian home kitchen, from the first frame one steel pressure cooker rattles on a gas stove with a blue flame, its whistle weight lifting as a strong white jet of steam shoots straight up. The camera rises with the steam jet toward the sunny window, curves back down and ends on the cooker sitting calm with its whistle settled. No people. Exact count: ONE pressure cooker, ONE whistle weight, ONE gas burner. Condition: A used but clean steel cooker with its lid locked; a small solid whistle weight standing on the lid. There is no people, no hands, no second cooker, no lid flying off, no food spilling, no flames up the sides anywhere in the frame. Ambient sound only: rattling cooker, one loud whistle, hissing steam. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      13
-    ]
+    ],
+    "brief": {
+     "says": "like a cooker whistle letting steam out so pressure falls",
+     "count": "ONE pressure cooker, ONE whistle weight, ONE gas burner",
+     "condition": "a used but clean steel cooker with its lid locked; a small solid whistle weight standing on the lid",
+     "keep_out": [
+      "people",
+      "hands",
+      "second cooker",
+      "lid flying off",
+      "food spilling",
+      "flames up the sides"
+     ],
+     "look": "Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion.",
+     "scene": "In a bright Indian home kitchen, from the first frame one steel pressure cooker rattles on a gas stove with a blue flame, its whistle weight lifting as a strong white jet of steam shoots straight up. The camera rises with the steam jet toward the sunny window, curves back down and ends on the cooker sitting calm with its whistle settled. No people.",
+     "sound": "Ambient sound only: rattling cooker, one loud whistle, hissing steam.",
+     "line_id": "b1c9d214ea"
+    }
    },
    {
     "id": "c15",
     "label": "Gas burns as jet, cylinder whole",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. On a wide empty safety-testing field in India under a clear morning sky, one grey steel cylinder fixed on a metal stand shoots a single narrow roaring flame upward from its valve. The camera circles fast around the stand as the flame shrinks from tall to short, ending close on the blackened cylinder still in one piece with only a tiny flame left. No people. Ambient sound only: a roaring gas jet fading to a soft flutter, wind over grass. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. On a wide empty safety-testing field in India under a clear morning sky, from the first frame one grey steel cylinder fixed on a metal stand shoots a single narrow roaring flame upward from its valve. The camera circles fast around the stand as the flame shrinks from tall to short, ending close on the blackened cylinder still in one piece with only a tiny flame left. No people. Exact count: ONE grey cylinder, ONE metal stand, ONE flame. Condition: A whole upright grey steel cylinder, darkened near the valve but uncracked; one narrow flame from the valve only. There is no explosion, no second flame, no people, no second cylinder, no car, no burst metal, no animals anywhere in the frame. Ambient sound only: a roaring gas jet fading to a soft flutter, wind over grass. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      14
-    ]
+    ],
+    "brief": {
+     "says": "gas burning in one stream is far less dangerous than the cylinder bursting",
+     "count": "ONE grey cylinder, ONE metal stand, ONE flame",
+     "condition": "a whole upright grey steel cylinder, darkened near the valve but uncracked; one narrow flame from the valve only",
+     "keep_out": [
+      "explosion",
+      "second flame",
+      "people",
+      "second cylinder",
+      "car",
+      "burst metal",
+      "animals"
+     ],
+     "look": "Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion.",
+     "scene": "On a wide empty safety-testing field in India under a clear morning sky, from the first frame one grey steel cylinder fixed on a metal stand shoots a single narrow roaring flame upward from its valve. The camera circles fast around the stand as the flame shrinks from tall to short, ending close on the blackened cylinder still in one piece with only a tiny flame left. No people.",
+     "sound": "Ambient sound only: a roaring gas jet fading to a soft flutter, wind over grass.",
+     "line_id": "c8bf4844b9"
+    }
    },
    {
     "id": "c16",
     "label": "Excess flow valve slams shut inside",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Underneath a lifted green car in an Indian test workshop, one thin steel gas pipe snaps and white gas blasts out of the broken end. The camera races along the pipe back to the cylinder valve and enters a machined window in the brass, where the rushing gas pushes one small metal piston forward against its seat. The camera ends on the piston pressed tight with only a faint wisp slipping past. No people. Ambient sound only: a metal snap, a loud gas blast, a click, a faint hiss. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Underneath a lifted silver car in an Indian test workshop, from the first frame one thin steel gas pipe snaps and white gas blasts out of the broken end. The camera races along the pipe back to the valve of the grey cylinder and enters a machined window in the brass, where the rushing gas pushes one small metal piston forward against its seat. The camera ends on the piston pressed tight with only a faint wisp slipping past. No people. Exact count: ONE silver car, ONE steel pipe with ONE break, ONE brass valve, ONE small piston. Condition: A clean whole silver car raised on a steel lift; the piston is a small solid metal plug sliding in a straight bore of the cut-open brass valve on the grey cylinder. There is no people, no fire, no spark, no second pipe, no second break, no car falling anywhere in the frame. Ambient sound only: a metal snap, a loud gas blast, a click, a faint hiss. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      15
-    ]
+    ],
+    "brief": {
+     "says": "if the gas pipe breaks, a valve is pushed shut by the rush and cuts the leak",
+     "count": "ONE silver car, ONE steel pipe with ONE break, ONE brass valve, ONE small piston",
+     "condition": "a clean whole silver car raised on a steel lift; the piston is a small solid metal plug sliding in a straight bore of the cut-open brass valve on the grey cylinder",
+     "keep_out": [
+      "people",
+      "fire",
+      "spark",
+      "second pipe",
+      "second break",
+      "car falling"
+     ],
+     "look": "Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion.",
+     "scene": "Underneath a lifted silver car in an Indian test workshop, from the first frame one thin steel gas pipe snaps and white gas blasts out of the broken end. The camera races along the pipe back to the valve of the grey cylinder and enters a machined window in the brass, where the rushing gas pushes one small metal piston forward against its seat. The camera ends on the piston pressed tight with only a faint wisp slipping past. No people.",
+     "sound": "Ambient sound only: a metal snap, a loud gas blast, a click, a faint hiss.",
+     "line_id": "9c0399b969"
+    }
    },
    {
     "id": "c17",
     "label": "Cylinder water pressure test in India",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. From the very first frame, in a bright cylinder testing station in India, a thick water hose already clamped to the valve of one upright grey steel cylinder jerks stiff as a pump drives water into it, and the needle on a plain unmarked round dial beside the valve swings up fast. In one quick move the camera sweeps past the climbing needle and down the full height of the cylinder standing inside an open steel test frame, ending close on its dry, smooth, unbroken wall holding firm as the hose trembles. No people. Ambient sound only: a hammering pump, water rushing through the hose, tight metal creaking. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. From the very first frame, in a bright cylinder testing station in India, a thick water hose already clamped to the valve of one upright grey steel cylinder jerks stiff as a pump drives water into it, and the needle on a plain unmarked round dial beside the valve swings up fast. In one quick move the camera sweeps past the climbing needle and down the full height of the cylinder standing inside an open steel test frame, ending close on its dry, smooth, unbroken wall holding firm as the hose trembles. No people. Exact count: ONE grey cylinder, ONE water hose, ONE round dial. Condition: An upright dry whole grey steel cylinder in a steel test frame; the dial is a plain face with one needle and no markings. There is no people, no numbers on the dial, no gas, no explosion, no second cylinder, no water flooding the floor anywhere in the frame. Ambient sound only: a hammering pump, water rushing through the hose, tight metal creaking. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      16
-    ]
+    ],
+    "brief": {
+     "says": "every three years the cylinder is pressure tested with water",
+     "count": "ONE grey cylinder, ONE water hose, ONE round dial",
+     "condition": "an upright dry whole grey steel cylinder in a steel test frame; the dial is a plain face with one needle and no markings",
+     "keep_out": [
+      "people",
+      "numbers on the dial",
+      "gas",
+      "explosion",
+      "second cylinder",
+      "water flooding the floor"
+     ],
+     "look": "Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion.",
+     "scene": "From the very first frame, in a bright cylinder testing station in India, a thick water hose already clamped to the valve of one upright grey steel cylinder jerks stiff as a pump drives water into it, and the needle on a plain unmarked round dial beside the valve swings up fast. In one quick move the camera sweeps past the climbing needle and down the full height of the cylinder standing inside an open steel test frame, ending close on its dry, smooth, unbroken wall holding firm as the hose trembles. No people.",
+     "sound": "Ambient sound only: a hammering pump, water rushing through the hose, tight metal creaking.",
+     "line_id": "3a938abeed"
+    }
    },
    {
     "id": "c18",
     "label": "Crushed boot opens, cylinder still intact",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Mid-impact from the very first frame, seen from inside the boot of one empty silver Indian hatchback on an outdoor crash-test track in India in golden evening light: a heavy steel barrier slams into the rear, the boot metal folding inward around one thick grey steel cylinder while its two steel straps hold it tightly in place. In one unbroken move the camera pulls back quickly through the shattered rear window and rises, ending on a high view of the crushed rear of the car with the dusty cylinder still strapped in and whole at its centre. No people. Ambient sound only: a huge metal crunch, bursting glass, debris settling in the wind. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion. Mid-impact from the very first frame, seen from inside the boot of one empty silver Indian hatchback on an outdoor crash-test track in India in golden evening light: a heavy steel barrier slams into the rear, the boot metal folding inward around one thick grey steel cylinder while its two steel straps hold it tightly in place. In one unbroken move the camera pulls back quickly through the shattered rear window and rises, ending on a high view of the crushed rear of the car with the dusty cylinder still strapped in and whole at its centre. No people. Exact count: ONE silver hatchback, ONE barrier, ONE grey cylinder, TWO steel straps. Condition: The grey steel cylinder is dusty but whole with no dent; both straps unbroken. There is no people, no fire, no explosion, no second car, no second cylinder, no cylinder rolling loose, no train anywhere in the frame. Ambient sound only: a huge metal crunch, bursting glass, debris settling in the wind. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      17
-    ]
+    ],
+    "brief": {
+     "says": "a good cylinder stays in place even in a crushed boot",
+     "count": "ONE silver hatchback, ONE barrier, ONE grey cylinder, TWO steel straps",
+     "condition": "the grey steel cylinder is dusty but whole with no dent; both straps unbroken",
+     "keep_out": [
+      "people",
+      "fire",
+      "explosion",
+      "second car",
+      "second cylinder",
+      "cylinder rolling loose",
+      "train"
+     ],
+     "look": "Vertical 9:16, photorealistic cinematic documentary style, natural light, brisk real-time speed, never slow motion.",
+     "scene": "Mid-impact from the very first frame, seen from inside the boot of one empty silver Indian hatchback on an outdoor crash-test track in India in golden evening light: a heavy steel barrier slams into the rear, the boot metal folding inward around one thick grey steel cylinder while its two steel straps hold it tightly in place. In one unbroken move the camera pulls back quickly through the shattered rear window and rises, ending on a high view of the crushed rear of the car with the dusty cylinder still strapped in and whole at its centre. No people.",
+     "sound": "Ambient sound only: a huge metal crunch, bursting glass, debris settling in the wind.",
+     "line_id": "4fbd2bf116"
+    }
    }
   ],
   "captions": false,
@@ -282,7 +591,19 @@
    "scene": "The back of a silver Indian hatchback crumpling mid-impact against a heavy steel barrier with glass flying, the rear side cut open to show one thick grey steel CNG cylinder strapped whole behind the empty rear seat",
    "surprise": "A tiny silver plug in the side of the brass valve, the deliberate weak spot that melts in a fire",
    "arrows": "The intact grey steel CNG cylinder behind the rear seat"
-  }
+  },
+  "facts": [
+   {
+    "fact": "every car in the story is a silver hatchback",
+    "when": "\\bcar\\b|hatchback",
+    "say": "silver|car's tyre|car tyre"
+   },
+   {
+    "fact": "the CNG cylinder is grey steel with rounded dome ends",
+    "when": "\\bcylinder\\b",
+    "say": "grey|cooker"
+   }
+  ]
  },
  "hook_rewritten": "2026-12-28"
 }
