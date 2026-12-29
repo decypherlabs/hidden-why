@@ -1,0 +1,2066 @@
+{
+ "slug": "rr-01-mirage-2000-kargil",
+ "format": "long",
+ "brand": "raksha-radar",
+ "build": "github",
+ "lang": "hi",
+ "words_in_edit": true,
+ "approved": false,
+ "review": "auto",
+ "voice_review": true,
+ "title": "Mirage 2000 Kargil में कैसे उतरा? 12 दिन का जुगाड़, 9 Laser Bomb और Tiger Hill",
+ "thumbnail": {
+  "text": "12 दिन का *जुगाड़* / कारगिल 1999",
+  "plane": "One plain grey delta-wing Mirage 2000 style jet over a sharp snowy peak"
+ },
+ "music": {
+  "suspense": [
+   "cold_open",
+   "ch2",
+   "ch3",
+   "ch7"
+  ],
+  "curious": [
+   "ch1",
+   "ch4",
+   "ch5"
+  ],
+  "epic": [
+   "ch6",
+   "ch9"
+  ],
+  "emotional": [
+   "ch8",
+   "outro"
+  ]
+ },
+ "source": "Bharat Rakshak (The Mirage 2000 in Kargil), The Tribune (25 Jun 2019), Wikipedia",
+ "late_intro": true,
+ "playbook": {
+  "topic_type": "system"
+ },
+ "facts_checked": "2026-12-29",
+ "facts": [
+  "Order to use Mirage for strikes 30 May 1999; first LGB strike Tiger Hill 24 June 1999 (25 days): Bharat Rakshak",
+  "ACM Tipnis watched from another Mirage",
+  "MiG-27 and MiG-21 lost 27 May, Mi-17 with four crew 28 May",
+  "Spanish-made 250 kg bombs of the 1970s bought for the Ajeet; one trial 1 June over Pokhran; twelve bomb-ready aircraft by 12 June",
+  "Paveway kit had an incorrect part; embargo after the May 1998 tests; IAF technicians remanufactured it",
+  "Conversion in 12 days (ACM Dhanoa), 'Israelis helped us', 1985 software (AM Nambiar): Tribune 25 Jun 2019",
+  "Muntho Dhalo sighted 16 June, struck 17 June; ~50 structures is the claim of Bharat Rakshak's account",
+  "Only 9 LGBs in the war: 8 Mirage, 1 Jaguar",
+  "Point 5140 retaken 20 June; Tiger Hill 4 July after an 11-hour night battle",
+  "7 Sqn >55,000 kg, 240+ strike missions; 1 Sqn 274 sorties"
+ ],
+ "sections": [
+  {
+   "id": "cold_open",
+   "card": null,
+   "shots": [
+    {
+     "vo": "चौबीस जून, उन्नीस सौ निन्यानवे। टाइगर हिल की तरफ़ बढ़ते दो मिराज लड़ाकू विमान, और उनमें से एक से एक बम छूटता है।",
+     "prompt": "ONE plain grey delta-wing jet fighter with a pointed nose, one engine and one tall tail fin, seen exactly from the side, facing right, with ONE long grey bomb under its belly. High in open air above high bare brown Himalayan ridges with snow on top, no trees, far below",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "ये बम सिर्फ़ गिर नहीं रहा। ये एक ऐसी रोशनी की तरफ़ मुड़ रहा है, जो आँख से दिखती ही नहीं।",
+     "prompt": "EXACTLY ONE long slim grey bomb with a small glass nose, four short fins at the front and four longer fins at the back, nose pointing down to the right. In open sky, one sharp bare rock peak with patches of snow on it, no trees, higher snow ranges behind, far below and soft in the distance",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "कुछ पल बाद, पहाड़ की चोटी पर बना दुश्मन का कमांड ठिकाना धुएँ के नीचे था।",
+     "prompt": "One sharp bare rock peak with patches of snow on it, no trees, higher snow ranges behind, with ONE single tall column of grey dust rising from its very top. A deep empty valley of bare rock lies in front, blue sky behind",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "पास ही एक और मिराज में बैठे वायुसेना प्रमुख, ये सब अपनी आँखों से देख रहे थे।",
+     "prompt": "Painted view from behind two Indian pilots in plain grey helmets sitting one behind the other in a two-seat fighter cockpit, faces not visible, snowy bare Himalayan peaks ahead through the clear canopy",
+     "more": [
+      "Painted close view of one dark helmet visor seen from the side, a bare snowy mountain reflected in it, face hidden"
+     ],
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "पर पच्चीस दिन पहले तक ये विमान ऐसा हमला कर ही नहीं सकता था। बम कम, हुक कम, औज़ार भी कम।",
+     "prompt": "Painted view of one plain grey delta-wing jet fighter parked in a hangar with nothing at all hanging under its wings",
+     "more": [
+      "Painted close view of one empty wooden bomb trolley standing on a hangar floor",
+      "Painted close view of the empty underside of one grey delta wing with bare attachment points",
+      "Painted view of one open empty tool chest on a hangar floor"
+     ],
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "इस बम की किट में भी एक पुर्ज़ा ग़लत आया था, और सही वाला मिलना बंद हो चुका था।",
+     "prompt": "Painted close view of one opened wooden crate with grey bomb fins and one odd metal part lying on straw",
+     "more": [
+      "Painted view of two gloved hands resting beside one small machined steel part on a workbench",
+      "Painted view of one closed wooden crate alone on an empty dark dock"
+     ],
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "तो उन पच्चीस दिनों में ग्वालियर के हैंगर में ऐसा क्या हुआ, कि मिराज टाइगर हिल तक पहुँच गया?",
+     "prompt": "ONE plain grey delta-wing jet fighter with a pointed nose, one engine and one tall tail fin, parked, facing us, with THREE Indian technicians in plain blue overalls standing beside its left wing. on the clean painted floor of a large Indian air force hangar with its big doors open to the dark night",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    }
+   ]
+  },
+  {
+   "id": "ch1",
+   "card": "ख़ाली चौकियों में कौन",
+   "shots": [
+    {
+     "vo": "कहानी सर्दियों से शुरू होती है। कारगिल की ऊँची चौकियाँ बर्फ़ में ख़ाली कर दी जाती थीं, और गर्मी में सैनिक लौट आते थे। उस साल वहाँ पहले से कोई और बैठा था।",
+     "prompt": "Painted view of one small empty stone army bunker on a bare snowy Himalayan ridge in winter",
+     "more": [
+      "Painted view of a line of footprints in fresh snow leading up to a stone bunker on a ridge",
+      "Painted view of four distant soldiers in white winter clothes carrying loads up a snowy bare ridge, seen from behind"
+     ],
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "पाकिस्तानी सैनिक और उनके साथी नियंत्रण रेखा पार करके, क़रीब दो सौ किलोमीटर लंबे इलाक़े की चोटियों पर जम चुके थे।",
+     "map": {
+      "center": [
+       34.6,
+       76.0
+      ],
+      "span": 7,
+      "from_span": 30,
+      "countries": [
+       {
+        "iso": "IND",
+        "color": "teal"
+       }
+      ],
+      "points": [
+       {
+        "lat": 34.08,
+        "lon": 74.8,
+        "label": "श्रीनगर"
+       },
+       {
+        "lat": 34.43,
+        "lon": 75.76,
+        "label": "द्रास"
+       },
+       {
+        "lat": 34.56,
+        "lon": 76.13,
+        "label": "कारगिल"
+       },
+       {
+        "lat": 34.16,
+        "lon": 77.58,
+        "label": "लेह"
+       }
+      ]
+     },
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "इन चोटियों से नीचे एक सड़क दिखती है। नेशनल हाईवे वन-ए, जो श्रीनगर को लेह से जोड़ता है।",
+     "prompt": "ONE narrow grey mountain road winding along the floor of a deep valley, with ONE small green army truck on it. Bare brown rock slopes rise on both sides, a thin blue river beside the road, no trees",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "तब ये रास्ता साल में बस मई से अक्टूबर तक खुलता था। इन्हीं महीनों में पूरे साल का राशन, तेल और गोला-बारूद ऊपर पहुँचता था।",
+     "prompt": "Painted view of a line of five plain green army trucks climbing a bare Himalayan road",
+     "more": [
+      "Painted view of stacked grain sacks and green fuel drums at a mountain depot",
+      "Painted view of the same bare Himalayan road completely buried under deep winter snow"
+     ],
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "चोटी पर बैठा आदमी सड़क पर चलता एक-एक ट्रक गिन सकता था, और तोपों को बता सकता था कि गोला कहाँ गिराना है।",
+     "prompt": "Painted view from behind one soldier in a plain winter coat lying on a rocky ridge looking down through binoculars at a valley road",
+     "more": [
+      "Painted view of one small truck on a valley road seen from very high above",
+      "Painted view of dust rising beside an empty mountain road"
+     ],
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "अब उसे हटाना था। और हमारे जवानों के सामने था टाइगर हिल, सोलह हज़ार छह सौ फ़ीट ऊँचा।",
+     "prompt": "One sharp bare rock peak with patches of snow on it, no trees, higher snow ranges behind, shaped like ONE steep triangle. A wide empty field of grey boulders lies at its foot, no trees, no buildings",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "ज़्यादातर चोटियाँ भारत की तरफ़ से सीधी दीवार जैसी थीं, और दूसरी तरफ़ से आसान ढलान। यानी चढ़ने वाला खुले में, और ऊपर वाला पत्थरों के पीछे।",
+     "prompt": "Painted side view of one mountain ridge, a sheer rock wall on its near side and a gentle snowy slope on its far side",
+     "more": [
+      "Painted view from behind three Indian soldiers with packs climbing a steep bare rock face",
+      "Painted view of a low stone wall on a ridge top seen from below"
+     ],
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "छब्बीस मई को सेना की माँग पर वायुसेना लड़ाई में उतरी। ऑपरेशन का नाम था, सफ़ेद सागर।",
+     "prompt": "TWO plain silver jet fighters with swept wings and round open noses, seen from behind, side by side with wide open space between them. On a long dry grey runway in a wide valley, bare snowy mountains far behind",
+     "title": "ऑपरेशन सफ़ेद सागर",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "और अगले तीन दिन में, उसका पूरा प्लान बदल गया।",
+     "prompt": "Painted view of one empty wooden briefing room chair with a plain grey flying helmet resting on it, mountains through the window",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    }
+   ]
+  },
+  {
+   "id": "ch2",
+   "card": "वो तीन दिन",
+   "shots": [
+    {
+     "vo": "सत्ताईस मई। एक मिग सत्ताईस ने हमला किया, और उसका इंजन हवा में बुझ गया। फ़्लाइट लेफ़्टिनेंट नचिकेता को कूदना पड़ा।",
+     "prompt": "EXACTLY ONE pilot in a plain green flying suit hanging under ONE round white parachute, small in the frame, face not visible. Open sky above bare rocky ridges with snow patches, no trees",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "उनकी तलाश में स्क्वाड्रन लीडर अजय आहूजा अपना मिग इक्कीस लेकर इलाक़े में रुके रहे। वो जानते थे नीचे मिसाइलें हैं।",
+     "prompt": "ONE plain silver jet fighter with a slim round body, small triangle wings and separate small tail wings, banked gently in a turn. Above a deep valley of bare brown rock and snow patches, no trees",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "एक मिसाइल उनके विमान से टकराई। नचिकेता युद्धबंदी बने और बाद में लौट आए। अजय आहूजा नहीं लौटे।",
+     "prompt": "Painted view of one grey flying helmet resting alone on a flat rock on a bare Himalayan ridge at dusk",
+     "more": [
+      "Painted view of one empty silver jet parking spot on a quiet airfield at dusk"
+     ],
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "अगले ही दिन एक एमआई सत्रह हेलिकॉप्टर गिरा, और उसमें सवार चारों वायुसैनिक शहीद हो गए।",
+     "prompt": "Painted view of four plain flying helmets placed in a row on a wooden bench in soft light",
+     "more": [
+      "Painted view of one plain green transport helicopter flying small against a huge bare snowy mountain"
+     ],
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "जिस हेलिकॉप्टर में मिसाइल को भटकाने वाले फ़्लेयर थे, वो लौट चुका था। जो आगे गया, उसमें थे ही नहीं।",
+     "prompt": "Painted view of one plain green helicopter releasing three bright flares in the sky over bare mountains",
+     "more": [
+      "Painted view of one plain green helicopter flying alone low beside a rocky ridge"
+     ],
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "दुश्मन के पास कंधे से चलने वाली मिसाइलें थीं। और यहाँ मिसाइल चलाने वाला समुद्र के पास नहीं, पाँच किलोमीटर ऊँचे पहाड़ पर खड़ा था।",
+     "prompt": "ONE soldier in a plain brown winter coat seen from behind, kneeling, with ONE long green launch tube resting on his right shoulder, pointing at the sky. On a bare rocky ridge top with snow patches, far lower mountains in front, open blue sky above",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "पहाड़ की ऊँचाई ने उसकी मिसाइल की पहुँच भी ऊपर उठा दी थी। अब जो विमान नीचे आता, वो इस घेरे के अंदर होता।",
+     "prompt": "Painted view from far away of one bare mountain peak with a huge faint glowing dome of light over it showing a danger zone",
+     "more": [
+      "Painted view of one small jet fighter flying just outside a huge faint red dome above a mountain"
+     ],
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "तीन दिन, तीन विमान। अब एक ही रास्ता था। इतना ऊपर उड़ो, कि कंधे वाली मिसाइल पहुँच ही न पाए।",
+     "prompt": "Painted view looking up at one tiny jet fighter extremely high in a deep blue sky above snowy peaks",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    }
+   ]
+  },
+  {
+   "id": "ch3",
+   "card": "तीस हज़ार फ़ीट की दिक़्क़त",
+   "shots": [
+    {
+     "vo": "तीस हज़ार फ़ीट। यहाँ विमान तो सुरक्षित था, पर एक नई मुसीबत शुरू हो गई।",
+     "prompt": "ONE plain grey delta-wing jet fighter with a pointed nose, one engine and one tall tail fin, seen exactly from the side, facing left, small in the frame. Very high above a wide spread of snowy bare mountain tops, dark blue sky above",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "इतने ऊपर से एक बंकर ऐसा दिखता है जैसे छत पर खड़े होकर सड़क पर पड़ा चावल का दाना ढूँढना।",
+     "prompt": "Painted view straight down from a rooftop to an empty grey street with one tiny white grain on it",
+     "more": [
+      "Painted view straight down from very high on a huge bare mountain ridge with one tiny stone bunker barely visible",
+      "Painted close view of one grain of rice on rough grey asphalt"
+     ],
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "ऊपर से, निशाना कोई शहर या हवाई पट्टी नहीं था। पत्थरों के बीच तंबू थे, और पत्थर के ही रंग के बंकर।",
+     "prompt": "THREE small dirty-white tents pitched close behind large grey boulders on a ridge. On a bare rocky ridge with snow patches, steep empty slopes falling away on both sides",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "हवा वहाँ इतनी पतली और तेज़ होती है, कि छोड़ा गया बम अपनी सीध से खिसक जाता है। कुछ मीटर की चूक, और बम दूसरी तरफ़ की खाई में।",
+     "prompt": "Painted view of one grey bomb falling past the edge of a sharp ridge into an empty deep valley",
+     "more": [
+      "Painted view of snow being blown in a long streak off a sharp mountain summit"
+     ],
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "ऊपर से सरकार का सख़्त हुक्म था। कुछ भी हो जाए, नियंत्रण रेखा पार नहीं करनी।",
+     "prompt": "Painted view from a cockpit over a pilot's shoulder at a long mountain ridge ahead, faces hidden",
+     "more": [
+      "Painted view of one jet fighter turning sharply away in front of a long snowy ridge"
+     ],
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "यानी पायलट मनचाही दिशा से हमला भी नहीं कर सकता था। निशाना रेखा से चिपका हो, तो हमले का रास्ता बहुत पतला बचता है।",
+     "prompt": "ONE plain grey delta-wing jet fighter with a pointed nose, one engine and one tall tail fin, seen from behind, flying away from us. Close along the near side of ONE long straight snowy ridge, bare rock slopes below, no trees",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "अब ऐसा विमान चाहिए था जो इस ऊँचाई पर आराम से उड़े, और जिसकी आँखें इतनी तेज़ हों कि वहाँ से भी तंबू पहचान लें।",
+     "prompt": "Painted close view of one round glass camera lens reflecting a bare mountain ridge",
+     "more": [
+      "Painted front view of one plain grey delta-wing jet fighter flying above the clouds"
+     ],
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "भारत के पास ऐसा विमान था, मिराज दो हज़ार। बस एक दिक़्क़त थी। उसका असली काम ही कुछ और था।",
+     "prompt": "ONE plain grey delta-wing jet fighter with a pointed nose, one engine and one tall tail fin, parked, its nose pointing to the lower left, wheels down. On dry grey concrete without cracks at an Indian air base, low green trees far behind",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    }
+   ]
+  },
+  {
+   "id": "ch4",
+   "card": "गोदाम के पुराने बम",
+   "shots": [
+    {
+     "vo": "फ़्रांस से आए ये मिराज ग्वालियर में रहते थे। चौदह साल से इनका मुख्य काम था, दुश्मन के विमानों को आसमान में रोकना।",
+     "prompt": "Painted view of a row of four plain grey delta-wing jet fighters parked under curved shelters at an Indian air base",
+     "more": [
+      "Painted view of one delta-wing jet fighter climbing steeply into a blue sky"
+     ],
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "ज़मीन पर बम गिराना इनकी आदत नहीं थी। तीस मई को हुक्म आया, अब मिराज हमला करेगा।",
+     "prompt": "ONE plain grey delta-wing jet fighter with a pointed nose, one engine and one tall tail fin, parked, seen from the side, with FOUR Indian technicians in plain blue overalls standing in one row in front of it, backs to us. on the clean painted floor of a large Indian air force hangar with its big doors open to daylight",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "तब पता चला कि कितना कुछ है ही नहीं। बम टाँगने के पाइलन कम, जाँचने की मशीनें कम, और ऐसे काम का तजुर्बा भी कम।",
+     "prompt": "Painted view of one long steel storage rack in a hangar, almost empty, with one single grey metal pylon on it",
+     "more": [
+      "Painted view of one plain metal testing box with dark screen and loose cable on a table",
+      "Painted view from behind two Indian technicians looking up at an empty jet wing"
+     ],
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "और बम? वो भी नहीं थे। तो पूरे देश के गोदामों में खोज शुरू हुई।",
+     "prompt": "TWO long rows of plain old green wooden crates stacked against the walls, with ONE empty aisle between them. Inside a long dim brick storage shed with a curved roof, bare dry floor",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "वहाँ मिले स्पेन में बने ढाई-ढाई सौ किलो के बम। उन्नीस सौ सत्तर के दशक के, एक ऐसे छोटे विमान के लिए ख़रीदे गए, जिसका नाम था अजीत।",
+     "prompt": "Painted view of a row of six old dull green round-nosed bombs lying on wooden cradles in a dusty store",
+     "more": [
+      "Painted view of one very small plain silver swept-wing jet fighter from the 1970s parked on an Indian airfield",
+      "Painted close view of a hand wiping thick dust from the side of an old dull green bomb"
+     ],
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "बीस साल से भी ज़्यादा पुराने बम, जो मिराज के लिए बने ही नहीं थे। क्या ये उसके पंख के नीचे से ठीक से छूटेंगे भी?",
+     "prompt": "Painted view of one old dull green bomb on a low trolley beneath the wing of a modern grey delta-wing jet",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "जवाब के लिए बस एक मौक़ा था। एक जून, पोखरण का रेगिस्तान, और एक ही टेस्ट उड़ान।",
+     "prompt": "ONE plain grey delta-wing jet fighter with a pointed nose, one engine and one tall tail fin, small in the sky, seen exactly from the side, facing right. Low flat golden desert with short dry bushes below, wide empty sky above",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "बम छूटे, निशाना ठीक बैठा। और वही पुराने बम सीधे लड़ाई के मोर्चे पर भेज दिए गए।",
+     "prompt": "ONE tall brown dust column rising from a flat empty desert, far away. Flat golden desert with short dry bushes, empty horizon, clear sky",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "बारह जून तक इतना सामान जुट चुका था कि एक वक़्त में बारह मिराज बम लेकर उड़ सकें।",
+     "prompt": "Painted high view of twelve plain grey delta-wing jet fighters parked in two neat rows on an Indian air base at sunrise",
+     "more": [
+      "Painted close view of a row of old green bombs hanging under the belly of one grey delta-wing jet"
+     ],
+     "title": "12 जून: 12 मिराज तैयार",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "पर ये बम सीधे-सादे थे। छोड़ो, और गिरने दो। टाइगर हिल की नोक पर बैठे बंकर के लिए कुछ और चाहिए था। एक ऐसा बम, जो देख सके।",
+     "prompt": "Painted view of a tiny stone bunker on the very tip of a sharp bare mountain peak",
+     "more": [
+      "Painted close front view of one grey guided bomb with a small round glass eye at its nose"
+     ],
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    }
+   ]
+  },
+  {
+   "id": "ch5",
+   "card": "बम, जो रास्ता देखता है",
+   "shots": [
+    {
+     "vo": "लेज़र बम असल में आम बम ही होता है। बस उसकी नाक पर एक आँख लगती है, और उसके साथ छोटे-छोटे पंख।",
+     "prompt": "EXACTLY ONE long slim grey bomb lying level, a small glass eye at its nose, four short fins at the front and four longer fins at the back. On ONE low yellow trolley on the clean floor of an empty bright hangar, plain grey wall behind",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "विमान से एक अदृश्य लेज़र किरण निशाने पर डाली जाती है। वहाँ से जो चमक लौटती है, बम की आँख बस उसी को देखती है, और पंख उसे उसी तरफ़ मोड़ते रहते हैं।",
+     "prompt": "Painted view of one thin faint red beam running from a high small jet down to the top of a bare mountain peak",
+     "more": [
+      "Painted close view of one tiny glowing red spot on grey rock",
+      "Painted close view of the glass nose of a grey bomb with a tiny red glint inside"
+     ],
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "जैसे अँधेरे कमरे में कोई टॉर्च से दीवार पर निशान बनाए, और आप बस उस निशान की तरफ़ चलते जाएँ।",
+     "prompt": "ONE young Indian man in a plain white shirt seen from behind, standing in a dark room, facing ONE small round spot of light on the far wall. Bare dark floor, plain grey wall ahead, no furniture",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "भारत ने इसकी किट अमेरिका से ख़रीदी थी। नाम था पेववे। पर किट के साथ एक पुर्ज़ा ग़लत आ गया।",
+     "prompt": "Painted view of one open plain wooden crate with a set of grey fins and a glass nose section packed neatly inside",
+     "more": [
+      "Painted close view of two similar steel rings side by side, one clearly larger than the other"
+     ],
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "फिर मई अट्ठानवे आई। पोखरण में भारत ने परमाणु परीक्षण किए, और अमेरिका ने पाबंदियाँ लगा दीं। सही पुर्ज़ा अब आ ही नहीं सकता था।",
+     "prompt": "Painted wide view of a flat golden desert with the ground bulging up in one low dust mound far away",
+     "more": [
+      "Painted view of one heavy closed steel door of a warehouse with a padlock",
+      "Painted view of one lone crate left behind on an empty airport apron"
+     ],
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "किट गोदाम में पड़ी रह गई। एक साल बाद जंग छिड़ी, और वायुसेना के तकनीशियनों ने तय किया, पुर्ज़ा हम ख़ुद बनाएँगे।",
+     "prompt": "ONE small round steel ring clamped in the turning chuck of ONE plain green workshop lathe. On a tidy workshop bench, plain dark wall behind",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "बम का हल निकला, पर मिराज का कंप्यूटर उन्नीस सौ पचासी के ज़माने का था। उसे नए लेज़र पॉड से बात करना सिखाना था।",
+     "prompt": "Painted view of an old fighter cockpit panel from the 1980s with round blank dials and one small dark green screen",
+     "more": [
+      "Painted view of one slim grey targeting pod with a glass front hanging under a jet's belly"
+     ],
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "इस काम में इज़राइल के लोगों ने मदद की। ये बात बाद में ख़ुद एयर मार्शल नांबियार ने बताई, जो उस लड़ाई में मिराज उड़ा रहे थे।",
+     "prompt": "Painted view from behind four engineers in plain shirts sitting around one table with an open grey electronics box",
+     "more": [
+      "Painted view from behind one Indian pilot in a plain green flying suit walking towards a grey delta-wing jet"
+     ],
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "और जो काम महीनों का होता है, वो बारह दिन में पूरा हुआ। अब मिराज के पास आँख भी थी, और देखने वाला बम भी।",
+     "prompt": "ONE plain grey delta-wing jet fighter with a pointed nose, one engine and one tall tail fin, parked, seen from the side, with ONE slim grey pod and ONE long grey finned bomb already fixed under its belly. on the clean painted floor of a large Indian air force hangar with its big doors open to daylight",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "पर उससे पहले, पुराने बमों ने अपना सबसे बड़ा काम कर दिखाया। एक ऐसी जगह, जिसका नाम तब तक कम ही लोग जानते थे।",
+     "prompt": "Painted wide view of a hidden high mountain bowl between bare ridges at dawn",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    }
+   ]
+  },
+  {
+   "id": "ch6",
+   "card": "मुंथो ढालो",
+   "shots": [
+    {
+     "vo": "सोलह जून। बटालिक के ऊपर उड़ते एक मिराज के पॉड ने पहाड़ों के बीच कुछ अजीब देखा।",
+     "prompt": "EXACTLY TEN small white tents standing close together on a flat patch between two bare ridges. A flat patch of grey gravel between two steep bare rock ridges with snow patches, no trees",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "तंबू। एक-दो नहीं, पूरा मोहल्ला। ये मुंथो ढालो था, इस सेक्टर में बैठे घुसपैठियों का मुख्य सप्लाई अड्डा।",
+     "prompt": "Painted high view of a large camp of white tents and stacked supplies on a flat gravel patch between bare ridges",
+     "more": [
+      "Painted view of stacked green ammunition boxes and grain sacks beside a white tent on gravel",
+      "Painted view of three loaded mules walking up a bare mountain path"
+     ],
+     "title": "मुंथो ढालो",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "ऊपर की हर चौकी का खाना, गोलियाँ और मिट्टी का तेल यहीं से चढ़ता था। चोटी से एक आदमी हटाना मुश्किल था। उसका राशन काटना आसान।",
+     "prompt": "Painted view of one small stone bunker on a ridge with one empty cooking pot beside it",
+     "more": [
+      "Painted view of a line of six small figures with loads climbing a long snowy slope, seen from far away",
+      "Painted view of one single oil lantern burning low inside a stone shelter"
+     ],
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "अगले दिन मिराज लौटे, बमों के साथ।",
+     "prompt": "EXACTLY FOUR plain grey delta-wing jet fighters, each with one engine and one tall tail fin, flying in a wide diagonal line with open space between them, seen from the side, facing right. High in open air above high bare brown Himalayan ridges with snow on top, no trees, far below",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "हमला ऐसे होता था। तीस हज़ार फ़ीट से गोता, निशाना आँखों में, और क़रीब आठ किलोमीटर दूर से ही बम छोड़कर विमान ऊपर मुड़ जाता।",
+     "prompt": "ONE plain grey delta-wing jet fighter with a pointed nose, one engine and one tall tail fin, seen exactly from the side, nose pointing down to the right in a shallow dive. Open blue sky, a line of bare snowy ridges low in the distance",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "एक विमान, बारह बम तक। और वो सब गोदाम वाले पुराने बम।",
+     "prompt": "Painted view from below of one grey delta-wing jet with a neat row of old green bombs under its belly",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "वायुसेना के इतिहास से जुड़े ब्योरे बताते हैं कि उस एक हमले में क़रीब पचास ढाँचे तबाह हुए। अड्डा ख़त्म हो चुका था।",
+     "prompt": "Painted high view of a tall wall of grey dust covering a flat patch between two bare ridges",
+     "more": [
+      "Painted high view of an empty flat gravel patch with dark burn marks between bare ridges"
+     ],
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "ऊपर की चौकियों पर अब सिर्फ़ उतना ही राशन था, जितना वहाँ पहले से रखा था। नीचे भारतीय सेना आगे बढ़ रही थी।",
+     "prompt": "EXACTLY FIVE Indian soldiers in plain olive winter uniforms with packs and helmets, seen from behind, walking in one line. On a steep bare rocky slope with snow patches, no trees, a high ridge above them",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "बीस जून को पॉइंट पाँच हज़ार एक सौ चालीस वापस मिला। अब सामने सबसे मुश्किल नाम था, टाइगर हिल।",
+     "prompt": "Painted view from behind three Indian soldiers in plain olive uniforms standing on a rocky summit at sunrise, faces not visible",
+     "more": [
+      "Painted view of the sharp triangular bare peak of Tiger Hill under dark clouds"
+     ],
+     "title": "Point 5140 वापस",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    }
+   ]
+  },
+  {
+   "id": "ch7",
+   "card": "चौबीस जून",
+   "shots": [
+    {
+     "vo": "टाइगर हिल की नोक पर एक बटालियन का मुख्यालय था। जगह इतनी तंग, कि कुछ मीटर की चूक का मतलब था, कुछ भी नहीं हुआ।",
+     "prompt": "Painted high view of a cluster of small stone shelters on the very tip of one sharp bare peak",
+     "more": [
+      "Painted side view of the same sharp peak with empty air on both sides"
+     ],
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "इस उड़ान में ख़ास रोल दो सीट वाले मिराज का था। आगे वाला पायलट विमान सँभालता, पीछे वाला सिर्फ़ निशाना।",
+     "prompt": "ONE plain grey delta-wing jet fighter with TWO pilots in plain grey helmets sitting one behind the other under one long clear canopy, seen from the side, facing right, faces hidden by dark visors. High in open air above high bare brown Himalayan ridges with snow on top, no trees, far below",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "बीस किलोमीटर दूर से चोटी स्क्रीन पर दिखी। पंद्रह किलोमीटर पर लेज़र जला।",
+     "prompt": "Painted view of one small square green glowing screen in a dark cockpit showing the soft shape of a mountain peak",
+     "more": [
+      "Painted view over a helmeted pilot's shoulder at a distant sharp peak through the canopy"
+     ],
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "साढ़े आठ किलोमीटर पर बम छूटा। और यहाँ से असली इम्तिहान शुरू हुआ।",
+     "prompt": "ONE plain grey delta-wing jet fighter with a pointed nose, one engine and one tall tail fin, seen from below and the side, facing right, with ONE long grey finned bomb just beneath its belly. Open deep blue sky, the top of one snowy bare ridge low in the frame",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "विमान को अब ख़तरे से दूर मुड़ना था। पर अगर लेज़र निशाने से एक पल को भी हटा, तो बम अंधा हो जाता।",
+     "prompt": "ONE plain grey delta-wing jet fighter with a pointed nose, one engine and one tall tail fin, seen from behind, banked in a gentle right turn. High above bare snowy ridges, ONE sharp peak small in the distance",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "तो विमान घूमता रहा, और उसके पेट के नीचे लगा पॉड उलटी तरफ़ मुड़कर चोटी को घूरता रहा।",
+     "prompt": "Painted close view of a slim grey pod under a jet's belly with its round glass eye turned backwards towards a distant peak",
+     "more": [
+      "Painted view of one gloved hand resting still on a small black cockpit control"
+     ],
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "जब बम टकराया, मिराज वहाँ से क़रीब छह किलोमीटर दूर था। और टाइगर हिल पर निशाना ठीक उसी जगह बैठा, जहाँ लेज़र था।",
+     "prompt": "ONE sharp bare rock peak with snow patches, a single bright flash of dust at its very tip. Lower bare ridges all around, no trees, deep valleys in soft blue haze",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "ये भारतीय वायुसेना के इतिहास में पहली बार था, जब किसी असली लड़ाई में लेज़र बम चला।",
+     "prompt": "Painted view of a column of grey dust above one sharp peak seen from a valley far below",
+     "title": "पहला लेज़र बम",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "और नीचे द्रास की घाटी में खड़े जवानों ने ये अपनी आँखों से देखा। इतने हफ़्तों से गोले सिर्फ़ ऊपर से नीचे आ रहे थे।",
+     "prompt": "EXACTLY FOUR Indian soldiers in plain olive uniforms and helmets, seen from behind, standing side by side. On a stony valley floor with grey boulders, ONE sharp bare peak with a small dust column on top far ahead",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "अगली रातों में मिराज फिर आए। अँधेरे में भी, क्योंकि उनके पॉड को रोशनी की ज़रूरत नहीं थी।",
+     "prompt": "ONE plain grey delta-wing jet fighter with a pointed nose, one engine and one tall tail fin, seen exactly from the side, facing right, dark against the sky. High above moonlit bare snowy ridges, a deep dark blue sky with stars",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    }
+   ]
+  },
+  {
+   "id": "ch8",
+   "card": "चोटी ज़मीन से ही मिलती है",
+   "shots": [
+    {
+     "vo": "पर एक बात साफ़ है। बम चोटी को हिला सकता है, उस पर तिरंगा नहीं गाड़ सकता।",
+     "prompt": "Painted view of one empty bare mountain summit with broken stones and drifting dust",
+     "more": [
+      "Painted view of a pair of worn army boots standing on snow and rock"
+     ],
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "वो काम उन जवानों का था, जो रात में, रस्सियों के सहारे, सीधी चट्टान पर चढ़े।",
+     "prompt": "EXACTLY THREE Indian soldiers in plain dark uniforms and helmets with packs, one above the other on ONE rope, faces not visible. On a steep bare rock wall with thin snow on the ledges, empty dark air behind",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "तीन और चार जुलाई की वो रात, क़रीब ग्यारह घंटे की लड़ाई। और चार जुलाई को टाइगर हिल फिर भारत का था।",
+     "prompt": "EXACTLY FIVE Indian soldiers in plain olive uniforms and helmets, seen from behind, standing close together on a summit. On ONE narrow bare rocky mountain top with snow patches, lower snowy ranges all around, no trees",
+     "title": "4 जुलाई 1999: टाइगर हिल वापस",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "वायुसेना ने इन हमलों को जंग का टर्निंग पॉइंट कहा। पर चोटी के हर मीटर की क़ीमत पैदल सेना ने चुकाई।",
+     "prompt": "Painted view of a row of five olive army helmets resting on a low stone wall in golden light",
+     "more": [
+      "Painted view of small stone memorial cairns on a grassy valley floor below bare peaks"
+     ],
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "असल में दोनों एक-दूसरे के बिना अधूरे थे। ऊपर से सप्लाई कटी और बंकर हिले, नीचे से क़दम बढ़े।",
+     "prompt": "Painted view of one tiny jet high in the sky above a line of soldiers climbing a bare ridge, seen from behind",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    }
+   ]
+  },
+  {
+   "id": "ch9",
+   "card": "सिर्फ़ नौ",
+   "shots": [
+    {
+     "vo": "अब वो आँकड़ा, जो सबसे ज़्यादा चौंकाता है। पूरी कारगिल जंग में कितने लेज़र बम गिरे होंगे? सौ? पाँच सौ?",
+     "prompt": "Painted view of a huge store room with long rows of grey finned bombs fading into the dark",
+     "more": [
+      "Painted view of the same store room almost empty with a few grey bombs at the front"
+     ],
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "सिर्फ़ नौ। आठ मिराज से, और एक जगुआर से।",
+     "prompt": "EXACTLY NINE long slim grey finned bombs lying side by side in ONE neat row with equal gaps. On the bare clean floor of one large empty hangar",
+     "title": "सिर्फ़ 9",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "बाक़ी काम उन्हीं सादे बमों ने किया, जिन्हें कोई भूल चुका था। अकेली सात नंबर स्क्वाड्रन ने पचपन हज़ार किलो से ज़्यादा बम गिराए।",
+     "prompt": "Painted view of old dull green bombs on a trolley being rolled towards a grey delta-wing jet at dawn, two technicians seen from behind",
+     "more": [
+      "Painted view of an empty storage rack with dust outlines where bombs used to lie"
+     ],
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "उसके साथ उड़ती थी एक नंबर स्क्वाड्रन, जिसका काम था बम वाले विमानों की रखवाली। दोनों ने मिलकर पाँच सौ से ज़्यादा उड़ानें भरीं।",
+     "prompt": "TWO plain grey delta-wing jet fighters, each with one tall tail fin, one flying higher and behind the other with wide open space between them, seen from the side, facing right. High in open air above high bare brown Himalayan ridges with snow on top, no trees, far below",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "और इस पूरी जंग में मिराज का एक भी विमान नहीं गिरा।",
+     "prompt": "Painted view of one grey delta-wing jet landing on an Indian runway at golden sunset, seen from the side",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "बीस साल बाद, फ़रवरी दो हज़ार उन्नीस में, जब बालाकोट के लिए विमान चुने गए, तो फिर वही नाम आया। मिराज दो हज़ार।",
+     "prompt": "ONE plain grey delta-wing jet fighter with a pointed nose, one engine and one tall tail fin, seen exactly from the side, facing right, wheels on the ground. On a long dry dark runway at night, a row of small white edge lights, empty flat land behind",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "फ़र्क़ बस इतना था, कि इस बार बम गोदाम से खोजकर नहीं लाने पड़े।",
+     "prompt": "Painted view of a modern bright hangar with neat racks of clean grey equipment and one grey delta-wing jet",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "card": null,
+   "shots": [
+    {
+     "vo": "अगली बार कहीं कारगिल की वो मशहूर तस्वीर दिखे, धुएँ से घिरी एक नुकीली चोटी, तो उसे ज़रा ग़ौर से देखना।",
+     "prompt": "Painted view of a sharp bare mountain peak wrapped in grey dust under a blue sky",
+     "more": [
+      "Painted view of an old framed plain photograph of a mountain peak on a wooden shelf"
+     ],
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "उस धुएँ के पीछे सिर्फ़ एक विमान नहीं है। ग्वालियर के वो तकनीशियन भी हैं, जिन्होंने ग़लत पुर्ज़े को सही किया, और भूले हुए बमों को दोबारा काम पर लगाया।",
+     "prompt": "Painted view from behind three Indian technicians in plain blue overalls watching one grey delta-wing jet take off at dawn",
+     "more": [
+      "Painted close view of one small shining steel ring on a clean workbench",
+      "Painted view of dust motes in sunlight above an old green bomb cradle"
+     ],
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "और वो जवान भी, जो उस धुएँ के छँटने से पहले ही चढ़ना शुरू कर चुके थे।",
+     "prompt": "EXACTLY SIX Indian soldiers in plain olive uniforms and helmets, tiny in the frame, seen from behind, walking in one line. On a wide bare rocky slope below ONE sharp peak with snow patches, no trees",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    }
+   ]
+  }
+ ],
+ "flow": {
+  "clips": [
+   {
+    "id": "f01",
+    "label": "Bomb leaves the Mirage",
+    "shots": [
+     1
+    ],
+    "hook": true,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "a Mirage releases one bomb high over the mountains",
+       "view": "Static level side view from the air beside the jet",
+       "subject": "ONE plain grey delta-wing jet fighter with a pointed nose, one engine and one tall tail fin, seen exactly from the side, facing right, with ONE long grey bomb under its belly",
+       "condition": "Clean, undamaged, flying level and steady",
+       "place": "High in open air above high bare brown Himalayan ridges with snow on top, no trees, far below",
+       "motion": "The one bomb drops straight down away from the belly and sinks slowly out of the bottom of the frame, while the jet stays level in the same place in the frame the whole time",
+       "light": "Clear bright mountain daylight, sun high from the left",
+       "keep_out": [
+        "people",
+        "second jet",
+        "smoke trail",
+        "trees",
+        "flags",
+        "explosion"
+       ],
+       "line_id": "e26e54a2d5"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level side view from the air beside the jet. ONE plain grey delta-wing jet fighter with a pointed nose, one engine and one tall tail fin, seen exactly from the side, facing right, with ONE long grey bomb under its belly. Clean, undamaged, flying level and steady. High in open air above high bare brown Himalayan ridges with snow on top, no trees, far below. The one bomb drops straight down away from the belly and sinks slowly out of the bottom of the frame, while the jet stays level in the same place in the frame the whole time. Clear bright mountain daylight, sun high from the left. There is no people, no second jet, no smoke trail, no trees, no flags, no explosion anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Hand-painted cinematic war illustration brought to life, realistic proportions and true machine shapes, fine brush texture, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f02",
+    "label": "The bomb steers",
+    "shots": [
+     2
+    ],
+    "hook": true,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "a guided bomb steers itself with small fins towards a target",
+       "view": "Static level side view from the air close to the bomb",
+       "subject": "EXACTLY ONE long slim grey bomb with a small glass nose, four short fins at the front and four longer fins at the back, nose pointing down to the right",
+       "condition": "Clean, smooth and undamaged",
+       "place": "In open sky, one sharp bare rock peak with patches of snow on it, no trees, higher snow ranges behind, far below and soft in the distance",
+       "motion": "The bomb stays in the middle of the frame the whole time while its front fins tilt slightly and its nose tips a little further down",
+       "light": "Clear bright mountain daylight, sun high from the left",
+       "keep_out": [
+        "people",
+        "jet",
+        "flames",
+        "smoke",
+        "second bomb"
+       ],
+       "line_id": "8d250da73b"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level side view from the air close to the bomb. EXACTLY ONE long slim grey bomb with a small glass nose, four short fins at the front and four longer fins at the back, nose pointing down to the right. Clean, smooth and undamaged. In open sky, one sharp bare rock peak with patches of snow on it, no trees, higher snow ranges behind, far below and soft in the distance. The bomb stays in the middle of the frame the whole time while its front fins tilt slightly and its nose tips a little further down. Clear bright mountain daylight, sun high from the left. There is no people, no jet, no flames, no smoke, no second bomb anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Hand-painted cinematic war illustration brought to life, realistic proportions and true machine shapes, fine brush texture, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f03",
+    "label": "Smoke on the peak",
+    "shots": [
+     3
+    ],
+    "hook": true,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "the command post on the mountain top is hit",
+       "view": "Static wide view from a far ridge across a deep valley",
+       "subject": "One sharp bare rock peak with patches of snow on it, no trees, higher snow ranges behind, with ONE single tall column of grey dust rising from its very top",
+       "condition": "The rock is whole and still, the snow clean",
+       "place": "A deep empty valley of bare rock lies in front, blue sky behind",
+       "motion": "The one dust column grows slowly upward and leans to the right until the last second, while the mountain stays completely still",
+       "light": "Clear bright mountain daylight, sun high from the left",
+       "keep_out": [
+        "people",
+        "jets",
+        "flames",
+        "buildings",
+        "trees",
+        "second smoke column"
+       ],
+       "line_id": "5957820847"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static wide view from a far ridge across a deep valley. One sharp bare rock peak with patches of snow on it, no trees, higher snow ranges behind, with ONE single tall column of grey dust rising from its very top. The rock is whole and still, the snow clean. A deep empty valley of bare rock lies in front, blue sky behind. The one dust column grows slowly upward and leans to the right until the last second, while the mountain stays completely still. Clear bright mountain daylight, sun high from the left. There is no people, no jets, no flames, no buildings, no trees, no second smoke column anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Hand-painted cinematic war illustration brought to life, realistic proportions and true machine shapes, fine brush texture, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f04",
+    "label": "Gwalior hangar at night",
+    "shots": [
+     7
+    ],
+    "hook": true,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "technicians work through the night around a Mirage",
+       "view": "Very slow push-in at eye level from the hangar entrance",
+       "subject": "ONE plain grey delta-wing jet fighter with a pointed nose, one engine and one tall tail fin, parked, facing us, with THREE Indian technicians in plain blue overalls standing beside its left wing",
+       "condition": "Old but whole, clean, standing still",
+       "place": "on the clean painted floor of a large Indian air force hangar with its big doors open to the dark night",
+       "motion": "The view glides slowly towards the parked jet while the three technicians stay standing in their places the whole time, only turning their heads slightly",
+       "light": "Warm lamps high under the hangar roof, dark night outside",
+       "keep_out": [
+        "second jet",
+        "bombs",
+        "flags",
+        "floating tools",
+        "extra people"
+       ],
+       "line_id": "8dd0cdb380"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Very slow push-in at eye level from the hangar entrance. ONE plain grey delta-wing jet fighter with a pointed nose, one engine and one tall tail fin, parked, facing us, with THREE Indian technicians in plain blue overalls standing beside its left wing. Old but whole, clean, standing still. On the clean painted floor of a large Indian air force hangar with its big doors open to the dark night. The view glides slowly towards the parked jet while the three technicians stay standing in their places the whole time, only turning their heads slightly. Warm lamps high under the hangar roof, dark night outside. There is no second jet, no bombs, no flags, no floating tools, no extra people anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Hand-painted cinematic war illustration brought to life, realistic proportions and true machine shapes, fine brush texture, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f05",
+    "label": "Road below the peak",
+    "shots": [
+     10
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "the highway to Leh lies in plain sight below the heights",
+       "view": "Static high view from a mountain top looking down into the valley",
+       "subject": "ONE narrow grey mountain road winding along the floor of a deep valley, with ONE small green army truck on it",
+       "condition": "Old but whole, dry and clear of snow",
+       "place": "Bare brown rock slopes rise on both sides, a thin blue river beside the road, no trees",
+       "motion": "The one truck crawls along the road from the left to the centre at constant speed the whole time, everything else stays still",
+       "light": "Clear bright mountain daylight, sun high from the left",
+       "keep_out": [
+        "people",
+        "second truck",
+        "buildings",
+        "bridge",
+        "boat",
+        "trees"
+       ],
+       "line_id": "7e5e45f36d"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static high view from a mountain top looking down into the valley. ONE narrow grey mountain road winding along the floor of a deep valley, with ONE small green army truck on it. Old but whole, dry and clear of snow. Bare brown rock slopes rise on both sides, a thin blue river beside the road, no trees. The one truck crawls along the road from the left to the centre at constant speed the whole time, everything else stays still. Clear bright mountain daylight, sun high from the left. There is no people, no second truck, no buildings, no bridge, no boat, no trees anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Hand-painted cinematic war illustration brought to life, realistic proportions and true machine shapes, fine brush texture, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f06",
+    "label": "Tiger Hill from below",
+    "shots": [
+     13
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "the peak towers over the men who must climb it",
+       "view": "Very slow push-in from the valley floor looking up",
+       "subject": "One sharp bare rock peak with patches of snow on it, no trees, higher snow ranges behind, shaped like ONE steep triangle",
+       "condition": "Dry, bare and whole",
+       "place": "A wide empty field of grey boulders lies at its foot, no trees, no buildings",
+       "motion": "The view glides slowly towards the peak while a thin cloud drifts past the top the whole time and the mountain stays still",
+       "light": "Clear bright mountain daylight, sun high from the left",
+       "keep_out": [
+        "people",
+        "soldiers",
+        "jets",
+        "trees",
+        "houses",
+        "animals"
+       ],
+       "line_id": "0b55221db9"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Very slow push-in from the valley floor looking up. One sharp bare rock peak with patches of snow on it, no trees, higher snow ranges behind, shaped like ONE steep triangle. Dry, bare and whole. A wide empty field of grey boulders lies at its foot, no trees, no buildings. The view glides slowly towards the peak while a thin cloud drifts past the top the whole time and the mountain stays still. Clear bright mountain daylight, sun high from the left. There is no people, no soldiers, no jets, no trees, no houses, no animals anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Hand-painted cinematic war illustration brought to life, realistic proportions and true machine shapes, fine brush texture, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f07",
+    "label": "First jets go up",
+    "shots": [
+     15
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "the air force enters the fight",
+       "view": "Static view from the ground beside the runway",
+       "subject": "TWO plain silver jet fighters with swept wings and round open noses, seen from behind, side by side with wide open space between them",
+       "condition": "Old but whole, clean",
+       "place": "On a long dry grey runway in a wide valley, bare snowy mountains far behind",
+       "motion": "Both jets roll away from us along the runway at constant speed, staying side by side until the last second",
+       "light": "Clear early morning, low sun from the right",
+       "keep_out": [
+        "people",
+        "third jet",
+        "buildings",
+        "smoke clouds",
+        "flags"
+       ],
+       "line_id": "6367b6c18f"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static view from the ground beside the runway. TWO plain silver jet fighters with swept wings and round open noses, seen from behind, side by side with wide open space between them. Old but whole, clean. On a long dry grey runway in a wide valley, bare snowy mountains far behind. Both jets roll away from us along the runway at constant speed, staying side by side until the last second. Clear early morning, low sun from the right. There is no people, no third jet, no buildings, no smoke clouds, no flags anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Hand-painted cinematic war illustration brought to life, realistic proportions and true machine shapes, fine brush texture, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f08",
+    "label": "Parachute over the ridge",
+    "shots": [
+     17
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "a pilot has to eject over the mountains",
+       "view": "Static wide view from a neighbouring ridge",
+       "subject": "EXACTLY ONE pilot in a plain green flying suit hanging under ONE round white parachute, small in the frame, face not visible",
+       "condition": "Whole, clean and undamaged, the parachute fully open",
+       "place": "Open sky above bare rocky ridges with snow patches, no trees",
+       "motion": "The one parachute sinks slowly and steadily from the top towards the middle of the frame until the last second, the mountains stay still",
+       "light": "Clear bright mountain daylight, sun high from the left",
+       "keep_out": [
+        "jet",
+        "second parachute",
+        "flames",
+        "houses",
+        "trees",
+        "other people"
+       ],
+       "line_id": "a0e48fc8bb"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static wide view from a neighbouring ridge. EXACTLY ONE pilot in a plain green flying suit hanging under ONE round white parachute, small in the frame, face not visible. Whole, clean and undamaged, the parachute fully open. Open sky above bare rocky ridges with snow patches, no trees. The one parachute sinks slowly and steadily from the top towards the middle of the frame until the last second, the mountains stay still. Clear bright mountain daylight, sun high from the left. There is no jet, no second parachute, no flames, no houses, no trees, no other people anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Hand-painted cinematic war illustration brought to life, realistic proportions and true machine shapes, fine brush texture, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f09",
+    "label": "One jet stays back",
+    "shots": [
+     18
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "Ajay Ahuja stays over the area to look for the missing pilot",
+       "view": "Static high view looking slightly down",
+       "subject": "ONE plain silver jet fighter with a slim round body, small triangle wings and separate small tail wings, banked gently in a turn",
+       "condition": "Clean, whole and undamaged",
+       "place": "Above a deep valley of bare brown rock and snow patches, no trees",
+       "motion": "The one jet curves slowly from the left edge to the centre in one wide smooth turn at constant speed the whole time",
+       "light": "Clear bright mountain daylight, sun high from the left",
+       "keep_out": [
+        "people",
+        "second jet",
+        "missile",
+        "smoke",
+        "trees"
+       ],
+       "line_id": "70798dd99d"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static high view looking slightly down. ONE plain silver jet fighter with a slim round body, small triangle wings and separate small tail wings, banked gently in a turn. Clean, whole and undamaged. Above a deep valley of bare brown rock and snow patches, no trees. The one jet curves slowly from the left edge to the centre in one wide smooth turn at constant speed the whole time. Clear bright mountain daylight, sun high from the left. There is no people, no second jet, no missile, no smoke, no trees anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Hand-painted cinematic war illustration brought to life, realistic proportions and true machine shapes, fine brush texture, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f10",
+    "label": "Shoulder missile on the ridge",
+    "shots": [
+     22
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "a man on a high ridge aims a shoulder-fired missile",
+       "view": "Static view from behind the soldier",
+       "subject": "ONE soldier in a plain brown winter coat seen from behind, kneeling, with ONE long green launch tube resting on his right shoulder, pointing at the sky",
+       "condition": "Dry, still and whole",
+       "place": "On a bare rocky ridge top with snow patches, far lower mountains in front, open blue sky above",
+       "motion": "The soldier stays kneeling in the same place the whole time and tilts the tube slowly upward",
+       "light": "Clear bright mountain daylight, sun high from the left",
+       "keep_out": [
+        "second soldier",
+        "jet",
+        "flames",
+        "smoke",
+        "trees",
+        "other people"
+       ],
+       "line_id": "4d701116f6"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static view from behind the soldier. ONE soldier in a plain brown winter coat seen from behind, kneeling, with ONE long green launch tube resting on his right shoulder, pointing at the sky. Dry, still and whole. On a bare rocky ridge top with snow patches, far lower mountains in front, open blue sky above. The soldier stays kneeling in the same place the whole time and tilts the tube slowly upward. Clear bright mountain daylight, sun high from the left. There is no second soldier, no jet, no flames, no smoke, no trees, no other people anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Hand-painted cinematic war illustration brought to life, realistic proportions and true machine shapes, fine brush texture, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f11",
+    "label": "At thirty thousand feet",
+    "shots": [
+     25
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "the jet is now very high and safe",
+       "view": "Static level side view from the air",
+       "subject": "ONE plain grey delta-wing jet fighter with a pointed nose, one engine and one tall tail fin, seen exactly from the side, facing left, small in the frame",
+       "condition": "Clean and undamaged",
+       "place": "Very high above a wide spread of snowy bare mountain tops, dark blue sky above",
+       "motion": "The jet stays level in the centre of the frame while the mountains far below drift slowly to the right the whole time",
+       "light": "Bright high-altitude sunlight from above",
+       "keep_out": [
+        "people",
+        "second jet",
+        "smoke trail",
+        "trees",
+        "flags",
+        "clouds in front"
+       ],
+       "line_id": "eb13a5f2f2"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level side view from the air. ONE plain grey delta-wing jet fighter with a pointed nose, one engine and one tall tail fin, seen exactly from the side, facing left, small in the frame. Clean and undamaged. Very high above a wide spread of snowy bare mountain tops, dark blue sky above. The jet stays level in the centre of the frame while the mountains far below drift slowly to the right the whole time. Bright high-altitude sunlight from above. There is no people, no second jet, no smoke trail, no trees, no flags, no clouds in front anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Hand-painted cinematic war illustration brought to life, realistic proportions and true machine shapes, fine brush texture, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f12",
+    "label": "Tents among the rocks",
+    "shots": [
+     27
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "the targets are tiny tents hidden among rocks",
+       "view": "Static high view looking down at the ridge",
+       "subject": "THREE small dirty-white tents pitched close behind large grey boulders on a ridge",
+       "condition": "Old but whole, dusty",
+       "place": "On a bare rocky ridge with snow patches, steep empty slopes falling away on both sides",
+       "motion": "The tent cloth ripples gently in the wind the whole time while the rocks stay still",
+       "light": "Clear bright mountain daylight, sun high from the left",
+       "keep_out": [
+        "people",
+        "jets",
+        "vehicles",
+        "trees",
+        "smoke"
+       ],
+       "line_id": "0d68d9638e"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static high view looking down at the ridge. THREE small dirty-white tents pitched close behind large grey boulders on a ridge. Old but whole, dusty. On a bare rocky ridge with snow patches, steep empty slopes falling away on both sides. The tent cloth ripples gently in the wind the whole time while the rocks stay still. Clear bright mountain daylight, sun high from the left. There is no people, no jets, no vehicles, no trees, no smoke anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Hand-painted cinematic war illustration brought to life, realistic proportions and true machine shapes, fine brush texture, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f13",
+    "label": "Narrow line of attack",
+    "shots": [
+     30
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "the jet may only fly along one narrow line beside the ridge",
+       "view": "Static high view from behind and above",
+       "subject": "ONE plain grey delta-wing jet fighter with a pointed nose, one engine and one tall tail fin, seen from behind, flying away from us",
+       "condition": "Clean and undamaged",
+       "place": "Close along the near side of ONE long straight snowy ridge, bare rock slopes below, no trees",
+       "motion": "The jet flies away along the near side of the ridge at constant speed the whole time and never crosses over it",
+       "light": "Clear bright mountain daylight, sun high from the left",
+       "keep_out": [
+        "people",
+        "second jet",
+        "smoke trail",
+        "trees",
+        "flags",
+        "explosion"
+       ],
+       "line_id": "8e35af853e"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static high view from behind and above. ONE plain grey delta-wing jet fighter with a pointed nose, one engine and one tall tail fin, seen from behind, flying away from us. Clean and undamaged. Close along the near side of ONE long straight snowy ridge, bare rock slopes below, no trees. The jet flies away along the near side of the ridge at constant speed the whole time and never crosses over it. Clear bright mountain daylight, sun high from the left. There is no people, no second jet, no smoke trail, no trees, no flags, no explosion anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Hand-painted cinematic war illustration brought to life, realistic proportions and true machine shapes, fine brush texture, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f14",
+    "label": "Meet the Mirage",
+    "shots": [
+     32
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "the Mirage 2000 itself",
+       "view": "Very slow push-in at eye level from the front left",
+       "subject": "ONE plain grey delta-wing jet fighter with a pointed nose, one engine and one tall tail fin, parked, its nose pointing to the lower left, wheels down",
+       "condition": "Clean, old but whole, standing still",
+       "place": "On dry grey concrete without cracks at an Indian air base, low green trees far behind",
+       "motion": "The view glides slowly towards the parked jet, which stays completely still the whole time",
+       "light": "Clear early morning, soft low sun from the left",
+       "keep_out": [
+        "people",
+        "second jet",
+        "bombs",
+        "flags",
+        "cracks",
+        "stains"
+       ],
+       "line_id": "3379020f1a"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Very slow push-in at eye level from the front left. ONE plain grey delta-wing jet fighter with a pointed nose, one engine and one tall tail fin, parked, its nose pointing to the lower left, wheels down. Clean, old but whole, standing still. On dry grey concrete without cracks at an Indian air base, low green trees far behind. The view glides slowly towards the parked jet, which stays completely still the whole time. Clear early morning, soft low sun from the left. There is no people, no second jet, no bombs, no flags, no cracks, no stains anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Hand-painted cinematic war illustration brought to life, realistic proportions and true machine shapes, fine brush texture, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f15",
+    "label": "Order arrives at Gwalior",
+    "shots": [
+     34
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "the hangar gets the order to turn the fighter into a bomber",
+       "view": "Very slow push-in at eye level",
+       "subject": "ONE plain grey delta-wing jet fighter with a pointed nose, one engine and one tall tail fin, parked, seen from the side, with FOUR Indian technicians in plain blue overalls standing in one row in front of it, backs to us",
+       "condition": "Clean, whole, standing still",
+       "place": "on the clean painted floor of a large Indian air force hangar with its big doors open to daylight",
+       "motion": "The view glides slowly forward while the four technicians stay standing in their row the whole time, looking at the jet",
+       "light": "Soft daylight from the open doors on the right",
+       "keep_out": [
+        "second jet",
+        "bombs",
+        "flags",
+        "floating tools",
+        "extra people"
+       ],
+       "line_id": "67caf0f33d"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Very slow push-in at eye level. ONE plain grey delta-wing jet fighter with a pointed nose, one engine and one tall tail fin, parked, seen from the side, with FOUR Indian technicians in plain blue overalls standing in one row in front of it, backs to us. Clean, whole, standing still. On the clean painted floor of a large Indian air force hangar with its big doors open to daylight. The view glides slowly forward while the four technicians stay standing in their row the whole time, looking at the jet. Soft daylight from the open doors on the right. There is no second jet, no bombs, no flags, no floating tools, no extra people anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Hand-painted cinematic war illustration brought to life, realistic proportions and true machine shapes, fine brush texture, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f16",
+    "label": "Searching the old store",
+    "shots": [
+     36
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "a search through old ammunition stores finds forgotten bombs",
+       "view": "Slow forward glide at eye level down the aisle",
+       "subject": "TWO long rows of plain old green wooden crates stacked against the walls, with ONE empty aisle between them",
+       "condition": "Old but whole, dusty",
+       "place": "Inside a long dim brick storage shed with a curved roof, bare dry floor",
+       "motion": "The view glides slowly forward along the empty aisle at constant speed the whole time, the crates stay still",
+       "light": "One soft beam of daylight from the open door behind us",
+       "keep_out": [
+        "people",
+        "vehicles",
+        "animals",
+        "broken crates",
+        "loose bombs"
+       ],
+       "line_id": "6c8276b2d5"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow forward glide at eye level down the aisle. TWO long rows of plain old green wooden crates stacked against the walls, with ONE empty aisle between them. Old but whole, dusty. Inside a long dim brick storage shed with a curved roof, bare dry floor. The view glides slowly forward along the empty aisle at constant speed the whole time, the crates stay still. One soft beam of daylight from the open door behind us. There is no people, no vehicles, no animals, no broken crates, no loose bombs anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Hand-painted cinematic war illustration brought to life, realistic proportions and true machine shapes, fine brush texture, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f17",
+    "label": "One test at Pokhran",
+    "shots": [
+     39
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "one test drop over the desert",
+       "view": "Static wide view from the desert ground",
+       "subject": "ONE plain grey delta-wing jet fighter with a pointed nose, one engine and one tall tail fin, small in the sky, seen exactly from the side, facing right",
+       "condition": "Clean and undamaged",
+       "place": "Low flat golden desert with short dry bushes below, wide empty sky above",
+       "motion": "The jet crosses from the left edge to the right edge in one straight level line at constant speed the whole time, the desert stays still",
+       "light": "Hot clear midday, sun straight above",
+       "keep_out": [
+        "people",
+        "second jet",
+        "buildings",
+        "camels",
+        "animals",
+        "smoke"
+       ],
+       "line_id": "cef13a9a20"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static wide view from the desert ground. ONE plain grey delta-wing jet fighter with a pointed nose, one engine and one tall tail fin, small in the sky, seen exactly from the side, facing right. Clean and undamaged. Low flat golden desert with short dry bushes below, wide empty sky above. The jet crosses from the left edge to the right edge in one straight level line at constant speed the whole time, the desert stays still. Hot clear midday, sun straight above. There is no people, no second jet, no buildings, no camels, no animals, no smoke anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Hand-painted cinematic war illustration brought to life, realistic proportions and true machine shapes, fine brush texture, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f18",
+    "label": "Dust in the desert",
+    "shots": [
+     40
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "the old bombs work on the test range",
+       "view": "Static wide view from a low sand dune",
+       "subject": "ONE tall brown dust column rising from a flat empty desert, far away",
+       "condition": "Fresh and whole, the sand around it clean and dry",
+       "place": "Flat golden desert with short dry bushes, empty horizon, clear sky",
+       "motion": "The one dust column rises slowly and spreads at the top until the last second, the desert stays still",
+       "light": "Hot clear midday, sun straight above",
+       "keep_out": [
+        "people",
+        "jet",
+        "flames",
+        "buildings",
+        "animals",
+        "second dust column"
+       ],
+       "line_id": "c0d3b71c1e"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static wide view from a low sand dune. ONE tall brown dust column rising from a flat empty desert, far away. Fresh and whole, the sand around it clean and dry. Flat golden desert with short dry bushes, empty horizon, clear sky. The one dust column rises slowly and spreads at the top until the last second, the desert stays still. Hot clear midday, sun straight above. There is no people, no jet, no flames, no buildings, no animals, no second dust column anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Hand-painted cinematic war illustration brought to life, realistic proportions and true machine shapes, fine brush texture, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f19",
+    "label": "Anatomy of a guided bomb",
+    "shots": [
+     43
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "an ordinary bomb becomes a guided one with an eye and fins",
+       "view": "Static close side view",
+       "subject": "EXACTLY ONE long slim grey bomb lying level, a small glass eye at its nose, four short fins at the front and four longer fins at the back",
+       "condition": "Brand new, clean, smooth",
+       "place": "On ONE low yellow trolley on the clean floor of an empty bright hangar, plain grey wall behind",
+       "motion": "The front fins tilt slowly up and back down while the bomb and trolley stay completely still the whole time",
+       "light": "Soft even daylight from the right",
+       "keep_out": [
+        "people",
+        "jet",
+        "second bomb",
+        "loose parts",
+        "smoke"
+       ],
+       "line_id": "610cb803e2"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static close side view. EXACTLY ONE long slim grey bomb lying level, a small glass eye at its nose, four short fins at the front and four longer fins at the back. Brand new, clean, smooth. On ONE low yellow trolley on the clean floor of an empty bright hangar, plain grey wall behind. The front fins tilt slowly up and back down while the bomb and trolley stay completely still the whole time. Soft even daylight from the right. There is no people, no jet, no second bomb, no loose parts, no smoke anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Hand-painted cinematic war illustration brought to life, realistic proportions and true machine shapes, fine brush texture, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f20",
+    "label": "Torch in a dark room",
+    "shots": [
+     45
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "follow the spot of light on the wall",
+       "view": "Static view from the back of the room",
+       "subject": "ONE young Indian man in a plain white shirt seen from behind, standing in a dark room, facing ONE small round spot of light on the far wall",
+       "condition": "Clean, plain and empty room",
+       "place": "Bare dark floor, plain grey wall ahead, no furniture",
+       "motion": "The man walks slowly and straight towards the spot of light the whole time, while the spot stays still on the wall",
+       "light": "Dark room lit only by the soft glow of the spot",
+       "keep_out": [
+        "second person",
+        "second light spot",
+        "torch",
+        "windows",
+        "furniture"
+       ],
+       "line_id": "7bc306bbbe"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static view from the back of the room. ONE young Indian man in a plain white shirt seen from behind, standing in a dark room, facing ONE small round spot of light on the far wall. Clean, plain and empty room. Bare dark floor, plain grey wall ahead, no furniture. The man walks slowly and straight towards the spot of light the whole time, while the spot stays still on the wall. Dark room lit only by the soft glow of the spot. There is no second person, no second light spot, no torch, no windows, no furniture anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Hand-painted cinematic war illustration brought to life, realistic proportions and true machine shapes, fine brush texture, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f21",
+    "label": "Making the part",
+    "shots": [
+     48
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "the air force makes the missing part itself",
+       "view": "Static close view at table height",
+       "subject": "ONE small round steel ring clamped in the turning chuck of ONE plain green workshop lathe",
+       "condition": "Freshly cut, clean and shiny",
+       "place": "On a tidy workshop bench, plain dark wall behind",
+       "motion": "The steel ring spins smoothly in the same place at constant speed the whole time, everything else stays still",
+       "light": "Warm lamp light from above",
+       "keep_out": [
+        "people",
+        "hands",
+        "sparks",
+        "loose tools",
+        "second ring"
+       ],
+       "line_id": "1fc0743375"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static close view at table height. ONE small round steel ring clamped in the turning chuck of ONE plain green workshop lathe. Freshly cut, clean and shiny. On a tidy workshop bench, plain dark wall behind. The steel ring spins smoothly in the same place at constant speed the whole time, everything else stays still. Warm lamp light from above. There is no people, no hands, no sparks, no loose tools, no second ring anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Hand-painted cinematic war illustration brought to life, realistic proportions and true machine shapes, fine brush texture, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f22",
+    "label": "Pod under the belly",
+    "shots": [
+     51
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "the Mirage now carries the eye and the guided bomb",
+       "view": "Static low side view from the hangar floor",
+       "subject": "ONE plain grey delta-wing jet fighter with a pointed nose, one engine and one tall tail fin, parked, seen from the side, with ONE slim grey pod and ONE long grey finned bomb already fixed under its belly",
+       "condition": "Clean, whole, standing still",
+       "place": "on the clean painted floor of a large Indian air force hangar with its big doors open to daylight",
+       "motion": "The glass front of the pod turns slowly from forward to downward while the jet stays completely still the whole time",
+       "light": "Soft daylight from the open doors on the left",
+       "keep_out": [
+        "people",
+        "second jet",
+        "loose parts",
+        "flags",
+        "smoke"
+       ],
+       "line_id": "8650203980"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static low side view from the hangar floor. ONE plain grey delta-wing jet fighter with a pointed nose, one engine and one tall tail fin, parked, seen from the side, with ONE slim grey pod and ONE long grey finned bomb already fixed under its belly. Clean, whole, standing still. On the clean painted floor of a large Indian air force hangar with its big doors open to daylight. The glass front of the pod turns slowly from forward to downward while the jet stays completely still the whole time. Soft daylight from the open doors on the left. There is no people, no second jet, no loose parts, no flags, no smoke anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Hand-painted cinematic war illustration brought to life, realistic proportions and true machine shapes, fine brush texture, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f23",
+    "label": "Something in the bowl",
+    "shots": [
+     53
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "the pod sees a hidden camp from high above",
+       "view": "Static view straight down from very high",
+       "subject": "EXACTLY TEN small white tents standing close together on a flat patch between two bare ridges",
+       "condition": "Dusty, old but whole",
+       "place": "A flat patch of grey gravel between two steep bare rock ridges with snow patches, no trees",
+       "motion": "Thin cloud shadow slides slowly across the ground the whole time while the tents stay still",
+       "light": "Clear bright mountain daylight, sun high from the left",
+       "keep_out": [
+        "people",
+        "jets",
+        "vehicles",
+        "trees",
+        "smoke"
+       ],
+       "line_id": "7467974100"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static view straight down from very high. EXACTLY TEN small white tents standing close together on a flat patch between two bare ridges. Dusty, old but whole. A flat patch of grey gravel between two steep bare rock ridges with snow patches, no trees. Thin cloud shadow slides slowly across the ground the whole time while the tents stay still. Clear bright mountain daylight, sun high from the left. There is no people, no jets, no vehicles, no trees, no smoke anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Hand-painted cinematic war illustration brought to life, realistic proportions and true machine shapes, fine brush texture, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f24",
+    "label": "Four jets in formation",
+    "shots": [
+     56
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "the Mirages return the next day with bombs",
+       "view": "Static level view from the air",
+       "subject": "EXACTLY FOUR plain grey delta-wing jet fighters, each with one engine and one tall tail fin, flying in a wide diagonal line with open space between them, seen from the side, facing right",
+       "condition": "Clean and undamaged",
+       "place": "High in open air above high bare brown Himalayan ridges with snow on top, no trees, far below",
+       "motion": "All four jets hold the same distance from each other and stay level in the frame the whole time while the ridges below drift slowly to the left",
+       "light": "Clear bright mountain daylight, sun high from the left",
+       "keep_out": [
+        "people",
+        "fifth jet",
+        "smoke trails",
+        "trees",
+        "flags"
+       ],
+       "line_id": "ccb637f26c"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level view from the air. EXACTLY FOUR plain grey delta-wing jet fighters, each with one engine and one tall tail fin, flying in a wide diagonal line with open space between them, seen from the side, facing right. Clean and undamaged. High in open air above high bare brown Himalayan ridges with snow on top, no trees, far below. All four jets hold the same distance from each other and stay level in the frame the whole time while the ridges below drift slowly to the left. Clear bright mountain daylight, sun high from the left. There is no people, no fifth jet, no smoke trails, no trees, no flags anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Hand-painted cinematic war illustration brought to life, realistic proportions and true machine shapes, fine brush texture, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f25",
+    "label": "The dive",
+    "shots": [
+     57
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "the jet dives, releases from far and pulls up",
+       "view": "Static side view from far away",
+       "subject": "ONE plain grey delta-wing jet fighter with a pointed nose, one engine and one tall tail fin, seen exactly from the side, nose pointing down to the right in a shallow dive",
+       "condition": "Clean and undamaged",
+       "place": "Open blue sky, a line of bare snowy ridges low in the distance",
+       "motion": "The jet slides down to the right along one straight sloping line at constant speed the whole time, the ridges stay still",
+       "light": "Clear bright mountain daylight, sun high from the left",
+       "keep_out": [
+        "people",
+        "second jet",
+        "smoke trail",
+        "trees",
+        "flags",
+        "explosion",
+        "bombs"
+       ],
+       "line_id": "78871ac648"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static side view from far away. ONE plain grey delta-wing jet fighter with a pointed nose, one engine and one tall tail fin, seen exactly from the side, nose pointing down to the right in a shallow dive. Clean and undamaged. Open blue sky, a line of bare snowy ridges low in the distance. The jet slides down to the right along one straight sloping line at constant speed the whole time, the ridges stay still. Clear bright mountain daylight, sun high from the left. There is no people, no second jet, no smoke trail, no trees, no flags, no explosion, no bombs anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Hand-painted cinematic war illustration brought to life, realistic proportions and true machine shapes, fine brush texture, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f26",
+    "label": "Soldiers climb at dawn",
+    "shots": [
+     60
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "Indian soldiers move up the mountain",
+       "view": "Static view from below and behind",
+       "subject": "EXACTLY FIVE Indian soldiers in plain olive winter uniforms with packs and helmets, seen from behind, walking in one line",
+       "condition": "Dusty, whole, steady",
+       "place": "On a steep bare rocky slope with snow patches, no trees, a high ridge above them",
+       "motion": "The five soldiers climb slowly upward in one line at constant speed the whole time, keeping equal distance",
+       "light": "Cold early dawn, soft pale light from behind the ridge",
+       "keep_out": [
+        "sixth soldier",
+        "jets",
+        "explosions",
+        "flags",
+        "trees",
+        "other people"
+       ],
+       "line_id": "c2a6f957ce"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static view from below and behind. EXACTLY FIVE Indian soldiers in plain olive winter uniforms with packs and helmets, seen from behind, walking in one line. Dusty, whole, steady. On a steep bare rocky slope with snow patches, no trees, a high ridge above them. The five soldiers climb slowly upward in one line at constant speed the whole time, keeping equal distance. Cold early dawn, soft pale light from behind the ridge. There is no sixth soldier, no jets, no explosions, no flags, no trees, no other people anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Hand-painted cinematic war illustration brought to life, realistic proportions and true machine shapes, fine brush texture, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f27",
+    "label": "Two-seat Mirage",
+    "shots": [
+     63
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "front pilot flies, rear pilot guides the bomb",
+       "view": "Static level side view from the air beside the cockpit",
+       "subject": "ONE plain grey delta-wing jet fighter with TWO pilots in plain grey helmets sitting one behind the other under one long clear canopy, seen from the side, facing right, faces hidden by dark visors",
+       "condition": "Clean and undamaged",
+       "place": "High in open air above high bare brown Himalayan ridges with snow on top, no trees, far below",
+       "motion": "The jet stays level in the centre of the frame the whole time while the rear pilot slowly lowers his head towards his screen",
+       "light": "Clear bright mountain daylight, sun high from the left",
+       "keep_out": [
+        "third pilot",
+        "second jet",
+        "smoke",
+        "flags",
+        "trees",
+        "other people"
+       ],
+       "line_id": "7fefd2d628"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level side view from the air beside the cockpit. ONE plain grey delta-wing jet fighter with TWO pilots in plain grey helmets sitting one behind the other under one long clear canopy, seen from the side, facing right, faces hidden by dark visors. Clean and undamaged. High in open air above high bare brown Himalayan ridges with snow on top, no trees, far below. The jet stays level in the centre of the frame the whole time while the rear pilot slowly lowers his head towards his screen. Clear bright mountain daylight, sun high from the left. There is no third pilot, no second jet, no smoke, no flags, no trees, no other people anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Hand-painted cinematic war illustration brought to life, realistic proportions and true machine shapes, fine brush texture, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f28",
+    "label": "Release over Tiger Hill",
+    "shots": [
+     65
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "the guided bomb is released",
+       "view": "Static view from slightly below the jet",
+       "subject": "ONE plain grey delta-wing jet fighter with a pointed nose, one engine and one tall tail fin, seen from below and the side, facing right, with ONE long grey finned bomb just beneath its belly",
+       "condition": "Clean and undamaged",
+       "place": "Open deep blue sky, the top of one snowy bare ridge low in the frame",
+       "motion": "The one bomb sinks slowly away below the jet, nose tipping down, while the jet stays level in the frame the whole time",
+       "light": "Clear bright mountain daylight, sun high from the left",
+       "keep_out": [
+        "people",
+        "second bomb",
+        "second jet",
+        "flames",
+        "explosion"
+       ],
+       "line_id": "847ed7995c"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static view from slightly below the jet. ONE plain grey delta-wing jet fighter with a pointed nose, one engine and one tall tail fin, seen from below and the side, facing right, with ONE long grey finned bomb just beneath its belly. Clean and undamaged. Open deep blue sky, the top of one snowy bare ridge low in the frame. The one bomb sinks slowly away below the jet, nose tipping down, while the jet stays level in the frame the whole time. Clear bright mountain daylight, sun high from the left. There is no people, no second bomb, no second jet, no flames, no explosion anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Hand-painted cinematic war illustration brought to life, realistic proportions and true machine shapes, fine brush texture, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f29",
+    "label": "Turning away",
+    "shots": [
+     66
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "the jet turns away but its eye stays on the target",
+       "view": "Static wide view from behind",
+       "subject": "ONE plain grey delta-wing jet fighter with a pointed nose, one engine and one tall tail fin, seen from behind, banked in a gentle right turn",
+       "condition": "Clean and undamaged",
+       "place": "High above bare snowy ridges, ONE sharp peak small in the distance",
+       "motion": "The jet curves slowly away to the right in one smooth wide turn at constant speed until the last second, the mountains stay still",
+       "light": "Clear bright mountain daylight, sun high from the left",
+       "keep_out": [
+        "people",
+        "second jet",
+        "smoke",
+        "explosion",
+        "trees"
+       ],
+       "line_id": "3e02d64625"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static wide view from behind. ONE plain grey delta-wing jet fighter with a pointed nose, one engine and one tall tail fin, seen from behind, banked in a gentle right turn. Clean and undamaged. High above bare snowy ridges, ONE sharp peak small in the distance. The jet curves slowly away to the right in one smooth wide turn at constant speed until the last second, the mountains stay still. Clear bright mountain daylight, sun high from the left. There is no people, no second jet, no smoke, no explosion, no trees anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Hand-painted cinematic war illustration brought to life, realistic proportions and true machine shapes, fine brush texture, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f30",
+    "label": "Direct hit",
+    "shots": [
+     68
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "the bomb hits exactly the marked spot",
+       "view": "Static far view from the air",
+       "subject": "ONE sharp bare rock peak with snow patches, a single bright flash of dust at its very tip",
+       "condition": "The mountain whole and still, the snow clean",
+       "place": "Lower bare ridges all around, no trees, deep valleys in soft blue haze",
+       "motion": "Grey dust spreads slowly outward from the tip of the peak until the last second, the mountain stays completely still",
+       "light": "Clear bright mountain daylight, sun high from the left",
+       "keep_out": [
+        "people",
+        "jets",
+        "buildings",
+        "second explosion",
+        "trees"
+       ],
+       "line_id": "bfde7248ff"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static far view from the air. ONE sharp bare rock peak with snow patches, a single bright flash of dust at its very tip. The mountain whole and still, the snow clean. Lower bare ridges all around, no trees, deep valleys in soft blue haze. Grey dust spreads slowly outward from the tip of the peak until the last second, the mountain stays completely still. Clear bright mountain daylight, sun high from the left. There is no people, no jets, no buildings, no second explosion, no trees anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Hand-painted cinematic war illustration brought to life, realistic proportions and true machine shapes, fine brush texture, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f31",
+    "label": "Soldiers watch from the valley",
+    "shots": [
+     70
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "Indian soldiers below watch the strike on the peak",
+       "view": "Static eye-level view from behind the men",
+       "subject": "EXACTLY FOUR Indian soldiers in plain olive uniforms and helmets, seen from behind, standing side by side",
+       "condition": "Dusty, whole, steady",
+       "place": "On a stony valley floor with grey boulders, ONE sharp bare peak with a small dust column on top far ahead",
+       "motion": "The four soldiers stay standing in their places the whole time, looking up, while the far dust column leans slowly to the right",
+       "light": "Clear bright mountain daylight, sun high from the left",
+       "keep_out": [
+        "fifth soldier",
+        "jets",
+        "flags",
+        "trees",
+        "faces turned to us",
+        "other people"
+       ],
+       "line_id": "0bf2560846"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static eye-level view from behind the men. EXACTLY FOUR Indian soldiers in plain olive uniforms and helmets, seen from behind, standing side by side. Dusty, whole, steady. On a stony valley floor with grey boulders, ONE sharp bare peak with a small dust column on top far ahead. The four soldiers stay standing in their places the whole time, looking up, while the far dust column leans slowly to the right. Clear bright mountain daylight, sun high from the left. There is no fifth soldier, no jets, no flags, no trees, no faces turned to us, no other people anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Hand-painted cinematic war illustration brought to life, realistic proportions and true machine shapes, fine brush texture, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f32",
+    "label": "Night sortie",
+    "shots": [
+     71
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "the Mirages also strike at night",
+       "view": "Static level side view from the air",
+       "subject": "ONE plain grey delta-wing jet fighter with a pointed nose, one engine and one tall tail fin, seen exactly from the side, facing right, dark against the sky",
+       "condition": "Clean and undamaged",
+       "place": "High above moonlit bare snowy ridges, a deep dark blue sky with stars",
+       "motion": "The jet stays level in the centre of the frame while the moonlit ridges below drift slowly to the left the whole time",
+       "light": "Clear moonlit night, cool soft moonlight from the left",
+       "keep_out": [
+        "people",
+        "second jet",
+        "bright lights",
+        "city",
+        "smoke"
+       ],
+       "line_id": "62fda05277"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level side view from the air. ONE plain grey delta-wing jet fighter with a pointed nose, one engine and one tall tail fin, seen exactly from the side, facing right, dark against the sky. Clean and undamaged. High above moonlit bare snowy ridges, a deep dark blue sky with stars. The jet stays level in the centre of the frame while the moonlit ridges below drift slowly to the left the whole time. Clear moonlit night, cool soft moonlight from the left. There is no people, no second jet, no bright lights, no city, no smoke anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Hand-painted cinematic war illustration brought to life, realistic proportions and true machine shapes, fine brush texture, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f33",
+    "label": "Climbing the cliff by night",
+    "shots": [
+     73
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "soldiers climb the sheer rock with ropes at night",
+       "view": "Static view from the side at a distance",
+       "subject": "EXACTLY THREE Indian soldiers in plain dark uniforms and helmets with packs, one above the other on ONE rope, faces not visible",
+       "condition": "Whole, steady, the rope tight",
+       "place": "On a steep bare rock wall with thin snow on the ledges, empty dark air behind",
+       "motion": "The three soldiers climb slowly upward along the one rope at constant speed the whole time, the rock stays still",
+       "light": "Clear moonlit night, cool soft moonlight from the left",
+       "keep_out": [
+        "fourth soldier",
+        "second rope",
+        "flags",
+        "lamps",
+        "jets",
+        "other people"
+       ],
+       "line_id": "3aa8d355ac"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static view from the side at a distance. EXACTLY THREE Indian soldiers in plain dark uniforms and helmets with packs, one above the other on ONE rope, faces not visible. Whole, steady, the rope tight. On a steep bare rock wall with thin snow on the ledges, empty dark air behind. The three soldiers climb slowly upward along the one rope at constant speed the whole time, the rock stays still. Clear moonlit night, cool soft moonlight from the left. There is no fourth soldier, no second rope, no flags, no lamps, no jets, no other people anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Hand-painted cinematic war illustration brought to life, realistic proportions and true machine shapes, fine brush texture, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f34",
+    "label": "Sunrise on Tiger Hill",
+    "shots": [
+     74
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "Tiger Hill is Indian again at sunrise",
+       "view": "Very slow push-in from behind the soldiers",
+       "subject": "EXACTLY FIVE Indian soldiers in plain olive uniforms and helmets, seen from behind, standing close together on a summit",
+       "condition": "Tired, dusty, whole, standing still",
+       "place": "On ONE narrow bare rocky mountain top with snow patches, lower snowy ranges all around, no trees",
+       "motion": "The view glides slowly towards the five soldiers, who stay standing in their places the whole time as sunlight grows on the rock",
+       "light": "Sunrise, golden light from the right",
+       "keep_out": [
+        "sixth soldier",
+        "jets",
+        "explosions",
+        "flags",
+        "faces turned to us",
+        "other people"
+       ],
+       "line_id": "c503061b5d"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Very slow push-in from behind the soldiers. EXACTLY FIVE Indian soldiers in plain olive uniforms and helmets, seen from behind, standing close together on a summit. Tired, dusty, whole, standing still. On ONE narrow bare rocky mountain top with snow patches, lower snowy ranges all around, no trees. The view glides slowly towards the five soldiers, who stay standing in their places the whole time as sunlight grows on the rock. Sunrise, golden light from the right. There is no sixth soldier, no jets, no explosions, no flags, no faces turned to us, no other people anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Hand-painted cinematic war illustration brought to life, realistic proportions and true machine shapes, fine brush texture, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f35",
+    "label": "Only nine",
+    "shots": [
+     78
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "only nine laser bombs were used in the whole war",
+       "view": "Static high view looking down at the floor",
+       "subject": "EXACTLY NINE long slim grey finned bombs lying side by side in ONE neat row with equal gaps",
+       "condition": "Clean, whole, standing still on low wooden cradles",
+       "place": "On the bare clean floor of one large empty hangar",
+       "motion": "A soft patch of sunlight slides slowly across the row the whole time while all nine bombs stay completely still",
+       "light": "Soft daylight from high windows on the right",
+       "keep_out": [
+        "people",
+        "jets",
+        "tenth bomb",
+        "loose parts",
+        "smoke"
+       ],
+       "line_id": "aebc9f1f10"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static high view looking down at the floor. EXACTLY NINE long slim grey finned bombs lying side by side in ONE neat row with equal gaps. Clean, whole, standing still on low wooden cradles. On the bare clean floor of one large empty hangar. A soft patch of sunlight slides slowly across the row the whole time while all nine bombs stay completely still. Soft daylight from high windows on the right. There is no people, no jets, no tenth bomb, no loose parts, no smoke anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Hand-painted cinematic war illustration brought to life, realistic proportions and true machine shapes, fine brush texture, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f36",
+    "label": "Escort pair",
+    "shots": [
+     80
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "escort fighters guard the bombers",
+       "view": "Static level view from the air",
+       "subject": "TWO plain grey delta-wing jet fighters, each with one tall tail fin, one flying higher and behind the other with wide open space between them, seen from the side, facing right",
+       "condition": "Clean and undamaged",
+       "place": "High in open air above high bare brown Himalayan ridges with snow on top, no trees, far below",
+       "motion": "Both jets hold the same distance and stay level in the frame the whole time while the ridges below drift slowly to the left",
+       "light": "Late afternoon, warm low sun from the right",
+       "keep_out": [
+        "people",
+        "third jet",
+        "smoke trails",
+        "trees",
+        "flags"
+       ],
+       "line_id": "13c93dd8e9"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level view from the air. TWO plain grey delta-wing jet fighters, each with one tall tail fin, one flying higher and behind the other with wide open space between them, seen from the side, facing right. Clean and undamaged. High in open air above high bare brown Himalayan ridges with snow on top, no trees, far below. Both jets hold the same distance and stay level in the frame the whole time while the ridges below drift slowly to the left. Late afternoon, warm low sun from the right. There is no people, no third jet, no smoke trails, no trees, no flags anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Hand-painted cinematic war illustration brought to life, realistic proportions and true machine shapes, fine brush texture, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f37",
+    "label": "Twenty years later",
+    "shots": [
+     82
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "the same type of jet is chosen again in 2019",
+       "view": "Static level view from beside the runway",
+       "subject": "ONE plain grey delta-wing jet fighter with a pointed nose, one engine and one tall tail fin, seen exactly from the side, facing right, wheels on the ground",
+       "condition": "Clean, old but whole",
+       "place": "On a long dry dark runway at night, a row of small white edge lights, empty flat land behind",
+       "motion": "The jet rolls from the left edge towards the right at constant speed the whole time with a steady glow at its tail",
+       "light": "Dark night, soft light from the runway edge lamps",
+       "keep_out": [
+        "people",
+        "second jet",
+        "buildings",
+        "smoke clouds",
+        "flags"
+       ],
+       "line_id": "317bcfe2fa"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level view from beside the runway. ONE plain grey delta-wing jet fighter with a pointed nose, one engine and one tall tail fin, seen exactly from the side, facing right, wheels on the ground. Clean, old but whole. On a long dry dark runway at night, a row of small white edge lights, empty flat land behind. The jet rolls from the left edge towards the right at constant speed the whole time with a steady glow at its tail. Dark night, soft light from the runway edge lamps. There is no people, no second jet, no buildings, no smoke clouds, no flags anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Hand-painted cinematic war illustration brought to life, realistic proportions and true machine shapes, fine brush texture, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f38",
+    "label": "Last look at the ridge",
+    "shots": [
+     86
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "the men are already climbing",
+       "view": "Static wide view from the valley floor",
+       "subject": "EXACTLY SIX Indian soldiers in plain olive uniforms and helmets, tiny in the frame, seen from behind, walking in one line",
+       "condition": "Dusty, whole, steady",
+       "place": "On a wide bare rocky slope below ONE sharp peak with snow patches, no trees",
+       "motion": "The six soldiers walk slowly up the slope in one line at constant speed the whole time, the mountain stays still",
+       "light": "Early dawn, pale golden light on the peak from the right",
+       "keep_out": [
+        "seventh soldier",
+        "jets",
+        "explosions",
+        "flags",
+        "trees",
+        "other people"
+       ],
+       "line_id": "3e837d741f"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static wide view from the valley floor. EXACTLY SIX Indian soldiers in plain olive uniforms and helmets, tiny in the frame, seen from behind, walking in one line. Dusty, whole, steady. On a wide bare rocky slope below ONE sharp peak with snow patches, no trees. The six soldiers walk slowly up the slope in one line at constant speed the whole time, the mountain stays still. Early dawn, pale golden light on the peak from the right. There is no seventh soldier, no jets, no explosions, no flags, no trees, no other people anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Hand-painted cinematic war illustration brought to life, realistic proportions and true machine shapes, fine brush texture, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+     }
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "fact": "the Mirage has delta wings, one engine, one tail fin",
+    "when": "Mirage|plain grey (delta|jet)",
+    "say": "delta"
+   },
+   {
+    "fact": "Kargil's mountains are bare rock and snow without trees",
+    "when": "\\bpeak\\b|\\bridges?\\b",
+    "say": "no trees|trees|low in the (distance|frame)|sky"
+   },
+   {
+    "fact": "no aircraft crossed the Line of Control; every machine is plain",
+    "when": "jet fighter",
+    "say": "plain"
+   }
+  ]
+ }
+}

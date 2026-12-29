@@ -1,0 +1,1720 @@
+{
+ "slug": "mr-01-burj-khalifa-paani",
+ "format": "long",
+ "brand": "machinery-radar",
+ "build": "github",
+ "lang": "hi",
+ "words_in_edit": true,
+ "approved": false,
+ "review": "auto",
+ "voice_review": true,
+ "title": "Burj Khalifa में एक ही Pump लगाते तो क्या होता? 600 मीटर ऊपर पानी पहुँचने का राज़",
+ "thumbnail": {
+  "text": "एक *पंप* काफ़ी नहीं / 600 मीटर ऊपर",
+  "plane": "Tall tower cutaway"
+ },
+ "music": {
+  "curious": [
+   "cold_open",
+   "ch1",
+   "ch4",
+   "ch6"
+  ],
+  "suspense": [
+   "ch2",
+   "ch5"
+  ],
+  "epic": [
+   "ch3",
+   "ch7",
+   "ch8"
+  ],
+  "emotional": [
+   "outro"
+  ]
+ },
+ "source": "Xylem, Sloan / The Urban Developer, burjkhalifa.ae",
+ "late_intro": true,
+ "playbook": {
+  "topic_type": "system"
+ },
+ "facts_checked": "2026-12-29",
+ "facts": [
+  "Burj Khalifa: 829.8 m; about 946,000 litres a day; six transfer sets and seven booster sets; pumps in the basement and on two technical floors a third of the way up; up to 30% energy saving with variable speed (Xylem)",
+  "Water goes up through tanks on seven two-storey mechanical floors; one giant pump would be dangerous (Sloan / The Urban Developer)",
+  "About 100 km of water pipe, 213 km for fire, about 15 million gallons (57 million litres, about 22 Olympic pools) of condensate a year",
+  "Physics: about 10 m of water per atmosphere, so 828 m is over 80 bar, about 35 car tyres (2.3 bar); suction limit about 10 m; lifting 1,000 l by 828 m takes 2.26 kWh at least",
+  "946,000 litres is about 50,000 buckets of 18-19 litres",
+  "Which floors are fed by gravity in the Burj Khalifa is not stated in the sources, so the script says 'can'",
+  "Concrete was pumped to 606 m during construction, a world record, at night (Putzmeister, SOM)",
+  "Some towers use water tanks as dampers; the Burj relies on its shape",
+  "Drain stacks: water clings to the wall and reaches a steady speed"
+ ],
+ "sections": [
+  {
+   "id": "cold_open",
+   "card": null,
+   "shots": [
+    {
+     "vo": "ज़मीन से छह सौ मीटर ऊपर, कोई नल खोलता है। पानी आ जाता है। जैसे ये कोई बड़ी बात ही न हो।",
+     "prompt": "ONE plain shiny steel tap above ONE white basin, a smooth thin stream of clear water running from it into the basin. In front of ONE large window high above a layer of white clouds, blue sky outside",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "पर यही पानी अगर एक ही पाइप में नीचे से ऊपर तक खड़ा हो, तो सबसे नीचे उसका दबाव गाड़ी के टायर से पैंतीस गुना होगा।",
+     "prompt": "ONE thick straight vertical steel pipe standing on ONE heavy steel base with a round pressure gauge without markings beside it. In a clean plain basement pump room with a smooth pale floor without cracks",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "उस पाइप में छेद हो जाए, तो निकलती धार किसी मशीन जैसी काटेगी।",
+     "prompt": "One needle thin powerful jet of water shooting sideways from a steel pipe in a dark room",
+     "more": [
+      "A thick steel plate with a clean narrow slot cut by a water jet"
+     ],
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "इसीलिए दुनिया की सबसे ऊँची इमारत में ऐसा कोई पाइप है ही नहीं।",
+     "prompt": "ONE extremely tall slim silver-glass skyscraper with a stepped shape narrowing to a thin spire. Rising from a flat desert city of low plain buildings, pale blue sky",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "तो रोज़ क़रीब साढ़े नौ लाख लीटर पानी, बुर्ज ख़लीफ़ा में ऊपर तक चढ़ता कैसे है?",
+     "prompt": "A clean cutaway of a very tall slim skyscraper showing thin blue water lines rising inside",
+     "more": [
+      "One glass of clear water on a window ledge far above a desert city",
+      "A row of large plain steel pumps in a bright basement"
+     ],
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "जवाब पंप की ताक़त में नहीं है। वो एक ऐसी तरकीब में है, जो आपके घर की छत पर भी रखी है।",
+     "prompt": "ONE round black plastic water tank on ONE low brick platform on a flat house roof. In a dense Indian neighbourhood of plain low houses, hazy sky behind",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    }
+   ]
+  },
+  {
+   "id": "ch1",
+   "card": "पानी को ऊपर जाना पसंद नहीं",
+   "shots": [
+    {
+     "vo": "पहले ये समझो कि दिक़्क़त कितनी बड़ी है। एक लीटर पानी, एक किलो। एक बाल्टी, पंद्रह-बीस किलो।",
+     "prompt": "One full plain steel bucket of water on a stone step with a hand on its handle",
+     "more": [
+      "One litre of clear water in a plain glass bottle on a kitchen scale without numbers"
+     ],
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "एक बाल्टी तीसरी मंज़िल तक ले जाने में साँस फूल जाती है। यहाँ रोज़ ऐसी पचास हज़ार बाल्टियाँ चढ़ानी हैं।",
+     "prompt": "ONE Indian man in a plain blue shirt, seen from behind, carrying ONE full steel bucket in his right hand. On a plain narrow staircase in an Indian apartment building with smooth clean walls",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "एक आसान तरीक़ा सूझता है। ऊपर से खींच लो, जैसे स्ट्रॉ से जूस। पर यहाँ क़ुदरत एक दीवार खड़ी कर देती है।",
+     "prompt": "A child's hands holding a glass of orange juice with one straw",
+     "more": [
+      "One extremely long thin clear straw rising from a glass up past a balcony"
+     ],
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "कितनी भी ताक़त लगा लो, पानी को क़रीब दस मीटर से ऊपर खींचा ही नहीं जा सकता। तीन मंज़िल, बस।",
+     "prompt": "ONE tall clear vertical tube standing in ONE small tank of blue water beside a plain three-storey wall. On flat clean ground beside a plain pale building wall",
+     "title": "खींचने की हद: 10 मीटर",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "वजह ये है कि स्ट्रॉ पानी को खींचता नहीं। आप अंदर की हवा हटाते हैं, और बाहर की हवा उसे ऊपर धकेलती है। हवा का ज़ोर बस इतना ही है।",
+     "prompt": "Close cutaway of one straw in a glass with water rising inside it",
+     "more": [
+      "A blue sky with thin air layers above a calm lake"
+     ],
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "मतलब खींचना बेकार। धकेलना पड़ेगा। नीचे से ऊपर, पूरे ज़ोर से। और यहीं से असली ख़तरा शुरू होता है।",
+     "prompt": "ONE large plain blue electric water pump joined to ONE thick shiny steel pipe rising straight up out of frame. In a clean plain basement pump room with a smooth pale floor without cracks",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    }
+   ]
+  },
+  {
+   "id": "ch2",
+   "card": "सबसे नीचे वाली मंज़िल का दर्द",
+   "shots": [
+    {
+     "vo": "स्विमिंग पूल की तली पर कान में जो दबाव लगता है, वो ऊपर खड़े पानी का वज़न है।",
+     "prompt": "ONE young Indian swimmer in a plain dark full swimsuit and goggles near the floor of a deep pool, one hand near an ear. In a deep clear blue swimming pool with plain tiled walls",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "हर दस मीटर पानी, नीचे क़रीब एक गुना हवा जितना दबाव और जोड़ देता है। घर के नल में दो-तीन। गाड़ी के टायर में भी बस दो से थोड़ा ज़्यादा।",
+     "prompt": "One plain car tyre with a blank round pressure gauge on it",
+     "more": [
+      "A plain steel tap running in an Indian kitchen",
+      "A tall clear tube of blue water with a glowing band at its bottom"
+     ],
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "अब पानी को आठ सौ मीटर से ऊपर खड़ा करो। नीचे अस्सी से ज़्यादा। इतना दबाव समंदर में आठ सौ मीटर नीचे मिलता है।",
+     "prompt": "ONE small round yellow research submarine with ONE thick round window and ONE soft lamp. Deep in dark blue open sea water, nothing but darkness below",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "इस दबाव के लिए पाइप की दीवार इतनी मोटी चाहिए, कि वो तोप की नली लगे। हर जोड़, हर वॉल्व, सब कुछ उसी हिसाब से।",
+     "prompt": "A cut end of one very thick walled steel pipe with a small opening",
+     "more": [
+      "A thin house pipe lying next to one very thick steel pipe"
+     ],
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "और नीचे के फ़्लैट में किसी ने नल खोल दिया तो? पानी नहीं, गोली निकलेगी।",
+     "prompt": "ONE plain steel kitchen tap above a deep steel sink, ONE hard white jet of water blasting straight down from it. In a small plain modern kitchen with pale tiles",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "एक और डर है, जिसका नाम कम लोग जानते हैं। वॉटर हैमर। यानी पानी का हथौड़ा।",
+     "prompt": "A long straight steel pipe on a plain wall with a glowing ring of force at its closed end",
+     "title": "Water Hammer",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "चलता हुआ पानी भारी ट्रेन जैसा होता है। वॉल्व झट से बंद करो, तो वो सीधा जाकर उसी दरवाज़े से टकराता है। पुराने घरों में नल बंद करते ही जो ठक की आवाज़ आती है, वही।",
+     "prompt": "Close view of a hand closing a plain old tap in an Indian bathroom",
+     "more": [
+      "A clean cutaway pipe with a thick slug of blue water pressing against a closed gate",
+      "An old house pipe on a wall with a soft glowing shake line around it"
+     ],
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "छह सौ मीटर लंबे खड़े पाइप में वही ठक, धमाका बन सकती है। तो इंजीनियरों ने पूरा खेल ही बदल दिया। उन्होंने पानी को एक बार में ऊपर भेजा ही नहीं।",
+     "prompt": "A steel pipe split open along its side on a floor with water around it",
+     "more": [
+      "A clean cutaway of a tall tower divided into stacked zones by glowing lines"
+     ],
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    }
+   ]
+  },
+  {
+   "id": "ch3",
+   "card": "सीढ़ी, जो पानी चढ़ता है",
+   "shots": [
+    {
+     "vo": "एवरेस्ट कोई एक दिन में नहीं चढ़ता। बेस कैंप, कैंप एक, कैंप दो। हर जगह रुको, साँस लो, आगे बढ़ो।",
+     "prompt": "ONE huge snowy mountain slope with EXACTLY THREE small groups of yellow tents, one low, one in the middle and one high. Against a deep blue sky, no other peaks close by",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "पानी भी ऐसे ही चढ़ता है। नीचे के पंप उसे बस पहले पड़ाव तक धकेलते हैं। वहाँ एक बड़ी टंकी है।",
+     "prompt": "ONE tall slim building cut open from the side, showing ONE pump at the bottom, ONE thin vertical water pipe and ONE wide water tank about a third of the way up. Standing alone on flat pale ground, plain sky behind",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "टंकी में पानी आते ही दबाव ग़ायब। वो थका हुआ पानी अब आराम से बैठा है, जैसे ज़मीन पर रखी बाल्टी।",
+     "prompt": "A large open rectangular steel water tank full of perfectly calm clear water in a clean plant room",
+     "more": [
+      "A plain steel bucket of still water on a floor"
+     ],
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "वहाँ से दूसरा पंप उसे अगले पड़ाव पर भेजता है। फिर अगला। किसी एक पंप को पूरी इमारत का वज़न नहीं उठाना पड़ता।",
+     "prompt": "ONE tall slim tower cut open from the side, with EXACTLY FOUR wide blue tanks of water stacked at equal distances inside and ONE thin pipe between each pair. Standing alone on flat pale ground, plain sky behind",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "जैसे आग बुझाने के लिए लोग लाइन बनाकर बाल्टी आगे बढ़ाते हैं। हर आदमी को बस एक क़दम का काम।",
+     "prompt": "EXACTLY SIX Indian villagers in plain cotton clothes standing in ONE straight line, each holding ONE steel bucket with both hands. On a dry earth lane beside a plain mud wall in an Indian village",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "बुर्ज ख़लीफ़ा में ये पड़ाव सात हैं। सात ऐसी जगहें, जहाँ कोई रहता नहीं, सिर्फ़ मशीनें रहती हैं। हर एक दो मंज़िल ऊँची।",
+     "prompt": "TWO straight rows of large plain grey machines and insulated silver pipes with ONE empty aisle between them. On a tall windowless machine floor inside a skyscraper, smooth pale floor",
+     "title": "7 मशीनी मंज़िलें",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "लिफ़्ट में बैठा आदमी इनके पास से गुज़र जाता है और उसे पता भी नहीं चलता। बाहर से बस एक पतली गहरी पट्टी दिखती है।",
+     "prompt": "Close view of a glass skyscraper front with one darker horizontal band across it",
+     "more": [
+      "A plain steel lift door in a hallway"
+     ],
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "पानी पहुँचाने के लिए छह बड़े पंप सेट, और दबाव सँभालने के लिए सात और। कुछ तहख़ाने में, कुछ एक तिहाई ऊँचाई पर।",
+     "prompt": "A row of six large plain steel water pumps in a bright clean basement",
+     "more": [
+      "A row of seven smaller plain steel pumps joined to one silver pipe"
+     ],
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "वैसे, एक ही पंप से छह सौ मीटर चढ़ाना नामुमकिन नहीं है। इसी इमारत में एक बार ये हुआ था। पर पानी के साथ नहीं।",
+     "prompt": "ONE unfinished tall concrete tower with ONE thin steel pipe fixed straight up its side and ONE plain yellow pump machine at its foot. On a clean flat desert building site, pale sky",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "इमारत बनते वक़्त गीला कंक्रीट ज़मीन से सीधे छह सौ छह मीटर ऊपर भेजा गया था। दुनिया का रिकॉर्ड।",
+     "prompt": "Close view of thick wet grey concrete pouring from a wide steel pipe onto a floor high in the sky",
+     "more": [
+      "A huge plain yellow concrete pump on a desert building site",
+      "A steel pipe line running straight up the side of a concrete tower"
+     ],
+     "title": "606 मीटर: एक पंप, गीला कंक्रीट",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "इसके लिए ख़ास तगड़ा पंप और मोटे पाइप लगे। और काम सिर्फ़ रात में होता था, ताकि गर्मी में कंक्रीट रास्ते में ही न जम जाए।",
+     "prompt": "ONE unfinished tall concrete tower with ONE bright row of work lamps on its highest floor. On a clean flat desert building site under a dark night sky",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "कुछ महीने के काम के लिए ये चल गया। पर जिस पाइप के पास लोग सोते हों, बरसों तक, वहाँ इतना दबाव कोई नहीं रखना चाहता।",
+     "prompt": "A quiet bedroom in a high tower at night with a pipe hidden behind the wall in cutaway",
+     "more": [
+      "A thick worn steel pipe with scratches lying on the ground"
+     ],
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "पर टंकी तक पानी पहुँचा देना आधा काम है। टंकी से आपके नल तक का रास्ता, उलटी दिशा में है।",
+     "prompt": "Clear water flowing gently out of a pipe opening at the bottom of a tank",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    }
+   ]
+  },
+  {
+   "id": "ch4",
+   "card": "ऊपर चढ़ाओ, नीचे गिराओ",
+   "shots": [
+    {
+     "vo": "यहीं वो छत वाली तरकीब आती है। ज़्यादातर नलों में पानी नीचे से धकेलकर नहीं, ऊपर से उतरकर आ सकता है।",
+     "prompt": "ONE plain four-storey Indian house cut open from the side, with ONE round water tank on the roof and ONE thin blue pipe going down to one tap on each floor. On a quiet plain street, pale sky behind",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "आपकी सोसाइटी में भी यही है। मोटर दिन में दो-तीन बार छत की टंकी भरती है, और फिर बिजली चली भी जाए, तो नल चलता रहता है।",
+     "prompt": "A flat Indian apartment roof with four round black water tanks in a row",
+     "more": [
+      "An Indian kitchen in candlelight with a plain tap running",
+      "An old electric motor pump on a plain floor beside a wall"
+     ],
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "और इसीलिए सबसे ऊपर वाली मंज़िल पर फुहार कमज़ोर आती है, और नीचे वाली पर तेज़। ऊपर वाले के सिर पर टंकी बस दो-तीन मीटर है।",
+     "prompt": "ONE plain round steel shower head on a pale tiled wall with TEN thin weak lines of water running down from it. In a small plain Indian bathroom, no one inside",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "पर ऊँची इमारत में यही फ़ायदा मुसीबत बन जाता है। अगर टंकी सौ मंज़िल ऊपर हो, तो नीचे फिर वही गोली वाला दबाव।",
+     "prompt": "A very tall building cutaway with one tank at the top and a glowing red pipe at the bottom",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "इसलिए इमारत को कई हिस्सों में काट दिया जाता है। हर हिस्से की अपनी टंकी, अपने पाइप। जैसे एक के ऊपर एक कई छोटी इमारतें रखी हों।",
+     "prompt": "EXACTLY FIVE plain white building blocks of equal size hovering one above another with thin gaps, each with ONE small tank of blue water on its top. Against a plain pale grey background, soft shadow below",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "और जहाँ दबाव फिर भी ज़्यादा हो, वहाँ एक छोटा सा वॉल्व बैठता है। उसका काम है, तेज़ पानी को थोड़ा सा रास्ता देना और बाक़ी ज़ोर वहीं रोक लेना।",
+     "prompt": "A clean cutaway of one round brass valve with a small spring and a narrow blue water path",
+     "more": [
+      "One plain brass valve on a silver pipe in a clean machine room"
+     ],
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "पंप भी अब अंधे नहीं हैं। रात के तीन बजे कम लोग नहाते हैं, तो पंप धीमा हो जाता है। सुबह सात बजे सब एक साथ, तो तेज़।",
+     "prompt": "ONE tall plain apartment tower with rows of dark windows. In a city before sunrise, dark blue sky behind",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "बनाने वाली कंपनी के मुताबिक़, सिर्फ़ इस समझदारी से तीस प्रतिशत तक बिजली बच सकती है।",
+     "prompt": "A plain electric pump motor with a soft green glow in a clean room",
+     "more": [
+      "A plain round dial without numbers turning down"
+     ],
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    }
+   ]
+  },
+  {
+   "id": "ch5",
+   "card": "सौ किलोमीटर का जाल",
+   "shots": [
+    {
+     "vo": "अब इस इमारत के अंदर झाँको। सिर्फ़ पानी के पाइप, क़रीब सौ किलोमीटर। दिल्ली से लगभग पानीपत।",
+     "prompt": "ONE long straight service tunnel with SIX parallel silver pipes running along its wall. Inside a modern skyscraper, smooth clean floor, plain walls",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "और आग बुझाने का जाल अलग। दो सौ तेरह किलोमीटर। यानी पीने के पानी से दोगुना, सिर्फ़ उस दिन के लिए, जो भगवान करे कभी न आए।",
+     "prompt": "A long line of plain red fire pipes along a clean ceiling",
+     "more": [
+      "One plain red fire hose reel on a white wall",
+      "A row of small brass sprinkler heads on a ceiling"
+     ],
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "इतना अलग जाल क्यों? क्योंकि आग लगे, तो दमकल की सीढ़ी यहाँ तक पहुँच ही नहीं सकती। इमारत को अपनी आग ख़ुद बुझानी है।",
+     "prompt": "ONE plain red fire engine with ONE long raised ladder beside the foot of ONE gigantic glass tower that rises out of frame. On a wide clean empty city street, pale sky",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "तो पानी पहले से ऊपर जमा रहता है, टंकियों में। कोई पंप न चले, तब भी वो नीचे गिरने को तैयार है।",
+     "prompt": "A large steel tank full of still water high in a building with the city far below through a small window",
+     "more": [
+      "Water spraying in a wide circle from one ceiling sprinkler in an empty room"
+     ],
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "अब एक चीज़ और। जो पानी ऊपर गया, वो वापस भी तो आएगा। छह सौ मीटर ऊपर से फ़्लश करो, तो क्या होता है?",
+     "prompt": "A plain white toilet in a clean bathroom with a window above the clouds",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "डर लगता है कि नीचे पहुँचते-पहुँचते वो रॉकेट बन जाएगा। ऐसा नहीं होता।",
+     "prompt": "ONE wide vertical grey drain pipe cut open from the side with ONE thin sheet of clear water covering its inner wall and empty air in its middle. Against a plain pale wall",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "पानी पाइप की दीवार से चिपककर उतरता है, जैसे खिड़की पर बारिश की धार। कुछ मीटर बाद रगड़ और वज़न बराबर, और रफ़्तार वहीं थम जाती है।",
+     "prompt": "Rain water running down a window pane in thin smooth lines",
+     "more": [
+      "A close view of a thin water film on the inside of a pipe"
+     ],
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "बीच में हवा का रास्ता खुला छोड़ना पड़ता है। वो हवा न मिले, तो हर घर के नाले से पानी खिंच जाए, और बदबू अंदर आ जाए।",
+     "prompt": "A clean cutaway of a curved pipe under a sink holding a small pool of clear water",
+     "more": [
+      "Small plain air vent pipes on a flat roof against the sky"
+     ],
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    }
+   ]
+  },
+  {
+   "id": "ch6",
+   "card": "हवा से निकला पानी",
+   "shots": [
+    {
+     "vo": "दुबई में गर्मी में बाहर क़रीब चालीस डिग्री, और हवा में समंदर की नमी। अंदर ठंडी एसी।",
+     "prompt": "ONE extremely tall slim silver-glass skyscraper with a stepped shape narrowing to a thin spire. Above a hazy desert city beside a calm pale sea",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "ठंडे गिलास के बाहर पानी की बूँदें जमती हैं न? वो पानी गिलास से नहीं, हवा से आता है।",
+     "prompt": "ONE tall plain glass of ice water with small clear beads covering its outside. On a wooden table in a warm Indian room, blurred window behind",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "यही काम यहाँ पूरी इमारत करती है। हर एसी की ठंडी जाली पर बूँदें जमती हैं।",
+     "prompt": "Close view of cold metal cooling fins covered in water drops",
+     "more": [
+      "Clear drops gathering along the lower edge of a metal plate"
+     ],
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "एक घर का एसी दिन भर में एक-दो बाल्टी टपकाता है। बुर्ज ख़लीफ़ा साल में क़रीब डेढ़ करोड़ गैलन। लगभग बीस ओलंपिक स्विमिंग पूल।",
+     "prompt": "EXACTLY TWENTY identical long blue swimming pools in FOUR neat rows of five. On flat clean pale ground, seen from high above",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "ये पानी फेंका नहीं जाता। जमा होता है, और नीचे के बग़ीचों को मिलता है।",
+     "prompt": "Green palm garden with a calm pool at the foot of a tall glass tower",
+     "more": [
+      "A thin garden pipe watering green grass in a desert city"
+     ],
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "यानी रेगिस्तान में खड़ी एक इमारत, हवा निचोड़कर अपने पेड़ सींच रही है।",
+     "prompt": "A single green tree on a lawn with a hazy desert behind",
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    }
+   ]
+  },
+  {
+   "id": "ch7",
+   "card": "पानी, जो इमारत को थामता है",
+   "shots": [
+    {
+     "vo": "एक और हैरानी। तेज़ हवा में हर ऊँची इमारत झूलती है। थोड़ा सा, पर झूलती है।",
+     "prompt": "ONE tall slim plain glass tower standing alone. Above a low city under fast grey clouds",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "दुनिया की कुछ इमारतों में सबसे ऊपर पानी की बड़ी टंकी इसीलिए रखी जाती है। पीने के लिए नहीं, झूला रोकने के लिए।",
+     "prompt": "A clean cutaway of a tall tower's top floor holding one huge water tank",
+     "more": [
+      "A small model tower on a table with a clear box of blue water on top"
+     ],
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "इमारत दाएँ जाती है, तो पानी पीछे छूटकर बाएँ दीवार से टकराता है। और वही धक्का झूले को धीमा कर देता है।",
+     "prompt": "ONE long clear rectangular tank half full of blue water, seen exactly from the side. On the plain top floor of a tower, pale sky behind",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "बुर्ज ख़लीफ़ा को इसकी ज़रूरत नहीं पड़ी। उसका आकार ही ऐसा घुमावदार है, कि हवा उस पर एक लय में ज़ोर नहीं लगा पाती।",
+     "prompt": "Close view of a stepped curved glass tower front with thin streaks of wind splitting around it",
+     "more": [
+      "A tall stepped skyscraper seen from straight above like a three petal flower"
+     ],
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "यानी जिस पानी को ऊपर चढ़ाना सिरदर्द था, वही ऊपर पहुँचकर पहरेदार बन जाता है।",
+     "prompt": "A calm large water tank high in a tower at sunset with a city below",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    }
+   ]
+  },
+  {
+   "id": "ch8",
+   "card": "भारत की छतों तक",
+   "shots": [
+    {
+     "vo": "अब वापस घर आते हैं। मुंबई में अब साठ-सत्तर मंज़िल की इमारतें आम हो रही हैं। दो सौ मीटर से ऊपर।",
+     "prompt": "EXACTLY THREE tall plain modern apartment towers of different heights with wide gaps between them. Above a dense low Indian city beside a calm grey sea, monsoon clouds",
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "वहाँ भी वही तीन नियम चलते हैं। एक बार में पूरा मत चढ़ाओ। बीच में रोको। और उतरते पानी का ज़ोर तोड़ो।",
+     "prompt": "A tall Indian apartment tower cutaway with three stacked water tanks",
+     "more": [
+      "Three plain steel tanks on three floors joined by a thin pipe"
+     ],
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "अगर आपकी इमारत में ऊपर पानी कम आता है, तो अब आपको पता है, गड़बड़ शायद नल में नहीं, टंकी की ऊँचाई में है।",
+     "prompt": "An Indian man looking up at a weak plain shower, seen from behind the shoulder",
+     "more": [
+      "A black water tank raised on a tall steel stand on a roof"
+     ],
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "और हिसाब भी सुन लो। एक हज़ार लीटर पानी को आठ सौ मीटर ऊपर उठाने में, कम से कम सवा दो यूनिट बिजली लगती है।",
+     "prompt": "ONE clear square tank holding a cubic metre of blue water hanging on ONE single steel cable beside a tall glass tower. In open air above flat pale ground, pale sky behind",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "बस इतनी? हाँ। वज़न उठाना उतना महँगा नहीं है। मुश्किल है उस दबाव को क़ाबू में रखना।",
+     "prompt": "A plain electricity meter box without numbers on a wall",
+     "more": [
+      "A thick steel valve closed tightly on a pipe"
+     ],
+     "move": "pan_right",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "card": null,
+   "shots": [
+    {
+     "vo": "अगली बार जब किसी ऊँची इमारत में नल खोलो, तो एक पल पानी की आवाज़ सुनना।",
+     "prompt": "ONE plain clear glass full of water on ONE wooden table beside a large window. High in a tower at night, the small lights of a city far below",
+     "move": "pull",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "वो रात भर किसी अँधेरी मशीनी मंज़िल की टंकी में बैठा था। उससे पहले किसी और टंकी में। और उससे भी पहले, आपके पैरों के नीचे तहख़ाने में।",
+     "prompt": "A dim machine floor with one large still water tank",
+     "more": [
+      "A steel pipe rising through a round opening in a floor",
+      "A bright basement pump room with one blue pump"
+     ],
+     "move": "pan_left",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    },
+    {
+     "vo": "वो एक छलाँग में नहीं पहुँचा। वो सीढ़ी चढ़कर आया है।",
+     "prompt": "ONE tall plain white staircase with EXACTLY SEVEN wide steps, each step holding ONE shallow square pool of clear blue water. Against a plain pale sky, flat clean ground below",
+     "move": "push",
+     "negative": "text, letters, words, numbers, logo, watermark, signs, lettering, writing, map, chart, screen text, poster, cartoon, gore, blood, overlapping objects, merged objects, duplicated objects"
+    }
+   ]
+  }
+ ],
+ "flow": {
+  "clips": [
+   {
+    "id": "f01",
+    "label": "Tap in the clouds",
+    "shots": [
+     1
+    ],
+    "hook": true,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "a tap opens high above the clouds and water simply comes",
+       "view": "Static close view from the side",
+       "subject": "ONE plain shiny steel tap above ONE white basin, a smooth thin stream of clear water running from it into the basin",
+       "condition": "Brand new, clean and whole",
+       "place": "In front of ONE large window high above a layer of white clouds, blue sky outside",
+       "motion": "The thin stream runs straight down into the basin in the same place the whole time while the clouds outside drift slowly to the right",
+       "light": "Clear bright morning, sun from the left",
+       "keep_out": [
+        "people",
+        "letters",
+        "numbers",
+        "signs",
+        "leaks",
+        "hands",
+        "second tap"
+       ],
+       "line_id": "4491273b7d"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static close view from the side. ONE plain shiny steel tap above ONE white basin, a smooth thin stream of clear water running from it into the basin. Brand new, clean and whole. In front of ONE large window high above a layer of white clouds, blue sky outside. The thin stream runs straight down into the basin in the same place the whole time while the clouds outside drift slowly to the right. Clear bright morning, sun from the left. There is no people, no letters, no numbers, no signs, no leaks, no hands, no second tap anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered machines, buildings, pipes and screens. Photorealistic, cinematic engineering documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f02",
+    "label": "Bottom of the pipe",
+    "shots": [
+     2
+    ],
+    "hook": true,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "the bottom of one full-height pipe holds enormous pressure",
+       "view": "Very slow push-in at floor level",
+       "subject": "ONE thick straight vertical steel pipe standing on ONE heavy steel base with a round pressure gauge without markings beside it",
+       "condition": "Brand new, clean and whole",
+       "place": "In a clean plain basement pump room with a smooth pale floor without cracks",
+       "motion": "The needle of the blank gauge turns slowly to the far right and stays there until the last second while the pipe stays completely still",
+       "light": "Clean bright white light from plain ceiling panels",
+       "keep_out": [
+        "people",
+        "letters",
+        "numbers",
+        "signs",
+        "leaks"
+       ],
+       "line_id": "18c93e047b"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Very slow push-in at floor level. ONE thick straight vertical steel pipe standing on ONE heavy steel base with a round pressure gauge without markings beside it. Brand new, clean and whole. In a clean plain basement pump room with a smooth pale floor without cracks. The needle of the blank gauge turns slowly to the far right and stays there until the last second while the pipe stays completely still. Clean bright white light from plain ceiling panels. There is no people, no letters, no numbers, no signs, no leaks anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered machines, buildings, pipes and screens. Photorealistic, cinematic engineering documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f03",
+    "label": "Burj Khalifa",
+    "shots": [
+     4
+    ],
+    "hook": true,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "the tallest building in the world has no such pipe",
+       "view": "Static wide view from far away",
+       "subject": "ONE extremely tall slim silver-glass skyscraper with a stepped shape narrowing to a thin spire",
+       "condition": "Brand new, clean and whole",
+       "place": "Rising from a flat desert city of low plain buildings, pale blue sky",
+       "motion": "Thin low mist drifts slowly around the foot of the tower the whole time while the tower stays completely still",
+       "light": "Early morning, soft golden sun from the right",
+       "keep_out": [
+        "people",
+        "second tall tower",
+        "letters",
+        "signs",
+        "aircraft"
+       ],
+       "line_id": "153ef2e479"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static wide view from far away. ONE extremely tall slim silver-glass skyscraper with a stepped shape narrowing to a thin spire. Brand new, clean and whole. Rising from a flat desert city of low plain buildings, pale blue sky. Thin low mist drifts slowly around the foot of the tower the whole time while the tower stays completely still. Early morning, soft golden sun from the right. There is no people, no second tall tower, no letters, no signs, no aircraft anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered machines, buildings, pipes and screens. Photorealistic, cinematic engineering documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f04",
+    "label": "Tank on the roof",
+    "shots": [
+     6
+    ],
+    "hook": true,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "the same trick sits on an Indian roof",
+       "view": "Static wide view from the next roof",
+       "subject": "ONE round black plastic water tank on ONE low brick platform on a flat house roof",
+       "condition": "Old but whole, slightly dusty",
+       "place": "In a dense Indian neighbourhood of plain low houses, hazy sky behind",
+       "motion": "Three pigeons walk slowly along the roof edge from the left to the right the whole time while the tank stays still",
+       "light": "Warm evening light, low sun from the right",
+       "keep_out": [
+        "people",
+        "letters",
+        "second tank",
+        "cables",
+        "signs"
+       ],
+       "line_id": "a832202114"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static wide view from the next roof. ONE round black plastic water tank on ONE low brick platform on a flat house roof. Old but whole, slightly dusty. In a dense Indian neighbourhood of plain low houses, hazy sky behind. Three pigeons walk slowly along the roof edge from the left to the right the whole time while the tank stays still. Warm evening light, low sun from the right. There is no people, no letters, no second tank, no cables, no signs anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered machines, buildings, pipes and screens. Photorealistic, cinematic engineering documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f05",
+    "label": "Bucket up the stairs",
+    "shots": [
+     8
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "carrying one bucket up the stairs is already hard work",
+       "view": "Static view from the bottom of the stairs",
+       "subject": "ONE Indian man in a plain blue shirt, seen from behind, carrying ONE full steel bucket in his right hand",
+       "condition": "Clean, whole, a little tired",
+       "place": "On a plain narrow staircase in an Indian apartment building with smooth clean walls",
+       "motion": "The man climbs slowly upward step by step at constant speed the whole time, the bucket hanging still beside him",
+       "light": "Soft daylight from a window above",
+       "keep_out": [
+        "second person",
+        "water spilling",
+        "letters",
+        "second bucket"
+       ],
+       "line_id": "57f4b119fd"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static view from the bottom of the stairs. ONE Indian man in a plain blue shirt, seen from behind, carrying ONE full steel bucket in his right hand. Clean, whole, a little tired. On a plain narrow staircase in an Indian apartment building with smooth clean walls. The man climbs slowly upward step by step at constant speed the whole time, the bucket hanging still beside him. Soft daylight from a window above. There is no second person, no water spilling, no letters, no second bucket anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered machines, buildings, pipes and screens. Photorealistic, cinematic engineering documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f06",
+    "label": "The ten metre limit",
+    "shots": [
+     10
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "water cannot be sucked higher than about ten metres",
+       "view": "Static level view from the front",
+       "subject": "ONE tall clear vertical tube standing in ONE small tank of blue water beside a plain three-storey wall",
+       "condition": "Brand new, clean and whole",
+       "place": "On flat clean ground beside a plain pale building wall",
+       "motion": "The blue water rises slowly inside the tube until it stops just below the third storey and stays there in the last second",
+       "light": "Clear bright morning, sun from the left",
+       "keep_out": [
+        "people",
+        "letters",
+        "numbers",
+        "signs",
+        "leaks",
+        "second tube"
+       ],
+       "line_id": "73c4a8c345"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level view from the front. ONE tall clear vertical tube standing in ONE small tank of blue water beside a plain three-storey wall. Brand new, clean and whole. On flat clean ground beside a plain pale building wall. The blue water rises slowly inside the tube until it stops just below the third storey and stays there in the last second. Clear bright morning, sun from the left. There is no people, no letters, no numbers, no signs, no leaks, no second tube anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered machines, buildings, pipes and screens. Photorealistic, cinematic engineering documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f07",
+    "label": "Pump starts pushing",
+    "shots": [
+     12
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "a pump at the bottom pushes the water up",
+       "view": "Static level view from the front",
+       "subject": "ONE large plain blue electric water pump joined to ONE thick shiny steel pipe rising straight up out of frame",
+       "condition": "Brand new, clean and whole",
+       "place": "In a clean plain basement pump room with a smooth pale floor without cracks",
+       "motion": "The round shaft between the motor and the pump spins smoothly in the same place at constant speed the whole time, the pipe stays still",
+       "light": "Clean bright white light from plain ceiling panels",
+       "keep_out": [
+        "people",
+        "letters",
+        "numbers",
+        "signs",
+        "leaks",
+        "loose parts",
+        "second pump"
+       ],
+       "line_id": "a11c8c3cca"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level view from the front. ONE large plain blue electric water pump joined to ONE thick shiny steel pipe rising straight up out of frame. Brand new, clean and whole. In a clean plain basement pump room with a smooth pale floor without cracks. The round shaft between the motor and the pump spins smoothly in the same place at constant speed the whole time, the pipe stays still. Clean bright white light from plain ceiling panels. There is no people, no letters, no numbers, no signs, no leaks, no loose parts, no second pump anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered machines, buildings, pipes and screens. Photorealistic, cinematic engineering documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f08",
+    "label": "Ears under water",
+    "shots": [
+     13
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "deeper water presses harder",
+       "view": "Static side view under water",
+       "subject": "ONE young Indian swimmer in a plain dark full swimsuit and goggles near the floor of a deep pool, one hand near an ear",
+       "condition": "Clean, calm, whole",
+       "place": "In a deep clear blue swimming pool with plain tiled walls",
+       "motion": "The swimmer sinks very slowly towards the pool floor the whole time while the water stays clear and calm",
+       "light": "Bright sun from above through the water",
+       "keep_out": [
+        "second person",
+        "sharks",
+        "letters",
+        "ladder"
+       ],
+       "line_id": "31cf12b3f9"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static side view under water. ONE young Indian swimmer in a plain dark full swimsuit and goggles near the floor of a deep pool, one hand near an ear. Clean, calm, whole. In a deep clear blue swimming pool with plain tiled walls. The swimmer sinks very slowly towards the pool floor the whole time while the water stays clear and calm. Bright sun from above through the water. There is no second person, no sharks, no letters, no ladder anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered machines, buildings, pipes and screens. Photorealistic, cinematic engineering documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f09",
+    "label": "Eight hundred metres down",
+    "shots": [
+     15
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "the same pressure is found eight hundred metres under the sea",
+       "view": "Static wide side view under the sea",
+       "subject": "ONE small round yellow research submarine with ONE thick round window and ONE soft lamp",
+       "condition": "Clean, whole and undamaged",
+       "place": "Deep in dark blue open sea water, nothing but darkness below",
+       "motion": "The submarine sinks slowly straight down at constant speed the whole time, its one lamp glowing steadily",
+       "light": "Dim deep blue light from above, one warm lamp",
+       "keep_out": [
+        "people",
+        "fish",
+        "letters",
+        "bridge",
+        "boats",
+        "second submarine"
+       ],
+       "line_id": "c204352f84"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static wide side view under the sea. ONE small round yellow research submarine with ONE thick round window and ONE soft lamp. Clean, whole and undamaged. Deep in dark blue open sea water, nothing but darkness below. The submarine sinks slowly straight down at constant speed the whole time, its one lamp glowing steadily. Dim deep blue light from above, one warm lamp. There is no people, no fish, no letters, no bridge, no boats, no second submarine anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered machines, buildings, pipes and screens. Photorealistic, cinematic engineering documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f10",
+    "label": "Too much pressure",
+    "shots": [
+     17
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "an ordinary tap would burst out water with violent force",
+       "view": "Static side view from close by",
+       "subject": "ONE plain steel kitchen tap above a deep steel sink, ONE hard white jet of water blasting straight down from it",
+       "condition": "Brand new, clean and whole",
+       "place": "In a small plain modern kitchen with pale tiles",
+       "motion": "The one jet blasts straight down into the sink the whole time and white spray rises around it while the tap stays still",
+       "light": "Clear bright morning, sun from the left",
+       "keep_out": [
+        "people",
+        "hands",
+        "broken pipes",
+        "letters",
+        "second tap"
+       ],
+       "line_id": "1cefa541b8"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static side view from close by. ONE plain steel kitchen tap above a deep steel sink, ONE hard white jet of water blasting straight down from it. Brand new, clean and whole. In a small plain modern kitchen with pale tiles. The one jet blasts straight down into the sink the whole time and white spray rises around it while the tap stays still. Clear bright morning, sun from the left. There is no people, no hands, no broken pipes, no letters, no second tap anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered machines, buildings, pipes and screens. Photorealistic, cinematic engineering documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f11",
+    "label": "Camps on the mountain",
+    "shots": [
+     21
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "climbers go up a mountain camp by camp",
+       "view": "Static wide view from a facing ridge",
+       "subject": "ONE huge snowy mountain slope with EXACTLY THREE small groups of yellow tents, one low, one in the middle and one high",
+       "condition": "Clean, whole, snow undisturbed",
+       "place": "Against a deep blue sky, no other peaks close by",
+       "motion": "A light plume of snow drifts slowly to the right off the summit the whole time while the mountain and tents stay still",
+       "light": "Clear bright morning, sun from the left",
+       "keep_out": [
+        "people",
+        "flags",
+        "helicopter",
+        "letters",
+        "fourth camp"
+       ],
+       "line_id": "63fb19ec20"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static wide view from a facing ridge. ONE huge snowy mountain slope with EXACTLY THREE small groups of yellow tents, one low, one in the middle and one high. Clean, whole, snow undisturbed. Against a deep blue sky, no other peaks close by. A light plume of snow drifts slowly to the right off the summit the whole time while the mountain and tents stay still. Clear bright morning, sun from the left. There is no people, no flags, no helicopter, no letters, no fourth camp anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered machines, buildings, pipes and screens. Photorealistic, cinematic engineering documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f12",
+    "label": "Water climbs to the first tank",
+    "shots": [
+     22
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "the pump lifts water only to the first tank",
+       "view": "Static level view of the clean cutaway",
+       "subject": "ONE tall slim building cut open from the side, showing ONE pump at the bottom, ONE thin vertical water pipe and ONE wide water tank about a third of the way up",
+       "condition": "Brand new, clean and whole",
+       "place": "Standing alone on flat pale ground, plain sky behind",
+       "motion": "The blue water rises slowly up the pipe and the level in the tank climbs steadily until the last second, the building stays still",
+       "light": "Clear bright morning, sun from the left",
+       "keep_out": [
+        "people",
+        "letters",
+        "numbers",
+        "signs",
+        "leaks",
+        "second building",
+        "second pipe"
+       ],
+       "line_id": "59376684ce"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level view of the clean cutaway. ONE tall slim building cut open from the side, showing ONE pump at the bottom, ONE thin vertical water pipe and ONE wide water tank about a third of the way up. Brand new, clean and whole. Standing alone on flat pale ground, plain sky behind. The blue water rises slowly up the pipe and the level in the tank climbs steadily until the last second, the building stays still. Clear bright morning, sun from the left. There is no people, no letters, no numbers, no signs, no leaks, no second building, no second pipe anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered machines, buildings, pipes and screens. Photorealistic, cinematic engineering documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f13",
+    "label": "Relay of tanks",
+    "shots": [
+     24
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "tank by tank the water climbs the tower",
+       "view": "Static level view of the clean cutaway",
+       "subject": "ONE tall slim tower cut open from the side, with EXACTLY FOUR wide blue tanks of water stacked at equal distances inside and ONE thin pipe between each pair",
+       "condition": "Brand new, clean and whole",
+       "place": "Standing alone on flat pale ground, plain sky behind",
+       "motion": "The tanks fill slowly one after another from the lowest to the highest until all four are blue in the last second, the tower stays still",
+       "light": "Clear bright morning, sun from the left",
+       "keep_out": [
+        "people",
+        "letters",
+        "numbers",
+        "signs",
+        "leaks",
+        "second tower"
+       ],
+       "line_id": "aeafee1232"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level view of the clean cutaway. ONE tall slim tower cut open from the side, with EXACTLY FOUR wide blue tanks of water stacked at equal distances inside and ONE thin pipe between each pair. Brand new, clean and whole. Standing alone on flat pale ground, plain sky behind. The tanks fill slowly one after another from the lowest to the highest until all four are blue in the last second, the tower stays still. Clear bright morning, sun from the left. There is no people, no letters, no numbers, no signs, no leaks, no second tower anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered machines, buildings, pipes and screens. Photorealistic, cinematic engineering documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f14",
+    "label": "Bucket line",
+    "shots": [
+     25
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "people pass buckets along a line",
+       "view": "Static side view from across the lane",
+       "subject": "EXACTLY SIX Indian villagers in plain cotton clothes standing in ONE straight line, each holding ONE steel bucket with both hands",
+       "condition": "Whole, steady, standing close",
+       "place": "On a dry earth lane beside a plain mud wall in an Indian village",
+       "motion": "All six stay standing in their places the whole time and swing their buckets gently towards the right at the same slow pace",
+       "light": "Warm evening light, low sun from the right",
+       "keep_out": [
+        "seventh person",
+        "fire",
+        "animals",
+        "letters"
+       ],
+       "line_id": "e903aa1f13"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static side view from across the lane. EXACTLY SIX Indian villagers in plain cotton clothes standing in ONE straight line, each holding ONE steel bucket with both hands. Whole, steady, standing close. On a dry earth lane beside a plain mud wall in an Indian village. All six stay standing in their places the whole time and swing their buckets gently towards the right at the same slow pace. Warm evening light, low sun from the right. There is no seventh person, no fire, no animals, no letters anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered machines, buildings, pipes and screens. Photorealistic, cinematic engineering documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f15",
+    "label": "Mechanical floor",
+    "shots": [
+     26
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "whole floors are filled only with machines",
+       "view": "Slow forward glide at eye level down the aisle",
+       "subject": "TWO straight rows of large plain grey machines and insulated silver pipes with ONE empty aisle between them",
+       "condition": "Brand new, clean and whole",
+       "place": "On a tall windowless machine floor inside a skyscraper, smooth pale floor",
+       "motion": "The view glides slowly forward along the empty aisle at constant speed the whole time while all the machines stay still",
+       "light": "Clean bright white light from plain ceiling panels",
+       "keep_out": [
+        "people",
+        "letters",
+        "numbers",
+        "signs",
+        "leaks",
+        "loose cables"
+       ],
+       "line_id": "303e95f655"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow forward glide at eye level down the aisle. TWO straight rows of large plain grey machines and insulated silver pipes with ONE empty aisle between them. Brand new, clean and whole. On a tall windowless machine floor inside a skyscraper, smooth pale floor. The view glides slowly forward along the empty aisle at constant speed the whole time while all the machines stay still. Clean bright white light from plain ceiling panels. There is no people, no letters, no numbers, no signs, no leaks, no loose cables anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered machines, buildings, pipes and screens. Photorealistic, cinematic engineering documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f16",
+    "label": "One pump did it once",
+    "shots": [
+     29
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "during construction one pump pushed concrete all the way up",
+       "view": "Static wide view from the ground",
+       "subject": "ONE unfinished tall concrete tower with ONE thin steel pipe fixed straight up its side and ONE plain yellow pump machine at its foot",
+       "condition": "Unfinished but new, neat and undamaged",
+       "place": "On a clean flat desert building site, pale sky",
+       "motion": "A thin haze drifts slowly past the upper part of the tower the whole time while the tower, pipe and machine stay still",
+       "light": "Early morning, golden sun from the left",
+       "keep_out": [
+        "people",
+        "cracks",
+        "stains",
+        "second tower",
+        "letters",
+        "cranes falling"
+       ],
+       "line_id": "a08ea936fe"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static wide view from the ground. ONE unfinished tall concrete tower with ONE thin steel pipe fixed straight up its side and ONE plain yellow pump machine at its foot. Unfinished but new, neat and undamaged. On a clean flat desert building site, pale sky. A thin haze drifts slowly past the upper part of the tower the whole time while the tower, pipe and machine stay still. Early morning, golden sun from the left. There is no people, no cracks, no stains, no second tower, no letters, no cranes falling anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered machines, buildings, pipes and screens. Photorealistic, cinematic engineering documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f17",
+    "label": "Night pour",
+    "shots": [
+     31
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "concrete was pumped at night to keep it from setting",
+       "view": "Static wide view from the ground",
+       "subject": "ONE unfinished tall concrete tower with ONE bright row of work lamps on its highest floor",
+       "condition": "Unfinished but new, neat and undamaged",
+       "place": "On a clean flat desert building site under a dark night sky",
+       "motion": "The row of lamps glows steadily the whole time while thin cloud drifts slowly behind the tower",
+       "light": "Dark night, white lamp light at the top",
+       "keep_out": [
+        "people",
+        "cracks",
+        "stains",
+        "second tower",
+        "letters",
+        "fireworks"
+       ],
+       "line_id": "086c3187eb"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static wide view from the ground. ONE unfinished tall concrete tower with ONE bright row of work lamps on its highest floor. Unfinished but new, neat and undamaged. On a clean flat desert building site under a dark night sky. The row of lamps glows steadily the whole time while thin cloud drifts slowly behind the tower. Dark night, white lamp light at the top. There is no people, no cracks, no stains, no second tower, no letters, no fireworks anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered machines, buildings, pipes and screens. Photorealistic, cinematic engineering documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f18",
+    "label": "Gravity does the work",
+    "shots": [
+     34
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "water comes down from the tank to the taps by itself",
+       "view": "Static level view of the clean cutaway",
+       "subject": "ONE plain four-storey Indian house cut open from the side, with ONE round water tank on the roof and ONE thin blue pipe going down to one tap on each floor",
+       "condition": "Brand new, clean and whole",
+       "place": "On a quiet plain street, pale sky behind",
+       "motion": "Blue water slides slowly down inside the pipe from the tank to the lowest tap until the last second, the house stays still",
+       "light": "Clear bright morning, sun from the left",
+       "keep_out": [
+        "people",
+        "letters",
+        "numbers",
+        "signs",
+        "leaks",
+        "second house"
+       ],
+       "line_id": "c1406e62c3"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level view of the clean cutaway. ONE plain four-storey Indian house cut open from the side, with ONE round water tank on the roof and ONE thin blue pipe going down to one tap on each floor. Brand new, clean and whole. On a quiet plain street, pale sky behind. Blue water slides slowly down inside the pipe from the tank to the lowest tap until the last second, the house stays still. Clear bright morning, sun from the left. There is no people, no letters, no numbers, no signs, no leaks, no second house anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered machines, buildings, pipes and screens. Photorealistic, cinematic engineering documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f19",
+    "label": "Weak shower on the top floor",
+    "shots": [
+     36
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "the top floor gets a weak shower because the tank is so close",
+       "view": "Static view from the front",
+       "subject": "ONE plain round steel shower head on a pale tiled wall with TEN thin weak lines of water running down from it",
+       "condition": "Brand new, clean and whole",
+       "place": "In a small plain Indian bathroom, no one inside",
+       "motion": "The ten thin lines run weakly straight down in the same place the whole time while the wall stays still",
+       "light": "Soft daylight from a small window",
+       "keep_out": [
+        "people",
+        "hands",
+        "letters",
+        "second shower"
+       ],
+       "line_id": "c764dad31c"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static view from the front. ONE plain round steel shower head on a pale tiled wall with TEN thin weak lines of water running down from it. Brand new, clean and whole. In a small plain Indian bathroom, no one inside. The ten thin lines run weakly straight down in the same place the whole time while the wall stays still. Soft daylight from a small window. There is no people, no hands, no letters, no second shower anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered machines, buildings, pipes and screens. Photorealistic, cinematic engineering documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f20",
+    "label": "Buildings stacked on buildings",
+    "shots": [
+     38
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "the tower is divided into zones like separate buildings",
+       "view": "Static level view from the front",
+       "subject": "EXACTLY FIVE plain white building blocks of equal size hovering one above another with thin gaps, each with ONE small tank of blue water on its top",
+       "condition": "Brand new, clean and whole",
+       "place": "Against a plain pale grey background, soft shadow below",
+       "motion": "The five blocks sink slowly and evenly closer together until they form one tall tower in the last second",
+       "light": "Clear bright morning, sun from the left",
+       "keep_out": [
+        "people",
+        "letters",
+        "numbers",
+        "signs",
+        "leaks",
+        "sixth block",
+        "cranes"
+       ],
+       "line_id": "d9dd0cc4db"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level view from the front. EXACTLY FIVE plain white building blocks of equal size hovering one above another with thin gaps, each with ONE small tank of blue water on its top. Brand new, clean and whole. Against a plain pale grey background, soft shadow below. The five blocks sink slowly and evenly closer together until they form one tall tower in the last second. Clear bright morning, sun from the left. There is no people, no letters, no numbers, no signs, no leaks, no sixth block, no cranes anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered machines, buildings, pipes and screens. Photorealistic, cinematic engineering documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f21",
+    "label": "Morning rush",
+    "shots": [
+     40
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "pumps speed up when everyone wakes up",
+       "view": "Static wide view from a facing building",
+       "subject": "ONE tall plain apartment tower with rows of dark windows",
+       "condition": "Clean, new, whole",
+       "place": "In a city before sunrise, dark blue sky behind",
+       "motion": "The windows light up softly one after another from the bottom to the top until most are glowing in the last second, the tower stays still",
+       "light": "Dawn, deep blue light turning warm",
+       "keep_out": [
+        "people",
+        "letters",
+        "second tower close by",
+        "fireworks"
+       ],
+       "line_id": "732d0f91f9"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static wide view from a facing building. ONE tall plain apartment tower with rows of dark windows. Clean, new, whole. In a city before sunrise, dark blue sky behind. The windows light up softly one after another from the bottom to the top until most are glowing in the last second, the tower stays still. Dawn, deep blue light turning warm. There is no people, no letters, no second tower close by, no fireworks anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered machines, buildings, pipes and screens. Photorealistic, cinematic engineering documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f22",
+    "label": "Hundred kilometres of pipe",
+    "shots": [
+     42
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "a hundred kilometres of water pipe is hidden inside",
+       "view": "Slow forward glide at eye level",
+       "subject": "ONE long straight service tunnel with SIX parallel silver pipes running along its wall",
+       "condition": "Brand new, clean and whole",
+       "place": "Inside a modern skyscraper, smooth clean floor, plain walls",
+       "motion": "The view glides slowly forward along the tunnel at constant speed the whole time while the pipes stay still",
+       "light": "Clean bright white light from plain ceiling panels",
+       "keep_out": [
+        "people",
+        "letters",
+        "numbers",
+        "signs",
+        "leaks",
+        "trains",
+        "tracks",
+        "cables hanging",
+        "second tunnel"
+       ],
+       "line_id": "9b21140cea"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Slow forward glide at eye level. ONE long straight service tunnel with SIX parallel silver pipes running along its wall. Brand new, clean and whole. Inside a modern skyscraper, smooth clean floor, plain walls. The view glides slowly forward along the tunnel at constant speed the whole time while the pipes stay still. Clean bright white light from plain ceiling panels. There is no people, no letters, no numbers, no signs, no leaks, no trains, no tracks, no cables hanging, no second tunnel anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered machines, buildings, pipes and screens. Photorealistic, cinematic engineering documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f23",
+    "label": "Ladder too short",
+    "shots": [
+     44
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "a fire ladder reaches only the lowest floors",
+       "view": "Static wide view from the street",
+       "subject": "ONE plain red fire engine with ONE long raised ladder beside the foot of ONE gigantic glass tower that rises out of frame",
+       "condition": "Brand new, clean and whole",
+       "place": "On a wide clean empty city street, pale sky",
+       "motion": "The ladder extends slowly upward along the building until it stops far below the top of the frame in the last second",
+       "light": "Clear bright morning, sun from the left",
+       "keep_out": [
+        "people",
+        "second fire engine",
+        "fire",
+        "smoke",
+        "letters"
+       ],
+       "line_id": "e03d4a11f5"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static wide view from the street. ONE plain red fire engine with ONE long raised ladder beside the foot of ONE gigantic glass tower that rises out of frame. Brand new, clean and whole. On a wide clean empty city street, pale sky. The ladder extends slowly upward along the building until it stops far below the top of the frame in the last second. Clear bright morning, sun from the left. There is no people, no second fire engine, no fire, no smoke, no letters anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered machines, buildings, pipes and screens. Photorealistic, cinematic engineering documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f24",
+    "label": "Down the drain",
+    "shots": [
+     47
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "the water clings to the pipe wall instead of falling like a stone",
+       "view": "Static level view of the clean cutaway",
+       "subject": "ONE wide vertical grey drain pipe cut open from the side with ONE thin sheet of clear water covering its inner wall and empty air in its middle",
+       "condition": "Brand new, clean and whole",
+       "place": "Against a plain pale wall",
+       "motion": "The thin sheet slides evenly down the wall of the pipe, touching it all the way, the whole time while the pipe stays still",
+       "light": "Clean bright white light from plain ceiling panels",
+       "keep_out": [
+        "people",
+        "dirt",
+        "letters",
+        "second pipe",
+        "falling lumps"
+       ],
+       "line_id": "3e02868f24"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level view of the clean cutaway. ONE wide vertical grey drain pipe cut open from the side with ONE thin sheet of clear water covering its inner wall and empty air in its middle. Brand new, clean and whole. Against a plain pale wall. The thin sheet slides evenly down the wall of the pipe, touching it all the way, the whole time while the pipe stays still. Clean bright white light from plain ceiling panels. There is no people, no dirt, no letters, no second pipe, no falling lumps anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered machines, buildings, pipes and screens. Photorealistic, cinematic engineering documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f25",
+    "label": "Hot humid city",
+    "shots": [
+     50
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "outside it is hot and humid by the sea",
+       "view": "Static wide view from the sea side",
+       "subject": "ONE extremely tall slim silver-glass skyscraper with a stepped shape narrowing to a thin spire",
+       "condition": "Brand new, clean and whole",
+       "place": "Above a hazy desert city beside a calm pale sea",
+       "motion": "Warm haze drifts slowly across the lower half of the tower the whole time while the tower stays still",
+       "light": "Hot white midday sun from above",
+       "keep_out": [
+        "people",
+        "bridge",
+        "boats",
+        "letters",
+        "second tall tower",
+        "aircraft"
+       ],
+       "line_id": "327ca40660"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static wide view from the sea side. ONE extremely tall slim silver-glass skyscraper with a stepped shape narrowing to a thin spire. Brand new, clean and whole. Above a hazy desert city beside a calm pale sea. Warm haze drifts slowly across the lower half of the tower the whole time while the tower stays still. Hot white midday sun from above. There is no people, no bridge, no boats, no letters, no second tall tower, no aircraft anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered machines, buildings, pipes and screens. Photorealistic, cinematic engineering documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f26",
+    "label": "Drops on a cold glass",
+    "shots": [
+     51
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "water from the air settles on a cold glass",
+       "view": "Static close view from the front",
+       "subject": "ONE tall plain glass of ice water with small clear beads covering its outside",
+       "condition": "Clean, cold, whole",
+       "place": "On a wooden table in a warm Indian room, blurred window behind",
+       "motion": "ONE bead slides slowly down the outside of the glass, touching it all the way, while the glass stays still the whole time",
+       "light": "Clear bright morning, sun from the left",
+       "keep_out": [
+        "people",
+        "hands",
+        "letters",
+        "second glass",
+        "straw"
+       ],
+       "line_id": "131e9c089f"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static close view from the front. ONE tall plain glass of ice water with small clear beads covering its outside. Clean, cold, whole. On a wooden table in a warm Indian room, blurred window behind. ONE bead slides slowly down the outside of the glass, touching it all the way, while the glass stays still the whole time. Clear bright morning, sun from the left. There is no people, no hands, no letters, no second glass, no straw anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered machines, buildings, pipes and screens. Photorealistic, cinematic engineering documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f27",
+    "label": "Pools from the air",
+    "shots": [
+     53
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "the collected water would fill about twenty Olympic pools",
+       "view": "Static high view looking down at an angle",
+       "subject": "EXACTLY TWENTY identical long blue swimming pools in FOUR neat rows of five",
+       "condition": "Brand new, clean and whole",
+       "place": "On flat clean pale ground, seen from high above",
+       "motion": "Sunlight glitters slowly across the pools from the left to the right the whole time while the pools stay still",
+       "light": "Clear bright morning, sun from the left",
+       "keep_out": [
+        "people",
+        "letters",
+        "trees",
+        "boats",
+        "bridge",
+        "buildings"
+       ],
+       "line_id": "bc64fa2cc6"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static high view looking down at an angle. EXACTLY TWENTY identical long blue swimming pools in FOUR neat rows of five. Brand new, clean and whole. On flat clean pale ground, seen from high above. Sunlight glitters slowly across the pools from the left to the right the whole time while the pools stay still. Clear bright morning, sun from the left. There is no people, no letters, no trees, no boats, no bridge, no buildings anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered machines, buildings, pipes and screens. Photorealistic, cinematic engineering documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f28",
+    "label": "Tower in the wind",
+    "shots": [
+     56
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "tall towers sway a little in strong wind",
+       "view": "Static wide view from far away",
+       "subject": "ONE tall slim plain glass tower standing alone",
+       "condition": "Clean, whole and undamaged",
+       "place": "Above a low city under fast grey clouds",
+       "motion": "The tower leans very slightly to the right and slowly returns upright while the clouds move past the whole time",
+       "light": "Dull stormy daylight",
+       "keep_out": [
+        "people",
+        "second tall tower",
+        "lightning",
+        "letters",
+        "falling parts"
+       ],
+       "line_id": "334c1f134f"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static wide view from far away. ONE tall slim plain glass tower standing alone. Clean, whole and undamaged. Above a low city under fast grey clouds. The tower leans very slightly to the right and slowly returns upright while the clouds move past the whole time. Dull stormy daylight. There is no people, no second tall tower, no lightning, no letters, no falling parts anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered machines, buildings, pipes and screens. Photorealistic, cinematic engineering documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f29",
+    "label": "Water damper",
+    "shots": [
+     58
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "sloshing water pushes against the sway",
+       "view": "Static level view of the clean cutaway",
+       "subject": "ONE long clear rectangular tank half full of blue water, seen exactly from the side",
+       "condition": "Brand new, clean and whole",
+       "place": "On the plain top floor of a tower, pale sky behind",
+       "motion": "The water leans slowly up against the right wall of the tank and back to level by the last second, the tank stays still",
+       "light": "Clear bright morning, sun from the left",
+       "keep_out": [
+        "people",
+        "letters",
+        "numbers",
+        "signs",
+        "leaks",
+        "fish",
+        "second tank"
+       ],
+       "line_id": "02fb05b5bc"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level view of the clean cutaway. ONE long clear rectangular tank half full of blue water, seen exactly from the side. Brand new, clean and whole. On the plain top floor of a tower, pale sky behind. The water leans slowly up against the right wall of the tank and back to level by the last second, the tank stays still. Clear bright morning, sun from the left. There is no people, no letters, no numbers, no signs, no leaks, no fish, no second tank anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered machines, buildings, pipes and screens. Photorealistic, cinematic engineering documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f30",
+    "label": "Indian towers",
+    "shots": [
+     61
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "Indian cities are now building very tall towers",
+       "view": "Static wide view from the sea side",
+       "subject": "EXACTLY THREE tall plain modern apartment towers of different heights with wide gaps between them",
+       "condition": "Brand new, clean and whole",
+       "place": "Above a dense low Indian city beside a calm grey sea, monsoon clouds",
+       "motion": "Low clouds drift slowly past the tops of the towers from the right to the left the whole time while the towers stay still",
+       "light": "Soft overcast daylight",
+       "keep_out": [
+        "people",
+        "letters",
+        "fourth tower",
+        "bridge",
+        "boats",
+        "cranes"
+       ],
+       "line_id": "9f1b21aea8"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static wide view from the sea side. EXACTLY THREE tall plain modern apartment towers of different heights with wide gaps between them. Brand new, clean and whole. Above a dense low Indian city beside a calm grey sea, monsoon clouds. Low clouds drift slowly past the tops of the towers from the right to the left the whole time while the towers stay still. Soft overcast daylight. There is no people, no letters, no fourth tower, no bridge, no boats, no cranes anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered machines, buildings, pipes and screens. Photorealistic, cinematic engineering documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f31",
+    "label": "Energy to lift water",
+    "shots": [
+     64
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "lifting one tank of water to the top needs only a little electricity",
+       "view": "Static level view from the front",
+       "subject": "ONE clear square tank holding a cubic metre of blue water hanging on ONE single steel cable beside a tall glass tower",
+       "condition": "Brand new, clean and whole",
+       "place": "In open air above flat pale ground, pale sky behind",
+       "motion": "The tank rises slowly straight up beside the tower at constant speed the whole time, the water inside stays level",
+       "light": "Clear bright morning, sun from the left",
+       "keep_out": [
+        "people",
+        "letters",
+        "numbers",
+        "signs",
+        "leaks",
+        "cranes",
+        "second tank"
+       ],
+       "line_id": "1911084162"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level view from the front. ONE clear square tank holding a cubic metre of blue water hanging on ONE single steel cable beside a tall glass tower. Brand new, clean and whole. In open air above flat pale ground, pale sky behind. The tank rises slowly straight up beside the tower at constant speed the whole time, the water inside stays level. Clear bright morning, sun from the left. There is no people, no letters, no numbers, no signs, no leaks, no cranes, no second tank anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered machines, buildings, pipes and screens. Photorealistic, cinematic engineering documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f32",
+    "label": "One glass at the top",
+    "shots": [
+     66
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "one ordinary glass of water high in a tower",
+       "view": "Very slow push-in at table height",
+       "subject": "ONE plain clear glass full of water on ONE wooden table beside a large window",
+       "condition": "Brand new, clean and whole",
+       "place": "High in a tower at night, the small lights of a city far below",
+       "motion": "The view glides slowly towards the glass while the water in it stays perfectly calm the whole time",
+       "light": "Soft warm lamp light from the right",
+       "keep_out": [
+        "people",
+        "hands",
+        "letters",
+        "second glass"
+       ],
+       "line_id": "71766a6046"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Very slow push-in at table height. ONE plain clear glass full of water on ONE wooden table beside a large window. Brand new, clean and whole. High in a tower at night, the small lights of a city far below. The view glides slowly towards the glass while the water in it stays perfectly calm the whole time. Soft warm lamp light from the right. There is no people, no hands, no letters, no second glass anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered machines, buildings, pipes and screens. Photorealistic, cinematic engineering documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   },
+   {
+    "id": "f33",
+    "label": "The staircase of water",
+    "shots": [
+     68
+    ],
+    "hook": false,
+    "secs": 8,
+    "scenes": [
+     {
+      "secs": 8,
+      "brief": {
+       "says": "the water climbed the tower step by step",
+       "view": "Static level view from the front",
+       "subject": "ONE tall plain white staircase with EXACTLY SEVEN wide steps, each step holding ONE shallow square pool of clear blue water",
+       "condition": "Brand new, clean and whole",
+       "place": "Against a plain pale sky, flat clean ground below",
+       "motion": "A soft glow moves slowly up from the lowest pool to the highest until the last second while the water stays calm",
+       "light": "Sunrise, golden light from the right",
+       "keep_out": [
+        "people",
+        "letters",
+        "eighth step",
+        "leaks",
+        "trees",
+        "bridge",
+        "boats"
+       ],
+       "line_id": "fa87e07ce4"
+      },
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level view from the front. ONE tall plain white staircase with EXACTLY SEVEN wide steps, each step holding ONE shallow square pool of clear blue water. Brand new, clean and whole. Against a plain pale sky, flat clean ground below. A soft glow moves slowly up from the lowest pool to the highest until the last second while the water stays calm. Sunrise, golden light from the right. There is no people, no letters, no eighth step, no leaks, no trees, no bridge, no boats anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered machines, buildings, pipes and screens. Photorealistic, cinematic engineering documentary footage, natural true-to-life colour, neutral white balance, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music."
+     }
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "fact": "all machines, pipes and towers are plain",
+    "when": "\\bpump\\b",
+    "say": "plain|ONE pump"
+   },
+   {
+    "fact": "tanks hold calm clear or blue water",
+    "when": "\\btanks?\\b",
+    "say": "water"
+   },
+   {
+    "fact": "no trains on this channel",
+    "when": "tunnel",
+    "say": "trains"
+   }
+  ]
+ }
+}
