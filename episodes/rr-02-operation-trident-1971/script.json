@@ -735,22 +735,28 @@
       "secs": 8,
       "brief": {
        "says": "a warship's crew sees one bright light coming low over the sea",
-       "view": "Static view from behind the warship",
-       "subject": "ONE long plain grey 1940s destroyer warship with two gun turrets in front, one funnel and thin masts, seen from behind, with ONE single small bright orange light low in the sky far ahead of it",
+       "view": "Static view from behind the warship, a little above its deck",
+       "subject": "ONE long plain grey 1940s destroyer warship with one funnel and thin masts, seen from behind, sailing away from us, and ONE single small bright orange light far ahead of it, low in the sky to the right of its masts",
        "condition": "Old but whole, clean, sailing steadily",
        "place": "On the open dark Arabian Sea with low even waves, empty horizon behind",
-       "motion": "The one orange light grows slowly larger in the same place above the horizon the whole time while the ship rolls gently",
+       "motion": "The one orange light grows slowly from a tiny point to a small round glow in the same place above the horizon the whole time, never reaching the ship, while the ship rolls gently",
        "light": "Clear moonlit night, clear silver light from the upper right",
        "keep_out": [
         "bridge over the water",
         "other boats",
         "people",
         "city lights",
-        "flags"
+        "flags",
+        "full moon in the picture",
+        "explosion"
        ],
-       "line_id": "06cbe09557"
+       "worst": "Light hides behind the masts, or looks like the moon",
+       "closed_by": "low in the sky to the right of its masts",
+       "risk": "easy",
+       "line_id": "06cbe09557",
+       "read_id": "972b0c8777"
       },
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static view from behind the warship. ONE long plain grey 1940s destroyer warship with two gun turrets in front, one funnel and thin masts, seen from behind, with ONE single small bright orange light low in the sky far ahead of it. Old but whole, clean, sailing steadily. On the open dark Arabian Sea with low even waves, empty horizon behind. The one orange light grows slowly larger in the same place above the horizon the whole time while the ship rolls gently. Clear moonlit night, clear silver light from the upper right. There is no bridge over the water, no other boats, no people, no city lights, no flags anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static view from behind the warship, a little above its deck. ONE long plain grey 1940s destroyer warship with one funnel and thin masts, seen from behind, sailing away from us, and ONE single small bright orange light far ahead of it, low in the sky to the right of its masts. Old but whole, clean, sailing steadily. On the open dark Arabian Sea with low even waves, empty horizon behind. The one orange light grows slowly from a tiny point to a small round glow in the same place above the horizon the whole time, never reaching the ship, while the ship rolls gently. Clear moonlit night, clear silver light from the upper right. There is no bridge over the water, no other boats, no people, no city lights, no flags, no full moon in the picture, no explosion anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
      }
     ]
    },
@@ -768,10 +774,10 @@
       "brief": {
        "says": "the ship fires its anti-aircraft guns at the light",
        "view": "Static side view from sea level",
-       "subject": "ONE long plain grey 1940s destroyer warship with two gun turrets in front, one funnel and thin masts, seen from the side, facing right, with ONE thin line of glowing tracer shots rising from its middle",
+       "subject": "ONE long plain grey 1940s destroyer warship with two gun turrets in front, one funnel and thin masts, seen from the side, facing right, with ONE thin dotted line of small glowing orange shots rising from a gun on its middle deck",
        "condition": "Old but whole, clean and steady",
        "place": "On the open dark Arabian Sea with low even waves, empty horizon behind",
-       "motion": "The one line of glowing shots keeps climbing up to the right into the empty sky the whole time while the ship stays in the same place in the frame",
+       "motion": "The glowing shots keep climbing up to the right in one narrow straight line and out of the top right corner the whole time, while the ship stays whole in the same place in the frame",
        "light": "Clear moonlit night, clear silver light from the upper right",
        "keep_out": [
         "bridge over the water",
@@ -780,11 +786,16 @@
         "city lights",
         "flags",
         "explosion",
-        "aircraft"
+        "aircraft",
+        "fireworks"
        ],
-       "line_id": "f28f09258a"
+       "worst": "Shots burst into fireworks or the ship itself explodes",
+       "closed_by": "in one narrow straight line",
+       "risk": "hard",
+       "line_id": "f28f09258a",
+       "read_id": "748e644e30"
       },
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static side view from sea level. ONE long plain grey 1940s destroyer warship with two gun turrets in front, one funnel and thin masts, seen from the side, facing right, with ONE thin line of glowing tracer shots rising from its middle. Old but whole, clean and steady. On the open dark Arabian Sea with low even waves, empty horizon behind. The one line of glowing shots keeps climbing up to the right into the empty sky the whole time while the ship stays in the same place in the frame. Clear moonlit night, clear silver light from the upper right. There is no bridge over the water, no other boats, no people, no city lights, no flags, no explosion, no aircraft anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static side view from sea level. ONE long plain grey 1940s destroyer warship with two gun turrets in front, one funnel and thin masts, seen from the side, facing right, with ONE thin dotted line of small glowing orange shots rising from a gun on its middle deck. Old but whole, clean and steady. On the open dark Arabian Sea with low even waves, empty horizon behind. The glowing shots keep climbing up to the right in one narrow straight line and out of the top right corner the whole time, while the ship stays whole in the same place in the frame. Clear moonlit night, clear silver light from the upper right. There is no bridge over the water, no other boats, no people, no city lights, no flags, no explosion, no aircraft, no fireworks anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
      }
     ]
    },
@@ -802,9 +813,9 @@
       "brief": {
        "says": "it is not an aircraft but a missile",
        "view": "Static level side view close to the sea",
-       "subject": "EXACTLY ONE plain grey missile shaped like a tiny jet with short straight wings and a round blunt nose, facing right, with ONE steady orange flame at its tail",
+       "subject": "EXACTLY ONE plain grey missile shaped like a thick smooth tube with a round blunt nose, two short stubby wings, three small tail fins and no cockpit, seen exactly from the side, facing right, with ONE short steady orange flame at its tail",
        "condition": "Clean, whole and undamaged",
-       "place": "Flying low above the dark sea, empty horizon behind",
+       "place": "Flying level low above the dark sea, about as high as a ship's mast, never touching it, empty horizon behind",
        "motion": "The missile stays level in the centre of the frame while the dark water below slides to the left the whole time",
        "light": "Clear moonlit night, clear silver light from the upper right",
        "keep_out": [
@@ -812,11 +823,17 @@
         "boats",
         "people",
         "second missile",
-        "cockpit"
+        "cockpit",
+        "windows",
+        "propeller"
        ],
-       "line_id": "157c4d3b31"
+       "worst": "Comes out as a fighter jet or a thin pointed rocket",
+       "closed_by": "two short stubby wings, three small tail fins",
+       "risk": "hard",
+       "line_id": "157c4d3b31",
+       "read_id": "8fdee66122"
       },
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level side view close to the sea. EXACTLY ONE plain grey missile shaped like a tiny jet with short straight wings and a round blunt nose, facing right, with ONE steady orange flame at its tail. Clean, whole and undamaged. Flying low above the dark sea, empty horizon behind. The missile stays level in the centre of the frame while the dark water below slides to the left the whole time. Clear moonlit night, clear silver light from the upper right. There is no bridge over the water, no boats, no people, no second missile, no cockpit anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level side view close to the sea. EXACTLY ONE plain grey missile shaped like a thick smooth tube with a round blunt nose, two short stubby wings, three small tail fins and no cockpit, seen exactly from the side, facing right, with ONE short steady orange flame at its tail. Clean, whole and undamaged. Flying level low above the dark sea, about as high as a ship's mast, never touching it, empty horizon behind. The missile stays level in the centre of the frame while the dark water below slides to the left the whole time. Clear moonlit night, clear silver light from the upper right. There is no bridge over the water, no boats, no people, no second missile, no cockpit, no windows, no propeller anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
      }
     ]
    },
@@ -837,7 +854,7 @@
        "subject": "ONE small plain grey missile boat, low and narrow, with four large rounded launch boxes on its deck, two on each side of a small cabin, tiny in the frame, seen from above and the side",
        "condition": "Clean, whole, moving steadily",
        "place": "On a huge empty dark sea, no land, moonlight on the water",
-       "motion": "The one boat moves from the left towards the centre at constant speed the whole time, leaving one thin white wake",
+       "motion": "The one boat moves from the left towards the centre at constant speed the whole time, still tiny at the last second, leaving one thin white wake straight behind it",
        "light": "Clear moonlit night, clear silver light from the upper right",
        "keep_out": [
         "bridge over the water",
@@ -846,9 +863,13 @@
         "city lights",
         "land"
        ],
-       "line_id": "2d28e0259c"
+       "worst": "Boat drawn large as a warship, so 'tiny' is lost",
+       "closed_by": "tiny in the frame",
+       "risk": "easy",
+       "line_id": "2d28e0259c",
+       "read_id": "32557df320"
       },
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static wide view from high above the sea. ONE small plain grey missile boat, low and narrow, with four large rounded launch boxes on its deck, two on each side of a small cabin, tiny in the frame, seen from above and the side. Clean, whole, moving steadily. On a huge empty dark sea, no land, moonlight on the water. The one boat moves from the left towards the centre at constant speed the whole time, leaving one thin white wake. Clear moonlit night, clear silver light from the upper right. There is no bridge over the water, no second boat, no people, no city lights, no land anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static wide view from high above the sea. ONE small plain grey missile boat, low and narrow, with four large rounded launch boxes on its deck, two on each side of a small cabin, tiny in the frame, seen from above and the side. Clean, whole, moving steadily. On a huge empty dark sea, no land, moonlight on the water. The one boat moves from the left towards the centre at constant speed the whole time, still tiny at the last second, leaving one thin white wake straight behind it. Clear moonlit night, clear silver light from the upper right. There is no bridge over the water, no second boat, no people, no city lights, no land anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
      }
     ]
    },
@@ -869,7 +890,7 @@
        "subject": "EXACTLY THREE small plain grey missile boats, each low and narrow with four large rounded launch boxes on its deck, seen from behind, side by side with wide equal gaps of water between them",
        "condition": "Clean, whole, moving steadily",
        "place": "On the open dark Arabian Sea with low even waves, empty horizon behind",
-       "motion": "All three boats move straight away from us at constant speed the whole time, each leaving one thin white wake",
+       "motion": "All three boats move straight away from us at the same constant speed the whole time, keeping their gaps, each leaving one thin white wake, all three still clearly in view at the last second",
        "light": "Clear moonlit night, clear silver light from the upper right",
        "keep_out": [
         "bridge over the water",
@@ -878,9 +899,13 @@
         "city lights",
         "land"
        ],
-       "line_id": "aaa710e4b6"
+       "worst": "Boats merge or sail out of view over the horizon",
+       "closed_by": "all three still clearly in view at the last second",
+       "risk": "easy",
+       "line_id": "aaa710e4b6",
+       "read_id": "be79b0a638"
       },
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static high view from behind. EXACTLY THREE small plain grey missile boats, each low and narrow with four large rounded launch boxes on its deck, seen from behind, side by side with wide equal gaps of water between them. Clean, whole, moving steadily. On the open dark Arabian Sea with low even waves, empty horizon behind. All three boats move straight away from us at constant speed the whole time, each leaving one thin white wake. Clear moonlit night, clear silver light from the upper right. There is no bridge over the water, no fourth boat, no people, no city lights, no land anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static high view from behind. EXACTLY THREE small plain grey missile boats, each low and narrow with four large rounded launch boxes on its deck, seen from behind, side by side with wide equal gaps of water between them. Clean, whole, moving steadily. On the open dark Arabian Sea with low even waves, empty horizon behind. All three boats move straight away from us at the same constant speed the whole time, keeping their gaps, each leaving one thin white wake, all three still clearly in view at the last second. Clear moonlit night, clear silver light from the upper right. There is no bridge over the water, no fourth boat, no people, no city lights, no land anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
      }
     ]
    },
@@ -900,7 +925,7 @@
        "view": "Very slow push-in from the dockside",
        "subject": "ONE small plain grey missile boat, low and narrow, with four large rounded launch boxes on its deck, two on each side of a small cabin, seen from the front left, tied at a dock",
        "condition": "New, clean, standing still",
-       "place": "At a plain stone dock in a calm Indian harbour, low hills far behind",
+       "place": "At a plain stone dock in a calm Indian harbour, its deck level with the top of the dock, held by TWO thick ropes, calm water along its hull, low green hills far behind",
        "motion": "The view glides slowly towards the boat, which stays still at the dock the whole time while small ripples move on the water",
        "light": "Clear winter daylight, sun from the left",
        "keep_out": [
@@ -910,9 +935,13 @@
         "flags",
         "cranes"
        ],
-       "line_id": "fb471a7bc5"
+       "worst": "Boat looks like a big frigate, or drifts from the dock",
+       "closed_by": "its deck level with the top of the dock",
+       "risk": "easy",
+       "line_id": "fb471a7bc5",
+       "read_id": "35ad311e10"
       },
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Very slow push-in from the dockside. ONE small plain grey missile boat, low and narrow, with four large rounded launch boxes on its deck, two on each side of a small cabin, seen from the front left, tied at a dock. New, clean, standing still. At a plain stone dock in a calm Indian harbour, low hills far behind. The view glides slowly towards the boat, which stays still at the dock the whole time while small ripples move on the water. Clear winter daylight, sun from the left. There is no bridge over the water, no second boat, no people, no flags, no cranes anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Very slow push-in from the dockside. ONE small plain grey missile boat, low and narrow, with four large rounded launch boxes on its deck, two on each side of a small cabin, seen from the front left, tied at a dock. New, clean, standing still. At a plain stone dock in a calm Indian harbour, its deck level with the top of the dock, held by TWO thick ropes, calm water along its hull, low green hills far behind. The view glides slowly towards the boat, which stays still at the dock the whole time while small ripples move on the water. Clear winter daylight, sun from the left. There is no bridge over the water, no second boat, no people, no flags, no cranes anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
      }
     ]
    },
@@ -930,21 +959,26 @@
       "brief": {
        "says": "the war begins with strikes on Indian airfields",
        "view": "Static wide view from the edge of the airfield",
-       "subject": "ONE long empty grey runway with TWO small round holes in its surface",
+       "subject": "ONE long empty grey runway running away from us, with EXACTLY TWO round shallow craters with rough broken edges in its near half, each as wide as a car is long",
        "condition": "Freshly broken in two places, the rest whole and dry",
        "place": "On a flat Indian plain at dusk, one low plain control tower far behind, dry grass on both sides",
        "motion": "Thin grey dust drifts slowly from the two holes to the right the whole time while the runway stays still",
-       "light": "Red dusk light from the right",
+       "light": "Clear dusk, red sky only along the horizon at the right",
        "keep_out": [
         "people",
         "aircraft",
         "flames",
         "vehicles",
-        "animals"
+        "animals",
+        "water in the holes"
        ],
-       "line_id": "4fd97f644e"
+       "worst": "Holes look like neat drains, or the runway is burning",
+       "closed_by": "shallow craters with rough broken edges",
+       "risk": "easy",
+       "line_id": "4fd97f644e",
+       "read_id": "84140173a7"
       },
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static wide view from the edge of the airfield. ONE long empty grey runway with TWO small round holes in its surface. Freshly broken in two places, the rest whole and dry. On a flat Indian plain at dusk, one low plain control tower far behind, dry grass on both sides. Thin grey dust drifts slowly from the two holes to the right the whole time while the runway stays still. Red dusk light from the right. There is no people, no aircraft, no flames, no vehicles, no animals anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static wide view from the edge of the airfield. ONE long empty grey runway running away from us, with EXACTLY TWO round shallow craters with rough broken edges in its near half, each as wide as a car is long. Freshly broken in two places, the rest whole and dry. On a flat Indian plain at dusk, one low plain control tower far behind, dry grass on both sides. Thin grey dust drifts slowly from the two holes to the right the whole time while the runway stays still. Clear dusk, red sky only along the horizon at the right. There is no people, no aircraft, no flames, no vehicles, no animals, no water in the holes anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
      }
     ]
    },
@@ -962,10 +996,10 @@
       "brief": {
        "says": "a tanker sails with the small boats",
        "view": "Static wide side view from sea level",
-       "subject": "ONE long plain grey tanker ship with a flat deck and a cabin at the back, facing right, and THREE small low grey boats with rounded launch boxes following behind it in one line with wide gaps",
+       "subject": "ONE long plain grey tanker ship with a flat deck and a cabin at the back, facing right, and EXACTLY THREE low grey boats with rounded launch boxes following behind it in one line with wide gaps, each boat much smaller than the tanker, all four whole inside the frame",
        "condition": "Clean, whole, moving steadily",
        "place": "On the open blue Arabian Sea with low even waves, empty horizon behind",
-       "motion": "All four vessels move slowly to the right in one line at constant speed the whole time, keeping equal distance",
+       "motion": "All four vessels move slowly to the right in one line at the same constant speed the whole time, keeping equal distance, all still whole in the frame at the last second",
        "light": "Clear winter daylight, sun from the left",
        "keep_out": [
         "bridge over the water",
@@ -974,9 +1008,13 @@
         "land",
         "flags"
        ],
-       "line_id": "7b6ee390ba"
+       "worst": "Boats come out as big as the tanker or bunch together",
+       "closed_by": "each boat much smaller than the tanker",
+       "risk": "hard",
+       "line_id": "7b6ee390ba",
+       "read_id": "33b5a5da19"
       },
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static wide side view from sea level. ONE long plain grey tanker ship with a flat deck and a cabin at the back, facing right, and THREE small low grey boats with rounded launch boxes following behind it in one line with wide gaps. Clean, whole, moving steadily. On the open blue Arabian Sea with low even waves, empty horizon behind. All four vessels move slowly to the right in one line at constant speed the whole time, keeping equal distance. Clear winter daylight, sun from the left. There is no bridge over the water, no fifth boat, no people, no land, no flags anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static wide side view from sea level. ONE long plain grey tanker ship with a flat deck and a cabin at the back, facing right, and EXACTLY THREE low grey boats with rounded launch boxes following behind it in one line with wide gaps, each boat much smaller than the tanker, all four whole inside the frame. Clean, whole, moving steadily. On the open blue Arabian Sea with low even waves, empty horizon behind. All four vessels move slowly to the right in one line at the same constant speed the whole time, keeping equal distance, all still whole in the frame at the last second. Clear winter daylight, sun from the left. There is no bridge over the water, no fifth boat, no people, no land, no flags anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
      }
     ]
    },
@@ -994,10 +1032,10 @@
       "brief": {
        "says": "two larger ships with better radar guide the boats",
        "view": "Static side view from sea level",
-       "subject": "TWO slim plain grey warships, each with one tall mast and one turning radar dish, one behind the other with wide open water between them, facing right",
+       "subject": "TWO slim plain grey warships, each with ONE tall mast and ONE wide flat radar aerial on top of it, one behind the other with wide open water between them, both facing right, whole inside the frame",
        "condition": "Clean, whole, moving steadily",
        "place": "On the open blue Arabian Sea with low even waves, empty horizon behind",
-       "motion": "Both ships move slowly to the right at constant speed the whole time while their radar dishes keep turning",
+       "motion": "Both ships move slowly to the right at the same constant speed the whole time, still whole in the frame at the last second, while each radar aerial turns slowly in ONE direction only",
        "light": "Clear winter daylight, sun from the left",
        "keep_out": [
         "bridge over the water",
@@ -1007,9 +1045,13 @@
         "land",
         "flags"
        ],
-       "line_id": "6cfb2ba432"
+       "worst": "Radar becomes a satellite dish or flickers between shapes",
+       "closed_by": "ONE wide flat radar aerial on top of it",
+       "risk": "hard",
+       "line_id": "6cfb2ba432",
+       "read_id": "c5a1ffad29"
       },
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static side view from sea level. TWO slim plain grey warships, each with one tall mast and one turning radar dish, one behind the other with wide open water between them, facing right. Clean, whole, moving steadily. On the open blue Arabian Sea with low even waves, empty horizon behind. Both ships move slowly to the right at constant speed the whole time while their radar dishes keep turning. Clear winter daylight, sun from the left. There is no bridge over the water, no third ship, no other boats, no people, no land, no flags anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static side view from sea level. TWO slim plain grey warships, each with ONE tall mast and ONE wide flat radar aerial on top of it, one behind the other with wide open water between them, both facing right, whole inside the frame. Clean, whole, moving steadily. On the open blue Arabian Sea with low even waves, empty horizon behind. Both ships move slowly to the right at the same constant speed the whole time, still whole in the frame at the last second, while each radar aerial turns slowly in ONE direction only. Clear winter daylight, sun from the left. There is no bridge over the water, no third ship, no other boats, no people, no land, no flags anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
      }
     ]
    },
@@ -1026,22 +1068,27 @@
       "secs": 8,
       "brief": {
        "says": "a single patrol aircraft could spoil everything by day",
-       "view": "Static view from sea level looking up",
-       "subject": "ONE plain grey twin-engine aircraft with straight wings, small in the frame, seen from below",
+       "view": "Static wide view from sea level, a low strip of sea along the bottom of the frame",
+       "subject": "ONE plain grey 1960s patrol aircraft with straight wings and ONE propeller engine on each wing, small in the frame, seen from the side and slightly below, facing right",
        "condition": "Clean, whole and undamaged",
        "place": "High in a wide empty blue sky above a calm sea horizon",
-       "motion": "The one aircraft crosses the sky from the left edge to the right edge at constant speed the whole time, the sea stays calm",
+       "motion": "The one aircraft flies level from the left third of the frame to the right third at constant speed the whole time, still in view at the last second, while the sea stays calm",
        "light": "Clear winter daylight, sun from the left",
        "keep_out": [
         "bridge over the water",
         "boats",
         "people",
         "second aircraft",
-        "smoke"
+        "smoke",
+        "passenger jet"
        ],
-       "line_id": "d7636798c4"
+       "worst": "A modern airliner or fighter jet, gone before the end",
+       "closed_by": "ONE propeller engine on each wing",
+       "risk": "easy",
+       "line_id": "d7636798c4",
+       "read_id": "3c0c0350a9"
       },
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static view from sea level looking up. ONE plain grey twin-engine aircraft with straight wings, small in the frame, seen from below. Clean, whole and undamaged. High in a wide empty blue sky above a calm sea horizon. The one aircraft crosses the sky from the left edge to the right edge at constant speed the whole time, the sea stays calm. Clear winter daylight, sun from the left. There is no bridge over the water, no boats, no people, no second aircraft, no smoke anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static wide view from sea level, a low strip of sea along the bottom of the frame. ONE plain grey 1960s patrol aircraft with straight wings and ONE propeller engine on each wing, small in the frame, seen from the side and slightly below, facing right. Clean, whole and undamaged. High in a wide empty blue sky above a calm sea horizon. The one aircraft flies level from the left third of the frame to the right third at constant speed the whole time, still in view at the last second, while the sea stays calm. Clear winter daylight, sun from the left. There is no bridge over the water, no boats, no people, no second aircraft, no smoke, no passenger jet anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
      }
     ]
    },
@@ -1063,7 +1110,7 @@
        "condition": "Calm, clear, empty and still",
        "place": "Open calm sea with small even waves, a wide clean sky above",
        "motion": "The sun sinks slowly straight down until only a thin orange edge remains in the last second, the sea stays calm",
-       "light": "Warm sunset light straight ahead",
+       "light": "Clear sunset straight ahead, orange only around the sun, deep blue sky above",
        "keep_out": [
         "bridge over the water",
         "boats",
@@ -1071,9 +1118,13 @@
         "birds",
         "land"
        ],
-       "line_id": "9e6d8a0002"
+       "worst": "Sun rises instead of setting, or orange floods everything",
+       "closed_by": "sinks slowly straight down",
+       "risk": "easy",
+       "line_id": "9e6d8a0002",
+       "read_id": "a399613b49"
       },
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static wide view from sea level. ONE large orange sun half below a perfectly flat sea horizon. Calm, clear, empty and still. Open calm sea with small even waves, a wide clean sky above. The sun sinks slowly straight down until only a thin orange edge remains in the last second, the sea stays calm. Warm sunset light straight ahead. There is no bridge over the water, no boats, no people, no birds, no land anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static wide view from sea level. ONE large orange sun half below a perfectly flat sea horizon. Calm, clear, empty and still. Open calm sea with small even waves, a wide clean sky above. The sun sinks slowly straight down until only a thin orange edge remains in the last second, the sea stays calm. Clear sunset straight ahead, orange only around the sun, deep blue sky above. There is no bridge over the water, no boats, no people, no birds, no land anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
      }
     ]
    },
@@ -1094,7 +1145,7 @@
        "subject": "ONE small plain grey missile boat, low and narrow, with four large rounded launch boxes on its deck, two on each side of a small cabin, seen from directly behind",
        "condition": "Clean, whole and undamaged",
        "place": "On the open dark Arabian Sea with low even waves, empty horizon behind",
-       "motion": "White foam grows behind the boat as it moves slowly straight away from us the whole time",
+       "motion": "The boat moves slowly straight away from us the whole time, the white foam at its stern growing wider, the whole boat still clearly in view above the foam at the last second",
        "light": "Clear moonlit night, clear silver light from the upper right",
        "keep_out": [
         "bridge over the water",
@@ -1103,9 +1154,13 @@
         "city lights",
         "smoke clouds"
        ],
-       "line_id": "905b8c86e6"
+       "worst": "Boat stays motionless, or its foam hides it",
+       "closed_by": "the whole boat still clearly in view above the foam",
+       "risk": "easy",
+       "line_id": "905b8c86e6",
+       "read_id": "a52d5a5c5b"
       },
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static low view from the water behind the boat. ONE small plain grey missile boat, low and narrow, with four large rounded launch boxes on its deck, two on each side of a small cabin, seen from directly behind. Clean, whole and undamaged. On the open dark Arabian Sea with low even waves, empty horizon behind. White foam grows behind the boat as it moves slowly straight away from us the whole time. Clear moonlit night, clear silver light from the upper right. There is no bridge over the water, no second boat, no people, no city lights, no smoke clouds anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static low view from the water behind the boat. ONE small plain grey missile boat, low and narrow, with four large rounded launch boxes on its deck, two on each side of a small cabin, seen from directly behind. Clean, whole and undamaged. On the open dark Arabian Sea with low even waves, empty horizon behind. The boat moves slowly straight away from us the whole time, the white foam at its stern growing wider, the whole boat still clearly in view above the foam at the last second. Clear moonlit night, clear silver light from the upper right. There is no bridge over the water, no second boat, no people, no city lights, no smoke clouds anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
      }
     ]
    },
@@ -1122,22 +1177,27 @@
       "secs": 8,
       "brief": {
        "says": "an operator sees contacts on the radar",
-       "view": "Static view from behind the operator",
-       "subject": "ONE Indian navy operator in a plain blue uniform seen from behind, sitting in front of ONE round green radar screen",
+       "view": "Static view from behind the operator, over his right shoulder",
+       "subject": "ONE Indian navy operator in a plain blue uniform seen from behind at the left, sitting in front of ONE large round dark green radar screen, the whole screen in view beside his head, with EXACTLY THREE small bright green dots near its upper edge",
        "condition": "Old but whole, clean equipment",
        "place": "In a small dark ship's cabin with plain grey steel walls",
-       "motion": "A thin green line keeps turning around the round screen at constant speed the whole time while the man stays seated and still",
+       "motion": "ONE thin green line keeps turning around the centre of the screen in ONE direction at constant speed the whole time while the three dots stay in their places and the man stays seated and still",
        "light": "Dim green glow from the screen",
        "keep_out": [
         "second person",
         "letters",
         "numbers",
         "windows",
-        "flags"
+        "flags",
+        "fourth dot"
        ],
-       "line_id": "c2e43e1789"
+       "worst": "Screen empty: no contacts to see, or his head hides it",
+       "closed_by": "EXACTLY THREE small bright green dots",
+       "risk": "hard",
+       "line_id": "c2e43e1789",
+       "read_id": "3a1a24278a"
       },
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static view from behind the operator. ONE Indian navy operator in a plain blue uniform seen from behind, sitting in front of ONE round green radar screen. Old but whole, clean equipment. In a small dark ship's cabin with plain grey steel walls. A thin green line keeps turning around the round screen at constant speed the whole time while the man stays seated and still. Dim green glow from the screen. There is no second person, no letters, no numbers, no windows, no flags anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static view from behind the operator, over his right shoulder. ONE Indian navy operator in a plain blue uniform seen from behind at the left, sitting in front of ONE large round dark green radar screen, the whole screen in view beside his head, with EXACTLY THREE small bright green dots near its upper edge. Old but whole, clean equipment. In a small dark ship's cabin with plain grey steel walls. ONE thin green line keeps turning around the centre of the screen in ONE direction at constant speed the whole time while the three dots stay in their places and the man stays seated and still. Dim green glow from the screen. There is no second person, no letters, no numbers, no windows, no flags, no fourth dot anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
      }
     ]
    },
@@ -1154,22 +1214,29 @@
       "secs": 8,
       "brief": {
        "says": "an Indian submarine watches from a distance",
-       "view": "Static side view just under the surface",
-       "subject": "ONE long smooth plain black submarine with a tall narrow tower and ONE thin mast reaching up to the surface, seen from the side, facing right",
+       "view": "Static level side view from under the water",
+       "subject": "ONE long smooth plain black submarine with a tall narrow tower, its whole hull and tower under the water, and ONE thin mast reaching up from the tower to the surface, seen from the side, facing right",
        "condition": "Clean, whole, hanging level in the water",
-       "place": "In deep dark blue sea water, the bright rippling surface just above, empty water all around",
-       "motion": "The submarine glides very slowly to the right at constant speed the whole time while faint moonlight moves on the surface",
+       "place": "In dark blue sea water that fills the picture to every edge, the rippling water surface seen from below along the very top, empty water below and all around",
+       "motion": "The submarine glides very slowly to the right at constant speed the whole time, level, still whole in the frame at the last second",
        "light": "Dim blue moonlight from above",
        "keep_out": [
         "bridge over the water",
         "boats",
         "people",
         "fish",
-        "second submarine"
+        "second submarine",
+        "sea floor",
+        "waves",
+        "sky"
        ],
-       "line_id": "5427b73195"
+       "worst": "Submarine rides on the surface or lies on the seabed",
+       "closed_by": "its whole hull and tower under the water",
+       "risk": "hard",
+       "line_id": "5427b73195",
+       "read_id": "6057add2e2"
       },
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static side view just under the surface. ONE long smooth plain black submarine with a tall narrow tower and ONE thin mast reaching up to the surface, seen from the side, facing right. Clean, whole, hanging level in the water. In deep dark blue sea water, the bright rippling surface just above, empty water all around. The submarine glides very slowly to the right at constant speed the whole time while faint moonlight moves on the surface. Dim blue moonlight from above. There is no bridge over the water, no boats, no people, no fish, no second submarine anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level side view from under the water. ONE long smooth plain black submarine with a tall narrow tower, its whole hull and tower under the water, and ONE thin mast reaching up from the tower to the surface, seen from the side, facing right. Clean, whole, hanging level in the water. In dark blue sea water that fills the picture to every edge, the rippling water surface seen from below along the very top, empty water below and all around. The submarine glides very slowly to the right at constant speed the whole time, level, still whole in the frame at the last second. Dim blue moonlight from above. There is no bridge over the water, no boats, no people, no fish, no second submarine, no sea floor, no waves, no sky anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
      }
     ]
    },
@@ -1187,10 +1254,10 @@
       "brief": {
        "says": "whatever moves here at night is a warship",
        "view": "Static high view from far above the sea",
-       "subject": "ONE long plain grey 1940s destroyer warship with two gun turrets in front, one funnel and thin masts, small in the frame, seen from above and the side",
+       "subject": "ONE long plain grey 1940s destroyer warship with two gun turrets in front, one funnel and thin masts, its front pointing left, small in the frame, seen from above and the side",
        "condition": "Old but whole, moving steadily",
        "place": "On a huge empty moonlit sea, no land",
-       "motion": "The one ship moves slowly from the right towards the centre at constant speed the whole time, leaving one long pale wake",
+       "motion": "The one ship moves slowly forward from the right towards the centre at constant speed the whole time, leaving one long pale wake straight behind it",
        "light": "Clear moonlit night, clear silver light from the upper right",
        "keep_out": [
         "bridge over the water",
@@ -1199,9 +1266,13 @@
         "city lights",
         "land"
        ],
-       "line_id": "97a7bb83e2"
+       "worst": "Ship points one way and travels backwards",
+       "closed_by": "its front pointing left",
+       "risk": "easy",
+       "line_id": "97a7bb83e2",
+       "read_id": "05a388d908"
       },
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static high view from far above the sea. ONE long plain grey 1940s destroyer warship with two gun turrets in front, one funnel and thin masts, small in the frame, seen from above and the side. Old but whole, moving steadily. On a huge empty moonlit sea, no land. The one ship moves slowly from the right towards the centre at constant speed the whole time, leaving one long pale wake. Clear moonlit night, clear silver light from the upper right. There is no bridge over the water, no second ship, no people, no city lights, no land anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static high view from far above the sea. ONE long plain grey 1940s destroyer warship with two gun turrets in front, one funnel and thin masts, its front pointing left, small in the frame, seen from above and the side. Old but whole, moving steadily. On a huge empty moonlit sea, no land. The one ship moves slowly forward from the right towards the centre at constant speed the whole time, leaving one long pale wake straight behind it. Clear moonlit night, clear silver light from the upper right. There is no bridge over the water, no second ship, no people, no city lights, no land anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
      }
     ]
    },
@@ -1222,7 +1293,7 @@
        "subject": "ONE small plain grey missile boat, low and narrow, with four large rounded launch boxes on its deck, two on each side of a small cabin, seen from above",
        "condition": "Clean, whole, moving fast",
        "place": "On an empty moonlit sea, no land",
-       "motion": "The boat curves smoothly from the bottom of the frame towards the upper left at constant speed the whole time, drawing one curved white wake",
+       "motion": "The boat moves from the bottom centre of the frame towards the upper left in ONE wide gentle curve at constant speed the whole time, front always leading, never circling back, still in view at the last second, ONE curved white wake behind it",
        "light": "Clear moonlit night, clear silver light from the upper right",
        "keep_out": [
         "bridge over the water",
@@ -1231,9 +1302,13 @@
         "city lights",
         "land"
        ],
-       "line_id": "d0873fe87e"
+       "worst": "Boat loops in a circle or slides sideways",
+       "closed_by": "never circling back",
+       "risk": "easy",
+       "line_id": "d0873fe87e",
+       "read_id": "18edd34c55"
       },
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static high view from above. ONE small plain grey missile boat, low and narrow, with four large rounded launch boxes on its deck, two on each side of a small cabin, seen from above. Clean, whole, moving fast. On an empty moonlit sea, no land. The boat curves smoothly from the bottom of the frame towards the upper left at constant speed the whole time, drawing one curved white wake. Clear moonlit night, clear silver light from the upper right. There is no bridge over the water, no second boat, no people, no city lights, no land anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static high view from above. ONE small plain grey missile boat, low and narrow, with four large rounded launch boxes on its deck, two on each side of a small cabin, seen from above. Clean, whole, moving fast. On an empty moonlit sea, no land. The boat moves from the bottom centre of the frame towards the upper left in ONE wide gentle curve at constant speed the whole time, front always leading, never circling back, still in view at the last second, ONE curved white wake behind it. Clear moonlit night, clear silver light from the upper right. There is no bridge over the water, no second boat, no people, no city lights, no land anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
      }
     ]
    },
@@ -1254,7 +1329,7 @@
        "subject": "ONE long plain grey 1940s destroyer warship with two gun turrets in front, one funnel and thin masts, seen exactly from the side, facing left",
        "condition": "Old but whole, clean and steady",
        "place": "On the open dark Arabian Sea with low even waves, empty horizon behind",
-       "motion": "The ship moves slowly to the left at constant speed the whole time, small waves breaking along its front",
+       "motion": "The ship moves slowly to the left at constant speed the whole time, still whole in the frame at the last second, small waves breaking along its front",
        "light": "Clear moonlit night, clear silver light from the upper right",
        "keep_out": [
         "bridge over the water",
@@ -1262,11 +1337,16 @@
         "people",
         "city lights",
         "flags",
-        "second ship"
+        "second ship",
+        "modern warship"
        ],
-       "line_id": "040d6bae0a"
+       "worst": "Modern warship shape, or it sails out of frame",
+       "closed_by": "1940s destroyer warship with two gun turrets in front",
+       "risk": "easy",
+       "line_id": "040d6bae0a",
+       "read_id": "09c26ca6f2"
       },
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static side view from sea level. ONE long plain grey 1940s destroyer warship with two gun turrets in front, one funnel and thin masts, seen exactly from the side, facing left. Old but whole, clean and steady. On the open dark Arabian Sea with low even waves, empty horizon behind. The ship moves slowly to the left at constant speed the whole time, small waves breaking along its front. Clear moonlit night, clear silver light from the upper right. There is no bridge over the water, no other boats, no people, no city lights, no flags, no second ship anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static side view from sea level. ONE long plain grey 1940s destroyer warship with two gun turrets in front, one funnel and thin masts, seen exactly from the side, facing left. Old but whole, clean and steady. On the open dark Arabian Sea with low even waves, empty horizon behind. The ship moves slowly to the left at constant speed the whole time, still whole in the frame at the last second, small waves breaking along its front. Clear moonlit night, clear silver light from the upper right. There is no bridge over the water, no other boats, no people, no city lights, no flags, no second ship, no modern warship anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
      }
     ]
    },
@@ -1284,10 +1364,10 @@
       "brief": {
        "says": "the missile leaves the boat in a burst of light",
        "view": "Static side view from sea level",
-       "subject": "ONE small plain grey missile boat, low and narrow, with four large rounded launch boxes on its deck, two on each side of a small cabin, facing right, with ONE plain grey missile with short wings just leaving its front launch box on a bright orange flame",
+       "subject": "ONE small plain grey missile boat, low and narrow, with four large rounded launch boxes on its deck, two on each side of a small cabin, seen from the side, facing right, and ONE plain grey missile with a round blunt nose and two short stubby wings in the air ahead of it, already one boat length clear of its front launch box, ONE bright orange flame at its tail",
        "condition": "Clean, whole and undamaged",
        "place": "On the open dark Arabian Sea with low even waves, empty horizon behind",
-       "motion": "The missile climbs slowly up to the right on its one flame until it leaves the frame, while the boat stays in place, lit orange",
+       "motion": "The missile climbs steadily up to the right in one straight line the whole time and is near the top right corner at the last second, while the boat stays in place, lit orange",
        "light": "Moonlit night with the strong orange glow of the flame",
        "keep_out": [
         "bridge over the water",
@@ -1296,9 +1376,13 @@
         "second missile",
         "explosion"
        ],
-       "line_id": "2038f72636"
+       "worst": "Launch box explodes, or the missile melts out of it",
+       "closed_by": "already one boat length clear of its front launch box",
+       "risk": "hard",
+       "line_id": "2038f72636",
+       "read_id": "a4c668b435"
       },
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static side view from sea level. ONE small plain grey missile boat, low and narrow, with four large rounded launch boxes on its deck, two on each side of a small cabin, facing right, with ONE plain grey missile with short wings just leaving its front launch box on a bright orange flame. Clean, whole and undamaged. On the open dark Arabian Sea with low even waves, empty horizon behind. The missile climbs slowly up to the right on its one flame until it leaves the frame, while the boat stays in place, lit orange. Moonlit night with the strong orange glow of the flame. There is no bridge over the water, no second boat, no people, no second missile, no explosion anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static side view from sea level. ONE small plain grey missile boat, low and narrow, with four large rounded launch boxes on its deck, two on each side of a small cabin, seen from the side, facing right, and ONE plain grey missile with a round blunt nose and two short stubby wings in the air ahead of it, already one boat length clear of its front launch box, ONE bright orange flame at its tail. Clean, whole and undamaged. On the open dark Arabian Sea with low even waves, empty horizon behind. The missile climbs steadily up to the right in one straight line the whole time and is near the top right corner at the last second, while the boat stays in place, lit orange. Moonlit night with the strong orange glow of the flame. There is no bridge over the water, no second boat, no people, no second missile, no explosion anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
      }
     ]
    },
@@ -1317,9 +1401,9 @@
        "says": "the ship is hit, stops and fills with smoke",
        "view": "Static side view from far away",
        "subject": "ONE long plain grey 1940s destroyer warship with two gun turrets in front, one funnel and thin masts, seen from the side, facing left, with ONE thick column of dark smoke rising from its middle",
-       "condition": "Broken in the middle, old, standing still",
+       "condition": "Old, hull whole from end to end and floating level, all its lamps dark, standing still",
        "place": "On the open dark Arabian Sea with low even waves, empty horizon behind",
-       "motion": "The one smoke column rises slowly and leans to the right the whole time while the ship stays still on the water",
+       "motion": "The one smoke column rises slowly and leans to the right the whole time while the ship stays level and still on the water",
        "light": "Clear moonlit night, clear silver light from the upper right",
        "keep_out": [
         "bridge over the water",
@@ -1328,11 +1412,17 @@
         "city lights",
         "flags",
         "second explosion",
-        "second ship"
+        "second ship",
+        "sinking ship",
+        "fireball"
        ],
-       "line_id": "a361c78ba2"
+       "worst": "Ship snaps in two and sinks in a fireball",
+       "closed_by": "hull whole from end to end and floating level",
+       "risk": "easy",
+       "line_id": "a361c78ba2",
+       "read_id": "0167aeef79"
       },
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static side view from far away. ONE long plain grey 1940s destroyer warship with two gun turrets in front, one funnel and thin masts, seen from the side, facing left, with ONE thick column of dark smoke rising from its middle. Broken in the middle, old, standing still. On the open dark Arabian Sea with low even waves, empty horizon behind. The one smoke column rises slowly and leans to the right the whole time while the ship stays still on the water. Clear moonlit night, clear silver light from the upper right. There is no bridge over the water, no other boats, no people, no city lights, no flags, no second explosion, no second ship anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static side view from far away. ONE long plain grey 1940s destroyer warship with two gun turrets in front, one funnel and thin masts, seen from the side, facing left, with ONE thick column of dark smoke rising from its middle. Old, hull whole from end to end and floating level, all its lamps dark, standing still. On the open dark Arabian Sea with low even waves, empty horizon behind. The one smoke column rises slowly and leans to the right the whole time while the ship stays level and still on the water. Clear moonlit night, clear silver light from the upper right. There is no bridge over the water, no other boats, no people, no city lights, no flags, no second explosion, no second ship, no sinking ship, no fireball anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
      }
     ]
    },
@@ -1353,7 +1443,7 @@
        "subject": "EXACTLY TWO thin white searchlight beams rising from a low dark coastline into the sky",
        "condition": "Clean, steady and whole",
        "place": "A dark harbour shore with low plain buildings, black calm sea in front",
-       "motion": "The two beams sweep slowly across the empty sky the whole time without crossing each other, the shore stays still",
+       "motion": "Both beams lean slowly together from the left to the right across the empty sky the whole time, their feet fixed on the shore, always far apart, while the shore stays still",
        "light": "Dark night, only the two white beams",
        "keep_out": [
         "bridge over the water",
@@ -1362,9 +1452,13 @@
         "aircraft",
         "third beam"
        ],
-       "line_id": "00a586c0ab"
+       "worst": "Beams cross, multiply, or light up an aircraft",
+       "closed_by": "always far apart",
+       "risk": "easy",
+       "line_id": "00a586c0ab",
+       "read_id": "0dcf1b3b9d"
       },
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static wide view from the sea. EXACTLY TWO thin white searchlight beams rising from a low dark coastline into the sky. Clean, steady and whole. A dark harbour shore with low plain buildings, black calm sea in front. The two beams sweep slowly across the empty sky the whole time without crossing each other, the shore stays still. Dark night, only the two white beams. There is no bridge over the water, no boats, no people, no aircraft, no third beam anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static wide view from the sea. EXACTLY TWO thin white searchlight beams rising from a low dark coastline into the sky. Clean, steady and whole. A dark harbour shore with low plain buildings, black calm sea in front. Both beams lean slowly together from the left to the right across the empty sky the whole time, their feet fixed on the shore, always far apart, while the shore stays still. Dark night, only the two white beams. There is no bridge over the water, no boats, no people, no aircraft, no third beam anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
      }
     ]
    },
@@ -1382,10 +1476,10 @@
       "brief": {
        "says": "the contact vanishes from the radar",
        "view": "Static close view of the screen",
-       "subject": "ONE round dark green radar screen with ONE single bright dot in its centre",
+       "subject": "ONE round dark green radar screen, whole inside the frame, with ONE single bright green dot halfway between its centre and its upper edge",
        "condition": "Old but whole, clean glass",
        "place": "Set in a plain grey steel panel in a dark cabin",
-       "motion": "The one bright dot fades slowly until it is gone by the last second, while a thin green line keeps turning",
+       "motion": "The one bright dot stays in its place and fades slowly until it is gone by the last second, never coming back, while ONE thin green line keeps turning around the centre in ONE direction",
        "light": "Dim green glow from the screen",
        "keep_out": [
         "people",
@@ -1394,9 +1488,13 @@
         "second dot",
         "hands"
        ],
-       "line_id": "d1c2d1352c"
+       "worst": "Dot jumps, comes back, or new dots appear",
+       "closed_by": "never coming back",
+       "risk": "easy",
+       "line_id": "d1c2d1352c",
+       "read_id": "037618d940"
       },
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static close view of the screen. ONE round dark green radar screen with ONE single bright dot in its centre. Old but whole, clean glass. Set in a plain grey steel panel in a dark cabin. The one bright dot fades slowly until it is gone by the last second, while a thin green line keeps turning. Dim green glow from the screen. There is no people, no letters, no numbers, no second dot, no hands anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static close view of the screen. ONE round dark green radar screen, whole inside the frame, with ONE single bright green dot halfway between its centre and its upper edge. Old but whole, clean glass. Set in a plain grey steel panel in a dark cabin. The one bright dot stays in its place and fades slowly until it is gone by the last second, never coming back, while ONE thin green line keeps turning around the centre in ONE direction. Dim green glow from the screen. There is no people, no letters, no numbers, no second dot, no hands anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
      }
     ]
    },
@@ -1414,10 +1512,10 @@
       "brief": {
        "says": "a cargo ship said to carry ammunition",
        "view": "Static side view from sea level",
-       "subject": "ONE long plain dark cargo ship with a cabin at the back and two loading masts, seen from the side, facing right",
+       "subject": "ONE long plain dark 1960s cargo ship with a cabin at the back and TWO loading masts, its deck flat with closed hatches and nothing stacked on it, seen from the side, facing right",
        "condition": "Old but whole, slightly rusty",
        "place": "On the open dark Arabian Sea with low even waves, empty horizon behind",
-       "motion": "The ship moves slowly to the right at constant speed the whole time, sitting low in the water",
+       "motion": "The ship moves slowly to the right at constant speed the whole time, sitting low in the water, still whole in the frame at the last second",
        "light": "Clear moonlit night, clear silver light from the upper right",
        "keep_out": [
         "bridge over the water",
@@ -1425,11 +1523,16 @@
         "people",
         "city lights",
         "flags",
-        "second ship"
+        "second ship",
+        "containers"
        ],
-       "line_id": "4aa9b48ee9"
+       "worst": "A modern container ship with coloured boxes",
+       "closed_by": "its deck flat with closed hatches and nothing stacked on it",
+       "risk": "easy",
+       "line_id": "4aa9b48ee9",
+       "read_id": "0f7d0b95b2"
       },
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static side view from sea level. ONE long plain dark cargo ship with a cabin at the back and two loading masts, seen from the side, facing right. Old but whole, slightly rusty. On the open dark Arabian Sea with low even waves, empty horizon behind. The ship moves slowly to the right at constant speed the whole time, sitting low in the water. Clear moonlit night, clear silver light from the upper right. There is no bridge over the water, no other boats, no people, no city lights, no flags, no second ship anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static side view from sea level. ONE long plain dark 1960s cargo ship with a cabin at the back and TWO loading masts, its deck flat with closed hatches and nothing stacked on it, seen from the side, facing right. Old but whole, slightly rusty. On the open dark Arabian Sea with low even waves, empty horizon behind. The ship moves slowly to the right at constant speed the whole time, sitting low in the water, still whole in the frame at the last second. Clear moonlit night, clear silver light from the upper right. There is no bridge over the water, no other boats, no people, no city lights, no flags, no second ship, no containers anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
      }
     ]
    },
@@ -1446,22 +1549,28 @@
       "secs": 8,
       "brief": {
        "says": "a huge blast lights the horizon",
-       "view": "Static wide view from a distant boat's height",
-       "subject": "ONE huge orange glow spreading behind the sea horizon",
-       "condition": "Bright, clear and steady, the sea in front calm and whole",
-       "place": "Empty dark sea in front, low clouds above lit orange",
-       "motion": "The one glow grows slowly wider along the horizon until the last second, the sea stays calm",
+       "view": "Static wide level view from just above the sea",
+       "subject": "ONE huge fiery orange blast glow behind the sea horizon with ONE thick dark smoke cloud lit orange from below rising out of its middle",
+       "condition": "Fierce, bright and uneven, already burning in the first frame, the sea in front calm and whole",
+       "place": "Far away beyond an empty dark sea, black night sky above and at both edges",
+       "motion": "The one dark cloud rises slowly and the glow under it grows wider along the horizon until the last second, while the sea stays calm",
        "light": "Night, strong orange light from behind the horizon",
        "keep_out": [
         "bridge over the water",
         "boats",
         "people",
         "second glow",
-        "city"
+        "city",
+        "sun",
+        "sunrise"
        ],
-       "line_id": "947554a534"
+       "worst": "Looks like a peaceful sunrise, not a blast",
+       "closed_by": "ONE thick dark smoke cloud lit orange from below",
+       "risk": "hard",
+       "line_id": "947554a534",
+       "read_id": "e6a033149c"
       },
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static wide view from a distant boat's height. ONE huge orange glow spreading behind the sea horizon. Bright, clear and steady, the sea in front calm and whole. Empty dark sea in front, low clouds above lit orange. The one glow grows slowly wider along the horizon until the last second, the sea stays calm. Night, strong orange light from behind the horizon. There is no bridge over the water, no boats, no people, no second glow, no city anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static wide level view from just above the sea. ONE huge fiery orange blast glow behind the sea horizon with ONE thick dark smoke cloud lit orange from below rising out of its middle. Fierce, bright and uneven, already burning in the first frame, the sea in front calm and whole. Far away beyond an empty dark sea, black night sky above and at both edges. The one dark cloud rises slowly and the glow under it grows wider along the horizon until the last second, while the sea stays calm. Night, strong orange light from behind the horizon. There is no bridge over the water, no boats, no people, no second glow, no city, no sun, no sunrise anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
      }
     ]
    },
@@ -1479,10 +1588,10 @@
       "brief": {
        "says": "the third boat fires at the third ship",
        "view": "Static view from behind the boat",
-       "subject": "ONE small plain grey missile boat, low and narrow, with four large rounded launch boxes on its deck, two on each side of a small cabin, seen from behind, with ONE small bright orange flame flying low over the sea far ahead of it",
+       "subject": "ONE small plain grey missile boat, low and narrow, with four large rounded launch boxes on its deck, two on each side of a small cabin, seen from behind, with ONE small bright orange flame low over the sea far ahead of the boat, to the right of its cabin",
        "condition": "Clean, whole, moving steadily",
        "place": "On the open dark Arabian Sea with low even waves, empty horizon behind",
-       "motion": "The far orange flame shrinks slowly towards the horizon the whole time while the boat keeps moving straight ahead",
+       "motion": "The far orange flame shrinks slowly to a tiny point above the horizon, always moving away and never turning, the whole time while the boat keeps moving straight ahead",
        "light": "Clear moonlit night, clear silver light from the upper right",
        "keep_out": [
         "bridge over the water",
@@ -1491,9 +1600,13 @@
         "second flame",
         "land"
        ],
-       "line_id": "53b1cd7641"
+       "worst": "Flame looks like the boat's own engine or turns back",
+       "closed_by": "far ahead of the boat, to the right of its cabin",
+       "risk": "easy",
+       "line_id": "53b1cd7641",
+       "read_id": "a30ce08ef2"
       },
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static view from behind the boat. ONE small plain grey missile boat, low and narrow, with four large rounded launch boxes on its deck, two on each side of a small cabin, seen from behind, with ONE small bright orange flame flying low over the sea far ahead of it. Clean, whole, moving steadily. On the open dark Arabian Sea with low even waves, empty horizon behind. The far orange flame shrinks slowly towards the horizon the whole time while the boat keeps moving straight ahead. Clear moonlit night, clear silver light from the upper right. There is no bridge over the water, no second boat, no people, no second flame, no land anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static view from behind the boat. ONE small plain grey missile boat, low and narrow, with four large rounded launch boxes on its deck, two on each side of a small cabin, seen from behind, with ONE small bright orange flame low over the sea far ahead of the boat, to the right of its cabin. Clean, whole, moving steadily. On the open dark Arabian Sea with low even waves, empty horizon behind. The far orange flame shrinks slowly to a tiny point above the horizon, always moving away and never turning, the whole time while the boat keeps moving straight ahead. Clear moonlit night, clear silver light from the upper right. There is no bridge over the water, no second boat, no people, no second flame, no land anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
      }
     ]
    },
@@ -1514,7 +1627,7 @@
        "subject": "EXACTLY THREE small plain grey missile boats, each low and narrow with four large rounded launch boxes on its deck, seen from the front, side by side with wide equal gaps between them",
        "condition": "Clean, whole, moving steadily",
        "place": "On the open dark Arabian Sea with low even waves, empty horizon behind",
-       "motion": "All three boats come straight towards us at constant speed the whole time, each pushing one white wave at its front",
+       "motion": "All three boats come straight towards us from far away at the same constant speed the whole time, keeping their gaps, each pushing one white wave at its front, all three still whole in the frame at the last second",
        "light": "Clear moonlit night, clear silver light from the upper right",
        "keep_out": [
         "bridge over the water",
@@ -1523,9 +1636,13 @@
         "land",
         "explosion"
        ],
-       "line_id": "7a3f0a1798"
+       "worst": "Boats run into us or drift into each other",
+       "closed_by": "still whole in the frame at the last second",
+       "risk": "easy",
+       "line_id": "7a3f0a1798",
+       "read_id": "0cdf37c58d"
       },
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static view from the front, just above the water. EXACTLY THREE small plain grey missile boats, each low and narrow with four large rounded launch boxes on its deck, seen from the front, side by side with wide equal gaps between them. Clean, whole, moving steadily. On the open dark Arabian Sea with low even waves, empty horizon behind. All three boats come straight towards us at constant speed the whole time, each pushing one white wave at its front. Clear moonlit night, clear silver light from the upper right. There is no bridge over the water, no fourth boat, no people, no land, no explosion anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static view from the front, just above the water. EXACTLY THREE small plain grey missile boats, each low and narrow with four large rounded launch boxes on its deck, seen from the front, side by side with wide equal gaps between them. Clean, whole, moving steadily. On the open dark Arabian Sea with low even waves, empty horizon behind. All three boats come straight towards us from far away at the same constant speed the whole time, keeping their gaps, each pushing one white wave at its front, all three still whole in the frame at the last second. Clear moonlit night, clear silver light from the upper right. There is no bridge over the water, no fourth boat, no people, no land, no explosion anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
      }
     ]
    },
@@ -1543,10 +1660,10 @@
       "brief": {
        "says": "the oil tanks at Karachi burn",
        "view": "Static wide view from the sea",
-       "subject": "EXACTLY FOUR huge round white oil tanks on a low shore, with ONE tall column of black smoke and orange flame rising from the last one on the right",
+       "subject": "EXACTLY FOUR huge round white oil tanks standing side by side with clear gaps on a low shore, with ONE tall column of black smoke and orange flame rising from the open top of the last one on the right",
        "condition": "Whole except the burning one, standing still",
        "place": "A flat dark harbour shore, calm black sea in front",
-       "motion": "The one column of smoke rises slowly and leans to the left the whole time while the tanks stay still",
+       "motion": "The one column of smoke rises slowly and leans to the right, away from the other tanks, the whole time while the four tanks stay still",
        "light": "Night, orange firelight from the right",
        "keep_out": [
         "bridge over the water",
@@ -1555,9 +1672,13 @@
         "aircraft",
         "second fire"
        ],
-       "line_id": "0b3ebeff3d"
+       "worst": "All four tanks burn, or the smoke hides the others",
+       "closed_by": "rising from the open top of the last one on the right",
+       "risk": "easy",
+       "line_id": "0b3ebeff3d",
+       "read_id": "60d697623a"
       },
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static wide view from the sea. EXACTLY FOUR huge round white oil tanks on a low shore, with ONE tall column of black smoke and orange flame rising from the last one on the right. Whole except the burning one, standing still. A flat dark harbour shore, calm black sea in front. The one column of smoke rises slowly and leans to the left the whole time while the tanks stay still. Night, orange firelight from the right. There is no bridge over the water, no boats, no people, no aircraft, no second fire anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static wide view from the sea. EXACTLY FOUR huge round white oil tanks standing side by side with clear gaps on a low shore, with ONE tall column of black smoke and orange flame rising from the open top of the last one on the right. Whole except the burning one, standing still. A flat dark harbour shore, calm black sea in front. The one column of smoke rises slowly and leans to the right, away from the other tanks, the whole time while the four tanks stay still. Night, orange firelight from the right. There is no bridge over the water, no boats, no people, no aircraft, no second fire anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
      }
     ]
    },
@@ -1575,21 +1696,27 @@
       "brief": {
        "says": "four Hunter jets also struck the same tanks at sunrise",
        "view": "Static level view from the air",
-       "subject": "EXACTLY FOUR plain grey swept-wing jet fighters with one round engine and a smooth pointed nose, in a wide line with open space between them, seen from the side, facing right",
+       "subject": "EXACTLY FOUR plain grey 1950s Hawker Hunter jets, each with swept-back wings, a solid pointed nose with no opening in it and ONE round exhaust at the tail, one behind another with more than one jet length between them, seen from the side, facing right",
        "condition": "Old but whole, clean and steady",
-       "place": "Low above a calm sea at sunrise, a flat faint coast far behind",
+       "place": "Low above a calm blue sea at sunrise, empty horizon behind",
        "motion": "All four jets stay level and hold the same distance in the frame the whole time while the sea below slides to the left",
-       "light": "Early sunrise, golden light from the right",
+       "light": "Clear early sunrise, low sun from the right, blue sky",
        "keep_out": [
         "bridge over the water",
         "boats",
         "people",
         "fifth jet",
-        "smoke trails"
+        "smoke trails",
+        "modern fighter jets",
+        "coast"
        ],
-       "line_id": "4d525f2b74"
+       "worst": "Modern fighters, or Sabres with an open nose, overlapping",
+       "closed_by": "solid pointed nose with no opening in it",
+       "risk": "hard",
+       "line_id": "4d525f2b74",
+       "read_id": "ede875deae"
       },
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level view from the air. EXACTLY FOUR plain grey swept-wing jet fighters with one round engine and a smooth pointed nose, in a wide line with open space between them, seen from the side, facing right. Old but whole, clean and steady. Low above a calm sea at sunrise, a flat faint coast far behind. All four jets stay level and hold the same distance in the frame the whole time while the sea below slides to the left. Early sunrise, golden light from the right. There is no bridge over the water, no boats, no people, no fifth jet, no smoke trails anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level view from the air. EXACTLY FOUR plain grey 1950s Hawker Hunter jets, each with swept-back wings, a solid pointed nose with no opening in it and ONE round exhaust at the tail, one behind another with more than one jet length between them, seen from the side, facing right. Old but whole, clean and steady. Low above a calm blue sea at sunrise, empty horizon behind. All four jets stay level and hold the same distance in the frame the whole time while the sea below slides to the left. Clear early sunrise, low sun from the right, blue sky. There is no bridge over the water, no boats, no people, no fifth jet, no smoke trails, no modern fighter jets, no coast anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
      }
     ]
    },
@@ -1607,10 +1734,10 @@
       "brief": {
        "says": "the boats turn for home",
        "view": "Static high view from above",
-       "subject": "TWO small plain grey missile boats, each low and narrow with four large rounded launch boxes, side by side with wide open water between them, seen from above",
+       "subject": "TWO small plain grey missile boats, each low and narrow with four large rounded launch boxes, side by side with wide open water between them, seen from above, their fronts pointing to the bottom of the frame",
        "condition": "Clean, whole, moving steadily",
        "place": "On an empty moonlit sea, no land",
-       "motion": "Both boats move slowly from the centre towards the bottom of the frame at constant speed the whole time, each leaving one white wake",
+       "motion": "Both boats move forward side by side from the centre towards the bottom of the frame at the same constant speed the whole time, still whole in view at the last second, each leaving one straight white wake behind it",
        "light": "Clear moonlit night, clear silver light from the upper right",
        "keep_out": [
         "bridge over the water",
@@ -1619,9 +1746,13 @@
         "city lights",
         "land"
        ],
-       "line_id": "8592513f96"
+       "worst": "Boats move backwards, or turn into each other",
+       "closed_by": "their fronts pointing to the bottom of the frame",
+       "risk": "easy",
+       "line_id": "8592513f96",
+       "read_id": "2dbaccf919"
       },
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static high view from above. TWO small plain grey missile boats, each low and narrow with four large rounded launch boxes, side by side with wide open water between them, seen from above. Clean, whole, moving steadily. On an empty moonlit sea, no land. Both boats move slowly from the centre towards the bottom of the frame at constant speed the whole time, each leaving one white wake. Clear moonlit night, clear silver light from the upper right. There is no bridge over the water, no third boat, no people, no city lights, no land anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static high view from above. TWO small plain grey missile boats, each low and narrow with four large rounded launch boxes, side by side with wide open water between them, seen from above, their fronts pointing to the bottom of the frame. Clean, whole, moving steadily. On an empty moonlit sea, no land. Both boats move forward side by side from the centre towards the bottom of the frame at the same constant speed the whole time, still whole in view at the last second, each leaving one straight white wake behind it. Clear moonlit night, clear silver light from the upper right. There is no bridge over the water, no third boat, no people, no city lights, no land anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
      }
     ]
    },
@@ -1639,10 +1770,10 @@
       "brief": {
        "says": "one escort misses the signal and sails on alone",
        "view": "Static view from behind",
-       "subject": "ONE slim plain grey warship with one tall mast and one turning radar dish, seen from behind",
+       "subject": "ONE slim plain grey warship with ONE tall mast and ONE wide flat radar aerial on top of it, seen from behind, alone on the water",
        "condition": "Clean, whole, moving steadily",
-       "place": "On an open dark sea, a faint orange glow low on the horizon ahead",
-       "motion": "The ship moves slowly straight away from us at constant speed the whole time, its radar dish turning",
+       "place": "On an open dark sea, a faint orange glow low on the far horizon ahead",
+       "motion": "The ship moves slowly straight away from us at constant speed the whole time, still clearly in view at the last second, the radar aerial turning slowly in ONE direction",
        "light": "Clear moonlit night, clear silver light from the upper right",
        "keep_out": [
         "bridge over the water",
@@ -1652,9 +1783,13 @@
         "aircraft",
         "land"
        ],
-       "line_id": "7cfd13c14c"
+       "worst": "Other ships beside it, or it sails into a fire",
+       "closed_by": "alone on the water",
+       "risk": "easy",
+       "line_id": "7cfd13c14c",
+       "read_id": "4a3f696754"
       },
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static view from behind. ONE slim plain grey warship with one tall mast and one turning radar dish, seen from behind. Clean, whole, moving steadily. On an open dark sea, a faint orange glow low on the horizon ahead. The ship moves slowly straight away from us at constant speed the whole time, its radar dish turning. Clear moonlit night, clear silver light from the upper right. There is no bridge over the water, no other boats, no second ship, no people, no aircraft, no land anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static view from behind. ONE slim plain grey warship with ONE tall mast and ONE wide flat radar aerial on top of it, seen from behind, alone on the water. Clean, whole, moving steadily. On an open dark sea, a faint orange glow low on the far horizon ahead. The ship moves slowly straight away from us at constant speed the whole time, still clearly in view at the last second, the radar aerial turning slowly in ONE direction. Clear moonlit night, clear silver light from the upper right. There is no bridge over the water, no other boats, no second ship, no people, no aircraft, no land anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
      }
     ]
    },
@@ -1671,22 +1806,28 @@
       "secs": 8,
       "brief": {
        "says": "one boat slows down with engine trouble",
-       "view": "Static view inside the engine room",
-       "subject": "ONE large plain grey ship's diesel engine with TWO Indian sailors in plain blue overalls standing beside it, seen from behind",
-       "condition": "Old but whole, oily, warm",
-       "place": "In a small low steel engine room with pipes along the plain grey walls",
-       "motion": "The two sailors stay standing in their places the whole time while a thin warm haze drifts slowly above the engine",
-       "light": "Dim yellow light from one lamp on the wall",
+       "view": "Static level side view from sea level",
+       "subject": "ONE small plain grey missile boat, low and narrow, with four large rounded launch boxes on its deck, two on each side of a small cabin, seen from the side, facing right, almost stopped, with no wake behind it, and ONE thin line of dark exhaust smoke rising from its stern",
+       "condition": "Old but whole, wet, floating level",
+       "place": "Alone on the open dark Arabian Sea with low even waves, empty horizon behind",
+       "motion": "The thin dark smoke rises slowly and leans to the left the whole time while the boat rocks gently in the same place",
+       "light": "End of the night, the first clear blue light along the horizon, moonlit water",
        "keep_out": [
-        "third person",
-        "tools in hands",
         "flames",
         "letters",
-        "water on the floor"
+        "bridge over the water",
+        "second boat",
+        "people",
+        "land",
+        "explosion"
        ],
-       "line_id": "8726f0ae9e"
+       "worst": "Two men beside an engine: nothing shows the boat slowing",
+       "closed_by": "almost stopped, with no wake behind it",
+       "risk": "easy",
+       "line_id": "8726f0ae9e",
+       "read_id": "7d43689450"
       },
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static view inside the engine room. ONE large plain grey ship's diesel engine with TWO Indian sailors in plain blue overalls standing beside it, seen from behind. Old but whole, oily, warm. In a small low steel engine room with pipes along the plain grey walls. The two sailors stay standing in their places the whole time while a thin warm haze drifts slowly above the engine. Dim yellow light from one lamp on the wall. There is no third person, no tools in hands, no flames, no letters, no water on the floor anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level side view from sea level. ONE small plain grey missile boat, low and narrow, with four large rounded launch boxes on its deck, two on each side of a small cabin, seen from the side, facing right, almost stopped, with no wake behind it, and ONE thin line of dark exhaust smoke rising from its stern. Old but whole, wet, floating level. Alone on the open dark Arabian Sea with low even waves, empty horizon behind. The thin dark smoke rises slowly and leans to the left the whole time while the boat rocks gently in the same place. End of the night, the first clear blue light along the horizon, moonlit water. There is no flames, no letters, no bridge over the water, no second boat, no people, no land, no explosion anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
      }
     ]
    },
@@ -1703,12 +1844,12 @@
       "secs": 8,
       "brief": {
        "says": "all boats come home at sunrise",
-       "view": "Static wide view from the harbour wall",
-       "subject": "EXACTLY THREE small plain grey missile boats, each low and narrow with four large rounded launch boxes on its deck, seen from the front, in one line with wide gaps between them",
+       "view": "Static wide view from high on the harbour wall",
+       "subject": "EXACTLY THREE small plain grey missile boats, each low and narrow with four large rounded launch boxes on its deck, seen from the front and slightly above, in ONE slanting line so that none hides another, with wide gaps between them",
        "condition": "Clean, whole, moving slowly",
        "place": "Entering a calm Indian harbour, open sea and sunrise behind, a plain stone wall on the far side",
-       "motion": "All three boats glide slowly towards us in one line at constant speed the whole time, small ripples spreading",
-       "light": "Golden sunrise light from behind the boats",
+       "motion": "All three boats glide slowly towards us at the same constant speed the whole time, keeping their gaps, all still whole in the frame at the last second, small ripples spreading",
+       "light": "Clear sunrise behind the boats, orange only at the horizon, blue sky above",
        "keep_out": [
         "bridge over the water",
         "fourth boat",
@@ -1716,9 +1857,13 @@
         "cranes",
         "flags"
        ],
-       "line_id": "fb9fef4cfc"
+       "worst": "Boats hide behind each other, only one is seen",
+       "closed_by": "in ONE slanting line so that none hides another",
+       "risk": "easy",
+       "line_id": "fb9fef4cfc",
+       "read_id": "2df0e9a522"
       },
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static wide view from the harbour wall. EXACTLY THREE small plain grey missile boats, each low and narrow with four large rounded launch boxes on its deck, seen from the front, in one line with wide gaps between them. Clean, whole, moving slowly. Entering a calm Indian harbour, open sea and sunrise behind, a plain stone wall on the far side. All three boats glide slowly towards us in one line at constant speed the whole time, small ripples spreading. Golden sunrise light from behind the boats. There is no bridge over the water, no fourth boat, no people, no cranes, no flags anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static wide view from high on the harbour wall. EXACTLY THREE small plain grey missile boats, each low and narrow with four large rounded launch boxes on its deck, seen from the front and slightly above, in ONE slanting line so that none hides another, with wide gaps between them. Clean, whole, moving slowly. Entering a calm Indian harbour, open sea and sunrise behind, a plain stone wall on the far side. All three boats glide slowly towards us at the same constant speed the whole time, keeping their gaps, all still whole in the frame at the last second, small ripples spreading. Clear sunrise behind the boats, orange only at the horizon, blue sky above. There is no bridge over the water, no fourth boat, no people, no cranes, no flags anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
      }
     ]
    },
@@ -1736,21 +1881,27 @@
       "brief": {
        "says": "jets attack a ship they take for a missile boat",
        "view": "Static wide view from sea level",
-       "subject": "ONE long plain grey 1940s destroyer warship with two gun turrets in front, one funnel and thin masts, small in the frame, seen from the side, and ONE plain silver swept-wing jet low in the sky above the right edge",
+       "subject": "ONE plain grey 1940s frigate warship with ONE gun in front, one funnel and ONE thin mast, small in the frame at the left, seen from the side, and ONE plain silver 1950s swept-wing jet with ONE round opening in its nose, low in the sky near the right edge, facing left",
        "condition": "Old but whole, clean and steady",
        "place": "On the open blue Arabian Sea with low even waves, empty horizon behind",
-       "motion": "The jet flies from the right edge towards the ship in one straight line at constant speed the whole time while the ship stays still",
-       "light": "Hazy grey daylight from above",
+       "motion": "The jet flies level from near the right edge towards the ship in one straight line at constant speed the whole time, still well short of the ship at the last second, while the ship stays in the same place",
+       "light": "Clear bright daylight, sun from the left",
        "keep_out": [
         "bridge over the water",
         "second ship",
         "people",
         "second jet",
-        "explosion"
+        "explosion",
+        "propeller aircraft",
+        "crash"
        ],
-       "line_id": "f8e1283a12"
+       "worst": "Modern jet, or it crashes into the ship",
+       "closed_by": "still well short of the ship at the last second",
+       "risk": "hard",
+       "line_id": "f8e1283a12",
+       "read_id": "838aafc12d"
       },
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static wide view from sea level. ONE long plain grey 1940s destroyer warship with two gun turrets in front, one funnel and thin masts, small in the frame, seen from the side, and ONE plain silver swept-wing jet low in the sky above the right edge. Old but whole, clean and steady. On the open blue Arabian Sea with low even waves, empty horizon behind. The jet flies from the right edge towards the ship in one straight line at constant speed the whole time while the ship stays still. Hazy grey daylight from above. There is no bridge over the water, no second ship, no people, no second jet, no explosion anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static wide view from sea level. ONE plain grey 1940s frigate warship with ONE gun in front, one funnel and ONE thin mast, small in the frame at the left, seen from the side, and ONE plain silver 1950s swept-wing jet with ONE round opening in its nose, low in the sky near the right edge, facing left. Old but whole, clean and steady. On the open blue Arabian Sea with low even waves, empty horizon behind. The jet flies level from near the right edge towards the ship in one straight line at constant speed the whole time, still well short of the ship at the last second, while the ship stays in the same place. Clear bright daylight, sun from the left. There is no bridge over the water, no second ship, no people, no second jet, no explosion, no propeller aircraft, no crash anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
      }
     ]
    },
@@ -1771,8 +1922,8 @@
        "subject": "ONE small plain grey missile boat, low and narrow, with four large rounded launch boxes on its deck, two on each side of a small cabin, seen from the side, facing right",
        "condition": "Wet, clean and whole",
        "place": "On a rough dark sea with tall waves, heavy low clouds",
-       "motion": "The boat pushes slowly to the right through the waves the whole time, spray rising at its front",
-       "light": "Dark stormy night, faint light from the right",
+       "motion": "The boat pushes slowly to the right through the waves the whole time, its front rising and falling gently, its hull never leaving the water, white spray at its front, still whole in the frame at the last second",
+       "light": "Stormy night, clear moonlight through a gap in the clouds from the right, lighting the boat and spray",
        "keep_out": [
         "bridge over the water",
         "second boat",
@@ -1780,9 +1931,13 @@
         "lightning",
         "land"
        ],
-       "line_id": "9f04662534"
+       "worst": "Boat leaps out of the waves or is swallowed by them",
+       "closed_by": "its hull never leaving the water",
+       "risk": "easy",
+       "line_id": "9f04662534",
+       "read_id": "27a28deb2e"
       },
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static side view from sea level. ONE small plain grey missile boat, low and narrow, with four large rounded launch boxes on its deck, two on each side of a small cabin, seen from the side, facing right. Wet, clean and whole. On a rough dark sea with tall waves, heavy low clouds. The boat pushes slowly to the right through the waves the whole time, spray rising at its front. Dark stormy night, faint light from the right. There is no bridge over the water, no second boat, no people, no lightning, no land anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static side view from sea level. ONE small plain grey missile boat, low and narrow, with four large rounded launch boxes on its deck, two on each side of a small cabin, seen from the side, facing right. Wet, clean and whole. On a rough dark sea with tall waves, heavy low clouds. The boat pushes slowly to the right through the waves the whole time, its front rising and falling gently, its hull never leaving the water, white spray at its front, still whole in the frame at the last second. Stormy night, clear moonlight through a gap in the clouds from the right, lighting the boat and spray. There is no bridge over the water, no second boat, no people, no lightning, no land anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
      }
     ]
    },
@@ -1803,8 +1958,8 @@
        "subject": "EXACTLY THREE modern plain grey warships in one line with wide open water between them, seen from the side",
        "condition": "Clean, new, whole",
        "place": "On a calm blue sea off an Indian shore, a stone promenade edge in front",
-       "motion": "The three ships move slowly to the right in one line at constant speed the whole time, keeping equal distance",
-       "light": "Late golden afternoon, sun from the left",
+       "motion": "The three ships move slowly to the right in one line at the same constant speed the whole time, keeping equal distance, all three still whole in the frame at the last second",
+       "light": "Clear bright afternoon daylight, sun from the left",
        "keep_out": [
         "bridge over the water",
         "fourth ship",
@@ -1812,9 +1967,13 @@
         "people",
         "flags"
        ],
-       "line_id": "f1322d2fdb"
+       "worst": "Ships overlap or sail out of the frame",
+       "closed_by": "all three still whole in the frame at the last second",
+       "risk": "easy",
+       "line_id": "f1322d2fdb",
+       "read_id": "963dd89a16"
       },
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static wide view from the shore. EXACTLY THREE modern plain grey warships in one line with wide open water between them, seen from the side. Clean, new, whole. On a calm blue sea off an Indian shore, a stone promenade edge in front. The three ships move slowly to the right in one line at constant speed the whole time, keeping equal distance. Late golden afternoon, sun from the left. There is no bridge over the water, no fourth ship, no small boats, no people, no flags anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static wide view from the shore. EXACTLY THREE modern plain grey warships in one line with wide open water between them, seen from the side. Clean, new, whole. On a calm blue sea off an Indian shore, a stone promenade edge in front. The three ships move slowly to the right in one line at the same constant speed the whole time, keeping equal distance, all three still whole in the frame at the last second. Clear bright afternoon daylight, sun from the left. There is no bridge over the water, no fourth ship, no small boats, no people, no flags anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
      }
     ]
    },
@@ -1832,7 +1991,7 @@
       "brief": {
        "says": "navy ships lit with lamps on Navy Day",
        "view": "Static wide view from the beach",
-       "subject": "EXACTLY THREE plain warships at anchor, their outlines drawn with small warm lamps, with wide dark water between them",
+       "subject": "EXACTLY THREE plain grey warships at anchor, seen from the side, each with ONE string of small lamps running from its front over its masts to its back, with wide dark water between them",
        "condition": "Clean, whole, standing still",
        "place": "On a calm dark bay, a smooth empty beach in front",
        "motion": "The lamp reflections ripple gently on the water the whole time while the three ships stay still",
@@ -1842,11 +2001,17 @@
         "small boats",
         "people",
         "fireworks",
-        "fourth ship"
+        "fourth ship",
+        "cruise ship",
+        "lit windows"
        ],
-       "line_id": "6580e62725"
+       "worst": "Ships look like cruise liners with lit windows",
+       "closed_by": "ONE string of small lamps running from its front over its masts to its back",
+       "risk": "easy",
+       "line_id": "6580e62725",
+       "read_id": "afd2937cf7"
       },
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static wide view from the beach. EXACTLY THREE plain warships at anchor, their outlines drawn with small warm lamps, with wide dark water between them. Clean, whole, standing still. On a calm dark bay, a smooth empty beach in front. The lamp reflections ripple gently on the water the whole time while the three ships stay still. Clear night, warm lamp light from the ships. There is no bridge over the water, no small boats, no people, no fireworks, no fourth ship anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static wide view from the beach. EXACTLY THREE plain grey warships at anchor, seen from the side, each with ONE string of small lamps running from its front over its masts to its back, with wide dark water between them. Clean, whole, standing still. On a calm dark bay, a smooth empty beach in front. The lamp reflections ripple gently on the water the whole time while the three ships stay still. Clear night, warm lamp light from the ships. There is no bridge over the water, no small boats, no people, no fireworks, no fourth ship, no cruise ship, no lit windows anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered aircraft, ships, vehicles and uniforms: no insignia, no flags, no roundels, no hull numbers. Photorealistic, cinematic documentary re-creation, true to the year and country of the story, only what is described in the frame, true machine shapes, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no logos, no watermark, no subtitles, nobody speaks to the camera, no blood, no bodies, ambient sound only, no music."
      }
     ]
    }
@@ -1867,6 +2032,43 @@
     "when": "warship|destroyer",
     "say": "plain"
    }
+  ],
+  "second_read": [
+   "1-1",
+   "2-1",
+   "3-1",
+   "4-1",
+   "5-1",
+   "6-1",
+   "7-1",
+   "8-1",
+   "9-1",
+   "10-1",
+   "11-1",
+   "12-1",
+   "13-1",
+   "14-1",
+   "15-1",
+   "16-1",
+   "17-1",
+   "18-1",
+   "19-1",
+   "20-1",
+   "21-1",
+   "22-1",
+   "23-1",
+   "24-1",
+   "25-1",
+   "26-1",
+   "27-1",
+   "28-1",
+   "29-1",
+   "30-1",
+   "31-1",
+   "32-1",
+   "33-1",
+   "34-1",
+   "35-1"
   ]
  },
  "img_world": "December 1971, the Arabian Sea off Gujarat and Karachi, mostly at night under a bright moon. The Indian boats are small low grey missile boats with four large rounded launch boxes; the enemy destroyer is an older 1940s-built grey warship with gun turrets. Harbours, clothes and equipment are Indian or South Asian of 1971. Never a European battlefield: no propeller fighters, no landing craft, no ruined cities."
