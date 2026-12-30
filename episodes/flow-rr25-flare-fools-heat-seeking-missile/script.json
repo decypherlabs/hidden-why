@@ -116,14 +116,14 @@
    {
     "id": "c1",
     "label": "Missile closing on Tejas jet's exhaust",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The orange already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. Very low over golden Rajasthan dunes in India, one huge grey single-engine delta-wing Indian Tejas fighter jet fills the upper half of the frame from the very first frame, shuddering in a hard bank, white vapour tearing off its wings and its exhaust blasting up a wall of sand. One large white missile with a thick smoke trail bursts through that sand close behind it. The camera races forward beside the missile in one fast tracking move and ends tight on the tiny gap between its nose and the glowing orange nozzle, still not touching. Exactly one jet and one missile. Exact count: EXACTLY ONE Tejas fighter jet and ONE missile; no people. Condition: A whole undamaged grey Tejas with one engine nozzle, broad delta wings, one tall tail fin, no small tail wings, no weapons, no markings; the slim white missile with small fins and a round clear glass nose; a clear gap stays between missile and nozzle to the last frame. There is no people, no second aircraft, no second missile, no impact, no explosion, no flags or numbers, no horizontal tailplanes anywhere in the frame. Ambient sound only: jet roar, rocket hiss, blasting sand, rushing wind. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The orange already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. Very low over Rajasthan dunes in India, seen from behind and slightly to one side: one large slim white missile with a thick smoke trail flies in the lower foreground, and just ahead of it one huge grey single-engine delta-wing Indian Tejas fighter jet, exhaust glowing orange, wings shuddering with white vapour, blasts up a wall of sand along its side. Both are whole in the picture from the very first frame and race away from us at the same speed; a clear gap as long as the missile stays between its nose and the glowing nozzle. The camera races after them and pushes in, ending tight on that gap, still not touching. Exact count: EXACTLY ONE Tejas fighter jet and ONE missile; no people. Condition: A whole undamaged grey Tejas with one engine nozzle, broad delta wings, one tall tail fin, no small tail wings, no weapons, no markings; the slim white missile with small fins and a round clear glass nose. There is no people, no second aircraft, no second missile, no impact, no explosion, no flags or numbers, no horizontal tailplanes anywhere in the frame. Ambient sound only: jet roar, rocket hiss, blasting sand, rushing wind. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      0
     ],
     "brief": {
      "says": "a heat-seeking missile chases the Tejas yet does not hit it",
      "count": "EXACTLY ONE Tejas fighter jet and ONE missile; no people",
-     "condition": "a whole undamaged grey Tejas with one engine nozzle, broad delta wings, one tall tail fin, no small tail wings, no weapons, no markings; the slim white missile with small fins and a round clear glass nose; a clear gap stays between missile and nozzle to the last frame",
+     "condition": "a whole undamaged grey Tejas with one engine nozzle, broad delta wings, one tall tail fin, no small tail wings, no weapons, no markings; the slim white missile with small fins and a round clear glass nose",
      "keep_out": [
       "people",
       "second aircraft",
@@ -134,10 +134,14 @@
       "horizontal tailplanes"
      ],
      "look": "Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion.",
-     "scene": "Very low over golden Rajasthan dunes in India, one huge grey single-engine delta-wing Indian Tejas fighter jet fills the upper half of the frame from the very first frame, shuddering in a hard bank, white vapour tearing off its wings and its exhaust blasting up a wall of sand. One large white missile with a thick smoke trail bursts through that sand close behind it. The camera races forward beside the missile in one fast tracking move and ends tight on the tiny gap between its nose and the glowing orange nozzle, still not touching. Exactly one jet and one missile.",
+     "scene": "Very low over Rajasthan dunes in India, seen from behind and slightly to one side: one large slim white missile with a thick smoke trail flies in the lower foreground, and just ahead of it one huge grey single-engine delta-wing Indian Tejas fighter jet, exhaust glowing orange, wings shuddering with white vapour, blasts up a wall of sand along its side. Both are whole in the picture from the very first frame and race away from us at the same speed; a clear gap as long as the missile stays between its nose and the glowing nozzle. The camera races after them and pushes in, ending tight on that gap, still not touching.",
      "sound": "Ambient sound only: jet roar, rocket hiss, blasting sand, rushing wind.",
+     "accent": "",
+     "worst": "Missile hits the jet or passes it",
+     "closed_by": "a clear gap as long as the missile stays between its nose",
+     "risk": "hard",
      "line_id": "110e75a963",
-     "accent": ""
+     "read_id": "88ed1299f1"
     }
    },
    {
@@ -163,20 +167,25 @@
      "look": "Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion.",
      "scene": "Extreme close view on a home balcony in India: one plain black mobile phone leans against a steel tumbler among bright orange marigolds and wet green leaves, its screen facing us and showing a clean live camera picture of the same flowers and blue morning sky beyond. From the first frame the fierce sun is breaking out from behind a dark cloud in the sky beyond, straight into the phone's rear lens, and the picture on the screen instantly flares and washes out to blank glaring white as the camera pushes in quickly until the white screen fills the frame. Exactly one phone, no icons on its screen, no people.",
      "sound": "Ambient sound only: morning birds, rustling leaves, distant street hum.",
-     "line_id": "142f5b73b8"
+     "worst": "Icons on the screen, or the phone itself burns",
+     "closed_by": "only the picture turns white, the phone is not damaged",
+     "risk": "easy",
+     "accent": "",
+     "line_id": "142f5b73b8",
+     "read_id": "b5c9c3f9e1"
     }
    },
    {
     "id": "c3",
     "label": "Missile shatters unmanned target drone",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The orange already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. From the first frame one small orange unmanned target aircraft with a glowing jet exhaust is flying fast above the empty blue Bay of Bengal off India, one slim white missile closes in from behind as the camera tracks alongside, and the shot ends with the empty target breaking into tumbling metal pieces and grey smoke above the open water. No people. Exact count: EXACTLY ONE unmanned target aircraft and ONE missile; no people. Condition: A small plain orange pilotless test target with no cockpit window, clearly not a warplane; the slim white missile with small fins and a round clear glass nose; only the empty target breaks up. There is no people, no pilot, no cockpit, no fighter jet, no second missile, no boats, no bridge, no land, no railway train anywhere in the frame. Ambient sound only: small jet whine, rocket hiss, sharp crack, wind. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The blue already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. Level side view high above the empty blue Bay of Bengal off India: from the first frame one small orange unmanned target aircraft with a glowing jet exhaust is flying fast across a clear sky, one slim white missile close behind it, both whole in the picture. The camera flies alongside at the target's speed as the gap closes steadily; the missile reaches its exhaust and both are gone in one burst of grey smoke, ending with orange metal pieces tumbling down toward the open water. No people. Exact count: EXACTLY ONE unmanned target aircraft and ONE missile; no people. Condition: A small plain orange pilotless test target with no cockpit window, clearly not a warplane; the slim white missile with small fins and a round clear glass nose; the target is empty. There is no people, no pilot, no cockpit, no fighter jet, no second missile, no boats, no bridge, no land, no railway train anywhere in the frame. Ambient sound only: small jet whine, rocket hiss, sharp crack, wind. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      2
     ],
     "brief": {
      "says": "common sense says the faster missile reaches the hot engine and tears the jet apart",
      "count": "EXACTLY ONE unmanned target aircraft and ONE missile; no people",
-     "condition": "a small plain orange pilotless test target with no cockpit window, clearly not a warplane; the slim white missile with small fins and a round clear glass nose; only the empty target breaks up",
+     "condition": "a small plain orange pilotless test target with no cockpit window, clearly not a warplane; the slim white missile with small fins and a round clear glass nose; the target is empty",
      "keep_out": [
       "people",
       "pilot",
@@ -189,16 +198,20 @@
       "railway train"
      ],
      "look": "Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion.",
-     "scene": "From the first frame one small orange unmanned target aircraft with a glowing jet exhaust is flying fast above the empty blue Bay of Bengal off India, one slim white missile closes in from behind as the camera tracks alongside, and the shot ends with the empty target breaking into tumbling metal pieces and grey smoke above the open water. No people.",
+     "scene": "Level side view high above the empty blue Bay of Bengal off India: from the first frame one small orange unmanned target aircraft with a glowing jet exhaust is flying fast across a clear sky, one slim white missile close behind it, both whole in the picture. The camera flies alongside at the target's speed as the gap closes steadily; the missile reaches its exhaust and both are gone in one burst of grey smoke, ending with orange metal pieces tumbling down toward the open water. No people.",
      "sound": "Ambient sound only: small jet whine, rocket hiss, sharp crack, wind.",
+     "accent": "",
+     "worst": "A crewed fighter blown up, or missile survives",
+     "closed_by": "the missile reaches its exhaust and both are gone in one burst",
+     "risk": "hard",
      "line_id": "03272ad851",
-     "accent": ""
+     "read_id": "27e0c96f7a"
     }
    },
    {
     "id": "c4",
     "label": "Jet throws out bright flares",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The green already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. Seen from directly above, from the first frame one grey delta-wing Indian Tejas fighter jet banks hard over the green Western Ghats in India, a stream of brilliant white burning flares bursts from its underside, and the camera pulls upward to end on a wide curved fan of falling fire and white smoke trails behind the jet. Exact count: EXACTLY ONE Tejas fighter jet; no missile. Condition: A whole grey Tejas with one engine nozzle, broad delta wings, one tall tail fin, no small tail wings, no weapons, no markings; the flares are small intense white-hot points with white smoke tails, falling away below and behind, never burning the aircraft. There is no people, no missile, no second aircraft, no bombs, no aircraft on fire, no fire on the forest, no horizontal tailplanes anywhere in the frame. Ambient sound only: jet roar, rapid popping, crackling fire, wind. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The green already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. Seen from directly above, from the first frame one grey delta-wing Indian Tejas fighter jet is banking in one smooth curve over the green Western Ghats in India, and a stream of brilliant white burning flares keeps leaving from under its tail, one after another, each dropping away behind it with its own white smoke tail. The camera pulls straight up, the jet always whole in the picture, ending on the jet at the head of one wide curved fan of falling white fire and smoke above the green hills. Exact count: EXACTLY ONE Tejas fighter jet; no missile. Condition: A whole grey Tejas with one engine nozzle, broad delta wings, one tall tail fin, no small tail wings, no weapons, no markings; the flares are small intense white-hot points with white smoke tails, falling away below and behind, never burning the aircraft. There is no people, no missile, no second aircraft, no bombs, no aircraft on fire, no fire on the forest, no horizontal tailplanes anywhere in the frame. Ambient sound only: jet roar, rapid popping, crackling fire, wind. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      3
     ],
@@ -216,22 +229,26 @@
       "horizontal tailplanes"
      ],
      "look": "Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion.",
-     "scene": "Seen from directly above, from the first frame one grey delta-wing Indian Tejas fighter jet banks hard over the green Western Ghats in India, a stream of brilliant white burning flares bursts from its underside, and the camera pulls upward to end on a wide curved fan of falling fire and white smoke trails behind the jet.",
+     "scene": "Seen from directly above, from the first frame one grey delta-wing Indian Tejas fighter jet is banking in one smooth curve over the green Western Ghats in India, and a stream of brilliant white burning flares keeps leaving from under its tail, one after another, each dropping away behind it with its own white smoke tail. The camera pulls straight up, the jet always whole in the picture, ending on the jet at the head of one wide curved fan of falling white fire and smoke above the green hills.",
      "sound": "Ambient sound only: jet roar, rapid popping, crackling fire, wind.",
+     "accent": "",
+     "worst": "Flares burn on the jet, or look like bombs",
+     "closed_by": "falling away below and behind, never burning the aircraft",
+     "risk": "easy",
      "line_id": "07d6b03aef",
-     "accent": ""
+     "read_id": "5ed672cb6b"
     }
    },
    {
     "id": "c5",
     "label": "Fireball scorches missile test model",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The blue already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. One white missile flies fast through open blue sky above the empty sea off India, with glowing white-orange flare balls already striking its nose and body from the first frame; the camera tracks close alongside as flames wrap around the missile, and the shot ends with it bursting into a fireball and breaking apart into tumbling burning metal pieces above the empty water. No people, no aircraft. Exact count: EXACTLY ONE missile; no people, no aircraft. Condition: The slim white missile with small fins and a round clear glass nose, intact at first; the flare balls are small glowing white-orange lumps; it breaks up only above empty open water far from any shore. There is no people, no aircraft, no second missile, no boats, no bridge, no land, no parachute, no railway train anywhere in the frame. Ambient sound only: rocket hiss, fiery thuds, loud burst, wind. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The blue already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. Level side view of one white missile flying fast through open blue sky above the empty sea off India, whole in the picture: from the first frame THREE small glowing white-orange flare balls are striking its nose and body and sticking to it, flames spreading back along its sides. The camera flies close alongside at the same speed, ending as the missile bursts into one fireball and breaks into tumbling burning metal pieces above the empty water. No people, no aircraft. Exact count: EXACTLY ONE missile and THREE flare balls; no people, no aircraft. Condition: The slim white missile with small fins and a round clear glass nose, intact at first; the flare balls are small glowing white-orange lumps; it breaks up only above empty open water far from any shore. There is no people, no aircraft, no second missile, no boats, no bridge, no land, no parachute, no railway train anywhere in the frame. Ambient sound only: rocket hiss, fiery thuds, loud burst, wind. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      4
     ],
     "brief": {
      "says": "many think the glowing balls hit the missile and burn or burst it",
-     "count": "EXACTLY ONE missile; no people, no aircraft",
+     "count": "EXACTLY ONE missile and THREE flare balls; no people, no aircraft",
      "condition": "the slim white missile with small fins and a round clear glass nose, intact at first; the flare balls are small glowing white-orange lumps; it breaks up only above empty open water far from any shore",
      "keep_out": [
       "people",
@@ -244,16 +261,20 @@
       "railway train"
      ],
      "look": "Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion.",
-     "scene": "One white missile flies fast through open blue sky above the empty sea off India, with glowing white-orange flare balls already striking its nose and body from the first frame; the camera tracks close alongside as flames wrap around the missile, and the shot ends with it bursting into a fireball and breaking apart into tumbling burning metal pieces above the empty water. No people, no aircraft.",
+     "scene": "Level side view of one white missile flying fast through open blue sky above the empty sea off India, whole in the picture: from the first frame THREE small glowing white-orange flare balls are striking its nose and body and sticking to it, flames spreading back along its sides. The camera flies close alongside at the same speed, ending as the missile bursts into one fireball and breaks into tumbling burning metal pieces above the empty water. No people, no aircraft.",
      "sound": "Ambient sound only: rocket hiss, fiery thuds, loud burst, wind.",
+     "accent": "",
+     "worst": "An aircraft explodes, or flares look like suns",
+     "closed_by": "THREE small glowing white-orange flare balls",
+     "risk": "easy",
      "line_id": "8c9d1e33f4",
-     "accent": ""
+     "read_id": "5fb48a6fcd"
     }
    },
    {
     "id": "c6",
     "label": "Missile streaks past tiny flare",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The blue already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. Close view of the rounded clear glass nose of from the first frame one slim white missile flying fast through a bright blue sky above white clouds over India; one burning white flare drops past beside it without touching, its dazzling reflection sweeps across the glass, and the camera pushes in to end on the small round mirror eye behind the undamaged glass, turned sideways to follow the falling light. Exact count: EXACTLY ONE missile and ONE flare; no people. Condition: A slim white missile with a whole, unscratched rounded clear glass nose; behind the glass one small round mirror on a tilting mount, not a human eye; the flare never touches. There is no people, no human eyeball, no second missile, no second flare, no cracked glass, no explosion, no aircraft anywhere in the frame. Ambient sound only: rocket hiss, crackling flare, rushing wind. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The blue already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. Close side view of the rounded clear glass nose of one slim white missile flying fast through a bright blue sky above white clouds over India, one small round mirror on a tilting mount plainly seen behind the glass. From the first frame one burning white flare is dropping past in front of the nose, a clear gap away, its dazzling light sliding down the glass, and the small mirror tilts downward in one smooth move, following it. The camera pushes in, ending on the mirror turned fully down toward the falling light behind the undamaged glass. Exact count: EXACTLY ONE missile and ONE flare; no people. Condition: A slim white missile with a whole, unscratched rounded clear glass nose; behind the glass one small round mirror on a tilting mount, not a human eye; the flare never touches. There is no people, no human eyeball, no second missile, no second flare, no cracked glass, no explosion, no aircraft anywhere in the frame. Ambient sound only: rocket hiss, crackling flare, rushing wind. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      5
     ],
@@ -271,16 +292,20 @@
       "aircraft"
      ],
      "look": "Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion.",
-     "scene": "Close view of the rounded clear glass nose of from the first frame one slim white missile flying fast through a bright blue sky above white clouds over India; one burning white flare drops past beside it without touching, its dazzling reflection sweeps across the glass, and the camera pushes in to end on the small round mirror eye behind the undamaged glass, turned sideways to follow the falling light.",
+     "scene": "Close side view of the rounded clear glass nose of one slim white missile flying fast through a bright blue sky above white clouds over India, one small round mirror on a tilting mount plainly seen behind the glass. From the first frame one burning white flare is dropping past in front of the nose, a clear gap away, its dazzling light sliding down the glass, and the small mirror tilts downward in one smooth move, following it. The camera pushes in, ending on the mirror turned fully down toward the falling light behind the undamaged glass.",
      "sound": "Ambient sound only: rocket hiss, crackling flare, rushing wind.",
+     "accent": "",
+     "worst": "A human eyeball in the nose, or flare hits glass",
+     "closed_by": "not a human eye; the flare never touches",
+     "risk": "hard",
      "line_id": "ed006fa7a7",
-     "accent": ""
+     "read_id": "4371af66b1"
     }
    },
    {
     "id": "c7",
     "label": "Thermal view reveals engine heat",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The blue already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. From the first frame one grey delta-wing Tejas fighter jet flies fast through a blue sky over India in normal colour, seen from behind; within the first second the camera slips back through a round glass missile-seeker lens and the view inside the circular lens becomes real black-and-white thermal footage, the jet's body dark grey, its engine nozzle and long exhaust plume blazing white; the jet swerves left and right as the view swings with it, and the shot ends with the blazing white hot spot held in the exact centre of the round lens. No display overlay, no markings. Exact count: EXACTLY ONE Tejas fighter jet seen in ONE round lens; no people. Condition: One intact grey Tejas with one engine nozzle, broad delta wings, one tall tail fin, no small tail wings, no weapons, no markings; in the thermal picture only the engine nozzle and exhaust are bright white, the rest dark grey; the lens edge is a plain round ring. There is no people, no crosshairs, no letters or numbers, no second jet, no explosion, no missile body covering the view, no horizontal tailplanes anywhere in the frame. Ambient sound only: jet roar, rushing wind, small motor whirr. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The main subject's own colour is the ONE strong accent, clean against neutral surroundings. View through one round glass missile-seeker lens, its plain dark ring framing the picture, showing a real black-and-white thermal picture from the very first frame: one delta-wing Tejas fighter jet flying fast over India, seen from directly behind, its body and wings dark grey against a darker sky, its single engine nozzle and long exhaust plume blazing white. The jet swerves to one side and back while the view swings with it, and the camera pushes in, ending with the blazing white hot spot held in the exact centre of the round lens. No display overlay, no markings. Exact count: EXACTLY ONE Tejas fighter jet seen in ONE round lens; no people. Condition: One intact grey Tejas with one engine nozzle, broad delta wings, one tall tail fin, no small tail wings, no weapons, no markings; in the thermal picture only the engine nozzle and exhaust are bright white, the rest dark grey; the lens edge is a plain round ring. There is no people, no crosshairs, no letters or numbers, no second jet, no explosion, no missile body covering the view, no horizontal tailplanes, no colour anywhere in the frame. Ambient sound only: jet roar, rushing wind, small motor whirr. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      6
     ],
@@ -295,26 +320,31 @@
       "second jet",
       "explosion",
       "missile body covering the view",
-      "horizontal tailplanes"
+      "horizontal tailplanes",
+      "colour"
      ],
      "look": "Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion.",
-     "scene": "From the first frame one grey delta-wing Tejas fighter jet flies fast through a blue sky over India in normal colour, seen from behind; within the first second the camera slips back through a round glass missile-seeker lens and the view inside the circular lens becomes real black-and-white thermal footage, the jet's body dark grey, its engine nozzle and long exhaust plume blazing white; the jet swerves left and right as the view swings with it, and the shot ends with the blazing white hot spot held in the exact centre of the round lens. No display overlay, no markings.",
+     "scene": "View through one round glass missile-seeker lens, its plain dark ring framing the picture, showing a real black-and-white thermal picture from the very first frame: one delta-wing Tejas fighter jet flying fast over India, seen from directly behind, its body and wings dark grey against a darker sky, its single engine nozzle and long exhaust plume blazing white. The jet swerves to one side and back while the view swings with it, and the camera pushes in, ending with the blazing white hot spot held in the exact centre of the round lens. No display overlay, no markings.",
      "sound": "Ambient sound only: jet roar, rushing wind, small motor whirr.",
+     "accent": "",
+     "worst": "Colour jet and thermal jet both appear",
+     "closed_by": "black-and-white thermal picture from the very first frame",
+     "risk": "easy",
      "line_id": "0df5df2bdf",
-     "accent": ""
+     "read_id": "b21e4dce61"
     }
    },
    {
     "id": "c8",
     "label": "Cutaway of flare leaving its tube",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The main subject's own colour is the ONE strong accent, clean against neutral surroundings. A clean machined window cut in the grey metal belly of one fighter jet in flight over India shows a neat grid of square metal tubes, each holding one silver block; from the first frame the camera glides along the grid as one silver block shoots downward out of its tube, and the shot ends below the belly with that block igniting into a dazzling white flame in the open sky. Exact count: EXACTLY ONE belly window with ONE grid of tubes; no people. Condition: A whole grey single-engine delta jet belly with a neat smooth display cut; square steel tubes in even rows, each holding one silvery-grey block; only one block leaves and lights well below the aircraft. There is no people, no missile, no bombs, no fire inside the tubes, no second aircraft, no damaged skin, no printed numbers anywhere in the frame. Ambient sound only: sharp pop, igniting whoosh, wind roar. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The blue already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. Seen from below and slightly behind, close under the flat grey belly of one single-engine delta-wing fighter jet flying level over India: ONE neat row of FOUR square metal tubes is set flush in the belly, their open ends facing down, each holding one silver block, all four visible from the first frame. In the first frame one silver block is already shooting straight down out of its tube; clear of the jet it lights into one dazzling white flame trailing white smoke. The camera drops a little with it, ending on the white flame in open blue sky with the grey belly and its row of tubes still above. Exact count: EXACTLY ONE belly with FOUR square tubes and ONE falling block; no people. Condition: A whole smooth grey delta jet belly; square steel tubes, each holding one plain silvery-grey block, not bombs and not rockets; only one block leaves and lights well below the aircraft. There is no people, no missile, no bombs, no fire inside the tubes, no second aircraft, no damaged skin, no printed numbers anywhere in the frame. Ambient sound only: sharp pop, igniting whoosh, wind roar. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      7
     ],
     "brief": {
      "says": "the decoy flare, a fake heat target; here is how it works",
-     "count": "EXACTLY ONE belly window with ONE grid of tubes; no people",
-     "condition": "a whole grey single-engine delta jet belly with a neat smooth display cut; square steel tubes in even rows, each holding one silvery-grey block; only one block leaves and lights well below the aircraft",
+     "count": "EXACTLY ONE belly with FOUR square tubes and ONE falling block; no people",
+     "condition": "a whole smooth grey delta jet belly; square steel tubes, each holding one plain silvery-grey block, not bombs and not rockets; only one block leaves and lights well below the aircraft",
      "keep_out": [
       "people",
       "missile",
@@ -325,10 +355,14 @@
       "printed numbers"
      ],
      "look": "Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion.",
-     "scene": "A clean machined window cut in the grey metal belly of one fighter jet in flight over India shows a neat grid of square metal tubes, each holding one silver block; from the first frame the camera glides along the grid as one silver block shoots downward out of its tube, and the shot ends below the belly with that block igniting into a dazzling white flame in the open sky.",
+     "scene": "Seen from below and slightly behind, close under the flat grey belly of one single-engine delta-wing fighter jet flying level over India: ONE neat row of FOUR square metal tubes is set flush in the belly, their open ends facing down, each holding one silver block, all four visible from the first frame. In the first frame one silver block is already shooting straight down out of its tube; clear of the jet it lights into one dazzling white flame trailing white smoke. The camera drops a little with it, ending on the white flame in open blue sky with the grey belly and its row of tubes still above.",
      "sound": "Ambient sound only: sharp pop, igniting whoosh, wind roar.",
+     "accent": "",
+     "worst": "Blocks fall like bombs or fire starts inside tubes",
+     "closed_by": "only one block leaves and lights well below the aircraft",
+     "risk": "easy",
      "line_id": "b4b0317579",
-     "accent": ""
+     "read_id": "be0a11bd00"
     }
    },
    {
@@ -354,21 +388,25 @@
      "scene": "In a dark open stone courtyard in India, both in view from the first frame: one small clay diya burning with a tiny yellow flame and, beside it, one cone-shaped Diwali anar firework on the ground already bursting into a tall golden fountain of sparks; the camera pushes in quickly toward the fountain and ends with it filling the frame while the little diya is barely visible at its side.",
      "look": "Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion.",
      "sound": "Ambient sound only: soft flame flicker, loud fizzing sparks.",
+     "accent": "",
+     "worst": "Diya goes out of view or two lamps appear",
+     "closed_by": "both in view from the first frame",
+     "risk": "easy",
      "line_id": "c17a669095",
-     "accent": ""
+     "read_id": "cbc0553d55"
     }
    },
    {
     "id": "c10",
     "label": "Inside burning magnesium flare block",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The main subject's own colour is the ONE strong accent, clean against neutral surroundings. Extreme close view of one grey pressed magnesium flare block, with a machined window in its side, inside a concrete test chamber in India; from the first frame a blinding white burning front is racing through the grey material from one end to the other, and the camera pulls back to end on the whole block blazing white with thick pale smoke pouring off it. No people. Exact count: EXACTLY ONE flare block; no people. Condition: A new pressed grey magnesium block, one solid oblong bar with one side neatly cut for display; it burns along from one end without exploding; the test chamber is clean. There is no people, no hands, no second block, no explosion, no sparks like a firework rocket, no cracked or stained concrete anywhere in the frame. Ambient sound only: fierce hissing burn, crackle. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The main subject's own colour is the ONE strong accent, clean against neutral surroundings. Extreme close level side view of one solid grey pressed magnesium flare block, a long square-edged bar lying across two small steel supports inside a clean concrete test chamber in India, whole in the picture. From the first frame a blinding white burning front is already racing along the bar from one end toward the other, thick pale smoke pouring straight up off it, the unburnt part still plain grey. The camera pushes in slowly, ending when the whole bar from end to end is blazing white. No people. Exact count: EXACTLY ONE flare block; no people. Condition: A new pressed grey magnesium block, one solid oblong bar; it burns along from one end without exploding and keeps its shape; the concrete is bare, dry and unmarked. There is no people, no hands, no second block, no explosion, no sparks like a firework rocket, no cracked or stained concrete anywhere in the frame. Ambient sound only: fierce hissing burn, crackle. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      9
     ],
     "brief": {
      "says": "the flare's magnesium burns at about two thousand degrees, brighter than the engine to an old missile",
      "count": "EXACTLY ONE flare block; no people",
-     "condition": "a new pressed grey magnesium block, one solid oblong bar with one side neatly cut for display; it burns along from one end without exploding; the test chamber is clean",
+     "condition": "a new pressed grey magnesium block, one solid oblong bar; it burns along from one end without exploding and keeps its shape; the concrete is bare, dry and unmarked",
      "keep_out": [
       "people",
       "hands",
@@ -378,22 +416,27 @@
       "cracked or stained concrete"
      ],
      "look": "Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion.",
-     "scene": "Extreme close view of one grey pressed magnesium flare block, with a machined window in its side, inside a concrete test chamber in India; from the first frame a blinding white burning front is racing through the grey material from one end to the other, and the camera pulls back to end on the whole block blazing white with thick pale smoke pouring off it. No people.",
+     "scene": "Extreme close level side view of one solid grey pressed magnesium flare block, a long square-edged bar lying across two small steel supports inside a clean concrete test chamber in India, whole in the picture. From the first frame a blinding white burning front is already racing along the bar from one end toward the other, thick pale smoke pouring straight up off it, the unburnt part still plain grey. The camera pushes in slowly, ending when the whole bar from end to end is blazing white. No people.",
      "sound": "Ambient sound only: fierce hissing burn, crackle.",
-     "line_id": "e0190ac422"
+     "worst": "Block explodes or burns like a firework",
+     "closed_by": "it burns along from one end without exploding",
+     "risk": "easy",
+     "accent": "",
+     "line_id": "e0190ac422",
+     "read_id": "da23719142"
     }
    },
    {
     "id": "c11",
     "label": "Missile turns away toward flare",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The orange already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. From the first frame, just behind one slim white missile above orange sunset clouds over India, one grey delta-wing Tejas jet is ahead on the right and one brilliant white flare falls on the left; the missile's small fins tilt and it curves left toward the flare, and the shot ends with the missile diving after the falling light while the jet climbs away safely in the distance. Exact count: EXACTLY ONE missile, ONE Tejas jet and ONE flare; no people. Condition: The slim white missile with small fins and a round clear glass nose, intact; a whole grey Tejas with one engine nozzle, broad delta wings, one tall tail fin, no small tail wings, no weapons, no markings climbing safely far ahead; one dazzling white flare falling well away from the jet. There is no people, no second missile, no second jet, no impact, no explosion, no horizontal tailplanes anywhere in the frame. Ambient sound only: rocket hiss, wind, fading jet roar. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The blue already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. Seen from just behind one slim white missile in a clear blue sky above white clouds over India, all three things visible from the first frame: the missile close in the foreground, one grey delta-wing Tejas jet small and far ahead near the top of the picture, and one brilliant white flare falling lower down, well away from the jet. From the first frame the missile's small fins are tilting and the missile bends downward in one smooth curve toward the flare, turning its nose away from the jet, ending as it dives after the falling light while the jet climbs away safely above. The camera follows behind the missile the whole time. Exact count: EXACTLY ONE missile, ONE Tejas jet and ONE flare; no people. Condition: The slim white missile with small fins and a round clear glass nose, intact; a whole undamaged grey Tejas with one engine nozzle, broad delta wings, one tall tail fin, no small tail wings, no weapons, no markings; the flare is one dazzling white point with a short smoke tail. There is no people, no second missile, no second jet, no impact, no explosion, no horizontal tailplanes anywhere in the frame. Ambient sound only: rocket hiss, wind, fading jet roar. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      10
     ],
     "brief": {
      "says": "an old missile sees only brightness, turns after the flare and the jet escapes",
      "count": "EXACTLY ONE missile, ONE Tejas jet and ONE flare; no people",
-     "condition": "the slim white missile with small fins and a round clear glass nose, intact; a whole grey Tejas with one engine nozzle, broad delta wings, one tall tail fin, no small tail wings, no weapons, no markings climbing safely far ahead; one dazzling white flare falling well away from the jet",
+     "condition": "the slim white missile with small fins and a round clear glass nose, intact; a whole undamaged grey Tejas with one engine nozzle, broad delta wings, one tall tail fin, no small tail wings, no weapons, no markings; the flare is one dazzling white point with a short smoke tail",
      "keep_out": [
       "people",
       "second missile",
@@ -403,15 +446,20 @@
       "horizontal tailplanes"
      ],
      "look": "Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion.",
-     "scene": "From the first frame, just behind one slim white missile above orange sunset clouds over India, one grey delta-wing Tejas jet is ahead on the right and one brilliant white flare falls on the left; the missile's small fins tilt and it curves left toward the flare, and the shot ends with the missile diving after the falling light while the jet climbs away safely in the distance.",
+     "scene": "Seen from just behind one slim white missile in a clear blue sky above white clouds over India, all three things visible from the first frame: the missile close in the foreground, one grey delta-wing Tejas jet small and far ahead near the top of the picture, and one brilliant white flare falling lower down, well away from the jet. From the first frame the missile's small fins are tilting and the missile bends downward in one smooth curve toward the flare, turning its nose away from the jet, ending as it dives after the falling light while the jet climbs away safely above. The camera follows behind the missile the whole time.",
      "sound": "Ambient sound only: rocket hiss, wind, fading jet roar.",
-     "line_id": "425d3d4c2c"
+     "worst": "Missile keeps chasing the jet, or hits it",
+     "closed_by": "the missile bends downward in one smooth curve toward the flare",
+     "risk": "hard",
+     "accent": "",
+     "line_id": "425d3d4c2c",
+     "read_id": "62ab8dd782"
     }
    },
    {
     "id": "c12",
     "label": "New missile ignores curtain of flares",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The blue already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. From the first frame a curtain of falling white flares and smoke fills the cold blue sky above the snowy peaks of Ladakh in India, one dark grey missile bursts straight through the smoke toward the camera, and the camera swings around as it passes to end behind the missile, still flying straight toward one tiny distant jet. Exact count: EXACTLY ONE missile and ONE tiny distant jet; no people. Condition: One intact slim dark grey missile with a rounded dark glass nose and small fins; it flies dead straight and never turns toward a flare; the far jet is a small delta shape. There is no people, no second missile, no impact, no explosion, no missile turning away, no aircraft carrier, no flags anywhere in the frame. Ambient sound only: crackling flares, powerful rocket whoosh, high wind. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The blue already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. Cold blue sky above the snowy peaks of Ladakh in India, seen from directly behind the missile the whole time: from the first frame one dark grey missile is flying straight away from us into a wide curtain of falling white flares and smoke, one tiny delta-shaped jet visible far ahead through the gaps. The missile goes straight through the middle of the smoke without bending toward any flare, the camera following behind it at the same speed, ending beyond the curtain in clear blue sky with the missile still pointing exactly at the tiny distant jet. Exact count: EXACTLY ONE missile and ONE tiny distant jet; no people. Condition: One intact slim dark grey missile with a rounded dark glass nose and small fins; it flies dead straight and never turns toward a flare; the far jet is a small delta shape. There is no people, no second missile, no impact, no explosion, no missile turning away, no aircraft carrier, no flags anywhere in the frame. Ambient sound only: crackling flares, powerful rocket whoosh, high wind. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      11
     ],
@@ -429,23 +477,27 @@
       "flags"
      ],
      "look": "Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion.",
-     "scene": "From the first frame a curtain of falling white flares and smoke fills the cold blue sky above the snowy peaks of Ladakh in India, one dark grey missile bursts straight through the smoke toward the camera, and the camera swings around as it passes to end behind the missile, still flying straight toward one tiny distant jet.",
+     "scene": "Cold blue sky above the snowy peaks of Ladakh in India, seen from directly behind the missile the whole time: from the first frame one dark grey missile is flying straight away from us into a wide curtain of falling white flares and smoke, one tiny delta-shaped jet visible far ahead through the gaps. The missile goes straight through the middle of the smoke without bending toward any flare, the camera following behind it at the same speed, ending beyond the curtain in clear blue sky with the missile still pointing exactly at the tiny distant jet.",
      "sound": "Ambient sound only: crackling flares, powerful rocket whoosh, high wind.",
+     "accent": "",
+     "worst": "Missile flips direction or chases a flare",
+     "closed_by": "seen from directly behind the missile the whole time",
+     "risk": "hard",
      "line_id": "22a460fe17",
-     "accent": ""
+     "read_id": "0c1c981532"
     }
    },
    {
     "id": "c13",
     "label": "Cutaway of imaging seeker chip",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The main subject's own colour is the ONE strong accent, clean against neutral surroundings. On a dark black-and-white thermal sensor view of the night sky over India, thousands of tiny bright square dots rush in from every edge from the very first frame and lock side by side into a fine grid, building a rough pale patch that sharpens into one delta-wing fighter jet, as the camera pushes steadily in and ends on the finished crisp thermal picture with clear wings, tail, nose and a glowing white engine nozzle. Exactly one jet. No display overlay, no symbols. Exact count: ONE thermal picture of ONE delta-wing jet; no people. Condition: A clean black-and-white sensor picture; the dots are tiny plain squares; the finished jet is one whole delta-wing shape with one tail fin and one white-hot nozzle. There is no people, no letters or numbers, no crosshairs, no target boxes, no second aircraft, no colour, no missile anywhere in the frame. Ambient sound only: rapid soft ticking, low electrical hum, distant jet rumble. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The main subject's own colour is the ONE strong accent, clean against neutral surroundings. On a dark black-and-white thermal sensor view of the night sky over India, the picture is made of thousands of tiny plain square dots in one fine grid: from the very first frame the dots are lighting up quickly row by row from the top of the picture to the bottom, and each finished row stays in place, so that one large pale delta-wing fighter jet appears, its tall tail fin at the top, its broad wings and body below, its glowing white engine nozzle in the middle. The camera pushes steadily in, ending on the whole finished crisp thermal picture of the jet. Exactly one jet. No display overlay, no symbols. Exact count: ONE thermal picture of ONE delta-wing jet; no people. Condition: A clean black-and-white sensor picture; the jet is seen from behind and slightly above, one whole delta-wing shape with one tail fin and one white-hot nozzle; it does not move across the picture. There is no people, no letters or numbers, no crosshairs, no target boxes, no second aircraft, no colour, no missile anywhere in the frame. Ambient sound only: rapid soft ticking, low electrical hum, distant jet rumble. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      12
     ],
     "brief": {
      "says": "an imaging infrared seeker builds a full picture from thousands of dots",
      "count": "ONE thermal picture of ONE delta-wing jet; no people",
-     "condition": "a clean black-and-white sensor picture; the dots are tiny plain squares; the finished jet is one whole delta-wing shape with one tail fin and one white-hot nozzle",
+     "condition": "a clean black-and-white sensor picture; the jet is seen from behind and slightly above, one whole delta-wing shape with one tail fin and one white-hot nozzle; it does not move across the picture",
      "keep_out": [
       "people",
       "letters or numbers",
@@ -456,22 +508,27 @@
       "missile"
      ],
      "look": "Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion.",
-     "scene": "On a dark black-and-white thermal sensor view of the night sky over India, thousands of tiny bright square dots rush in from every edge from the very first frame and lock side by side into a fine grid, building a rough pale patch that sharpens into one delta-wing fighter jet, as the camera pushes steadily in and ends on the finished crisp thermal picture with clear wings, tail, nose and a glowing white engine nozzle. Exactly one jet. No display overlay, no symbols.",
+     "scene": "On a dark black-and-white thermal sensor view of the night sky over India, the picture is made of thousands of tiny plain square dots in one fine grid: from the very first frame the dots are lighting up quickly row by row from the top of the picture to the bottom, and each finished row stays in place, so that one large pale delta-wing fighter jet appears, its tall tail fin at the top, its broad wings and body below, its glowing white engine nozzle in the middle. The camera pushes steadily in, ending on the whole finished crisp thermal picture of the jet. Exactly one jet. No display overlay, no symbols.",
      "sound": "Ambient sound only: rapid soft ticking, low electrical hum, distant jet rumble.",
-     "line_id": "db10e050f1"
+     "worst": "Dots swirl into a messy cloud, not a jet",
+     "closed_by": "each finished row stays in place",
+     "risk": "easy",
+     "accent": "",
+     "line_id": "db10e050f1",
+     "read_id": "fa6cd4e1b2"
     }
    },
    {
     "id": "c14",
     "label": "Mother spots her child at mela",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The yellow already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. At a crowded village mela in India at dusk, seen close over the shoulder of one Indian mother in a yellow cotton saree: from the first frame she is walking forward, searching through blurred flashing coloured lights and a turning giant wheel; the camera glides forward with her until the clear face of her little son in a red shirt, standing safely beside a toy stall straight ahead, comes sharp, and ends as she kneels and hugs him. Exact count: EXACTLY ONE mother and ONE little son. Condition: A healthy adult woman in a yellow cotton saree, anxious then relieved; a small boy of about five in a red shirt, standing still, safe and smiling; the fair lights are soft and blurred. There is no second child in a red shirt, no second mother, no child crying or hurt, no fire, no shop signs with writing, no animals anywhere in the frame. Ambient sound only: fair crowd murmur, creaking wheel, toy whistles, quick footsteps. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The yellow already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. At a crowded village mela in India at dusk, close over the shoulder of one Indian mother in a yellow cotton saree: from the first frame she is walking forward through soft blurred flashing coloured lights and a turning giant wheel, her head turning as she searches. Straight ahead her little son in a red shirt stands beside a toy stall, a small blurred red shape from the first frame; the camera glides forward with her and he comes sharp, ending with his smiling face sharp in the centre of the picture, her shoulder at the edge, all the bright lights still blurred behind. Exact count: EXACTLY ONE mother and ONE little son. Condition: A healthy adult woman in a yellow cotton saree, seen from behind; a small boy of about five in a red shirt, standing still, safe and smiling; the fair lights are soft and blurred. There is no second child in a red shirt, no second mother, no child crying or hurt, no fire, no shop signs with writing, no animals anywhere in the frame. Ambient sound only: fair crowd murmur, creaking wheel, toy whistles, quick footsteps. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      13
     ],
     "brief": {
      "says": "like a mother at a fair looks for her child's face, not the glittering lights",
      "count": "EXACTLY ONE mother and ONE little son",
-     "condition": "a healthy adult woman in a yellow cotton saree, anxious then relieved; a small boy of about five in a red shirt, standing still, safe and smiling; the fair lights are soft and blurred",
+     "condition": "a healthy adult woman in a yellow cotton saree, seen from behind; a small boy of about five in a red shirt, standing still, safe and smiling; the fair lights are soft and blurred",
      "keep_out": [
       "second child in a red shirt",
       "second mother",
@@ -480,17 +537,21 @@
       "shop signs with writing",
       "animals"
      ],
-     "scene": "At a crowded village mela in India at dusk, seen close over the shoulder of one Indian mother in a yellow cotton saree: from the first frame she is walking forward, searching through blurred flashing coloured lights and a turning giant wheel; the camera glides forward with her until the clear face of her little son in a red shirt, standing safely beside a toy stall straight ahead, comes sharp, and ends as she kneels and hugs him.",
+     "scene": "At a crowded village mela in India at dusk, close over the shoulder of one Indian mother in a yellow cotton saree: from the first frame she is walking forward through soft blurred flashing coloured lights and a turning giant wheel, her head turning as she searches. Straight ahead her little son in a red shirt stands beside a toy stall, a small blurred red shape from the first frame; the camera glides forward with her and he comes sharp, ending with his smiling face sharp in the centre of the picture, her shoulder at the edge, all the bright lights still blurred behind.",
      "look": "Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion.",
      "sound": "Ambient sound only: fair crowd murmur, creaking wheel, toy whistles, quick footsteps.",
+     "accent": "",
+     "worst": "Hug merges bodies, or the wrong child",
+     "closed_by": "ending with his smiling face sharp in the centre of the picture",
+     "risk": "easy",
      "line_id": "9870f1d128",
-     "accent": ""
+     "read_id": "3b6c844418"
     }
    },
    {
     "id": "c15",
     "label": "Thermal jet shape versus round blobs",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The main subject's own colour is the ONE strong accent, clean against neutral surroundings. From the first frame, real black-and-white thermal footage from behind one flying delta-wing jet over India: its wings and tail form a clear pale shape against a dark sky, three round white glowing blobs drop from it and quickly fall behind and out of the bottom of the frame, and the view keeps moving closer to end on the sharp winged shape alone in the centre. No display overlay, no markings. Exact count: EXACTLY ONE jet and THREE flare blobs; no people. Condition: A clean black-and-white thermal picture; a whole pale delta-wing jet with one tail fin; the blobs are plain round white spots without wings that shrink as they fall behind. There is no people, no missile, no second jet, no crosshairs, no letters or numbers, no explosion, no colour anywhere in the frame. Ambient sound only: rushing wind, distant jet rumble. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The main subject's own colour is the ONE strong accent, clean against neutral surroundings. Real black-and-white thermal footage from behind and slightly above one flying delta-wing jet over India: its wings and tail form a clear pale shape against a dark sky, whole in the picture. In the first frame exactly THREE round white glowing blobs have just left from under its tail; they drop lower and lower behind it and leave through the bottom edge, one after another, and none follow. The view keeps moving closer, ending on the sharp winged shape alone in the centre. No display overlay, no markings. Exact count: EXACTLY ONE jet and THREE flare blobs; no people. Condition: A clean black-and-white thermal picture; a whole pale delta-wing jet with one tail fin; the blobs are plain round white spots without wings that shrink as they fall behind. There is no people, no missile, no second jet, no crosshairs, no letters or numbers, no explosion, no colour anywhere in the frame. Ambient sound only: rushing wind, distant jet rumble. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      14
     ],
@@ -508,22 +569,27 @@
       "colour"
      ],
      "look": "Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion.",
-     "scene": "From the first frame, real black-and-white thermal footage from behind one flying delta-wing jet over India: its wings and tail form a clear pale shape against a dark sky, three round white glowing blobs drop from it and quickly fall behind and out of the bottom of the frame, and the view keeps moving closer to end on the sharp winged shape alone in the centre. No display overlay, no markings.",
+     "scene": "Real black-and-white thermal footage from behind and slightly above one flying delta-wing jet over India: its wings and tail form a clear pale shape against a dark sky, whole in the picture. In the first frame exactly THREE round white glowing blobs have just left from under its tail; they drop lower and lower behind it and leave through the bottom edge, one after another, and none follow. The view keeps moving closer, ending on the sharp winged shape alone in the centre. No display overlay, no markings.",
      "sound": "Ambient sound only: rushing wind, distant jet rumble.",
-     "line_id": "b320a30dcf"
+     "worst": "Blobs look like missiles or stay with the jet",
+     "closed_by": "plain round white spots without wings that shrink as they fall behind",
+     "risk": "easy",
+     "accent": "",
+     "line_id": "b320a30dcf",
+     "read_id": "3d337d04b9"
     }
    },
    {
     "id": "c16",
     "label": "Laser turret swivels under aircraft",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The red already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. From the first frame, seen from beside the tail of one large grey four-engine military transport aircraft over the wide brown Brahmaputra river in Assam, India, one white missile is already rushing toward it from behind; within the first second a small ball-shaped turret under the tail fires a bright pulsing red beam straight into the missile's glass nose, the camera swings along the beam toward the missile as it wobbles, and the shot ends with the missile veering sharply away into empty sky, leaving a curved smoke trail, the aircraft untouched. Exactly one aircraft and one missile. Exact count: EXACTLY ONE transport aircraft and ONE missile; no people. Condition: A whole grey high-wing military transport with four engines, no markings; one small round black turret under its tail; a thin steady red beam; the slim white missile with small fins and a round clear glass nose; nothing explodes. There is no people, no second missile, no second aircraft, no explosion, no impact on the aircraft, no gun turret, no bridge, no boats anywhere in the frame. Ambient sound only: engine drone, rocket hiss, rapid soft pulsing hum, wind. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The red already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. High over the wide brown Brahmaputra river in Assam, India, a level side view with both things whole in the picture from first to last: one large grey four-engine military transport aircraft ahead, one small slim white missile well behind and a little below it. In the first frame one small round black turret under the aircraft's tail has one steady red beam already shining from it into the missile's glass nose. The missile wobbles, bends away downward in one smooth curve and drops farther and farther behind, ending in empty sky with one curved smoke trail, the aircraft flying on untouched. The camera flies alongside the aircraft. Exact count: EXACTLY ONE transport aircraft and ONE missile; no people. Condition: A whole grey high-wing military transport with four engines, no markings; the turret is small and ball-shaped with no gun barrel; the thin red beam goes out when the missile turns away; the missile has small fins and a round clear glass nose; nothing explodes. There is no people, no second missile, no second aircraft, no explosion, no impact on the aircraft, no gun turret, no bridge, no boats anywhere in the frame. Ambient sound only: engine drone, rocket hiss, rapid soft pulsing hum, wind. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      15
     ],
     "brief": {
      "says": "some large aircraft today shine a laser into the missile's eye to throw it off aim",
      "count": "EXACTLY ONE transport aircraft and ONE missile; no people",
-     "condition": "a whole grey high-wing military transport with four engines, no markings; one small round black turret under its tail; a thin steady red beam; the slim white missile with small fins and a round clear glass nose; nothing explodes",
+     "condition": "a whole grey high-wing military transport with four engines, no markings; the turret is small and ball-shaped with no gun barrel; the thin red beam goes out when the missile turns away; the missile has small fins and a round clear glass nose; nothing explodes",
      "keep_out": [
       "people",
       "second missile",
@@ -535,15 +601,20 @@
       "boats"
      ],
      "look": "Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion.",
-     "scene": "From the first frame, seen from beside the tail of one large grey four-engine military transport aircraft over the wide brown Brahmaputra river in Assam, India, one white missile is already rushing toward it from behind; within the first second a small ball-shaped turret under the tail fires a bright pulsing red beam straight into the missile's glass nose, the camera swings along the beam toward the missile as it wobbles, and the shot ends with the missile veering sharply away into empty sky, leaving a curved smoke trail, the aircraft untouched. Exactly one aircraft and one missile.",
+     "scene": "High over the wide brown Brahmaputra river in Assam, India, a level side view with both things whole in the picture from first to last: one large grey four-engine military transport aircraft ahead, one small slim white missile well behind and a little below it. In the first frame one small round black turret under the aircraft's tail has one steady red beam already shining from it into the missile's glass nose. The missile wobbles, bends away downward in one smooth curve and drops farther and farther behind, ending in empty sky with one curved smoke trail, the aircraft flying on untouched. The camera flies alongside the aircraft.",
      "sound": "Ambient sound only: engine drone, rocket hiss, rapid soft pulsing hum, wind.",
-     "line_id": "cc85348663"
+     "worst": "Laser destroys the missile, or aircraft is hit",
+     "closed_by": "one steady red beam already shining from it into the missile's glass nose",
+     "risk": "hard",
+     "accent": "",
+     "line_id": "cc85348663",
+     "read_id": "4d27ba7f08"
     }
    },
    {
     "id": "c17",
     "label": "Frost spreads around freezing sensor",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The main subject's own colour is the ONE strong accent, clean against neutral surroundings. Macro view through a machined window in a metal missile nose in a bright laboratory in India: from the first frame a thin coiled steel tube releases a jet of cold white vapour behind one small square sensor chip, white frost crystals race outward across the metal around it, and the camera pushes in to end on the dark shining chip ringed by thick sparkling ice. No people. Exact count: EXACTLY ONE sensor chip and ONE coiled tube; no people. Condition: A clean dry precision unit with a smooth display window; one small flat dark square chip with no print; one unbroken thin coiled steel tube; white frost grows only on the metal round the chip. There is no people, no hands, no second chip, no circuit board with writing, no human eyeball, no fire, no snowfall anywhere in the frame. Ambient sound only: sharp gas hiss, delicate ice crackle. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The main subject's own colour is the ONE strong accent, clean against neutral surroundings. Macro view through a machined window in a metal missile nose in a bright laboratory in India: from the first frame a thin coiled steel tube breathes a thin cold white vapour onto the metal behind one small square sensor chip, already in the centre of the picture, white frost crystals race outward across the metal around it, and the camera pushes in to end on the dark shining chip ringed by thick sparkling ice. No people. Exact count: EXACTLY ONE sensor chip and ONE coiled tube; no people. Condition: A clean dry precision unit with a smooth display window; one small flat dark square chip with no print; one unbroken thin coiled steel tube; white frost grows only on the metal round the chip. There is no people, no hands, no second chip, no circuit board with writing, no human eyeball, no fire, no snowfall anywhere in the frame. Ambient sound only: sharp gas hiss, delicate ice crackle. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      16
     ],
@@ -561,16 +632,20 @@
       "snowfall"
      ],
      "look": "Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion.",
-     "scene": "Macro view through a machined window in a metal missile nose in a bright laboratory in India: from the first frame a thin coiled steel tube releases a jet of cold white vapour behind one small square sensor chip, white frost crystals race outward across the metal around it, and the camera pushes in to end on the dark shining chip ringed by thick sparkling ice. No people.",
+     "scene": "Macro view through a machined window in a metal missile nose in a bright laboratory in India: from the first frame a thin coiled steel tube breathes a thin cold white vapour onto the metal behind one small square sensor chip, already in the centre of the picture, white frost crystals race outward across the metal around it, and the camera pushes in to end on the dark shining chip ringed by thick sparkling ice. No people.",
      "sound": "Ambient sound only: sharp gas hiss, delicate ice crackle.",
+     "accent": "",
+     "worst": "Frost covers the chip, or looks like a circuit board",
+     "closed_by": "white frost grows only on the metal round the chip",
+     "risk": "easy",
      "line_id": "a2966c3776",
-     "accent": ""
+     "read_id": "9a68df96ff"
     }
    },
    {
     "id": "c18",
     "label": "Jet escapes above falling fire",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The main subject's own colour is the ONE strong accent, clean against neutral surroundings. From the first frame glowing white flares fall past the camera over the golden Rajasthan desert in India, the camera rises fast through their smoke trails, and the shot ends on one grey delta-wing Indian Tejas fighter jet, whole and undamaged, rolling into bright sunlight high above the smoke. Exact count: EXACTLY ONE Tejas fighter jet; no missile, no people. Condition: A whole, undamaged grey Tejas with one engine nozzle, broad delta wings, one tall tail fin, no small tail wings, no weapons, no markings; white flares with smoke tails falling well below it, none touching the aircraft. There is no people, no missile, no second aircraft, no aircraft on fire, no explosion, no horizontal tailplanes anywhere in the frame. Ambient sound only: crackling flares, jet roar, rushing wind. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The blue already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. Looking up from below over the Rajasthan desert in India, its pale dunes along the bottom edge: one grey delta-wing Indian Tejas fighter jet is small and high near the top of the picture from the first frame, and glowing white flares it has dropped are falling through the blue sky between us and it, each trailing white smoke. The camera rises fast in one move through the smoke trails toward the jet, ending close on the whole, undamaged Tejas rolling smoothly into bright sunlight high above the smoke. Exact count: EXACTLY ONE Tejas fighter jet; no missile, no people. Condition: A whole, undamaged grey Tejas with one engine nozzle, broad delta wings, one tall tail fin, no small tail wings, no weapons, no markings; white flares with smoke tails falling well below it, none touching the aircraft. There is no people, no missile, no second aircraft, no aircraft on fire, no explosion, no horizontal tailplanes anywhere in the frame. Ambient sound only: crackling flares, jet roar, rushing wind. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      17
     ],
@@ -587,10 +662,14 @@
       "horizontal tailplanes"
      ],
      "look": "Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion.",
-     "scene": "From the first frame glowing white flares fall past the camera over the golden Rajasthan desert in India, the camera rises fast through their smoke trails, and the shot ends on one grey delta-wing Indian Tejas fighter jet, whole and undamaged, rolling into bright sunlight high above the smoke.",
+     "scene": "Looking up from below over the Rajasthan desert in India, its pale dunes along the bottom edge: one grey delta-wing Indian Tejas fighter jet is small and high near the top of the picture from the first frame, and glowing white flares it has dropped are falling through the blue sky between us and it, each trailing white smoke. The camera rises fast in one move through the smoke trails toward the jet, ending close on the whole, undamaged Tejas rolling smoothly into bright sunlight high above the smoke.",
      "sound": "Ambient sound only: crackling flares, jet roar, rushing wind.",
+     "accent": "",
+     "worst": "Jet pops in from nowhere at the end",
+     "closed_by": "small and high near the top of the picture from the first frame",
+     "risk": "easy",
      "line_id": "ec894e5881",
-     "accent": ""
+     "read_id": "d902face91"
     }
    }
   ],
@@ -625,6 +704,26 @@
     "when": "fighter jet|delta-wing|Tejas",
     "say": "delta"
    }
+  ],
+  "second_read": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11",
+   "12",
+   "13",
+   "14",
+   "15",
+   "16",
+   "17",
+   "18"
   ]
  },
  "hook_rewritten": "2026-12-28",
