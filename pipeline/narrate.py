@@ -269,6 +269,8 @@ def main(script_path, out_dir):
     if BRAND.get("voice_source") == "studio" and not script.get("voice"):  # owner's AI Studio voice (8 Dec 2026)
         sys.exit("this brand is voiced by the owner's AI Studio upload (Voiceovers page), not here")
     v = {**BRAND["voice"], **(script.get("voice") or {})}
+    if v.get("engine") == "studio":  # the owner's uploaded take (30 Dec 2026)
+        sys.exit("this script uses the owner's own voiceover (studio/studio_voice.py), not a narration made here")
     if v.get("engine") == "parler":
         out = Path(out_dir)
         out.mkdir(parents=True, exist_ok=True)
