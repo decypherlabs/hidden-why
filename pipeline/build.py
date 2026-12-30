@@ -1421,7 +1421,9 @@ class Captions:
         self.shade = None
 
     @staticmethod
-    def for_shot(text, start, dur, size=3):
+    def for_shot(text, start, dur, size=3, said=None):
+        """said: seconds into the narration each word starts (vo-times.json, the owner's own voice, 30 Dec 2026): a group
+        shows as its first word is said. Without it the words share the line's time by their length."""
         # no dashes or semicolons on screen (owner, 20 Dec 2026): each one is a clause break, not a character
         text = re.sub(r"\s*(?:—|–|--|;)\s*", " \x00 ", text)
         words = text.split()
@@ -1441,6 +1443,13 @@ class Captions:
             chunks.append(cur)
         words = [w for w in words if w != "\x00"]
         total = sum(len(w) + 1 for w in words) or 1
+        if said and len(said) == len(words):
+            at, k = [], 0
+            for c in chunks:
+                at.append(start + (said[k] if k else 0.0))
+                k += len(c)
+            at.append(start + dur)
+            return [(a, b, " ".join(c)) for a, b, c in zip(at, at[1:], chunks) if b > a]
         out, t = [], start
         for c in chunks:
             d = dur * sum(len(w) + 1 for w in c) / total
@@ -2045,6 +2054,7 @@ def main(script_path, out_dir):
     photos_in(script, out)  # real photographs into their shots' picture files (13 Nov 2026)
     clips_in(script, out)  # stock clips picked by eye (14 Nov 2026)
     vo = json.loads((out / "vo.json").read_text())
+    SAID = json.loads((out / "vo-times.json").read_text()) if (out / "vo-times.json").exists() else {}
     FLOW = {} if short else flow_plan(script, out, vo)  # Flow clips over their lines (Gazab Kyun, 12 Dec 2026)
     flow_used, flow_snd = {}, []  # seconds of each clip used so far; (t, path, offset, seconds, speed) for its sound
     items, n = [], 0  # (start, dur, visual, vo_file, section_id)
@@ -2228,7 +2238,8 @@ def main(script_path, out_dir):
                                           **({"size": 6} if K.B.get("short_captions") else {}))  # small subtitles: longer phrases
             elif not s.get("diagram"):  # diagrams carry their own labels; captions from the first second (owner,
                 # 15 Nov 2026; a "late_intro" episode's first minute had none since 13 Nov)
-                caps += Captions.for_shot(cap_txt, t + 0.15, vo[f"{n:02d}"], size=7)
+                caps += Captions.for_shot(cap_txt, t + 0.15, vo[f"{n:02d}"], size=7,
+                                          said=SAID.get(f"{n:02d}") if cap_txt == s["vo"] else None)
             t += d
     if len(MISSING) > max(4, n // 12):  # a whole batch lost (expired links, a broken release): no video of repeats
         sys.exit(f"{len(MISSING)} of {n} shots have no picture of their own ({MISSING[:20]}): build stopped")
