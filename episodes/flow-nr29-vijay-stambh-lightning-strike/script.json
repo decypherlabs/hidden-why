@@ -306,31 +306,33 @@
    {
     "id": "c8",
     "label": "Heavy blocks press downward",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The main subject's own colour is the ONE strong accent, clean against neutral surroundings. Straight-on view of the clean cut end of one thick carved sandstone tower wall in Rajasthan, India, no people: in the first frame large blocks already sit in tight courses from the top edge of the picture to the bottom edge, and the topmost block is dropping its last finger's width onto the course below. It lands with a thud, and dust jumps from the joints one course after another, going downwards, as each course is squeezed; every block stays in its place. The view travels straight down the wall with the jumping dust, ending on the widest and most tightly pressed blocks at the bottom. Exact count: ONE thick tower wall cut open, ONE heavy block settling; no people. Condition: Old but whole carved buff sandstone in tight interlocking courses, one clean flat cut; no block cracks or slips sideways. There is no people, no hands, no cranes or ropes, no mortar pouring, no the wall collapsing, no second wall anywhere in the frame. Ambient sound only: deep stone thud, grinding stone, falling grit. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The main subject's own colour is the ONE strong accent, clean against neutral surroundings. Straight-on close view of ONE thick old wall of large carved sandstone blocks in Rajasthan, India, no people: in the first frame seven tight courses of heavy blocks already fill the whole picture from edge to edge, each block resting flat on the ones below it. Not one block ever moves. ONE thin puff of dry dust squeezes out of the top joint, then out of each joint below it in turn, down to the lowest joint, as if a great weight is pressing down through the wall. The view pushes in slowly and downwards with the dust, ending on the lowest courses, their big blocks pressed tight together. Exact count: ONE wall of stone blocks, no loose block; no people. Condition: Old but whole buff sandstone, blocks tightly fitted without mortar, joints thin as a hair, the wall perfectly still. There is no people, no falling or moving block, no broken stone, no gap or hole in the wall, no rubble, no thick dust cloud, no cracks, no water anywhere in the frame. Ambient sound only: deep stone thud, grinding stone, falling grit. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      7
     ],
     "brief": {
-     "says": "compression saves the tower: each stone presses hard on the one below",
-     "count": "ONE thick tower wall cut open, ONE heavy block settling; no people",
-     "condition": "old but whole carved buff sandstone in tight interlocking courses, one clean flat cut; no block cracks or slips sideways",
+     "scene": "Straight-on close view of ONE thick old wall of large carved sandstone blocks in Rajasthan, India, no people: in the first frame seven tight courses of heavy blocks already fill the whole picture from edge to edge, each block resting flat on the ones below it. Not one block ever moves. ONE thin puff of dry dust squeezes out of the top joint, then out of each joint below it in turn, down to the lowest joint, as if a great weight is pressing down through the wall. The view pushes in slowly and downwards with the dust, ending on the lowest courses, their big blocks pressed tight together.",
+     "says": "compression: every stone presses the one below it tight",
+     "count": "ONE wall of stone blocks, no loose block; no people",
+     "condition": "Old but whole buff sandstone, blocks tightly fitted without mortar, joints thin as a hair, the wall perfectly still",
      "keep_out": [
       "people",
-      "hands",
-      "cranes or ropes",
-      "mortar pouring",
-      "the wall collapsing",
-      "second wall"
+      "falling or moving block",
+      "broken stone",
+      "gap or hole in the wall",
+      "rubble",
+      "thick dust cloud",
+      "cracks",
+      "water"
      ],
+     "worst": "A block slides or falls down the wall and breaks.",
+     "closed_by": "Not one block ever moves",
+     "risk": "easy",
      "look": "Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion.",
-     "scene": "Straight-on view of the clean cut end of one thick carved sandstone tower wall in Rajasthan, India, no people: in the first frame large blocks already sit in tight courses from the top edge of the picture to the bottom edge, and the topmost block is dropping its last finger's width onto the course below. It lands with a thud, and dust jumps from the joints one course after another, going downwards, as each course is squeezed; every block stays in its place. The view travels straight down the wall with the jumping dust, ending on the widest and most tightly pressed blocks at the bottom.",
      "sound": "Ambient sound only: deep stone thud, grinding stone, falling grit.",
      "accent": "",
-     "worst": "a block slides out, or courses drift apart",
-     "closed_by": "every block stays in its place",
-     "risk": "easy",
      "line_id": "b813b4b5b4",
-     "read_id": "b2e140a42f"
+     "read_id": "a8a38a7223"
     }
    },
    {

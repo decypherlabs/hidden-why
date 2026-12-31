@@ -116,33 +116,33 @@
    {
     "id": "c1",
     "label": "Wind slams parachute with open hole",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The green already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. Seen from directly above, in the first frame one huge olive green round military parachute fills the picture as a full round dome, its cloth shuddering and rippling in hard wind around one small round open hole dead centre. The camera pushes fast straight down in one unbroken move and stops just above the hole, ending with its trembling stitched rim framing one tiny Indian Army paratrooper far below, seen from above: olive green helmet, two shoulders, camouflage uniform, hanging steady in his harness, the green and brown farm fields of Agra, India, a long way beneath him. Exact count: EXACTLY ONE parachute, ONE hole and ONE paratrooper. Condition: An olive green round dome of curved cloth panels with ONE small round vent at the very top, stitched rim, thin suspension lines below; not a flat rectangular sport wing; whole and untorn; the hole is small, far smaller than the canopy; the paratrooper hangs upright by his harness, two arms and two legs. There is no second parachute, no second soldier, no torn fabric, no second hole, no aircraft, no weapons, no animals, no other people anywhere in the frame. Ambient sound only: roaring wind, hard fabric flapping. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The green already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. Seen from directly above: in the first frame ONE huge olive green round parachute, open as a full dome, fills the picture, and ONE round open hole is dead centre in it, about one sixth as wide as the parachute, with a plain thick stitched rim. Through the hole ONE Indian Army paratrooper is already clearly seen hanging far below, looking up at the hole: olive green helmet, two shoulders, camouflage uniform, with the green and brown farm fields of Agra, India, a long way beneath him. The cloth ripples hard in the wind all round the hole. The view moves slowly straight down towards the hole; the hole and its rim keep the same shape from first to last. Exact count: EXACTLY ONE parachute, ONE hole and ONE paratrooper. Condition: Clean strong olive green cloth in smooth panels right up to the stitched rim; the hole is open air from edge to edge; the paratrooper hangs calm and upright in his harness. There is no second hole, no cloth, pleats or a cap inside the hole, no hole changing shape or closing, no torn cloth, no second parachute, no aircraft, no second person or people, no animals anywhere in the frame. Ambient sound only: roaring wind, hard fabric flapping. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      0
     ],
     "brief": {
-     "says": "a soldier hangs under a parachute with a hole in the middle and yet does not fall fast",
+     "scene": "Seen from directly above: in the first frame ONE huge olive green round parachute, open as a full dome, fills the picture, and ONE round open hole is dead centre in it, about one sixth as wide as the parachute, with a plain thick stitched rim. Through the hole ONE Indian Army paratrooper is already clearly seen hanging far below, looking up at the hole: olive green helmet, two shoulders, camouflage uniform, with the green and brown farm fields of Agra, India, a long way beneath him. The cloth ripples hard in the wind all round the hole. The view moves slowly straight down towards the hole; the hole and its rim keep the same shape from first to last.",
+     "says": "the paratrooper hangs a thousand feet up, and there is a round hole in the middle of the cloth",
      "count": "EXACTLY ONE parachute, ONE hole and ONE paratrooper",
-     "condition": "an olive green round dome of curved cloth panels with ONE small round vent at the very top, stitched rim, thin suspension lines below; not a flat rectangular sport wing; whole and untorn; the hole is small, far smaller than the canopy; the paratrooper hangs upright by his harness, two arms and two legs",
+     "condition": "Clean strong olive green cloth in smooth panels right up to the stitched rim; the hole is open air from edge to edge; the paratrooper hangs calm and upright in his harness",
      "keep_out": [
-      "second parachute",
-      "second soldier",
-      "torn fabric",
       "second hole",
+      "cloth, pleats or a cap inside the hole",
+      "hole changing shape or closing",
+      "torn cloth",
+      "second parachute",
       "aircraft",
-      "weapons",
-      "animals",
-      "other people"
+      "second person or people",
+      "animals"
      ],
+     "worst": "The hole begins as bunched pleats and then turns into a different, bigger hole.",
+     "closed_by": "the hole and its rim keep the same shape from first to last",
+     "risk": "hard",
      "look": "Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion.",
-     "scene": "Seen from directly above, in the first frame one huge olive green round military parachute fills the picture as a full round dome, its cloth shuddering and rippling in hard wind around one small round open hole dead centre. The camera pushes fast straight down in one unbroken move and stops just above the hole, ending with its trembling stitched rim framing one tiny Indian Army paratrooper far below, seen from above: olive green helmet, two shoulders, camouflage uniform, hanging steady in his harness, the green and brown farm fields of Agra, India, a long way beneath him.",
      "sound": "Ambient sound only: roaring wind, hard fabric flapping.",
      "accent": "",
-     "worst": "Torn canopy, or hole as big as the canopy",
-     "closed_by": "the hole is small, far smaller than the canopy",
-     "risk": "hard",
      "line_id": "bc0768720c",
-     "read_id": "077889bdc0"
+     "read_id": "c54708c339"
     }
    },
    {
@@ -648,32 +648,33 @@
    {
     "id": "c18",
     "label": "Looking up at the lifesaving hole",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear low evening sunlight, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The green already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. High above the green and brown farm fields of Agra, India, seen from below and in front: from the first frame one Indian Army paratrooper hangs safely under one olive green round parachute, the whole inside of the dome spread above him with one small bright circle of sky at its centre, the cloth rippling in the wind. The camera rises quickly from his black boots to his calm smiling face, ending with his face large and the bright round hole directly above him. The paratrooper is an Indian man about 28 years old, medium brown skin, short black moustache, olive green helmet with chin strap, Indian Army camouflage uniform, olive green harness. Exact count: EXACTLY ONE parachute with ONE vent and ONE paratrooper. Condition: ONE small round vent at the very top of a whole, untorn round dome, thin suspension lines running from its edge to his harness; not a flat rectangular sport wing; the paratrooper is unhurt, calm, upright in his harness with two arms and two legs. There is no second parachute, no second soldier, no weapon, no torn fabric, no second hole, no animals, no aircraft anywhere in the frame. Ambient sound only: steady wind, soft fabric flutter. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear low evening sunlight, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The green already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. Seen from just below and in front, high above the green and brown farm fields of Agra, India: in the first frame ONE Indian Army paratrooper, his calm smiling face and shoulders in the lower half of the picture, already hangs under ONE olive green round parachute, whose whole inside spreads above him in the upper half. In the very centre of the dome is ONE small perfectly round open hole, a clean circle of bright blue sky about one eighth as wide as the dome, the cloth smooth right up to its stitched rim; the hole keeps that shape. The cloth ripples in the wind while he looks up at the hole, then smiles at us. The view pushes in slowly, face and round hole both in the picture to the last second. Exact count: EXACTLY ONE parachute with ONE round hole and ONE paratrooper. Condition: The paratrooper is an Indian man about 28 years old, brown skin, short black moustache, olive green helmet, Indian Army camouflage uniform, olive green harness; the cloth is whole and clean, its panels meeting in one plain stitched ring round the hole. There is no second hole, no torn or hanging cloth at the hole, no white flap or cap in the hole, no second parachute, no second person, no aircraft, no animals, no letters or numbers anywhere in the frame. Ambient sound only: steady wind, soft fabric flutter. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      17
     ],
     "brief": {
-     "says": "that hole helps the parachute open properly",
-     "count": "EXACTLY ONE parachute with ONE vent and ONE paratrooper",
-     "condition": "ONE small round vent at the very top of a whole, untorn round dome, thin suspension lines running from its edge to his harness; not a flat rectangular sport wing; the paratrooper is unhurt, calm, upright in his harness with two arms and two legs",
+     "scene": "Seen from just below and in front, high above the green and brown farm fields of Agra, India: in the first frame ONE Indian Army paratrooper, his calm smiling face and shoulders in the lower half of the picture, already hangs under ONE olive green round parachute, whose whole inside spreads above him in the upper half. In the very centre of the dome is ONE small perfectly round open hole, a clean circle of bright blue sky about one eighth as wide as the dome, the cloth smooth right up to its stitched rim; the hole keeps that shape. The cloth ripples in the wind while he looks up at the hole, then smiles at us. The view pushes in slowly, face and round hole both in the picture to the last second.",
+     "says": "sometimes the missing piece is the greatest strength; salute the paratroopers",
+     "count": "EXACTLY ONE parachute with ONE round hole and ONE paratrooper",
+     "condition": "The paratrooper is an Indian man about 28 years old, brown skin, short black moustache, olive green helmet, Indian Army camouflage uniform, olive green harness; the cloth is whole and clean, its panels meeting in one plain stitched ring round the hole",
      "keep_out": [
-      "second parachute",
-      "second soldier",
-      "weapon",
-      "torn fabric",
       "second hole",
+      "torn or hanging cloth at the hole",
+      "white flap or cap in the hole",
+      "second parachute",
+      "second person",
+      "aircraft",
       "animals",
-      "aircraft"
+      "letters or numbers"
      ],
+     "worst": "The hole looks ripped, with a white flap hanging in it.",
+     "closed_by": "the cloth smooth right up to its stitched rim",
+     "risk": "hard",
      "look": "Vertical 9:16, photorealistic cinematic documentary style, clear low evening sunlight, brisk real-time speed, never slow motion.",
-     "scene": "High above the green and brown farm fields of Agra, India, seen from below and in front: from the first frame one Indian Army paratrooper hangs safely under one olive green round parachute, the whole inside of the dome spread above him with one small bright circle of sky at its centre, the cloth rippling in the wind. The camera rises quickly from his black boots to his calm smiling face, ending with his face large and the bright round hole directly above him. The paratrooper is an Indian man about 28 years old, medium brown skin, short black moustache, olive green helmet with chin strap, Indian Army camouflage uniform, olive green harness.",
      "sound": "Ambient sound only: steady wind, soft fabric flutter.",
      "accent": "",
-     "worst": "Passing through the hole makes a huge or second hole",
-     "closed_by": "one small bright circle of sky at its centre",
-     "risk": "easy",
      "line_id": "2bc89c18f1",
-     "read_id": "4860f8c9a8"
+     "read_id": "687f1e1dd7"
     }
    }
   ],
