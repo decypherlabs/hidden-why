@@ -47,7 +47,7 @@
    "card": null,
    "shots": [
     {
-     "vo": "आपकी CNG कार के सिलेंडर वाल्व में एक जगह जानबूझकर कमज़ोर छोड़ी गई है, और वही खुलकर पूरे सिलेंडर को फटने से बचाती है।"
+     "vo": "आपकी CNG कार के सिलेंडर वाल्व में एक जगह जानबूझकर कमज़ोर छोड़ी गई है, ताकि आग लगे तो वही खुले और पूरा सिलेंडर न फटे।"
     },
     {
      "vo": "डिक्की में बैठा ये सिलेंडर बाहर की हवा से करीब दो सौ गुना दबाव झेलता है, और आपकी पिछली सीट इसके आगे है।"
@@ -118,10 +118,9 @@
     "label": "Fire reaches the weak plug",
     "brief": {
      "says": "One spot in the CNG cylinder valve is weak on purpose, and it opens to save the whole cylinder from bursting",
-     "scene": "Flames are already wrapping a huge seamless white CNG cylinder lying across the open boot of an empty red Indian hatchback from the first frame, its big brass valve large in the foreground. The view rushes in one straight path from the burning boot towards the valve as a silver plug in its side gives way within the first second and a hard white jet of gas blasts out sideways, ending very close on the roaring jet with the cylinder behind it still whole. An open fire test ground in Maharashtra, India, bright daylight, dry grass and low hills far behind.",
+     "scene": "In the first frame flames already wrap a long seamless bare grey steel CNG cylinder lying across the open boot of an empty red Indian hatchback, seen from behind the car, and a hard white jet of gas is already blasting out of ONE small round hole in the side of its brass valve. The valve sits on the narrow neck at the cylinder's right end, large in the foreground, and the jet shoots straight out past the right edge of the picture to the last second. The view rushes in along one straight line to the valve and the roaring jet, with the cylinder behind it whole and smooth. An open fire test ground in Maharashtra, India, bright clear daylight, dry grass and low hills far behind.",
      "count": "ONE empty hatchback, ONE cylinder, ONE brass valve, ONE gas jet, ZERO people",
-     "condition": "Thick one-piece steel shell with dull white paint blistering in the heat, whole and unbroken; fist-sized solid brass valve with one round side hole; the jet is white gas leaving only from that hole, NOT water and NOT a crack in the cylinder",
-     "sound": "Ambient sound only: roaring fire, a sharp pop, a very loud gas hiss",
+     "condition": "Thick one-piece steel shell with rounded ends, scorched but whole; fist-sized solid brass valve; the jet is white gas leaving only from the valve hole, NOT water and NOT from the cylinder wall",
      "keep_out": [
       "people",
       "red kitchen gas cylinder",
@@ -132,10 +131,16 @@
       "second jet",
       "other vehicles"
      ],
-     "accent": "orange of the flames around the white cylinder",
-     "line_id": "d3c198eafe"
+     "worst": "The gas bursts out of a crack in the cylinder body, the opposite of the line",
+     "closed_by": "white gas leaving only from the valve hole, NOT water and NOT from the cylinder wall",
+     "risk": "hard",
+     "accent": "orange of the flames around the grey cylinder",
+     "look": "",
+     "sound": "Ambient sound only: roaring fire, a sharp pop, a very loud gas hiss",
+     "line_id": "a9cceea086",
+     "read_id": "d31f43238a"
     },
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The orange of the flames around the white cylinder already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. Flames are already wrapping a huge seamless white CNG cylinder lying across the open boot of an empty red Indian hatchback from the first frame, its big brass valve large in the foreground. The view rushes in one straight path from the burning boot towards the valve as a silver plug in its side gives way within the first second and a hard white jet of gas blasts out sideways, ending very close on the roaring jet with the cylinder behind it still whole. An open fire test ground in Maharashtra, India, bright daylight, dry grass and low hills far behind. Exact count: ONE empty hatchback, ONE cylinder, ONE brass valve, ONE gas jet, ZERO people. Condition: Thick one-piece steel shell with dull white paint blistering in the heat, whole and unbroken; fist-sized solid brass valve with one round side hole; the jet is white gas leaving only from that hole, NOT water and NOT a crack in the cylinder. There is no people, no red kitchen gas cylinder, no exploding car, no burst cylinder, no welded seam, no text or number plates, no second jet, no other vehicles anywhere in the frame. Ambient sound only: roaring fire, a sharp pop, a very loud gas hiss. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The orange of the flames around the grey cylinder already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame flames already wrap a long seamless bare grey steel CNG cylinder lying across the open boot of an empty red Indian hatchback, seen from behind the car, and a hard white jet of gas is already blasting out of ONE small round hole in the side of its brass valve. The valve sits on the narrow neck at the cylinder's right end, large in the foreground, and the jet shoots straight out past the right edge of the picture to the last second. The view rushes in along one straight line to the valve and the roaring jet, with the cylinder behind it whole and smooth. An open fire test ground in Maharashtra, India, bright clear daylight, dry grass and low hills far behind. Exact count: ONE empty hatchback, ONE cylinder, ONE brass valve, ONE gas jet, ZERO people. Condition: Thick one-piece steel shell with rounded ends, scorched but whole; fist-sized solid brass valve; the jet is white gas leaving only from the valve hole, NOT water and NOT from the cylinder wall. There is no people, no red kitchen gas cylinder, no exploding car, no burst cylinder, no welded seam, no text or number plates, no second jet, no other vehicles anywhere in the frame. Ambient sound only: roaring fire, a sharp pop, a very loud gas hiss. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      0
     ]
@@ -145,10 +150,9 @@
     "label": "Cylinder right behind rear seat",
     "brief": {
      "says": "The cylinder behind the rear seat holds gas at about two hundred times the pressure of outside air",
-     "scene": "In the first frame dense white gas is already churning violently inside a seamless white CNG cylinder lying across the car directly behind the rear seat, seen through a machined window in its thick steel wall, the gas pushing hard on the metal while two steel straps tremble. The cylinder fills the frame. The view makes one brisk push over the top of the cylinder to the seat, ending on the back of one Indian woman in a green kurta sitting safely belted just beyond it. Inside a moving hatchback in Delhi, India, bright morning sun through the side windows, neem trees passing outside.",
-     "count": "ONE cylinder, ONE machined window, TWO steel straps, ONE rear passenger",
-     "condition": "Very thick dull white steel wall with a clean cut edge, whole and firmly strapped; the gas is a dense fast white haze sealed inside, NOT liquid, fire or a leak",
-     "sound": "Ambient sound only: deep pressurised rumble, straps creaking, tyre hum",
+     "scene": "In the first frame, seen from the open boot of a moving hatchback looking forward, dense white gas is already churning violently inside a seamless bare grey steel CNG cylinder lying across the car directly behind the rear seat. The gas is seen through ONE machined window in the thick steel wall, sealed with thick clear glass, and it stays inside to the last second. The cylinder fills the lower half of the picture from side to side and stays firmly under two flat steel straps. Just beyond it, above the top of the rear seat, are the head and shoulders of one Indian woman in a green kurta, sitting belted with her back to us. The view pushes forward in one straight line towards the window. Delhi, India, bright clear morning, neem trees passing outside.",
+     "count": "ONE cylinder, ONE sealed window, TWO steel straps, ONE rear passenger",
+     "condition": "Very thick steel wall with a clean cut edge, whole; the gas is a dense fast white haze, NOT liquid and NOT fire; the woman is calm and dry",
      "keep_out": [
       "gas leaking into the cabin",
       "flames",
@@ -158,10 +162,16 @@
       "text or logos",
       "train"
      ],
+     "worst": "The gas pours out of the window into the car",
+     "closed_by": "sealed with thick clear glass, and it stays inside to the last second",
+     "risk": "hard",
      "accent": "green of the passenger's kurta",
-     "line_id": "d6e7de1d2b"
+     "look": "",
+     "sound": "Ambient sound only: deep pressurised rumble, straps creaking, tyre hum",
+     "line_id": "d6e7de1d2b",
+     "read_id": "fefbe5d77c"
     },
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The green of the passenger's kurta already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame dense white gas is already churning violently inside a seamless white CNG cylinder lying across the car directly behind the rear seat, seen through a machined window in its thick steel wall, the gas pushing hard on the metal while two steel straps tremble. The cylinder fills the frame. The view makes one brisk push over the top of the cylinder to the seat, ending on the back of one Indian woman in a green kurta sitting safely belted just beyond it. Inside a moving hatchback in Delhi, India, bright morning sun through the side windows, neem trees passing outside. Exact count: ONE cylinder, ONE machined window, TWO steel straps, ONE rear passenger. Condition: Very thick dull white steel wall with a clean cut edge, whole and firmly strapped; the gas is a dense fast white haze sealed inside, NOT liquid, fire or a leak. There is no gas leaking into the cabin, no flames, no red kitchen gas cylinder, no second cylinder, no spare wheel, no text or logos, no train anywhere in the frame. Ambient sound only: deep pressurised rumble, straps creaking, tyre hum. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The green of the passenger's kurta already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame, seen from the open boot of a moving hatchback looking forward, dense white gas is already churning violently inside a seamless bare grey steel CNG cylinder lying across the car directly behind the rear seat. The gas is seen through ONE machined window in the thick steel wall, sealed with thick clear glass, and it stays inside to the last second. The cylinder fills the lower half of the picture from side to side and stays firmly under two flat steel straps. Just beyond it, above the top of the rear seat, are the head and shoulders of one Indian woman in a green kurta, sitting belted with her back to us. The view pushes forward in one straight line towards the window. Delhi, India, bright clear morning, neem trees passing outside. Exact count: ONE cylinder, ONE sealed window, TWO steel straps, ONE rear passenger. Condition: Very thick steel wall with a clean cut edge, whole; the gas is a dense fast white haze, NOT liquid and NOT fire; the woman is calm and dry. There is no gas leaking into the cabin, no flames, no red kitchen gas cylinder, no second cylinder, no spare wheel, no text or logos, no train anywhere in the frame. Ambient sound only: deep pressurised rumble, straps creaking, tyre hum. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      1
     ]
@@ -171,22 +181,29 @@
     "label": "Empty car rear bursts open",
     "brief": {
      "says": "A sudden release of this pressure can tear off the rear of a car",
-     "scene": "The rear of an empty old blue car is already bulging outward in the first frame, its boot lid ripping upward as a burst of white gas and dust punches out. The view swings in one quick arc from the side to the back, ending on the torn, peeled-open metal shell where the boot used to be. A deserted stone quarry test site in Rajasthan, India, hard noon daylight, pale rock walls behind.",
-     "count": "ONE empty car, ZERO people",
-     "condition": "Old faded blue steel hatchback with no windows glass and empty seats; the white burst is compressed gas and dust, NOT a fireball",
-     "sound": "Ambient sound only: a deep bang, tearing metal, falling grit",
+     "scene": "In the first frame, seen from a rear corner, the back of an empty old blue car is already half torn open: its boot lid is flying upward and a burst of white gas and dust punches out behind it. The rear side panels peel outward like opened petals until, at the last second, the whole boot is one wide open hole of bent blue sheet metal and the dust is thinning. The front half of the car stays whole, and its front wheels never leave the ground. The view stays at the same rear corner and pushes in slightly. A deserted stone quarry test site in Rajasthan, India, clear white noon daylight, pale rock walls behind.",
+     "count": "ONE empty car, ONE burst, ZERO people",
+     "condition": "Old faded blue steel hatchback, empty seats, no glass in its windows; the burst is compressed gas and dust, NOT a fireball",
      "keep_out": [
       "people",
       "dummies",
+      "flames",
       "fireball",
       "other vehicles",
+      "car flying through the air",
       "text or number plates",
       "buildings"
      ],
+     "worst": "A film-style fireball throws the whole car into the air",
+     "closed_by": "its front wheels never leave the ground",
+     "risk": "easy",
      "accent": "blue of the car body",
-     "line_id": "00089bc763"
+     "look": "",
+     "sound": "Ambient sound only: a deep bang, tearing metal, falling grit",
+     "line_id": "00089bc763",
+     "read_id": "6126bb85c5"
     },
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The blue of the car body already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. The rear of an empty old blue car is already bulging outward in the first frame, its boot lid ripping upward as a burst of white gas and dust punches out. The view swings in one quick arc from the side to the back, ending on the torn, peeled-open metal shell where the boot used to be. A deserted stone quarry test site in Rajasthan, India, hard noon daylight, pale rock walls behind. Exact count: ONE empty car, ZERO people. Condition: Old faded blue steel hatchback with no windows glass and empty seats; the white burst is compressed gas and dust, NOT a fireball. There is no people, no dummies, no fireball, no other vehicles, no text or number plates, no buildings anywhere in the frame. Ambient sound only: a deep bang, tearing metal, falling grit. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The blue of the car body already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame, seen from a rear corner, the back of an empty old blue car is already half torn open: its boot lid is flying upward and a burst of white gas and dust punches out behind it. The rear side panels peel outward like opened petals until, at the last second, the whole boot is one wide open hole of bent blue sheet metal and the dust is thinning. The front half of the car stays whole, and its front wheels never leave the ground. The view stays at the same rear corner and pushes in slightly. A deserted stone quarry test site in Rajasthan, India, clear white noon daylight, pale rock walls behind. Exact count: ONE empty car, ONE burst, ZERO people. Condition: Old faded blue steel hatchback, empty seats, no glass in its windows; the burst is compressed gas and dust, NOT a fireball. There is no people, no dummies, no flames, no fireball, no other vehicles, no car flying through the air, no text or number plates, no buildings anywhere in the frame. Ambient sound only: a deep bang, tearing metal, falling grit. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      2
     ]
@@ -196,22 +213,29 @@
     "label": "Taxi slams through a pothole",
     "brief": {
      "says": "Taxis carry this cylinder over potholes every day and it survives",
-     "scene": "In the first frame the rear wheel of a black and yellow Mumbai taxi is already dropping into a water-filled pothole, splashing brown water sideways. The view starts low at the wheel and rises in one move up the rear side to a machined window in the body, ending on a seamless white CNG cylinder lying across the car in the boot, shaking hard yet firmly held by its steel straps. Bright daylight after rain, wet Mumbai street with old shopfronts softly out of focus.",
-     "count": "ONE taxi, ONE cylinder, TWO steel straps, ONE driver",
-     "condition": "Worn but sound taxi with dented steel panels, thick dull white cylinder; the straps are flat steel bands, NOT ropes",
-     "sound": "Ambient sound only: water splash, suspension thud, metal rattle, street traffic",
+     "scene": "In the first frame, seen from low directly behind a black and yellow Mumbai taxi whose boot lid has been taken off, its left rear wheel is already dropping hard into a water-filled pothole and brown water splashes out sideways. The whole body rocks down and up ONCE as the taxi rolls on away from us. In the open boot a seamless bare grey steel CNG cylinder, lying across the car from side to side, stays firmly in place under two flat steel straps and never slides. The view follows at the same distance in one straight line. Bright clear daylight after rain, wet Mumbai street with old plain house fronts softly out of focus.",
+     "count": "ONE taxi, ONE cylinder, TWO steel straps, ONE driver seen from behind in the right-hand seat",
+     "condition": "Worn but sound small taxi with a black body and yellow roof; long thick steel cylinder with rounded ends; the straps are flat steel bands, NOT ropes",
      "keep_out": [
       "train",
       "railway track",
       "red kitchen gas cylinder",
+      "cylinder falling out",
       "shop signs",
       "text or number plates",
-      "people on the road"
+      "people on the road",
+      "other vehicles"
      ],
+     "worst": "The cylinder rolls about or falls out of the open boot",
+     "closed_by": "stays firmly in place under two flat steel straps and never slides",
+     "risk": "easy",
      "accent": "yellow of the taxi roof",
-     "line_id": "c970aeace8"
+     "look": "",
+     "sound": "Ambient sound only: water splash, suspension thud, metal rattle, street traffic",
+     "line_id": "c970aeace8",
+     "read_id": "8bbe420f66"
     },
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The yellow of the taxi roof already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame the rear wheel of a black and yellow Mumbai taxi is already dropping into a water-filled pothole, splashing brown water sideways. The view starts low at the wheel and rises in one move up the rear side to a machined window in the body, ending on a seamless white CNG cylinder lying across the car in the boot, shaking hard yet firmly held by its steel straps. Bright daylight after rain, wet Mumbai street with old shopfronts softly out of focus. Exact count: ONE taxi, ONE cylinder, TWO steel straps, ONE driver. Condition: Worn but sound taxi with dented steel panels, thick dull white cylinder; the straps are flat steel bands, NOT ropes. There is no train, no railway track, no red kitchen gas cylinder, no shop signs, no text or number plates, no people on the road anywhere in the frame. Ambient sound only: water splash, suspension thud, metal rattle, street traffic. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The yellow of the taxi roof already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame, seen from low directly behind a black and yellow Mumbai taxi whose boot lid has been taken off, its left rear wheel is already dropping hard into a water-filled pothole and brown water splashes out sideways. The whole body rocks down and up ONCE as the taxi rolls on away from us. In the open boot a seamless bare grey steel CNG cylinder, lying across the car from side to side, stays firmly in place under two flat steel straps and never slides. The view follows at the same distance in one straight line. Bright clear daylight after rain, wet Mumbai street with old plain house fronts softly out of focus. Exact count: ONE taxi, ONE cylinder, TWO steel straps, ONE driver seen from behind in the right-hand seat. Condition: Worn but sound small taxi with a black body and yellow roof; long thick steel cylinder with rounded ends; the straps are flat steel bands, NOT ropes. There is no train, no railway track, no red kitchen gas cylinder, no cylinder falling out, no shop signs, no text or number plates, no people on the road, no other vehicles anywhere in the frame. Ambient sound only: water splash, suspension thud, metal rattle, street traffic. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      3
     ]
@@ -221,22 +245,27 @@
     "label": "Glowing steel drawn into a shell",
     "brief": {
      "says": "One piece of hot steel is pressed and stretched into a whole shell without welding",
-     "scene": "In the first frame a glowing steel cup is already being pushed at speed through a heavy ring by a long steel ram, stretching into a longer hollow tube. The view travels alongside the moving steel from the ram to the far side of the ring, ending on the long glowing shell sliding out with a smooth unbroken surface. A large forging factory in Gujarat, India, daylight from high windows, dark presses behind.",
-     "count": "ONE glowing steel shell, ONE ring, ONE ram, ZERO people",
-     "condition": "Red-hot thick steel, closed round end, smooth wall in one piece; it is NOT two halves joined together",
-     "sound": "Ambient sound only: hydraulic groan, hissing scale, heavy metal slide",
+     "scene": "In the first frame ONE thick glowing orange steel tube with a closed rounded front end is already sliding out of the round hole of ONE massive dark steel ring, seen from the side at a slight angle. More and more of the tube comes out in ONE direction, from left to right, long and perfectly smooth, until at the last second it is as long as a man is tall; its back end is still inside the ring. The tool that pushes it stays hidden inside the tube. The view pushes in slightly towards the smooth glowing wall. A large forging factory in Gujarat, India, clear daylight from high windows, dark presses behind.",
+     "count": "ONE glowing steel tube, ONE steel ring, ZERO people",
+     "condition": "Orange-hot solid thick steel, one piece, no line or joint anywhere on it; it is NOT two halves joined together and NOT liquid",
      "keep_out": [
       "welding sparks",
       "welded seam",
+      "second tube",
       "people",
       "molten liquid steel",
-      "text or numbers",
-      "neon light"
+      "text or numbers"
      ],
+     "worst": "A second bar or a joined piece comes out behind the tube",
+     "closed_by": "its back end is still inside the ring",
+     "risk": "easy",
      "accent": "orange glow of the hot steel",
-     "line_id": "a34066d5ff"
+     "look": "",
+     "sound": "Ambient sound only: hydraulic groan, hissing scale, heavy metal slide",
+     "line_id": "a34066d5ff",
+     "read_id": "c3aa7d8f65"
     },
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The orange glow of the hot steel already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame a glowing steel cup is already being pushed at speed through a heavy ring by a long steel ram, stretching into a longer hollow tube. The view travels alongside the moving steel from the ram to the far side of the ring, ending on the long glowing shell sliding out with a smooth unbroken surface. A large forging factory in Gujarat, India, daylight from high windows, dark presses behind. Exact count: ONE glowing steel shell, ONE ring, ONE ram, ZERO people. Condition: Red-hot thick steel, closed round end, smooth wall in one piece; it is NOT two halves joined together. There is no welding sparks, no welded seam, no people, no molten liquid steel, no text or numbers, no neon light anywhere in the frame. Ambient sound only: hydraulic groan, hissing scale, heavy metal slide. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The orange glow of the hot steel already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame ONE thick glowing orange steel tube with a closed rounded front end is already sliding out of the round hole of ONE massive dark steel ring, seen from the side at a slight angle. More and more of the tube comes out in ONE direction, from left to right, long and perfectly smooth, until at the last second it is as long as a man is tall; its back end is still inside the ring. The tool that pushes it stays hidden inside the tube. The view pushes in slightly towards the smooth glowing wall. A large forging factory in Gujarat, India, clear daylight from high windows, dark presses behind. Exact count: ONE glowing steel tube, ONE steel ring, ZERO people. Condition: Orange-hot solid thick steel, one piece, no line or joint anywhere on it; it is NOT two halves joined together and NOT liquid. There is no welding sparks, no welded seam, no second tube, no people, no molten liquid steel, no text or numbers anywhere in the frame. Ambient sound only: hydraulic groan, hissing scale, heavy metal slide. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      4
     ]
@@ -246,22 +275,28 @@
     "label": "One lump becomes a pot",
     "brief": {
      "says": "Like a pot raised from one lump of clay, the seamless cylinder has no joint that could open",
-     "scene": "In the first frame the two hands of an Indian potter are already pulling a tall, narrow one-piece clay pot up from a lump on a spinning wheel. The view makes one quick pan sideways to a seamless steel CNG cylinder of the same tall rounded shape turning upright on a low stand beside the wheel, ending close on its smooth unbroken wall. An open courtyard in Khurja, Uttar Pradesh, India, bright morning sun, rows of drying clay pots behind.",
-     "count": "ONE pot on the wheel, ONE steel cylinder, ONE potter, TWO hands",
-     "condition": "Wet terracotta clay with a smooth wall in one piece; bare grey steel cylinder of the same height with a rounded shoulder and one continuous surface, NOT two halves joined together",
-     "sound": "Ambient sound only: wheel whirr, wet clay sliding, soft metallic hum, sparrows",
+     "scene": "In the first frame an Indian potter sitting behind his spinning wheel is already pulling a tall narrow clay pot upward with both hands, and it grows smoothly out of ONE lump of wet clay to the last second. Close beside the wheel stands ONE seamless bare grey steel CNG cylinder, upright on the ground, about as tall as the finished pot, with the same rounded shoulders and a narrow neck. The cylinder never moves. Pot and cylinder are both whole in the picture from the first frame to the last. The view pushes in slowly in one straight line towards the two smooth walls. An open courtyard in Khurja, Uttar Pradesh, India, bright clear morning, rows of drying clay pots behind.",
+     "count": "ONE pot on the wheel, ONE steel cylinder, ONE potter with TWO hands",
+     "condition": "Wet terracotta clay with a smooth wall in one piece; steel surface dull, plain and continuous, no valve, NOT two halves joined together",
      "keep_out": [
       "welded seam",
       "extra hands",
+      "second cylinder",
       "cracked pot",
       "painted designs",
       "red kitchen gas cylinder",
       "text or stamps"
      ],
+     "worst": "The clay pot turns into the cylinder, or a second cylinder appears",
+     "closed_by": "Pot and cylinder are both whole in the picture from the first frame to the last",
+     "risk": "hard",
      "accent": "terracotta red of the wet clay",
-     "line_id": "606226c63e"
+     "look": "",
+     "sound": "Ambient sound only: wheel whirr, wet clay sliding, soft metallic hum, sparrows",
+     "line_id": "606226c63e",
+     "read_id": "56b8b81aa8"
     },
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The terracotta red of the wet clay already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame the two hands of an Indian potter are already pulling a tall, narrow one-piece clay pot up from a lump on a spinning wheel. The view makes one quick pan sideways to a seamless steel CNG cylinder of the same tall rounded shape turning upright on a low stand beside the wheel, ending close on its smooth unbroken wall. An open courtyard in Khurja, Uttar Pradesh, India, bright morning sun, rows of drying clay pots behind. Exact count: ONE pot on the wheel, ONE steel cylinder, ONE potter, TWO hands. Condition: Wet terracotta clay with a smooth wall in one piece; bare grey steel cylinder of the same height with a rounded shoulder and one continuous surface, NOT two halves joined together. There is no welded seam, no extra hands, no cracked pot, no painted designs, no red kitchen gas cylinder, no text or stamps anywhere in the frame. Ambient sound only: wheel whirr, wet clay sliding, soft metallic hum, sparrows. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The terracotta red of the wet clay already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame an Indian potter sitting behind his spinning wheel is already pulling a tall narrow clay pot upward with both hands, and it grows smoothly out of ONE lump of wet clay to the last second. Close beside the wheel stands ONE seamless bare grey steel CNG cylinder, upright on the ground, about as tall as the finished pot, with the same rounded shoulders and a narrow neck. The cylinder never moves. Pot and cylinder are both whole in the picture from the first frame to the last. The view pushes in slowly in one straight line towards the two smooth walls. An open courtyard in Khurja, Uttar Pradesh, India, bright clear morning, rows of drying clay pots behind. Exact count: ONE pot on the wheel, ONE steel cylinder, ONE potter with TWO hands. Condition: Wet terracotta clay with a smooth wall in one piece; steel surface dull, plain and continuous, no valve, NOT two halves joined together. There is no welded seam, no extra hands, no second cylinder, no cracked pot, no painted designs, no red kitchen gas cylinder, no text or stamps anywhere in the frame. Ambient sound only: wheel whirr, wet clay sliding, soft metallic hum, sparrows. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      5
     ]
@@ -271,23 +306,29 @@
     "label": "Pressure test behind steel bars",
     "brief": {
      "says": "Every cylinder is tested well above its working pressure before use",
-     "scene": "In the first frame a thick steel pipe is already trembling as it feeds pressure into a seamless white CNG cylinder standing upright inside a heavy steel safety cage. The view pushes from the shaking pipe between the thick bars, ending on the cylinder's rounded shoulder, wet with droplets, holding firm. A clean test hall in Pune, India, cool daylight through a wide open shutter, grey concrete wall behind.",
+     "scene": "In the first frame a thick steel pipe is already shuddering hard as it feeds pressure from above into the neck of a seamless bare grey steel CNG cylinder standing upright inside a heavy blue steel safety cage. The cylinder stands completely still, its wall straight and unchanged, small water droplets shaking loose from its shoulder and running down its side. The pipe is firmly joined to the neck from the first frame to the last. The view pushes in fast in one straight line and stops outside the cage bars, looking between them at the rounded shoulder. A clean test hall in Pune, India, cool clear daylight through a wide open shutter, smooth grey concrete wall behind.",
      "count": "ONE cylinder, ONE cage, ONE pipe, ZERO people",
-     "condition": "New cylinder, smooth dull white paint, thick steel wall; the cage is made of heavy blue steel bars, NOT wire mesh",
-     "sound": "Ambient sound only: pump thumping, pipe vibration, dripping water",
+     "condition": "New cylinder, thick steel wall, smooth and whole; the cage is made of heavy upright blue steel bars, NOT wire mesh",
      "keep_out": [
       "people",
       "explosion",
-      "dial numbers",
+      "pressure dial",
+      "second cylinder",
       "red kitchen gas cylinder",
       "welded seam",
       "text",
       "cracks or stains on the concrete wall"
      ],
+     "worst": "The cylinder swells or bursts in the cage",
+     "closed_by": "The cylinder stands completely still, its wall straight and unchanged",
+     "risk": "easy",
      "accent": "blue of the safety cage bars",
-     "line_id": "9ab41a8c83"
+     "look": "",
+     "sound": "Ambient sound only: pump thumping, pipe vibration, dripping water",
+     "line_id": "9ab41a8c83",
+     "read_id": "fc56df55af"
     },
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The blue of the safety cage bars already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame a thick steel pipe is already trembling as it feeds pressure into a seamless white CNG cylinder standing upright inside a heavy steel safety cage. The view pushes from the shaking pipe between the thick bars, ending on the cylinder's rounded shoulder, wet with droplets, holding firm. A clean test hall in Pune, India, cool daylight through a wide open shutter, grey concrete wall behind. Exact count: ONE cylinder, ONE cage, ONE pipe, ZERO people. Condition: New cylinder, smooth dull white paint, thick steel wall; the cage is made of heavy blue steel bars, NOT wire mesh. There is no people, no explosion, no dial numbers, no red kitchen gas cylinder, no welded seam, no text, no cracks or stains on the concrete wall anywhere in the frame. Ambient sound only: pump thumping, pipe vibration, dripping water. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The blue of the safety cage bars already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame a thick steel pipe is already shuddering hard as it feeds pressure from above into the neck of a seamless bare grey steel CNG cylinder standing upright inside a heavy blue steel safety cage. The cylinder stands completely still, its wall straight and unchanged, small water droplets shaking loose from its shoulder and running down its side. The pipe is firmly joined to the neck from the first frame to the last. The view pushes in fast in one straight line and stops outside the cage bars, looking between them at the rounded shoulder. A clean test hall in Pune, India, cool clear daylight through a wide open shutter, smooth grey concrete wall behind. Exact count: ONE cylinder, ONE cage, ONE pipe, ZERO people. Condition: New cylinder, thick steel wall, smooth and whole; the cage is made of heavy upright blue steel bars, NOT wire mesh. There is no people, no explosion, no pressure dial, no second cylinder, no red kitchen gas cylinder, no welded seam, no text, no cracks or stains on the concrete wall anywhere in the frame. Ambient sound only: pump thumping, pipe vibration, dripping water. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      6
     ]
@@ -297,23 +338,28 @@
     "label": "Heat softens the steel wall",
     "brief": {
      "says": "Heat raises the gas pressure inside and softens the wall outside",
-     "scene": "In the first frame flames are already licking the underside of a seamless steel CNG cylinder with a machined window cut in its wall. The view climbs from the fire below up through the thick wall, its lower edge glowing dull red, ending inside where pale gas is swirling faster and pushing against the metal. An outdoor engineering test yard in Tamil Nadu, India, late afternoon daylight, plain brick wall behind.",
-     "count": "ONE cylinder, ONE machined window, ZERO people",
-     "condition": "Bare grey steel, very thick wall, lower part heated to dull red; the gas is a faint white haze, NOT liquid or fire",
-     "sound": "Ambient sound only: burning roar, low metallic creaks, rushing gas",
+     "scene": "In the first frame, seen level from the side, flames are already licking the underside of a seamless bare grey steel CNG cylinder lying on two steel stands. ONE machined window in the middle of its side, sealed with thick clear glass, shows pale gas swirling inside. A dull red glow in the steel starts at the bottom, just above the flames, and creeps slowly up the wall until it reaches the lower edge of the window, while the pale gas swirls faster. The gas stays inside the whole time. The view stays still. An outdoor engineering test yard in Tamil Nadu, India, clear afternoon daylight, plain brick wall far behind.",
+     "count": "ONE cylinder, ONE sealed window, TWO steel stands, ZERO people",
+     "condition": "Very thick wall, whole, grey at the top and dull red at the bottom; the gas is a faint white haze, NOT liquid and NOT fire",
      "keep_out": [
       "people",
       "liquid inside",
-      "fire inside",
+      "fire inside the cylinder",
       "explosion",
       "arrows or labels",
       "welded seam",
       "letters or stamps on the bricks"
      ],
+     "worst": "The gas inside the window is on fire",
+     "closed_by": "the gas is a faint white haze, NOT liquid and NOT fire",
+     "risk": "hard",
      "accent": "dull red glow of the heated steel",
-     "line_id": "5f53b51239"
+     "look": "",
+     "sound": "Ambient sound only: burning roar, low metallic creaks, rushing gas",
+     "line_id": "5f53b51239",
+     "read_id": "6dfa1b2489"
     },
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The dull red glow of the heated steel already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame flames are already licking the underside of a seamless steel CNG cylinder with a machined window cut in its wall. The view climbs from the fire below up through the thick wall, its lower edge glowing dull red, ending inside where pale gas is swirling faster and pushing against the metal. An outdoor engineering test yard in Tamil Nadu, India, late afternoon daylight, plain brick wall behind. Exact count: ONE cylinder, ONE machined window, ZERO people. Condition: Bare grey steel, very thick wall, lower part heated to dull red; the gas is a faint white haze, NOT liquid or fire. There is no people, no liquid inside, no fire inside, no explosion, no arrows or labels, no welded seam, no letters or stamps on the bricks anywhere in the frame. Ambient sound only: burning roar, low metallic creaks, rushing gas. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The dull red glow of the heated steel already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame, seen level from the side, flames are already licking the underside of a seamless bare grey steel CNG cylinder lying on two steel stands. ONE machined window in the middle of its side, sealed with thick clear glass, shows pale gas swirling inside. A dull red glow in the steel starts at the bottom, just above the flames, and creeps slowly up the wall until it reaches the lower edge of the window, while the pale gas swirls faster. The gas stays inside the whole time. The view stays still. An outdoor engineering test yard in Tamil Nadu, India, clear afternoon daylight, plain brick wall far behind. Exact count: ONE cylinder, ONE sealed window, TWO steel stands, ZERO people. Condition: Very thick wall, whole, grey at the top and dull red at the bottom; the gas is a faint white haze, NOT liquid and NOT fire. There is no people, no liquid inside, no fire inside the cylinder, no explosion, no arrows or labels, no welded seam, no letters or stamps on the bricks anywhere in the frame. Ambient sound only: burning roar, low metallic creaks, rushing gas. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      7
     ]
@@ -323,23 +369,29 @@
     "label": "Hidden plug inside brass valve",
     "brief": {
      "says": "The valve holds a small plug or thin disc that gives way long before the cylinder does",
-     "scene": "In the first frame a thin silver metal disc blocking the side passage of a brass valve is already bulging outward under pressure, seen through a machined window in the brass. The view makes one short straight push along the passage as the disc snaps open and white gas bursts through it, ending on the torn disc with gas streaming past and the thick wall of a seamless CNG cylinder just below, perfectly still and whole. A sunlit test bench in a Coimbatore workshop, India, green plants outside the window behind.",
+     "scene": "In the first frame, very close through a clean machined window in a brass valve, ONE thin silver metal disc stands across a narrow side passage like a closed door, already bulging outward to the right under pressure. In the first seconds the disc tears open at its centre ONCE, and white gas streams through the torn disc from left to right to the last second. Its torn edge stays fixed in the brass all round. Directly below the valve is the thick shoulder of a seamless bare grey steel CNG cylinder, perfectly still and whole. The view pushes in slightly in one straight line. A clear daylit test bench in a Coimbatore workshop, India, green plants outside the window behind.",
      "count": "ONE brass valve, ONE thin disc, ONE side passage, ONE cylinder, ZERO people",
-     "condition": "Solid golden brass with clean cut edges; paper-thin silver disc, domed and stretched, tearing at its centre; cylinder wall as thick as a brick and unmarked; the disc is NOT a coin, a spring or a battery",
-     "sound": "Ambient sound only: rising metal creak, a sharp snap, a strong rush of gas",
+     "condition": "Solid golden brass with clean cut edges; paper-thin silver disc, domed like a stretched skin; cylinder steel as thick as a brick and unmarked; the disc is NOT a coin and NOT a spring",
      "keep_out": [
       "hands",
       "springs",
       "flames",
       "breaking valve body",
       "cracked cylinder",
+      "second disc",
       "text or stamps",
       "arrows"
      ],
+     "worst": "The disc flies off as a loose coin",
+     "closed_by": "Its torn edge stays fixed in the brass all round",
+     "risk": "hard",
      "accent": "golden yellow of the brass valve",
-     "line_id": "df82e93694"
+     "look": "",
+     "sound": "Ambient sound only: rising metal creak, a sharp snap, a strong rush of gas",
+     "line_id": "df82e93694",
+     "read_id": "0e3e8dd967"
     },
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The golden yellow of the brass valve already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame a thin silver metal disc blocking the side passage of a brass valve is already bulging outward under pressure, seen through a machined window in the brass. The view makes one short straight push along the passage as the disc snaps open and white gas bursts through it, ending on the torn disc with gas streaming past and the thick wall of a seamless CNG cylinder just below, perfectly still and whole. A sunlit test bench in a Coimbatore workshop, India, green plants outside the window behind. Exact count: ONE brass valve, ONE thin disc, ONE side passage, ONE cylinder, ZERO people. Condition: Solid golden brass with clean cut edges; paper-thin silver disc, domed and stretched, tearing at its centre; cylinder wall as thick as a brick and unmarked; the disc is NOT a coin, a spring or a battery. There is no hands, no springs, no flames, no breaking valve body, no cracked cylinder, no text or stamps, no arrows anywhere in the frame. Ambient sound only: rising metal creak, a sharp snap, a strong rush of gas. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The golden yellow of the brass valve already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame, very close through a clean machined window in a brass valve, ONE thin silver metal disc stands across a narrow side passage like a closed door, already bulging outward to the right under pressure. In the first seconds the disc tears open at its centre ONCE, and white gas streams through the torn disc from left to right to the last second. Its torn edge stays fixed in the brass all round. Directly below the valve is the thick shoulder of a seamless bare grey steel CNG cylinder, perfectly still and whole. The view pushes in slightly in one straight line. A clear daylit test bench in a Coimbatore workshop, India, green plants outside the window behind. Exact count: ONE brass valve, ONE thin disc, ONE side passage, ONE cylinder, ZERO people. Condition: Solid golden brass with clean cut edges; paper-thin silver disc, domed like a stretched skin; cylinder steel as thick as a brick and unmarked; the disc is NOT a coin and NOT a spring. There is no hands, no springs, no flames, no breaking valve body, no cracked cylinder, no second disc, no text or stamps, no arrows anywhere in the frame. Ambient sound only: rising metal creak, a sharp snap, a strong rush of gas. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      8
     ]
@@ -349,10 +401,9 @@
     "label": "Empty crashed car on fire",
     "brief": {
      "says": "After a crash the empty car burns and flames surround the cylinder",
-     "scene": "In the first frame an empty white sedan with a crumpled front is already burning on a closed highway, flames racing along its side towards the rear. The view sweeps along the car with the fire, ending at the open boot where flames curl around a seamless white CNG cylinder lying across the car in the boot. A wide empty highway in Haryana, India, clear daylight, mustard fields behind.",
+     "scene": "In the first frame, seen from a rear corner, an empty white sedan with a crumpled front stands burning on a closed highway, and flames already curl on every side of a long seamless bare grey steel CNG cylinder lying across the car in its open boot. The cylinder lies in the foreground, large and whole, and the flames around it climb higher the whole time. The burning cabin and the crushed bonnet are further away behind it. The car stands completely still. The view pushes in fast in one straight line towards the cylinder and stops just outside the flames. A wide empty highway in Haryana, India, clear daylight, yellow mustard fields behind.",
      "count": "ONE empty car, ONE cylinder, ZERO people",
-     "condition": "Modern white sedan, crushed bonnet, all doors open and every seat visibly empty; the cylinder is thick steel and still whole",
-     "sound": "Ambient sound only: fierce fire, popping plastic, wind",
+     "condition": "Modern white sedan, crushed bonnet, all doors open and every seat visibly empty; thick steel cylinder with rounded ends, whole, no gas leaving it",
      "keep_out": [
       "people",
       "other vehicles",
@@ -360,12 +411,19 @@
       "train",
       "text or number plates",
       "red kitchen gas cylinder",
-      "animals"
+      "animals",
+      "gas jet"
      ],
+     "worst": "Someone is still sitting in the burning car",
+     "closed_by": "all doors open and every seat visibly empty",
+     "risk": "easy",
      "accent": "yellow of the mustard fields",
-     "line_id": "ca50231f4d"
+     "look": "",
+     "sound": "Ambient sound only: fierce fire, popping plastic, wind",
+     "line_id": "ca50231f4d",
+     "read_id": "c8412628f1"
     },
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The yellow of the mustard fields already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame an empty white sedan with a crumpled front is already burning on a closed highway, flames racing along its side towards the rear. The view sweeps along the car with the fire, ending at the open boot where flames curl around a seamless white CNG cylinder lying across the car in the boot. A wide empty highway in Haryana, India, clear daylight, mustard fields behind. Exact count: ONE empty car, ONE cylinder, ZERO people. Condition: Modern white sedan, crushed bonnet, all doors open and every seat visibly empty; the cylinder is thick steel and still whole. There is no people, no other vehicles, no explosion, no train, no text or number plates, no red kitchen gas cylinder, no animals anywhere in the frame. Ambient sound only: fierce fire, popping plastic, wind. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The yellow of the mustard fields already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame, seen from a rear corner, an empty white sedan with a crumpled front stands burning on a closed highway, and flames already curl on every side of a long seamless bare grey steel CNG cylinder lying across the car in its open boot. The cylinder lies in the foreground, large and whole, and the flames around it climb higher the whole time. The burning cabin and the crushed bonnet are further away behind it. The car stands completely still. The view pushes in fast in one straight line towards the cylinder and stops just outside the flames. A wide empty highway in Haryana, India, clear daylight, yellow mustard fields behind. Exact count: ONE empty car, ONE cylinder, ZERO people. Condition: Modern white sedan, crushed bonnet, all doors open and every seat visibly empty; thick steel cylinder with rounded ends, whole, no gas leaving it. There is no people, no other vehicles, no explosion, no train, no text or number plates, no red kitchen gas cylinder, no animals, no gas jet anywhere in the frame. Ambient sound only: fierce fire, popping plastic, wind. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      9
     ]
@@ -375,22 +433,28 @@
     "label": "Hot wall starts to bulge",
     "brief": {
      "says": "Pressure climbs while the steel softens, moving towards bursting",
-     "scene": "In the first frame a thick curved steel wall is already glowing cherry red and bulging outward under pressure, dark scale flaking off its surface. The view skims very close across the curved metal, ending on the highest point of the bulge, where the skin is stretched thinnest and still holding. A metal test piece on an outdoor stand at an engineering college in Kanpur, India, overcast daylight, blurred sandbags behind.",
-     "count": "ONE curved steel test piece, ONE bulge, ZERO people",
-     "condition": "Thick bare steel plate, red-hot in the middle and grey at the edges; the bulge is stretched solid metal, NOT liquid or a bubble",
-     "sound": "Ambient sound only: deep metal groans, flakes ticking down, low fire",
+     "scene": "In the first frame, seen level along its surface, ONE thick steel plate is already glowing cherry red in the middle, and a smooth round swelling rises out of it. The swelling grows upward the whole time, from the height of a thumb to the height of a fist, stretched tight and brighter at its top, and it is still closed and whole at the last second. Thin dark flakes of scale slide off its side. The view stays level and pushes in slightly, with the swelling standing out against the dark space behind it. A metal test piece clamped on an outdoor stand at an engineering college in Kanpur, India, clear daylight, dark sandbags blurred far behind.",
+     "count": "ONE steel plate, ONE swelling, ZERO people",
+     "condition": "Thick bare steel, cherry red in the middle and grey at the edges; the swelling is stretched solid metal, NOT liquid and NOT a bubble that pops",
      "keep_out": [
       "people",
       "molten drips",
       "explosion",
       "hole in the metal",
+      "second swelling",
       "text",
       "neon glow"
      ],
-     "accent": "cherry red of the hot bulge",
-     "line_id": "1a6b677880"
+     "worst": "The swelling pops like a lava bubble",
+     "closed_by": "still closed and whole at the last second",
+     "risk": "easy",
+     "accent": "cherry red of the hot swelling",
+     "look": "",
+     "sound": "Ambient sound only: deep metal groans, flakes ticking down, low fire",
+     "line_id": "1a6b677880",
+     "read_id": "8bcc4385fc"
     },
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The cherry red of the hot bulge already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame a thick curved steel wall is already glowing cherry red and bulging outward under pressure, dark scale flaking off its surface. The view skims very close across the curved metal, ending on the highest point of the bulge, where the skin is stretched thinnest and still holding. A metal test piece on an outdoor stand at an engineering college in Kanpur, India, overcast daylight, blurred sandbags behind. Exact count: ONE curved steel test piece, ONE bulge, ZERO people. Condition: Thick bare steel plate, red-hot in the middle and grey at the edges; the bulge is stretched solid metal, NOT liquid or a bubble. There is no people, no molten drips, no explosion, no hole in the metal, no text, no neon glow anywhere in the frame. Ambient sound only: deep metal groans, flakes ticking down, low fire. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The cherry red of the hot swelling already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame, seen level along its surface, ONE thick steel plate is already glowing cherry red in the middle, and a smooth round swelling rises out of it. The swelling grows upward the whole time, from the height of a thumb to the height of a fist, stretched tight and brighter at its top, and it is still closed and whole at the last second. Thin dark flakes of scale slide off its side. The view stays level and pushes in slightly, with the swelling standing out against the dark space behind it. A metal test piece clamped on an outdoor stand at an engineering college in Kanpur, India, clear daylight, dark sandbags blurred far behind. Exact count: ONE steel plate, ONE swelling, ZERO people. Condition: Thick bare steel, cherry red in the middle and grey at the edges; the swelling is stretched solid metal, NOT liquid and NOT a bubble that pops. There is no people, no molten drips, no explosion, no hole in the metal, no second swelling, no text, no neon glow anywhere in the frame. Ambient sound only: deep metal groans, flakes ticking down, low fire. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      10
     ]
@@ -400,22 +464,28 @@
     "label": "Plug melts and gas escapes",
     "brief": {
      "says": "The weak plug melts, a path opens and gas rushes out as a jet",
-     "scene": "In the first frame a silver plug in the side hole of a brass valve is already sagging and dripping in bright beads. The view pulls sideways from the melting plug along the opening, ending on a narrow, powerful white jet of gas shooting out of the hole across the frame. An outdoor test bench in Gujarat, India, strong side daylight, plain dark stone wall behind making the jet clearly visible.",
+     "scene": "In the first frame, very close from the side, a soft silver plug in the round side hole of a brass valve is already melting, and bright silver beads drip from the hole. Within the first two seconds the last of the plug runs out, and ONE narrow powerful jet of white gas shoots from the open hole straight to the right edge of the picture and keeps blasting to the last second. The valve stays whole and completely still. The view stays level and pushes in slightly. An outdoor test bench in Gujarat, India, strong clear side daylight, plain dark stone wall behind that makes the white jet clearly visible.",
      "count": "ONE brass valve, ONE plug, ONE gas jet, ZERO people",
-     "condition": "Heat-darkened solid brass, low-melting silver metal running like solder; the jet is white gas, NOT water",
-     "sound": "Ambient sound only: soft drip, a sudden sharp loud hiss",
+     "condition": "Heat-darkened solid brass; the plug is low-melting metal that runs like shiny solder and does not glow; the jet is white gas, NOT water and NOT flame",
      "keep_out": [
       "people",
       "water spray",
       "exploding valve",
-      "several jets",
+      "second jet",
+      "orange molten metal",
       "text or stamps",
       "hands"
      ],
+     "worst": "The plug pops out whole, or water sprays from the hole",
+     "closed_by": "the last of the plug runs out, and ONE narrow powerful jet of white gas shoots from the open hole",
+     "risk": "hard",
      "accent": "bright yellow of the brass edge",
-     "line_id": "e35a6ea830"
+     "look": "",
+     "sound": "Ambient sound only: soft drip, a sudden sharp loud hiss",
+     "line_id": "e35a6ea830",
+     "read_id": "8ac7379dc5"
     },
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The bright yellow of the brass edge already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame a silver plug in the side hole of a brass valve is already sagging and dripping in bright beads. The view pulls sideways from the melting plug along the opening, ending on a narrow, powerful white jet of gas shooting out of the hole across the frame. An outdoor test bench in Gujarat, India, strong side daylight, plain dark stone wall behind making the jet clearly visible. Exact count: ONE brass valve, ONE plug, ONE gas jet, ZERO people. Condition: Heat-darkened solid brass, low-melting silver metal running like solder; the jet is white gas, NOT water. There is no people, no water spray, no exploding valve, no several jets, no text or stamps, no hands anywhere in the frame. Ambient sound only: soft drip, a sudden sharp loud hiss. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The bright yellow of the brass edge already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame, very close from the side, a soft silver plug in the round side hole of a brass valve is already melting, and bright silver beads drip from the hole. Within the first two seconds the last of the plug runs out, and ONE narrow powerful jet of white gas shoots from the open hole straight to the right edge of the picture and keeps blasting to the last second. The valve stays whole and completely still. The view stays level and pushes in slightly. An outdoor test bench in Gujarat, India, strong clear side daylight, plain dark stone wall behind that makes the white jet clearly visible. Exact count: ONE brass valve, ONE plug, ONE gas jet, ZERO people. Condition: Heat-darkened solid brass; the plug is low-melting metal that runs like shiny solder and does not glow; the jet is white gas, NOT water and NOT flame. There is no people, no water spray, no exploding valve, no second jet, no orange molten metal, no text or stamps, no hands anywhere in the frame. Ambient sound only: soft drip, a sudden sharp loud hiss. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      11
     ]
@@ -425,23 +495,29 @@
     "label": "Burning jet, cylinder stays whole",
     "brief": {
      "says": "The escaping jet can burn, but the cylinder empties instead of bursting",
-     "scene": "In the first frame a long, narrow jet of flame is already shooting upward from the valve of a seamless white CNG cylinder clamped on a concrete pad. The view pulls back and up in one move, ending high above on the shrinking flame and the cylinder below, still whole. A wide barren safety test range near Nagpur, India, clear afternoon sky, dry brown land all around.",
+     "scene": "In the first frame a tall narrow jet of flame already roars straight up from the brass valve on top of a seamless bare grey steel CNG cylinder standing upright, clamped on a concrete pad. The flame is twice as tall as the cylinder at the start and shrinks evenly the whole time, until at the last second it is only as tall as a hand, while the cylinder below stays whole and completely still. Flame and cylinder are whole in the picture from the first frame to the last. The view stays level at a safe distance and pushes in very slightly. A wide barren safety test range near Nagpur, India, clear deep blue afternoon sky, dry brown land all around.",
      "count": "ONE cylinder, ONE flame jet, ZERO people",
-     "condition": "Scorched dull white steel cylinder, whole and unbroken, firmly clamped by steel brackets; the flame leaves only from the valve, NOT from the body",
-     "sound": "Ambient sound only: loud jet roar becoming weaker, open wind",
+     "condition": "Scorched thick steel cylinder with rounded shoulders, unbroken, held by steel brackets; the flame leaves only from the valve, NOT from the body",
      "keep_out": [
       "people",
       "vehicles",
       "burst cylinder",
+      "second flame",
       "fire on the ground",
       "text",
       "buildings nearby",
       "cracks or stains on the concrete pad"
      ],
+     "worst": "The flame keeps the same height, so nobody sees the cylinder emptying",
+     "closed_by": "shrinks evenly the whole time, until at the last second it is only as tall as a hand",
+     "risk": "easy",
      "accent": "deep blue of the open sky",
-     "line_id": "475cb98a93"
+     "look": "",
+     "sound": "Ambient sound only: loud jet roar becoming weaker, open wind",
+     "line_id": "475cb98a93",
+     "read_id": "73aeb8f269"
     },
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The deep blue of the open sky already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame a long, narrow jet of flame is already shooting upward from the valve of a seamless white CNG cylinder clamped on a concrete pad. The view pulls back and up in one move, ending high above on the shrinking flame and the cylinder below, still whole. A wide barren safety test range near Nagpur, India, clear afternoon sky, dry brown land all around. Exact count: ONE cylinder, ONE flame jet, ZERO people. Condition: Scorched dull white steel cylinder, whole and unbroken, firmly clamped by steel brackets; the flame leaves only from the valve, NOT from the body. There is no people, no vehicles, no burst cylinder, no fire on the ground, no text, no buildings nearby, no cracks or stains on the concrete pad anywhere in the frame. Ambient sound only: loud jet roar becoming weaker, open wind. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The deep blue of the open sky already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame a tall narrow jet of flame already roars straight up from the brass valve on top of a seamless bare grey steel CNG cylinder standing upright, clamped on a concrete pad. The flame is twice as tall as the cylinder at the start and shrinks evenly the whole time, until at the last second it is only as tall as a hand, while the cylinder below stays whole and completely still. Flame and cylinder are whole in the picture from the first frame to the last. The view stays level at a safe distance and pushes in very slightly. A wide barren safety test range near Nagpur, India, clear deep blue afternoon sky, dry brown land all around. Exact count: ONE cylinder, ONE flame jet, ZERO people. Condition: Scorched thick steel cylinder with rounded shoulders, unbroken, held by steel brackets; the flame leaves only from the valve, NOT from the body. There is no people, no vehicles, no burst cylinder, no second flame, no fire on the ground, no text, no buildings nearby, no cracks or stains on the concrete pad anywhere in the frame. Ambient sound only: loud jet roar becoming weaker, open wind. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      12
     ]
@@ -451,10 +527,9 @@
     "label": "Rust eats under old straps",
     "brief": {
      "says": "Years of jolts and rust can weaken the steel, so it must be rechecked every three years",
-     "scene": "In the first frame the gloved hand of an Indian inspector is already scrubbing hard with a wire brush across a strap-worn band on an old seamless CNG cylinder, rust flakes flying off under a bright white inspection lamp. The view makes one straight push past the moving brush onto the cleaned band, ending very close on deep dark pits in the bare steel. A vehicle workshop in Lucknow, India, daylight pouring through the open front, parked auto rickshaw blurred behind.",
-     "count": "ONE gloved hand, ONE wire brush, ONE cylinder, ONE worn band, ONE auto rickshaw",
-     "condition": "Old thick steel lying still on a rack, faded white paint, flaky brown rust in one band with shallow and deep pits below; the pits are corroded hollows, NOT holes through the metal",
-     "sound": "Ambient sound only: harsh wire scrubbing, flakes ticking on the floor, distant workshop clatter",
+     "scene": "In the first frame ONE gloved hand of an Indian inspector, its arm reaching in from the right edge, is already scrubbing with a wire brush along ONE rusty band on an old seamless bare grey steel CNG cylinder lying on a rack. Brown rust flakes fall from under the bristles, and the band behind the brush is bare metal covered with small dark pits. The brush moves back and forth on the same band and stays in the inspector's grip the whole time. The view pushes in along one straight line and ends very close on the dark pits beside the brush. A vehicle workshop in Lucknow, India, clear daylight through the open front, ONE green auto rickshaw parked and blurred behind.",
+     "count": "ONE gloved hand on ONE arm, ONE wire brush, ONE cylinder, ONE rusty band, ONE auto rickshaw",
+     "condition": "Old thick steel lying still, flaky brown rust in one band; the pits are shallow corroded hollows, NOT holes through the metal",
      "keep_out": [
       "sparks",
       "second hand",
@@ -463,10 +538,16 @@
       "text or stickers",
       "red kitchen gas cylinder"
      ],
+     "worst": "The pits look like bullet holes right through the steel",
+     "closed_by": "the pits are shallow corroded hollows, NOT holes through the metal",
+     "risk": "easy",
      "accent": "green of the auto rickshaw body",
-     "line_id": "ab48b79285"
+     "look": "",
+     "sound": "Ambient sound only: harsh wire scrubbing, flakes ticking on the floor, distant workshop clatter",
+     "line_id": "ab48b79285",
+     "read_id": "6c9fa2e356"
     },
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The green of the auto rickshaw body already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame the gloved hand of an Indian inspector is already scrubbing hard with a wire brush across a strap-worn band on an old seamless CNG cylinder, rust flakes flying off under a bright white inspection lamp. The view makes one straight push past the moving brush onto the cleaned band, ending very close on deep dark pits in the bare steel. A vehicle workshop in Lucknow, India, daylight pouring through the open front, parked auto rickshaw blurred behind. Exact count: ONE gloved hand, ONE wire brush, ONE cylinder, ONE worn band, ONE auto rickshaw. Condition: Old thick steel lying still on a rack, faded white paint, flaky brown rust in one band with shallow and deep pits below; the pits are corroded hollows, NOT holes through the metal. There is no sparks, no second hand, no hole through the metal, no gas leak, no text or stickers, no red kitchen gas cylinder anywhere in the frame. Ambient sound only: harsh wire scrubbing, flakes ticking on the floor, distant workshop clatter. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The green of the auto rickshaw body already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame ONE gloved hand of an Indian inspector, its arm reaching in from the right edge, is already scrubbing with a wire brush along ONE rusty band on an old seamless bare grey steel CNG cylinder lying on a rack. Brown rust flakes fall from under the bristles, and the band behind the brush is bare metal covered with small dark pits. The brush moves back and forth on the same band and stays in the inspector's grip the whole time. The view pushes in along one straight line and ends very close on the dark pits beside the brush. A vehicle workshop in Lucknow, India, clear daylight through the open front, ONE green auto rickshaw parked and blurred behind. Exact count: ONE gloved hand on ONE arm, ONE wire brush, ONE cylinder, ONE rusty band, ONE auto rickshaw. Condition: Old thick steel lying still, flaky brown rust in one band; the pits are shallow corroded hollows, NOT holes through the metal. There is no sparks, no second hand, no hole through the metal, no gas leak, no text or stickers, no red kitchen gas cylinder anywhere in the frame. Ambient sound only: harsh wire scrubbing, flakes ticking on the floor, distant workshop clatter. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      13
     ]
@@ -476,23 +557,28 @@
     "label": "Water refuses to be squeezed",
     "brief": {
      "says": "In the hydro test the cylinder is filled with water instead of gas",
-     "scene": "In the first frame water is already gushing from a thick green hose into the open neck of a seamless steel CNG cylinder standing upright, splashing over its shoulder. The view makes one straight drop from the neck down a tall machined window sealed with clear glass in the cylinder wall, ending on bright clear water surging upward and filling the whole inside. An open testing yard in Bhopal, India, strong morning sunlight, a red brick wall and a neem tree behind.",
+     "scene": "In the first frame a thick green hose is already pushed deep into the open neck of a seamless bare grey steel CNG cylinder standing upright, and clear water is rising inside it. ONE tall narrow window in the front of the steel wall, sealed with clear glass from shoulder to foot, shows the water level climbing evenly from the middle of the cylinder up to the shoulder, where it stands at the last second. No water runs outside. Hose, neck and window are whole in the picture from first to last. The view stays level and pushes in slightly. An open testing yard in Bhopal, India, strong clear morning daylight, a red brick wall and a neem tree behind.",
      "count": "ONE cylinder, ONE hose, ONE tall window, ZERO people",
-     "condition": "Bare grey thick steel, whole and smooth, valve removed and neck open; the inside holds only clear water rising fast, NOT gas, foam or smoke",
-     "sound": "Ambient sound only: gushing water, a deepening hollow gurgle, birds",
+     "condition": "Thick steel, whole and smooth, valve removed; the inside holds only clear water with a flat bright top, NOT gas, foam or smoke",
      "keep_out": [
       "people",
       "gas or smoke",
       "leaking window",
       "brass valve",
       "welded seam",
-      "text or stamps",
+      "letters or stamps on the bricks",
       "red kitchen gas cylinder"
      ],
+     "worst": "The water pours down outside the cylinder",
+     "closed_by": "shows the water level climbing evenly from the middle of the cylinder up to the shoulder",
+     "risk": "easy",
      "accent": "green of the water hose",
-     "line_id": "6300397106"
+     "look": "",
+     "sound": "Ambient sound only: gushing water, a deepening hollow gurgle, birds",
+     "line_id": "6300397106",
+     "read_id": "e5fc2f91b7"
     },
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The green of the water hose already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame water is already gushing from a thick green hose into the open neck of a seamless steel CNG cylinder standing upright, splashing over its shoulder. The view makes one straight drop from the neck down a tall machined window sealed with clear glass in the cylinder wall, ending on bright clear water surging upward and filling the whole inside. An open testing yard in Bhopal, India, strong morning sunlight, a red brick wall and a neem tree behind. Exact count: ONE cylinder, ONE hose, ONE tall window, ZERO people. Condition: Bare grey thick steel, whole and smooth, valve removed and neck open; the inside holds only clear water rising fast, NOT gas, foam or smoke. There is no people, no gas or smoke, no leaking window, no brass valve, no welded seam, no text or stamps, no red kitchen gas cylinder anywhere in the frame. Ambient sound only: gushing water, a deepening hollow gurgle, birds. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The green of the water hose already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame a thick green hose is already pushed deep into the open neck of a seamless bare grey steel CNG cylinder standing upright, and clear water is rising inside it. ONE tall narrow window in the front of the steel wall, sealed with clear glass from shoulder to foot, shows the water level climbing evenly from the middle of the cylinder up to the shoulder, where it stands at the last second. No water runs outside. Hose, neck and window are whole in the picture from first to last. The view stays level and pushes in slightly. An open testing yard in Bhopal, India, strong clear morning daylight, a red brick wall and a neem tree behind. Exact count: ONE cylinder, ONE hose, ONE tall window, ZERO people. Condition: Thick steel, whole and smooth, valve removed; the inside holds only clear water with a flat bright top, NOT gas, foam or smoke. There is no people, no gas or smoke, no leaking window, no brass valve, no welded seam, no letters or stamps on the bricks, no red kitchen gas cylinder anywhere in the frame. Ambient sound only: gushing water, a deepening hollow gurgle, birds. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      14
     ]
@@ -502,23 +588,29 @@
     "label": "Cylinder swells inside water jacket",
     "brief": {
      "says": "Under pressure the cylinder swells slightly, and one that does not return properly is rejected",
-     "scene": "In the first frame water is already climbing in a clear upright tube connected to a large steel water tank with a machined window in its side. The view drops from the rising water in the tube to the window, ending on a seamless steel CNG cylinder hanging fully underwater, pushing ripples outward as it swells very slightly. A tidy cylinder testing centre in Ahmedabad, India, bright daylight from side windows, white tiled wall behind.",
+     "scene": "In the first frame, seen level from the front, a seamless bare grey steel CNG cylinder already hangs upright inside a closed steel tank completely full of clear water, visible through ONE large glass window in the tank's front. ONE thin clear glass tube stands upright on the tank's lid, and the turquoise water in it is already rising: from just above the lid it climbs evenly by the length of a hand and stops there at the last second, pushed up by the swelling cylinder. The cylinder itself looks unchanged and hangs completely still. Tank, window and tube are whole in the picture from first to last; the view pushes in very slightly. A tidy cylinder testing centre in Ahmedabad, India, bright clear daylight, white tiled wall behind.",
      "count": "ONE tank, ONE cylinder, ONE clear tube, ZERO people",
-     "condition": "Bare grey steel cylinder, whole and smooth, fully surrounded by clear water; the tank is an open-window steel jacket, NOT an aquarium",
-     "sound": "Ambient sound only: pump beat, water gurgle, soft metal creak",
+     "condition": "Smooth whole steel cylinder with water on every side of it; heavy steel tank with thick walls, NOT an aquarium; the tube is plain glass without lines",
      "keep_out": [
       "people",
       "fish or plants",
       "bursting cylinder",
       "measuring marks",
       "text or numbers",
-      "large balloon-like bulge",
-      "sea surface, waves or sky"
+      "balloon-like bulge",
+      "air bubbles",
+      "second tube"
      ],
+     "worst": "The cylinder blows up like a balloon",
+     "closed_by": "The cylinder itself looks unchanged and hangs completely still",
+     "risk": "hard",
      "accent": "turquoise of the clear water",
-     "line_id": "c6dbef0d30"
+     "look": "",
+     "sound": "Ambient sound only: pump beat, water gurgle, soft metal creak",
+     "line_id": "c6dbef0d30",
+     "read_id": "4ffd63db6a"
     },
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The turquoise of the clear water already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame water is already climbing in a clear upright tube connected to a large steel water tank with a machined window in its side. The view drops from the rising water in the tube to the window, ending on a seamless steel CNG cylinder hanging fully underwater, pushing ripples outward as it swells very slightly. A tidy cylinder testing centre in Ahmedabad, India, bright daylight from side windows, white tiled wall behind. Exact count: ONE tank, ONE cylinder, ONE clear tube, ZERO people. Condition: Bare grey steel cylinder, whole and smooth, fully surrounded by clear water; the tank is an open-window steel jacket, NOT an aquarium. There is no people, no fish or plants, no bursting cylinder, no measuring marks, no text or numbers, no large balloon-like bulge, no sea surface, waves or sky anywhere in the frame. Ambient sound only: pump beat, water gurgle, soft metal creak. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The turquoise of the clear water already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame, seen level from the front, a seamless bare grey steel CNG cylinder already hangs upright inside a closed steel tank completely full of clear water, visible through ONE large glass window in the tank's front. ONE thin clear glass tube stands upright on the tank's lid, and the turquoise water in it is already rising: from just above the lid it climbs evenly by the length of a hand and stops there at the last second, pushed up by the swelling cylinder. The cylinder itself looks unchanged and hangs completely still. Tank, window and tube are whole in the picture from first to last; the view pushes in very slightly. A tidy cylinder testing centre in Ahmedabad, India, bright clear daylight, white tiled wall behind. Exact count: ONE tank, ONE cylinder, ONE clear tube, ZERO people. Condition: Smooth whole steel cylinder with water on every side of it; heavy steel tank with thick walls, NOT an aquarium; the tube is plain glass without lines. There is no people, no fish or plants, no bursting cylinder, no measuring marks, no text or numbers, no balloon-like bulge, no air bubbles, no second tube anywhere in the frame. Ambient sound only: pump beat, water gurgle, soft metal creak. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      15
     ]
@@ -528,22 +620,28 @@
     "label": "Hidden crack inside old shell",
     "brief": {
      "says": "A missed test leaves hidden cracks and rust unknown to everyone",
-     "scene": "In the first frame loose rust flakes are already falling inside an old seamless CNG cylinder as a beam of clear white daylight enters through its open neck. The view travels straight in through the neck along the dark inner wall, ending on a thin jagged crack running through a rough rusty patch. An empty, retired cylinder in a scrapyard in Kolkata, India, clear white daylight outside the round opening behind.",
-     "count": "ONE cylinder interior, ONE crack, ZERO people",
-     "condition": "Old thick steel, pitted inner surface with brown rust, a hairline crack; the crack is a dark line in metal, NOT a wire or a root",
-     "sound": "Ambient sound only: hollow echo, flakes tapping steel, faint wind",
+     "scene": "In the first frame we are already inside an old empty seamless bare grey steel CNG cylinder, looking along its dark rusty round inner wall towards the small bright round opening of its neck at the far end. Clear white daylight from that opening falls along the wall and shows ONE thin jagged crack, as long as a hand, running through a rough orange rust patch close to us. The view pushes in along one straight line to the crack, while loose rust flakes slide down the wall below it. The crack stays exactly the same length the whole time. A retired cylinder in a scrapyard in Kolkata, India.",
+     "count": "ONE cylinder interior, ONE crack, ONE round opening, ZERO people",
+     "condition": "Old thick steel, pitted inner surface with orange-brown rust, dry and empty; the crack is a thin dark line in the metal, NOT a wire and NOT a root",
      "keep_out": [
       "people",
       "insects",
-      "water filling",
+      "water",
       "light through the crack",
+      "second opening",
       "text",
       "welded seam"
      ],
+     "worst": "It looks like a railway tunnel or a cave",
+     "closed_by": "towards the small bright round opening of its neck at the far end",
+     "risk": "easy",
      "accent": "rust orange of the corroded patch",
-     "line_id": "5fc07c5803"
+     "look": "",
+     "sound": "Ambient sound only: hollow echo, flakes tapping steel, faint wind",
+     "line_id": "5fc07c5803",
+     "read_id": "6e99e2ee9e"
     },
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The rust orange of the corroded patch already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame loose rust flakes are already falling inside an old seamless CNG cylinder as a beam of clear white daylight enters through its open neck. The view travels straight in through the neck along the dark inner wall, ending on a thin jagged crack running through a rough rusty patch. An empty, retired cylinder in a scrapyard in Kolkata, India, clear white daylight outside the round opening behind. Exact count: ONE cylinder interior, ONE crack, ZERO people. Condition: Old thick steel, pitted inner surface with brown rust, a hairline crack; the crack is a dark line in metal, NOT a wire or a root. There is no people, no insects, no water filling, no light through the crack, no text, no welded seam anywhere in the frame. Ambient sound only: hollow echo, flakes tapping steel, faint wind. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The rust orange of the corroded patch already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame we are already inside an old empty seamless bare grey steel CNG cylinder, looking along its dark rusty round inner wall towards the small bright round opening of its neck at the far end. Clear white daylight from that opening falls along the wall and shows ONE thin jagged crack, as long as a hand, running through a rough orange rust patch close to us. The view pushes in along one straight line to the crack, while loose rust flakes slide down the wall below it. The crack stays exactly the same length the whole time. A retired cylinder in a scrapyard in Kolkata, India. Exact count: ONE cylinder interior, ONE crack, ONE round opening, ZERO people. Condition: Old thick steel, pitted inner surface with orange-brown rust, dry and empty; the crack is a thin dark line in the metal, NOT a wire and NOT a root. There is no people, no insects, no water, no light through the crack, no second opening, no text, no welded seam anywhere in the frame. Ambient sound only: hollow echo, flakes tapping steel, faint wind. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      16
     ]
@@ -553,12 +651,12 @@
     "label": "Hand reveals the cylinder plate",
     "brief": {
      "says": "The plate by your cylinder carries its test date, so check it today",
-     "scene": "In the first frame a hammer in an Indian mechanic's hand is already striking a steel punch held against a small metal plate fixed to the car body beside a large seamless white CNG cylinder lying across the car in the boot. The view makes one brisk push from the strike to the plate, ending close on one fresh, shining tick-shaped mark pressed into the metal, the cylinder large behind it. A sunny residential lane in Jaipur, India, boot wide open, pink walls and bougainvillea behind.",
-     "count": "ONE mechanic, TWO hands, ONE hammer, ONE punch, ONE plate, ONE cylinder",
-     "condition": "Small smooth aluminium plate, slightly scratched and blank except for the single tick-shaped dent; thick dull white cylinder in good condition, held by steel straps and never touched by the hammer",
-     "sound": "Ambient sound only: one sharp metal strike, a short ring, birds, distant scooter",
+     "scene": "In the first frame an Indian car owner of about 40 in a plain light blue shirt is already bending over the wide open boot of his parked white hatchback, wiping a small dusty metal plate with a folded red cloth in his right hand. The plate is fixed to the car body beside a large seamless bare grey steel CNG cylinder, lying across the car in the boot. ONE slow stroke of the cloth from left to right leaves the plate shining, and he keeps his eyes on it to the last second. The view pushes in along one straight line over his shoulder; the plate is seen at a slant, its face only a bright plain reflection. A clear daylit residential lane in Jaipur, India, pink walls and bougainvillea behind.",
+     "count": "ONE man with TWO hands, ONE red cloth, ONE plate, ONE cylinder",
+     "condition": "Small smooth blank aluminium plate, slightly scratched; thick steel cylinder in good condition, held by two steel straps, its valve closed and untouched",
      "keep_out": [
       "letters or numbers on the plate",
+      "second person",
       "extra hands",
       "sparks",
       "phone",
@@ -566,10 +664,16 @@
       "red kitchen gas cylinder",
       "logos"
      ],
-     "accent": "red of the hammer handle",
-     "line_id": "4e000ef618"
+     "worst": "The plate fills with gibberish letters",
+     "closed_by": "the plate is seen at a slant, its face only a bright plain reflection",
+     "risk": "hard",
+     "accent": "red of the folded cloth",
+     "sound": "Ambient sound only: cloth rubbing on metal, birds, a distant scooter",
+     "look": "",
+     "line_id": "4e000ef618",
+     "read_id": "ae3383c09e"
     },
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The red of the hammer handle already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame a hammer in an Indian mechanic's hand is already striking a steel punch held against a small metal plate fixed to the car body beside a large seamless white CNG cylinder lying across the car in the boot. The view makes one brisk push from the strike to the plate, ending close on one fresh, shining tick-shaped mark pressed into the metal, the cylinder large behind it. A sunny residential lane in Jaipur, India, boot wide open, pink walls and bougainvillea behind. Exact count: ONE mechanic, TWO hands, ONE hammer, ONE punch, ONE plate, ONE cylinder. Condition: Small smooth aluminium plate, slightly scratched and blank except for the single tick-shaped dent; thick dull white cylinder in good condition, held by steel straps and never touched by the hammer. There is no letters or numbers on the plate, no extra hands, no sparks, no phone, no clipboard, no red kitchen gas cylinder, no logos anywhere in the frame. Ambient sound only: one sharp metal strike, a short ring, birds, distant scooter. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The red of the folded cloth already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame an Indian car owner of about 40 in a plain light blue shirt is already bending over the wide open boot of his parked white hatchback, wiping a small dusty metal plate with a folded red cloth in his right hand. The plate is fixed to the car body beside a large seamless bare grey steel CNG cylinder, lying across the car in the boot. ONE slow stroke of the cloth from left to right leaves the plate shining, and he keeps his eyes on it to the last second. The view pushes in along one straight line over his shoulder; the plate is seen at a slant, its face only a bright plain reflection. A clear daylit residential lane in Jaipur, India, pink walls and bougainvillea behind. Exact count: ONE man with TWO hands, ONE red cloth, ONE plate, ONE cylinder. Condition: Small smooth blank aluminium plate, slightly scratched; thick steel cylinder in good condition, held by two steel straps, its valve closed and untouched. There is no letters or numbers on the plate, no second person, no extra hands, no sparks, no phone, no clipboard, no red kitchen gas cylinder, no logos anywhere in the frame. Ambient sound only: cloth rubbing on metal, birds, a distant scooter. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      17
     ]
@@ -602,8 +706,13 @@
     "say": "(?i)seamless"
    },
    {
+    "fact": "The CNG cylinder is bare grey steel in every picture, never a red kitchen gas cylinder",
+    "when": "(?i)CNG cylinder",
+    "say": "(?i)bare grey steel"
+   },
+   {
     "fact": "A car's CNG cylinder lies on its side across the width of the boot, behind the rear seat",
-    "when": "(?i)(in|inside) the boot",
+    "when": "(?i)(in|inside) (the|its) (open )?boot",
     "say": "(?i)lying across"
    }
   ],
@@ -628,7 +737,7 @@
    "top": "आग में CNG सिलेंडर",
    "white": "कमज़ोर जगह",
    "hit": "बचाएगी?!",
-   "scene": "A thick white seamless CNG cylinder lying on a steel test stand wrapped in orange flames in bright daylight, its brass valve large in the foreground with a machined window showing a small silver plug beginning to melt",
+   "scene": "A thick bare grey steel seamless CNG cylinder lying on a steel test stand wrapped in orange flames in bright daylight, its brass valve large in the foreground with a machined window showing a small silver plug beginning to melt",
    "surprise": "The tiny soft silver plug hidden inside the solid brass valve",
    "arrows": "The small silver plug inside the brass valve"
   }

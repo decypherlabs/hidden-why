@@ -117,24 +117,29 @@
     "id": "c1",
     "label": "Hard braking toward toppled handcart",
     "brief": {
-     "says": "At highway speed a toppled cart blocks the road, the brakes are fully on, and the car itself briefly eases the brake on the wheel that is about to lock while braking continues.",
-     "scene": "In the first frame a white hatchback fills the foreground on an Indian highway, already nose-diving under full braking, its big front wheel stuttering between gripping and rolling, while an overturned wooden handcart blocks the lane just ahead and oranges fly and burst under the tyre. The view races forward low beside the front wheel in one straight move, holding the wheel and the cart together in the picture the whole way, ending with the cart looming huge two metres ahead of the still-moving bumper. Bright morning sun, dry Rajasthan scrubland and neem trees behind.",
+     "says": "At highway speed a toppled cart blocks the road, the brakes are fully on, and the braking front wheel still keeps turning",
+     "scene": "In the first frame we look forward along the road from low beside the front wheel of a white hatchback, already racing along a straight Indian highway with its nose pressed down by hard braking, while an overturned wooden handcart lies across its lane twenty metres ahead. Spilled oranges lie on the asphalt between them and the tyre bursts ONE of them. The view travels forward with the car in one straight line, wheel and cart both in the picture from first to last, and the cart grows larger and larger. At the last second a clear car's length of empty road is still left between the bumper and the cart. Bright clear morning, dry Rajasthan scrubland and green neem trees behind.",
      "count": "ONE car, ONE overturned handcart, ZERO people visible",
-     "condition": "Clean three-year-old unbranded white hatchback with dusty alloy wheels, front wheel turning in uneven jerks; the handcart is worn unpainted wood lying on its side with four bicycle-type wheels, and is NOT a vehicle with an engine",
-     "sound": "Ambient sound only: harsh stuttering tyre scrub, rapid brake chatter, oranges thudding on asphalt",
+     "condition": "Clean unbranded white hatchback, dark reflecting windows, front tyre turning the whole time; the handcart is worn unpainted wood lying on its side with four bicycle-type wheels, still and whole, NOT a vehicle with an engine",
      "keep_out": [
       "people on the road",
-      "contact between car and cart",
+      "car touching the cart",
+      "second cart",
       "fire",
       "other vehicles",
-      "smoothly cruising car",
       "text or number plates",
       "brand logos"
      ],
-     "accent": "bright orange of the flying oranges",
-     "line_id": "29d8715971"
+     "worst": "The car reaches the cart and smashes it",
+     "closed_by": "a clear car's length of empty road is still left between the bumper and the cart",
+     "risk": "hard",
+     "accent": "bright orange of the spilled oranges",
+     "look": "",
+     "sound": "Ambient sound only: harsh stuttering tyre scrub, rapid brake chatter, oranges thudding on asphalt",
+     "line_id": "29d8715971",
+     "read_id": "58562b3133"
     },
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The bright orange of the flying oranges already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame a white hatchback fills the foreground on an Indian highway, already nose-diving under full braking, its big front wheel stuttering between gripping and rolling, while an overturned wooden handcart blocks the lane just ahead and oranges fly and burst under the tyre. The view races forward low beside the front wheel in one straight move, holding the wheel and the cart together in the picture the whole way, ending with the cart looming huge two metres ahead of the still-moving bumper. Bright morning sun, dry Rajasthan scrubland and neem trees behind. Exact count: ONE car, ONE overturned handcart, ZERO people visible. Condition: Clean three-year-old unbranded white hatchback with dusty alloy wheels, front wheel turning in uneven jerks; the handcart is worn unpainted wood lying on its side with four bicycle-type wheels, and is NOT a vehicle with an engine. There is no people on the road, no contact between car and cart, no fire, no other vehicles, no smoothly cruising car, no text or number plates, no brand logos anywhere in the frame. Ambient sound only: harsh stuttering tyre scrub, rapid brake chatter, oranges thudding on asphalt. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The bright orange of the spilled oranges already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame we look forward along the road from low beside the front wheel of a white hatchback, already racing along a straight Indian highway with its nose pressed down by hard braking, while an overturned wooden handcart lies across its lane twenty metres ahead. Spilled oranges lie on the asphalt between them and the tyre bursts ONE of them. The view travels forward with the car in one straight line, wheel and cart both in the picture from first to last, and the cart grows larger and larger. At the last second a clear car's length of empty road is still left between the bumper and the cart. Bright clear morning, dry Rajasthan scrubland and green neem trees behind. Exact count: ONE car, ONE overturned handcart, ZERO people visible. Condition: Clean unbranded white hatchback, dark reflecting windows, front tyre turning the whole time; the handcart is worn unpainted wood lying on its side with four bicycle-type wheels, still and whole, NOT a vehicle with an engine. There is no people on the road, no car touching the cart, no second cart, no fire, no other vehicles, no text or number plates, no brand logos anywhere in the frame. Ambient sound only: harsh stuttering tyre scrub, rapid brake chatter, oranges thudding on asphalt. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      0
     ]
@@ -143,24 +148,30 @@
     "id": "c2",
     "label": "Brake pads clamp and release rapidly",
     "brief": {
-     "says": "The brake loosens and tightens again and again, many times a second.",
-     "scene": "In the first frame, seen extremely close through a clean machined window cut in a real brake caliper, the two pads are already chattering rapidly against the spinning brake disc, squeezing and springing open in quick pulses while the wheel hub keeps turning. The view pushes in one short move from the outer edge of the disc to the thin gap between pad and steel, ending where the gap opens and closes. Bright daylight in an Indian automobile workshop, blurred steel racks behind.",
+     "says": "With the foot still down the brake loosens and grips again, over and over, up to fifteen times a second",
+     "scene": "In the first frame, looking straight down on the top edge of a spinning steel brake disc, the disc is one upright grey steel band in the middle of the picture with one dark brake pad on each side of it, held in a red caliper cut open by a clean machined window. The two pads are already pulsing quickly: together they press on the steel, together they jump back and leave a gap as wide as a finger on both sides, again and again to the last second. The disc keeps spinning in ONE direction and never moves sideways. The view pushes in slowly in one straight line towards the gap. Bright daylight in an Indian automobile workshop, blurred steel racks behind.",
      "count": "ONE brake disc, ONE caliper, TWO brake pads",
-     "condition": "Used but healthy grey steel disc with fine circular marks, cast-iron caliper cut open with clean metal edges; the window is a machined opening, NOT damage",
-     "sound": "Ambient sound only: fast metallic chatter and the hum of a spinning disc",
+     "condition": "Healthy grey steel disc with fine circular marks and a smooth edge; red cast-iron caliper with clean cut edges; the window is a machined opening, NOT damage",
      "keep_out": [
       "people",
       "hands",
       "tools",
       "sparks",
       "glowing hot metal",
-      "text",
-      "logos"
+      "second disc",
+      "third pad",
+      "text or logos"
      ],
+     "worst": "The pads stay clamped on the disc and nothing opens, so the line is not seen",
+     "closed_by": "leave a gap as wide as a finger on both sides",
+     "risk": "hard",
      "accent": "red of the painted caliper",
-     "line_id": "1395fa6c2a"
+     "look": "",
+     "sound": "Ambient sound only: fast metallic chatter and the hum of a spinning disc",
+     "line_id": "1395fa6c2a",
+     "read_id": "88237677f4"
     },
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The red of the painted caliper already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame, seen extremely close through a clean machined window cut in a real brake caliper, the two pads are already chattering rapidly against the spinning brake disc, squeezing and springing open in quick pulses while the wheel hub keeps turning. The view pushes in one short move from the outer edge of the disc to the thin gap between pad and steel, ending where the gap opens and closes. Bright daylight in an Indian automobile workshop, blurred steel racks behind. Exact count: ONE brake disc, ONE caliper, TWO brake pads. Condition: Used but healthy grey steel disc with fine circular marks, cast-iron caliper cut open with clean metal edges; the window is a machined opening, NOT damage. There is no people, no hands, no tools, no sparks, no glowing hot metal, no text, no logos anywhere in the frame. Ambient sound only: fast metallic chatter and the hum of a spinning disc. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The red of the painted caliper already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame, looking straight down on the top edge of a spinning steel brake disc, the disc is one upright grey steel band in the middle of the picture with one dark brake pad on each side of it, held in a red caliper cut open by a clean machined window. The two pads are already pulsing quickly: together they press on the steel, together they jump back and leave a gap as wide as a finger on both sides, again and again to the last second. The disc keeps spinning in ONE direction and never moves sideways. The view pushes in slowly in one straight line towards the gap. Bright daylight in an Indian automobile workshop, blurred steel racks behind. Exact count: ONE brake disc, ONE caliper, TWO brake pads. Condition: Healthy grey steel disc with fine circular marks and a smooth edge; red cast-iron caliper with clean cut edges; the window is a machined opening, NOT damage. There is no people, no hands, no tools, no sparks, no glowing hot metal, no second disc, no third pad, no text or logos anywhere in the frame. Ambient sound only: fast metallic chatter and the hum of a spinning disc. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      1
     ]
@@ -169,13 +180,13 @@
     "id": "c3",
     "label": "Steering turned, car keeps going straight",
     "brief": {
-     "says": "Without the release, the steering in your hands would do nothing.",
-     "scene": "In the first frame, seen from the back seat of a right-hand drive car sliding on an empty Indian test track, the driver's hands already hold the steering wheel turned fully left while the road ahead keeps coming perfectly straight through the windscreen toward a wall of soft foam blocks. The view pushes forward in one move from between the seats to just above the steering wheel, ending on the foam wall growing large and still dead ahead. Clear midday light, flat dry grassland behind.",
-     "count": "ONE driver, TWO hands, ONE steering wheel, ONE foam wall",
-     "condition": "Clean plain black dashboard, right-hand seat occupied by an Indian man of about 35 with short black hair and a plain sky-blue cotton shirt, seat belt fastened and calm; the wall is light soft foam, NOT concrete",
-     "sound": "Ambient sound only: long tyre slide, cabin rattle",
+     "says": "If the brake did not loosen, the steering wheel would be in your hands and still be useless",
+     "scene": "In the first frame, seen from the back seat over the shoulder of the driver of a right-hand drive car, his two hands already hold the steering wheel turned far to the left, while the car slides straight ahead on an empty Indian proving ground towards a low wall of soft yellow foam blocks. The car never turns: the yellow wall stays exactly in the middle of the windscreen the whole time and only grows larger. The view pushes forward a little in one straight line. At the last second the wall is close and still not touched. Clear midday light, flat dry grassland outside.",
+     "count": "ONE driver in the right-hand seat, TWO hands, ONE steering wheel, ONE foam wall",
+     "condition": "Clean plain black dashboard; an Indian man of about 35, short black hair, plain sky-blue cotton shirt, seat belt fastened, calm; the wall is light soft foam as high as the bonnet, NOT concrete",
      "keep_out": [
       "left-side driving seat",
+      "car turning left",
       "airbag opening",
       "passengers",
       "phone",
@@ -184,10 +195,16 @@
       "train",
       "crack or stain"
      ],
+     "worst": "The car obeys the steering wheel and the view swings to the left",
+     "closed_by": "the yellow wall stays exactly in the middle of the windscreen the whole time",
+     "risk": "hard",
      "accent": "yellow of the foam blocks",
-     "line_id": "6ca44758f7"
+     "look": "",
+     "sound": "Ambient sound only: long tyre slide, cabin rattle",
+     "line_id": "6ca44758f7",
+     "read_id": "e2a0bc538c"
     },
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The yellow of the foam blocks already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame, seen from the back seat of a right-hand drive car sliding on an empty Indian test track, the driver's hands already hold the steering wheel turned fully left while the road ahead keeps coming perfectly straight through the windscreen toward a wall of soft foam blocks. The view pushes forward in one move from between the seats to just above the steering wheel, ending on the foam wall growing large and still dead ahead. Clear midday light, flat dry grassland behind. Exact count: ONE driver, TWO hands, ONE steering wheel, ONE foam wall. Condition: Clean plain black dashboard, right-hand seat occupied by an Indian man of about 35 with short black hair and a plain sky-blue cotton shirt, seat belt fastened and calm; the wall is light soft foam, NOT concrete. There is no left-side driving seat, no airbag opening, no passengers, no phone, no screen graphics, no brand badge on the wheel, no train, no crack or stain anywhere in the frame. Ambient sound only: long tyre slide, cabin rattle. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The yellow of the foam blocks already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame, seen from the back seat over the shoulder of the driver of a right-hand drive car, his two hands already hold the steering wheel turned far to the left, while the car slides straight ahead on an empty Indian proving ground towards a low wall of soft yellow foam blocks. The car never turns: the yellow wall stays exactly in the middle of the windscreen the whole time and only grows larger. The view pushes forward a little in one straight line. At the last second the wall is close and still not touched. Clear midday light, flat dry grassland outside. Exact count: ONE driver in the right-hand seat, TWO hands, ONE steering wheel, ONE foam wall. Condition: Clean plain black dashboard; an Indian man of about 35, short black hair, plain sky-blue cotton shirt, seat belt fastened, calm; the wall is light soft foam as high as the bonnet, NOT concrete. There is no left-side driving seat, no car turning left, no airbag opening, no passengers, no phone, no screen graphics, no brand badge on the wheel, no train, no crack or stain anywhere in the frame. Ambient sound only: long tyre slide, cabin rattle. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      2
     ]
@@ -196,11 +213,10 @@
     "id": "c4",
     "label": "Locked wheels sliding in smoke",
     "brief": {
-     "says": "Without the system all the wheels lock, and the empty car skids along the road with no grip left for steering.",
-     "scene": "In the first frame an empty remotely driven white hatchback is already sliding past at speed on a wide Indian proving ground, its wheels completely frozen and not rotating, pale tyre smoke pouring back from the rubber. The view races alongside at ankle height, drifting from the rear wheel to the front wheel, ending on the motionless spokes scraping forward above two dark skid lines. Hot afternoon sun, low brown hills of Maharashtra behind.",
-     "count": "ONE car, TWO wheels visible on the near side, ZERO people",
-     "condition": "Older unbranded white hatchback with plain steel wheels and worn black tyres, both wheels locked still while the body moves; the smoke is from rubber, NOT from an engine fire",
-     "sound": "Ambient sound only: loud continuous tyre screech and wind",
+     "says": "In an empty car without this system all four wheels lock and the car just slides",
+     "scene": "In the first frame, seen exactly from the side at ground level, an empty remotely driven white hatchback is already sliding fast from right to left across a wide Indian proving ground, both near wheels completely locked. ONE broad blue paint stripe across each wheel stands upright like a clock hand at twelve and stays upright the whole time, because the wheels never turn. Pale smoke streams back from under both tyres and two dark rubber lines grow on the asphalt behind them. The view travels beside the car at the same speed, both wheels whole in the picture from first to last. Clear white afternoon light, low brown hills of Maharashtra behind.",
+     "count": "ONE car, TWO wheels visible on the near side with ONE blue stripe each, ZERO people",
+     "condition": "Older unbranded white hatchback, undamaged, plain flat steel wheels, worn black tyres, front wheels pointing straight ahead; the smoke is from rubber, NOT from an engine fire",
      "keep_out": [
       "spinning wheels",
       "people inside",
@@ -209,10 +225,16 @@
       "text",
       "logos"
      ],
-     "accent": "blue of the clear sky",
-     "line_id": "5afaae53d0"
+     "worst": "The wheels roll normally while smoke comes out",
+     "closed_by": "stays upright the whole time, because the wheels never turn",
+     "risk": "hard",
+     "accent": "blue of the stripes on the wheels",
+     "look": "",
+     "sound": "Ambient sound only: loud continuous tyre screech and wind",
+     "line_id": "5afaae53d0",
+     "read_id": "da5993b9ea"
     },
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The blue of the clear sky already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame an empty remotely driven white hatchback is already sliding past at speed on a wide Indian proving ground, its wheels completely frozen and not rotating, pale tyre smoke pouring back from the rubber. The view races alongside at ankle height, drifting from the rear wheel to the front wheel, ending on the motionless spokes scraping forward above two dark skid lines. Hot afternoon sun, low brown hills of Maharashtra behind. Exact count: ONE car, TWO wheels visible on the near side, ZERO people. Condition: Older unbranded white hatchback with plain steel wheels and worn black tyres, both wheels locked still while the body moves; the smoke is from rubber, NOT from an engine fire. There is no spinning wheels, no people inside, no flames, no other cars, no text, no logos anywhere in the frame. Ambient sound only: loud continuous tyre screech and wind. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The blue of the stripes on the wheels already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame, seen exactly from the side at ground level, an empty remotely driven white hatchback is already sliding fast from right to left across a wide Indian proving ground, both near wheels completely locked. ONE broad blue paint stripe across each wheel stands upright like a clock hand at twelve and stays upright the whole time, because the wheels never turn. Pale smoke streams back from under both tyres and two dark rubber lines grow on the asphalt behind them. The view travels beside the car at the same speed, both wheels whole in the picture from first to last. Clear white afternoon light, low brown hills of Maharashtra behind. Exact count: ONE car, TWO wheels visible on the near side with ONE blue stripe each, ZERO people. Condition: Older unbranded white hatchback, undamaged, plain flat steel wheels, worn black tyres, front wheels pointing straight ahead; the smoke is from rubber, NOT from an engine fire. There is no spinning wheels, no people inside, no flames, no other cars, no text, no logos anywhere in the frame. Ambient sound only: loud continuous tyre screech and wind. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      3
     ]
@@ -221,25 +243,29 @@
     "id": "c5",
     "label": "Wheels turned left, car slides straight",
     "brief": {
-     "says": "The front wheels are turned left but the car still slides straight at the obstacle.",
-     "scene": "In the first frame, seen from directly overhead, an empty white hatchback is already sliding straight up the frame on wet dark asphalt with both front tyres clearly angled to the left, leaving two straight wet streaks. The overhead view travels with it in one straight line, ending as its front bumper pushes into a stack of soft foam blocks and scatters them. Wide Indian test track after rain, green field edge in Tamil Nadu, bright cloudy daylight.",
-     "count": "ONE car, TWO front wheels angled left, SIX foam blocks",
-     "condition": "Clean unbranded white hatchback, undamaged; blocks are light soft foam that tumble freely, NOT stone or concrete",
-     "sound": "Ambient sound only: hissing wet slide and soft hollow thuds",
+     "says": "The front wheels are turned fully left but the car slides straight on towards the obstacle",
+     "scene": "In the first frame, seen low from its left side, an empty white hatchback is already sliding from right to left over wet dark asphalt. Its front wheel is steered sharply out towards us so that we see the tread of the tyre, while its rear wheel points straight ahead; neither wheel rolls. The car keeps sliding in one perfectly straight line, never towards us, and three red foam blocks stand directly in front of its bumper. The view travels beside it at the same speed. In the last second the bumper pushes softly into the blocks and tips them over. Wide Indian proving ground after rain, green trees of Tamil Nadu behind, bright clear daylight.",
+     "count": "ONE car, ONE front wheel turned out towards us, ONE rear wheel pointing straight, THREE red foam blocks",
+     "condition": "Clean unbranded white hatchback, undamaged; knee-high blocks of light soft foam, NOT stone; the asphalt is wet and flat",
      "keep_out": [
-      "car turning left",
-      "curved skid marks",
+      "car turning towards us",
+      "curved path",
       "people",
-      "animal",
+      "other vehicles",
       "train",
-      "crack or stain",
       "lane text",
       "logos"
      ],
+     "worst": "The car follows its turned wheels and curves towards us",
+     "closed_by": "keeps sliding in one perfectly straight line, never towards us",
+     "risk": "hard",
      "accent": "red of the foam blocks",
-     "line_id": "33e283f172"
+     "look": "",
+     "sound": "Ambient sound only: hissing wet slide and soft hollow thuds",
+     "line_id": "33e283f172",
+     "read_id": "b79171bc35"
     },
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The red of the foam blocks already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame, seen from directly overhead, an empty white hatchback is already sliding straight up the frame on wet dark asphalt with both front tyres clearly angled to the left, leaving two straight wet streaks. The overhead view travels with it in one straight line, ending as its front bumper pushes into a stack of soft foam blocks and scatters them. Wide Indian test track after rain, green field edge in Tamil Nadu, bright cloudy daylight. Exact count: ONE car, TWO front wheels angled left, SIX foam blocks. Condition: Clean unbranded white hatchback, undamaged; blocks are light soft foam that tumble freely, NOT stone or concrete. There is no car turning left, no curved skid marks, no people, no animal, no train, no crack or stain, no lane text, no logos anywhere in the frame. Ambient sound only: hissing wet slide and soft hollow thuds. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The red of the foam blocks already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame, seen low from its left side, an empty white hatchback is already sliding from right to left over wet dark asphalt. Its front wheel is steered sharply out towards us so that we see the tread of the tyre, while its rear wheel points straight ahead; neither wheel rolls. The car keeps sliding in one perfectly straight line, never towards us, and three red foam blocks stand directly in front of its bumper. The view travels beside it at the same speed. In the last second the bumper pushes softly into the blocks and tips them over. Wide Indian proving ground after rain, green trees of Tamil Nadu behind, bright clear daylight. Exact count: ONE car, ONE front wheel turned out towards us, ONE rear wheel pointing straight, THREE red foam blocks. Condition: Clean unbranded white hatchback, undamaged; knee-high blocks of light soft foam, NOT stone; the asphalt is wet and flat. There is no car turning towards us, no curved path, no people, no other vehicles, no train, no lane text, no logos anywhere in the frame. Ambient sound only: hissing wet slide and soft hollow thuds. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      4
     ]
@@ -248,23 +274,29 @@
     "id": "c6",
     "label": "Rubber sandal slips on wet tile",
     "brief": {
-     "says": "A sandal that grips can change direction; once it slips on wet tile, its direction is lost.",
-     "scene": "In the first frame of this bright tabletop demonstration, one Indian hand is already shoving a rubber bathroom sandal across a soapy wet ceramic floor tile, and the sandal skates away sideways out of its control, throwing up a thin fan of water. The view follows the sandal low across the tile in one move, ending on its sole gliding on a shining film of water at the tile's edge. Sunlit courtyard of an Indian home, brass bucket and tulsi pot blurred behind.",
-     "count": "ONE hand, ONE sandal, ONE large tile",
-     "condition": "Well-used flat rubber sandal with a smooth worn sole and simple V strap, glossy cream ceramic tile covered in soapy water; the sandal is empty, NOT on a foot",
-     "sound": "Ambient sound only: wet rubber squeak and water splatter",
+     "says": "A sandal that has begun to slip on a wet tile goes where it likes, not where you want",
+     "scene": "In the first frame ONE Indian hand, its arm reaching in from the right edge, has just pushed a rubber bathroom sandal, and the sandal is already sliding away to the left across one large soapy wet floor tile. The hand stops at the right edge and stays still. The sandal glides on by itself, flat on its sole, slowly turning sideways in ONE direction as it goes, a thin sheet of water spreading from its edge along the tile. At the last second it lies crosswise near the left edge of the tile. Low view from the side, pushing in slightly. Clear morning daylight in the courtyard of an Indian home, a brass bucket and a tulsi plant blurred behind.",
+     "count": "ONE hand on ONE arm, ONE sandal, ONE large tile",
+     "condition": "Well-used flat rubber sandal with a blue V-shaped strap, sole down the whole time; glossy cream ceramic tile covered in soapy water; the sandal is empty, NOT on a foot",
      "keep_out": [
       "a person falling",
       "feet",
       "second sandal",
       "second hand",
+      "sandal flipping over",
       "text",
       "logos"
      ],
+     "worst": "The hand stays on the sandal and steers it, so it looks under control",
+     "closed_by": "The hand stops at the right edge and stays still. The sandal glides on by itself",
+     "risk": "easy",
      "accent": "blue of the sandal strap",
-     "line_id": "ab7c642e7c"
+     "look": "",
+     "sound": "Ambient sound only: wet rubber squeak and water splatter",
+     "line_id": "ab7c642e7c",
+     "read_id": "973227aa0c"
     },
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The blue of the sandal strap already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame of this bright tabletop demonstration, one Indian hand is already shoving a rubber bathroom sandal across a soapy wet ceramic floor tile, and the sandal skates away sideways out of its control, throwing up a thin fan of water. The view follows the sandal low across the tile in one move, ending on its sole gliding on a shining film of water at the tile's edge. Sunlit courtyard of an Indian home, brass bucket and tulsi pot blurred behind. Exact count: ONE hand, ONE sandal, ONE large tile. Condition: Well-used flat rubber sandal with a smooth worn sole and simple V strap, glossy cream ceramic tile covered in soapy water; the sandal is empty, NOT on a foot. There is no a person falling, no feet, no second sandal, no second hand, no text, no logos anywhere in the frame. Ambient sound only: wet rubber squeak and water splatter. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The blue of the sandal strap already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame ONE Indian hand, its arm reaching in from the right edge, has just pushed a rubber bathroom sandal, and the sandal is already sliding away to the left across one large soapy wet floor tile. The hand stops at the right edge and stays still. The sandal glides on by itself, flat on its sole, slowly turning sideways in ONE direction as it goes, a thin sheet of water spreading from its edge along the tile. At the last second it lies crosswise near the left edge of the tile. Low view from the side, pushing in slightly. Clear morning daylight in the courtyard of an Indian home, a brass bucket and a tulsi plant blurred behind. Exact count: ONE hand on ONE arm, ONE sandal, ONE large tile. Condition: Well-used flat rubber sandal with a blue V-shaped strap, sole down the whole time; glossy cream ceramic tile covered in soapy water; the sandal is empty, NOT on a foot. There is no a person falling, no feet, no second sandal, no second hand, no sandal flipping over, no text, no logos anywhere in the frame. Ambient sound only: wet rubber squeak and water splatter. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      5
     ]
@@ -273,23 +305,29 @@
     "id": "c7",
     "label": "Tyre rubber gripping versus scraping road",
     "brief": {
-     "says": "A rolling tyre grips the road; a locked tyre only scrapes its rubber forward.",
-     "scene": "In the first frame of this ground-level cutaway, with the road sliced cleanly open like a stone block, a locked car tyre is already dragging forward over rough asphalt, its tread blocks bending backward and shedding small black crumbs over the sharp stones. The view glides along the contact line in one move from the back of the tyre to its front edge, ending on rubber smearing over one bright stone tip. Clear white daylight, an empty Indian highway edged with fresh green grass stretching behind.",
-     "count": "ONE tyre, ONE sliced road section",
-     "condition": "Half-worn black car tyre with clear tread blocks, not rotating; the road is real grey stone and black bitumen with a clean cut face, NOT cracked or broken",
-     "sound": "Ambient sound only: gritty rubber scraping over stone",
+     "says": "A rolling tyre grips and steers; a locked tyre only scrapes forward and grinds rubber",
+     "scene": "In the first frame, seen level from the side and very close to the ground, a locked black car tyre is already scraping forward from right to left over rough dry asphalt without turning. ONE short white chalk line on its side points straight down at the road and stays there the whole time. Small black rubber crumbs come off behind the tyre and stay lying on the road, and one dark rubber smear grows longer behind it. The view travels beside the tyre at the same speed and pushes in slightly towards the place where rubber meets road. Clear white daylight, an empty Indian highway edged with fresh green grass behind.",
+     "count": "ONE tyre with ONE white chalk line, ONE dark smear on the road",
+     "condition": "Half-worn black car tyre with clear tread, whole, never rotating; the car above it stays outside the top of the picture; real grey asphalt, dry and undamaged",
      "keep_out": [
       "rotating tyre",
+      "second tyre",
       "flames",
       "tyre burst",
       "people",
       "arrows",
       "text on the tyre"
      ],
+     "worst": "The tyre rolls along like any normal tyre",
+     "closed_by": "points straight down at the road and stays there the whole time",
+     "risk": "hard",
      "accent": "fresh green of the roadside grass",
-     "line_id": "5d32e364f6"
+     "sound": "Ambient sound only: gritty rubber scraping over asphalt",
+     "look": "",
+     "line_id": "5d32e364f6",
+     "read_id": "422ba3440a"
     },
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The fresh green of the roadside grass already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame of this ground-level cutaway, with the road sliced cleanly open like a stone block, a locked car tyre is already dragging forward over rough asphalt, its tread blocks bending backward and shedding small black crumbs over the sharp stones. The view glides along the contact line in one move from the back of the tyre to its front edge, ending on rubber smearing over one bright stone tip. Clear white daylight, an empty Indian highway edged with fresh green grass stretching behind. Exact count: ONE tyre, ONE sliced road section. Condition: Half-worn black car tyre with clear tread blocks, not rotating; the road is real grey stone and black bitumen with a clean cut face, NOT cracked or broken. There is no rotating tyre, no flames, no tyre burst, no people, no arrows, no text on the tyre anywhere in the frame. Ambient sound only: gritty rubber scraping over stone. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The fresh green of the roadside grass already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame, seen level from the side and very close to the ground, a locked black car tyre is already scraping forward from right to left over rough dry asphalt without turning. ONE short white chalk line on its side points straight down at the road and stays there the whole time. Small black rubber crumbs come off behind the tyre and stay lying on the road, and one dark rubber smear grows longer behind it. The view travels beside the tyre at the same speed and pushes in slightly towards the place where rubber meets road. Clear white daylight, an empty Indian highway edged with fresh green grass behind. Exact count: ONE tyre with ONE white chalk line, ONE dark smear on the road. Condition: Half-worn black car tyre with clear tread, whole, never rotating; the car above it stays outside the top of the picture; real grey asphalt, dry and undamaged. There is no rotating tyre, no second tyre, no flames, no tyre burst, no people, no arrows, no text on the tyre anywhere in the frame. Ambient sound only: gritty rubber scraping over asphalt. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      6
     ]
@@ -298,25 +336,31 @@
     "id": "c8",
     "label": "Water-soaked braking with rolling wheels",
     "brief": {
-     "says": "With the anti-lock system, the wheels keep rolling even under hard braking.",
-     "scene": "In the first frame the large front wheel of a white hatchback fills the foreground on a rain-wet Mumbai seaside road, already grabbing and turning in hard visible jerks, the nose dived low over it, a plastic road barrier standing straight ahead. The view tracks backward low beside the wheel in one straight move, ending on the broken, dashed dark tyre mark it has printed on the wet road as the car halts just short of the barrier. Bright break in monsoon clouds, grey sea and palm trees behind.",
-     "count": "ONE car, ONE large front wheel in the foreground, ONE barrier, ZERO pedestrians",
-     "condition": "Clean unbranded white hatchback, wet paint, healthy deep-tread tyre that keeps turning in jerks; the tyre mark is a row of short separate dashes, NOT one continuous skid line; the road is only wet, NOT flooded",
-     "sound": "Ambient sound only: fast pulsing brake chatter, short repeated tyre chirps on wet road",
+     "says": "ABS keeps the wheels from locking even in hard braking, so the car stops under control",
+     "scene": "In the first frame, seen low from the side of a rain-wet Mumbai seaside road, a white hatchback is already braking hard from right to left, its nose pressed down, its wheels still rolling, a thin spray of water behind the tyres. ONE yellow plastic road barrier stands in its lane near the left edge of the picture from the first frame to the last. The car slows evenly in one straight line, its wheels turning slower and slower, and stops with a clear gap as long as its own bonnet before the barrier; it never rolls back. The view pushes in slightly. Bright clear daylight after rain, grey sea and green palm trees behind.",
+     "count": "ONE car, ONE barrier, ZERO pedestrians",
+     "condition": "Clean unbranded white hatchback, wet paint, dark reflecting windows, whole car inside the picture; wheels roll until the car stands; the road is only wet, NOT flooded",
      "keep_out": [
-      "frozen locked wheel",
-      "smoothly rolling wheel",
+      "locked wheels",
       "tyre smoke",
-      "contact with the barrier",
-      "people or other vehicles",
+      "car touching the barrier",
+      "people",
+      "other vehicles",
       "train",
       "bridge",
-      "boat"
+      "boat",
+      "text"
      ],
+     "worst": "The car runs into the barrier",
+     "closed_by": "stops with a clear gap as long as its own bonnet before the barrier",
+     "risk": "easy",
      "accent": "yellow of the plastic barrier",
-     "line_id": "2f68071baf"
+     "sound": "Ambient sound only: fast pulsing brake chatter, wet tyres slowing to a stop",
+     "look": "",
+     "line_id": "2f68071baf",
+     "read_id": "e262db6383"
     },
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The yellow of the plastic barrier already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame the large front wheel of a white hatchback fills the foreground on a rain-wet Mumbai seaside road, already grabbing and turning in hard visible jerks, the nose dived low over it, a plastic road barrier standing straight ahead. The view tracks backward low beside the wheel in one straight move, ending on the broken, dashed dark tyre mark it has printed on the wet road as the car halts just short of the barrier. Bright break in monsoon clouds, grey sea and palm trees behind. Exact count: ONE car, ONE large front wheel in the foreground, ONE barrier, ZERO pedestrians. Condition: Clean unbranded white hatchback, wet paint, healthy deep-tread tyre that keeps turning in jerks; the tyre mark is a row of short separate dashes, NOT one continuous skid line; the road is only wet, NOT flooded. There is no frozen locked wheel, no smoothly rolling wheel, no tyre smoke, no contact with the barrier, no people or other vehicles, no train, no bridge, no boat anywhere in the frame. Ambient sound only: fast pulsing brake chatter, short repeated tyre chirps on wet road. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The yellow of the plastic barrier already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame, seen low from the side of a rain-wet Mumbai seaside road, a white hatchback is already braking hard from right to left, its nose pressed down, its wheels still rolling, a thin spray of water behind the tyres. ONE yellow plastic road barrier stands in its lane near the left edge of the picture from the first frame to the last. The car slows evenly in one straight line, its wheels turning slower and slower, and stops with a clear gap as long as its own bonnet before the barrier; it never rolls back. The view pushes in slightly. Bright clear daylight after rain, grey sea and green palm trees behind. Exact count: ONE car, ONE barrier, ZERO pedestrians. Condition: Clean unbranded white hatchback, wet paint, dark reflecting windows, whole car inside the picture; wheels roll until the car stands; the road is only wet, NOT flooded. There is no locked wheels, no tyre smoke, no car touching the barrier, no people, no other vehicles, no train, no bridge, no boat, no text anywhere in the frame. Ambient sound only: fast pulsing brake chatter, wet tyres slowing to a stop. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      7
     ]
@@ -325,11 +369,10 @@
     "id": "c9",
     "label": "Sensor reading the toothed wheel ring",
     "brief": {
-     "says": "A sensor at every wheel measures its speed and notices when it suddenly slows.",
-     "scene": "In the first frame, seen in macro through a machined window in a real wheel hub, a toothed steel ring is already spinning past the tip of a small fixed sensor and dropping sharply in speed, blurred teeth becoming separate and countable. The view moves in one straight push from the rim of the ring to the hair-thin gap at the sensor tip, ending with single teeth crawling past it. Crisp white daylight in a Pune automobile laboratory, blurred metal bench behind.",
-     "count": "ONE toothed ring, ONE sensor, ONE cable",
-     "condition": "Clean grey steel ring with evenly spaced square teeth, thumb-sized black plastic sensor bolted beside it without touching; the ring is a speed ring, NOT a driving gear",
-     "sound": "Ambient sound only: a whirring ring falling quickly in pitch",
+     "says": "A sensor at each wheel measures its speed and notices when the wheel suddenly slows",
+     "scene": "In the first frame, very close through a clean machined window in a real wheel hub, a grey steel ring with square teeth is already spinning past the tip of a small black sensor that is bolted firmly beside it. The ring slows down sharply: its blurred edge turns into separate teeth, until at the last second single teeth crawl past the tip. It turns in ONE direction only the whole time and never turns back. The sensor stays completely still, with a thin empty gap between its tip and the teeth. The view pushes in slowly in one straight line towards that gap. Crisp white daylight in a Pune automobile laboratory, blurred metal bench behind.",
+     "count": "ONE toothed ring, ONE sensor, ONE green cable",
+     "condition": "Clean grey steel ring with evenly spaced square teeth; thumb-sized black plastic sensor with a flat tip; the ring drives nothing, it is NOT a gearbox",
      "keep_out": [
       "people",
       "second gear",
@@ -339,10 +382,16 @@
       "hands",
       "text"
      ],
-     "accent": "green of the sensor cable sleeve",
-     "line_id": "f8b9404fce"
+     "worst": "A second gear is meshed with the ring instead of a sensor",
+     "closed_by": "The sensor stays completely still, with a thin empty gap between its tip and the teeth",
+     "risk": "easy",
+     "accent": "green of the sensor cable",
+     "look": "",
+     "sound": "Ambient sound only: a whirring ring falling quickly in pitch",
+     "line_id": "f8b9404fce",
+     "read_id": "57213e32e4"
     },
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The green of the sensor cable sleeve already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame, seen in macro through a machined window in a real wheel hub, a toothed steel ring is already spinning past the tip of a small fixed sensor and dropping sharply in speed, blurred teeth becoming separate and countable. The view moves in one straight push from the rim of the ring to the hair-thin gap at the sensor tip, ending with single teeth crawling past it. Crisp white daylight in a Pune automobile laboratory, blurred metal bench behind. Exact count: ONE toothed ring, ONE sensor, ONE cable. Condition: Clean grey steel ring with evenly spaced square teeth, thumb-sized black plastic sensor bolted beside it without touching; the ring is a speed ring, NOT a driving gear. There is no people, no second gear, no sensor touching the teeth, no laser beam, no hologram, no hands, no text anywhere in the frame. Ambient sound only: a whirring ring falling quickly in pitch. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The green of the sensor cable already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame, very close through a clean machined window in a real wheel hub, a grey steel ring with square teeth is already spinning past the tip of a small black sensor that is bolted firmly beside it. The ring slows down sharply: its blurred edge turns into separate teeth, until at the last second single teeth crawl past the tip. It turns in ONE direction only the whole time and never turns back. The sensor stays completely still, with a thin empty gap between its tip and the teeth. The view pushes in slowly in one straight line towards that gap. Crisp white daylight in a Pune automobile laboratory, blurred metal bench behind. Exact count: ONE toothed ring, ONE sensor, ONE green cable. Condition: Clean grey steel ring with evenly spaced square teeth; thumb-sized black plastic sensor with a flat tip; the ring drives nothing, it is NOT a gearbox. There is no people, no second gear, no sensor touching the teeth, no laser beam, no hologram, no hands, no text anywhere in the frame. Ambient sound only: a whirring ring falling quickly in pitch. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      8
     ]
@@ -351,11 +400,10 @@
     "id": "c10",
     "label": "Valve releasing and returning brake fluid",
     "brief": {
-     "says": "A small valve lowers the brake fluid pressure so the wheel turns, and restores it to grip again.",
-     "scene": "In the first frame of this cutaway, a large steel brake disc fills the picture, already slowing between two pads inside a caliper cut open with a clean machined window, as a small valve on its fluid pipe snaps shut and the pads spring off the steel. The disc whirls faster in the open gap and the pads clamp back on it in the same quick repeating pulse, amber fluid surging in the pipe with every beat. The view pushes in one straight line from the whole disc to the gap between pad and steel, ending on the pads biting tight. Bright daylight from a workshop window in Chennai, plain steel table behind.",
-     "count": "ONE large brake disc, ONE caliper, TWO brake pads, ONE small valve, ONE fluid pipe",
-     "condition": "Healthy grey steel disc with fine circular marks, silver caliper with smooth cut faces, dark thick pads that visibly move apart and close; the liquid is clear amber brake fluid, NOT engine oil, and the opening is machined, NOT damage",
-     "sound": "Ambient sound only: sharp valve clicks, a disc whirring up in pitch, pads biting",
+     "says": "A valve lowers the fluid pressure, the wheel turns again, and the brake grips again",
+     "scene": "In the first frame of this workshop cutaway, seen from the side at a slight angle, the two dark pads inside an open silver caliper have already sprung away from a large steel brake disc, and the disc spins freely through a gap as wide as a finger on both sides. ONE steel pipe with a clear glass section full of amber fluid leads into the caliper through ONE small brass valve. In the second half of the clip the pads close ONCE onto the disc and the disc slows down between them, still turning at the last second. Pipe, valve and caliper stay completely still. The view pushes in slowly in one straight line. Bright clear daylight from a workshop window in Chennai, plain steel table behind.",
+     "count": "ONE brake disc, ONE caliper, TWO brake pads, ONE brass valve, ONE pipe",
+     "condition": "Healthy grey steel disc, silver caliper with smooth machined cut faces; clear amber brake fluid sealed inside the pipe, NOT engine oil",
      "keep_out": [
       "people",
       "hands",
@@ -363,13 +411,19 @@
       "fluid leaking out",
       "sparks",
       "glowing hot metal",
-      "extra discs",
+      "second disc",
       "text or arrows"
      ],
+     "worst": "Pads, disc, valve and pipe all move at once and melt into each other",
+     "closed_by": "Pipe, valve and caliper stay completely still",
+     "risk": "hard",
      "accent": "amber of the brake fluid",
-     "line_id": "20f5bc668d"
+     "look": "",
+     "sound": "Ambient sound only: sharp valve clicks, a disc whirring up in pitch, pads biting",
+     "line_id": "20f5bc668d",
+     "read_id": "cffcd4dedc"
     },
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The amber of the brake fluid already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame of this cutaway, a large steel brake disc fills the picture, already slowing between two pads inside a caliper cut open with a clean machined window, as a small valve on its fluid pipe snaps shut and the pads spring off the steel. The disc whirls faster in the open gap and the pads clamp back on it in the same quick repeating pulse, amber fluid surging in the pipe with every beat. The view pushes in one straight line from the whole disc to the gap between pad and steel, ending on the pads biting tight. Bright daylight from a workshop window in Chennai, plain steel table behind. Exact count: ONE large brake disc, ONE caliper, TWO brake pads, ONE small valve, ONE fluid pipe. Condition: Healthy grey steel disc with fine circular marks, silver caliper with smooth cut faces, dark thick pads that visibly move apart and close; the liquid is clear amber brake fluid, NOT engine oil, and the opening is machined, NOT damage. There is no people, no hands, no tools, no fluid leaking out, no sparks, no glowing hot metal, no extra discs, no text or arrows anywhere in the frame. Ambient sound only: sharp valve clicks, a disc whirring up in pitch, pads biting. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The amber of the brake fluid already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame of this workshop cutaway, seen from the side at a slight angle, the two dark pads inside an open silver caliper have already sprung away from a large steel brake disc, and the disc spins freely through a gap as wide as a finger on both sides. ONE steel pipe with a clear glass section full of amber fluid leads into the caliper through ONE small brass valve. In the second half of the clip the pads close ONCE onto the disc and the disc slows down between them, still turning at the last second. Pipe, valve and caliper stay completely still. The view pushes in slowly in one straight line. Bright clear daylight from a workshop window in Chennai, plain steel table behind. Exact count: ONE brake disc, ONE caliper, TWO brake pads, ONE brass valve, ONE pipe. Condition: Healthy grey steel disc, silver caliper with smooth machined cut faces; clear amber brake fluid sealed inside the pipe, NOT engine oil. There is no people, no hands, no tools, no fluid leaking out, no sparks, no glowing hot metal, no second disc, no text or arrows anywhere in the frame. Ambient sound only: sharp valve clicks, a disc whirring up in pitch, pads biting. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      9
     ]
@@ -378,23 +432,30 @@
     "id": "c11",
     "label": "Brake pedal kicking under the shoe",
     "brief": {
-     "says": "The pedal starts kicking and rattling under the driver's foot.",
-     "scene": "In the first frame, down in the footwell of a right-hand drive Indian car, a brown leather shoe is already pressing the wide brake pedal while the pedal kicks back in rapid hard shudders that shake the shoe and make dust jump off the rubber mat. The view drops in one move from the ankle to beneath the sole, ending on the trembling pedal arm seen from below. Strong side sunlight through the open window, dark carpet behind.",
-     "count": "ONE shoe, ONE brake pedal pressed, ONE accelerator pedal untouched",
-     "condition": "Worn black rubber pedal pad on a sound steel arm, brown leather shoe with dark grey trouser cuff; the pedal is shaking, NOT broken or loose",
-     "sound": "Ambient sound only: loud grinding rattle and quick thuds under the floor",
+     "says": "The brake pedal suddenly kicks under the foot and rattles",
+     "scene": "In the first frame we look down from the driver's seat into the footwell of a right-hand drive Indian car, where THREE pedals hang side by side. ONE brown leather shoe is already pressed hard on the middle one, the wide brake pedal, and the pedal kicks back again and again in fast hard jolts as high as two fingers, shaking the shoe and the trouser cuff with it. The shoe stays on the middle pedal the whole time. The narrow clutch pedal beside it and the narrow accelerator pedal on its other side stay still and untouched. The view pushes in fast in one straight line to the shaking shoe. Strong clear daylight through the open window, red rubber floor mat below.",
+     "count": "ONE shoe, THREE pedals, the middle brake pedal pressed",
+     "condition": "Worn black rubber pedal pads on sound steel arms, brown leather shoe with dark grey trouser cuff; the pedal is shaking, NOT broken or loose",
      "keep_out": [
+      "shoe on an outer pedal",
+      "fourth pedal",
       "snapped pedal",
       "bare foot",
-      "second shoe on the brake",
+      "second shoe",
       "smoke",
-      "text on the pedal",
+      "text on the pedals",
       "logos"
      ],
+     "worst": "The shoe presses the accelerator, the outer pedal",
+     "closed_by": "The shoe stays on the middle pedal the whole time",
+     "risk": "hard",
      "accent": "red of the rubber floor mat",
-     "line_id": "64d410632c"
+     "look": "",
+     "sound": "Ambient sound only: loud grinding rattle and quick thuds under the floor",
+     "line_id": "64d410632c",
+     "read_id": "e44c21217c"
     },
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The red of the rubber floor mat already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame, down in the footwell of a right-hand drive Indian car, a brown leather shoe is already pressing the wide brake pedal while the pedal kicks back in rapid hard shudders that shake the shoe and make dust jump off the rubber mat. The view drops in one move from the ankle to beneath the sole, ending on the trembling pedal arm seen from below. Strong side sunlight through the open window, dark carpet behind. Exact count: ONE shoe, ONE brake pedal pressed, ONE accelerator pedal untouched. Condition: Worn black rubber pedal pad on a sound steel arm, brown leather shoe with dark grey trouser cuff; the pedal is shaking, NOT broken or loose. There is no snapped pedal, no bare foot, no second shoe on the brake, no smoke, no text on the pedal, no logos anywhere in the frame. Ambient sound only: loud grinding rattle and quick thuds under the floor. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The red of the rubber floor mat already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame we look down from the driver's seat into the footwell of a right-hand drive Indian car, where THREE pedals hang side by side. ONE brown leather shoe is already pressed hard on the middle one, the wide brake pedal, and the pedal kicks back again and again in fast hard jolts as high as two fingers, shaking the shoe and the trouser cuff with it. The shoe stays on the middle pedal the whole time. The narrow clutch pedal beside it and the narrow accelerator pedal on its other side stay still and untouched. The view pushes in fast in one straight line to the shaking shoe. Strong clear daylight through the open window, red rubber floor mat below. Exact count: ONE shoe, THREE pedals, the middle brake pedal pressed. Condition: Worn black rubber pedal pads on sound steel arms, brown leather shoe with dark grey trouser cuff; the pedal is shaking, NOT broken or loose. There is no shoe on an outer pedal, no fourth pedal, no snapped pedal, no bare foot, no second shoe, no smoke, no text on the pedals, no logos anywhere in the frame. Ambient sound only: loud grinding rattle and quick thuds under the floor. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      10
     ]
@@ -403,25 +464,30 @@
     "id": "c12",
     "label": "Foot lifts, car runs on",
     "brief": {
-     "says": "The frightened driver lifts the foot off the shaking pedal, and the car that was stopping runs on faster.",
-     "scene": "In the first frame, seen from the side at floor level through a clean machined window cut in the body of a right-hand drive Indian car, a brown leather shoe is already jerking fully up off a shuddering brake pedal, while just below the cut floor the grey road streams past. The view drops straight down in one short move from the lifted shoe to the gap under the floor, ending on the road rushing by faster and faster, its painted dashes blurring into a streak, the shoe still hanging in the air above the free pedal. Clear afternoon light on an empty Gujarat highway, flat pale salt land behind.",
-     "count": "ONE shoe, ONE brake pedal, ONE strip of road below, ZERO faces",
-     "condition": "Worn black rubber pedal pad on a sound steel arm, brown leather shoe with dark grey trouser cuff, held clear above the pedal; the floor has a smooth machined cut edge, NOT rust or crash damage",
-     "sound": "Ambient sound only: pedal rattle stopping suddenly, tyre and wind rush rising",
+     "says": "The frightened driver lifts his foot and the car runs on, unbraked",
+     "scene": "In the first frame, seen from outside at sill height through the open doorway of a moving right-hand drive Indian car whose front door has been taken off, ONE brown leather shoe is already lifting off the wide middle brake pedal. It rises a hand's height and stays hanging in the air to the last second, never touching a pedal again. Below the door sill the grey road streams past fast from right to left at constant speed, its yellow dashes blurred into a streak. The view travels beside the car and pushes in slightly; shoe, brake pedal and road are in the picture from first to last. Clear afternoon light on an empty Gujarat highway, flat pale salt land behind.",
+     "count": "ONE shoe, ONE wide middle brake pedal, ONE strip of road below, ZERO faces",
+     "condition": "Worn black rubber pedal pad on a sound steel arm, brown leather shoe with dark grey trouser cuff, toes pointing to the right; clean white door frame, undamaged",
      "keep_out": [
       "shoe pressing the pedal again",
       "shoe touching the road",
       "second shoe",
       "bare foot",
       "snapped pedal",
-      "smoke",
+      "other vehicles",
       "text",
       "logos"
      ],
+     "worst": "The foot steps back on the pedal, so the car looks braked",
+     "closed_by": "stays hanging in the air to the last second, never touching a pedal again",
+     "risk": "hard",
      "accent": "yellow of the painted road dashes",
-     "line_id": "c4c368e795"
+     "look": "",
+     "sound": "Ambient sound only: pedal rattle stopping suddenly, tyre and wind rush rising",
+     "line_id": "c4c368e795",
+     "read_id": "46bdc0cfa8"
     },
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The yellow of the painted road dashes already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame, seen from the side at floor level through a clean machined window cut in the body of a right-hand drive Indian car, a brown leather shoe is already jerking fully up off a shuddering brake pedal, while just below the cut floor the grey road streams past. The view drops straight down in one short move from the lifted shoe to the gap under the floor, ending on the road rushing by faster and faster, its painted dashes blurring into a streak, the shoe still hanging in the air above the free pedal. Clear afternoon light on an empty Gujarat highway, flat pale salt land behind. Exact count: ONE shoe, ONE brake pedal, ONE strip of road below, ZERO faces. Condition: Worn black rubber pedal pad on a sound steel arm, brown leather shoe with dark grey trouser cuff, held clear above the pedal; the floor has a smooth machined cut edge, NOT rust or crash damage. There is no shoe pressing the pedal again, no shoe touching the road, no second shoe, no bare foot, no snapped pedal, no smoke, no text, no logos anywhere in the frame. Ambient sound only: pedal rattle stopping suddenly, tyre and wind rush rising. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The yellow of the painted road dashes already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame, seen from outside at sill height through the open doorway of a moving right-hand drive Indian car whose front door has been taken off, ONE brown leather shoe is already lifting off the wide middle brake pedal. It rises a hand's height and stays hanging in the air to the last second, never touching a pedal again. Below the door sill the grey road streams past fast from right to left at constant speed, its yellow dashes blurred into a streak. The view travels beside the car and pushes in slightly; shoe, brake pedal and road are in the picture from first to last. Clear afternoon light on an empty Gujarat highway, flat pale salt land behind. Exact count: ONE shoe, ONE wide middle brake pedal, ONE strip of road below, ZERO faces. Condition: Worn black rubber pedal pad on a sound steel arm, brown leather shoe with dark grey trouser cuff, toes pointing to the right; clean white door frame, undamaged. There is no shoe pressing the pedal again, no shoe touching the road, no second shoe, no bare foot, no snapped pedal, no other vehicles, no text, no logos anywhere in the frame. Ambient sound only: pedal rattle stopping suddenly, tyre and wind rush rising. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      11
     ]
@@ -430,23 +496,29 @@
     "id": "c13",
     "label": "Pump pushes fluid back toward pedal",
     "brief": {
-     "says": "The kick is brake fluid being pushed back by a pump, so the shaking pedal means the system is working.",
-     "scene": "In the first frame, inside a real right-hand drive car's brake line laid open through a clean machined window, a small piston pump is already hammering back and forth, driving pulses of amber fluid up a steel pipe toward the brake pedal arm, which twitches with every pulse. The view runs in one path along the pipe from the pump to the pedal arm, ending on the arm jerking. Even daylight in an Indian engineering college workshop, pale wall behind.",
-     "count": "ONE pump piston, ONE steel pipe, ONE pedal arm",
-     "condition": "Clean training model made from real car parts with smooth cut edges, silver pump body and polished pipe; it is a sectioned display model, NOT a damaged car",
-     "sound": "Ambient sound only: quick pump knocks matching pulses of liquid",
+     "says": "The jolt is brake fluid pushed back by the pump, so a shaking pedal means the system works",
+     "scene": "In the first frame of this upright workshop model, built from real parts of a right-hand drive car, a silver piston at the bottom is already pushing up and down inside a cylinder cut open by a clean window. ONE straight upright pipe with a clear glass front, full of amber fluid, joins it to the foot of ONE black brake pedal arm at the top. With every stroke of the piston the pedal arm jumps up by a hand's width and drops back, again and again to the last second. Pump, pipe and pedal arm are all whole in the picture the whole time, firmly bolted to one steel board. The view pushes in slightly. Clear even daylight in an Indian engineering college workshop, pale wall behind.",
+     "count": "ONE piston, ONE upright pipe, ONE pedal arm with ONE rubber pad",
+     "condition": "Clean training model with smooth cut edges, silver pump body; the fluid stays sealed inside; it is a sectioned display model, NOT a damaged car",
      "keep_out": [
       "fluid spraying out",
       "people",
       "hands",
+      "second pipe",
       "hologram",
       "labels",
       "text"
      ],
-     "accent": "amber of the pulsing fluid",
-     "line_id": "eacb136455"
+     "worst": "The pump moves but the pedal arm stands still, so nothing links them",
+     "closed_by": "With every stroke of the piston the pedal arm jumps up by a hand's width",
+     "risk": "hard",
+     "accent": "amber of the brake fluid",
+     "look": "",
+     "sound": "Ambient sound only: quick pump knocks matching pulses of liquid",
+     "line_id": "eacb136455",
+     "read_id": "a138ac3e9a"
     },
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The amber of the pulsing fluid already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame, inside a real right-hand drive car's brake line laid open through a clean machined window, a small piston pump is already hammering back and forth, driving pulses of amber fluid up a steel pipe toward the brake pedal arm, which twitches with every pulse. The view runs in one path along the pipe from the pump to the pedal arm, ending on the arm jerking. Even daylight in an Indian engineering college workshop, pale wall behind. Exact count: ONE pump piston, ONE steel pipe, ONE pedal arm. Condition: Clean training model made from real car parts with smooth cut edges, silver pump body and polished pipe; it is a sectioned display model, NOT a damaged car. There is no fluid spraying out, no people, no hands, no hologram, no labels, no text anywhere in the frame. Ambient sound only: quick pump knocks matching pulses of liquid. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The amber of the brake fluid already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame of this upright workshop model, built from real parts of a right-hand drive car, a silver piston at the bottom is already pushing up and down inside a cylinder cut open by a clean window. ONE straight upright pipe with a clear glass front, full of amber fluid, joins it to the foot of ONE black brake pedal arm at the top. With every stroke of the piston the pedal arm jumps up by a hand's width and drops back, again and again to the last second. Pump, pipe and pedal arm are all whole in the picture the whole time, firmly bolted to one steel board. The view pushes in slightly. Clear even daylight in an Indian engineering college workshop, pale wall behind. Exact count: ONE piston, ONE upright pipe, ONE pedal arm with ONE rubber pad. Condition: Clean training model with smooth cut edges, silver pump body; the fluid stays sealed inside; it is a sectioned display model, NOT a damaged car. There is no fluid spraying out, no people, no hands, no second pipe, no hologram, no labels, no text anywhere in the frame. Ambient sound only: quick pump knocks matching pulses of liquid. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      12
     ]
@@ -455,23 +527,30 @@
     "id": "c14",
     "label": "Driver keeps pressing and steers away",
     "brief": {
-     "says": "Keep the pedal pressed hard, look at the open space and steer toward it.",
-     "scene": "In the first frame, inside a right-hand drive car braking on an empty Indian practice road, the driver is already turning the steering wheel smoothly to the left with both hands, eyes fixed on the clear lane, his right leg braced straight and firm. The view swings in one short arc from the passenger side across the dashboard to over his shoulder, ending on the open empty lane filling the windscreen as the car turns into it. Fresh morning light, coconut palms of Kerala behind.",
-     "count": "ONE driver, TWO hands, ONE steering wheel",
-     "condition": "Indian man of about 35, short black hair, trimmed moustache, plain sky-blue cotton shirt, dark grey trousers, seat belt fastened, focused and calm; the car is in normal condition, NOT damaged",
-     "sound": "Ambient sound only: pulsing brake rattle, tyres rolling, seat fabric creak",
+     "says": "Keep the brake pressed, look at the free space and steer the car there",
+     "scene": "In the first frame, seen from the back seat of a right-hand drive car braking on a wide empty Indian practice road, the driver in the right-hand seat is already turning the steering wheel smoothly to the left with both hands, his head facing the open road ahead. Through the windscreen ONE yellow foam block stands in the right half of the road and the left half is completely free. The car obeys at once: the block moves out towards the right edge of the windscreen and the free road comes to the middle and fills it. The view stays behind his shoulder and pushes forward slightly in one straight line. Fresh clear morning light, green coconut palms of Kerala outside.",
+     "count": "ONE driver, TWO hands, ONE steering wheel, ONE foam block",
+     "condition": "Indian man of about 35, short black hair, plain sky-blue cotton shirt, seat belt fastened, focused and calm; clean undamaged car",
      "keep_out": [
       "left-side driving seat",
       "hands off the wheel",
-      "screaming face",
+      "car touching the block",
+      "passengers",
       "phone",
       "airbag",
+      "other vehicles",
       "logos"
      ],
+     "worst": "The car goes straight at the block as in the sliding clip",
+     "closed_by": "the block moves out towards the right edge of the windscreen",
+     "risk": "hard",
      "accent": "green of the palms outside",
-     "line_id": "932fe254e0"
+     "look": "",
+     "sound": "Ambient sound only: pulsing brake rattle, tyres rolling, seat fabric creak",
+     "line_id": "932fe254e0",
+     "read_id": "a283807327"
     },
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The green of the palms outside already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame, inside a right-hand drive car braking on an empty Indian practice road, the driver is already turning the steering wheel smoothly to the left with both hands, eyes fixed on the clear lane, his right leg braced straight and firm. The view swings in one short arc from the passenger side across the dashboard to over his shoulder, ending on the open empty lane filling the windscreen as the car turns into it. Fresh morning light, coconut palms of Kerala behind. Exact count: ONE driver, TWO hands, ONE steering wheel. Condition: Indian man of about 35, short black hair, trimmed moustache, plain sky-blue cotton shirt, dark grey trousers, seat belt fastened, focused and calm; the car is in normal condition, NOT damaged. There is no left-side driving seat, no hands off the wheel, no screaming face, no phone, no airbag, no logos anywhere in the frame. Ambient sound only: pulsing brake rattle, tyres rolling, seat fabric creak. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The green of the palms outside already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame, seen from the back seat of a right-hand drive car braking on a wide empty Indian practice road, the driver in the right-hand seat is already turning the steering wheel smoothly to the left with both hands, his head facing the open road ahead. Through the windscreen ONE yellow foam block stands in the right half of the road and the left half is completely free. The car obeys at once: the block moves out towards the right edge of the windscreen and the free road comes to the middle and fills it. The view stays behind his shoulder and pushes forward slightly in one straight line. Fresh clear morning light, green coconut palms of Kerala outside. Exact count: ONE driver, TWO hands, ONE steering wheel, ONE foam block. Condition: Indian man of about 35, short black hair, plain sky-blue cotton shirt, seat belt fastened, focused and calm; clean undamaged car. There is no left-side driving seat, no hands off the wheel, no car touching the block, no passengers, no phone, no airbag, no other vehicles, no logos anywhere in the frame. Ambient sound only: pulsing brake rattle, tyres rolling, seat fabric creak. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      13
     ]
@@ -480,23 +559,28 @@
     "id": "c15",
     "label": "Car curves safely around the handcart",
     "brief": {
-     "says": "Because the wheels still turn, the car can steer past the obstacle.",
-     "scene": "In the first frame, seen from a high side angle, a white hatchback is already curving left around a toppled wooden handcart on a wide Indian highway, front wheels rolling and biting, body leaning, brake lamps lit. The view circles above in one smooth sweep, ending behind the cart with the car passing through the clear gap, untouched, scattered oranges still lying in the sun. Bright morning, Rajasthan scrubland and neem trees behind.",
-     "count": "ONE car, ONE toppled handcart, ZERO people outside",
-     "condition": "Clean unbranded white hatchback with no damage; worn unpainted wooden handcart on its side, untouched by the car and NOT moving",
-     "sound": "Ambient sound only: tyres gripping through a curve and fast brake pulses",
+     "says": "With its wheels turning, the same car steers past the obstacle",
+     "scene": "In the first frame, seen from high behind it, a white hatchback is already driving away from us up a wide empty Indian highway and steering to the left around a toppled wooden handcart that lies in the right half of the road. Its wheels roll, its body leans a little, its red brake lamps are lit. It follows ONE smooth curve and passes the cart with a gap as wide as a door between them. At the last second it is beyond the cart, still driving away from us on the free left half. The view stays high and glides slowly forward. Bright clear morning, spilled oranges lying by the cart, Rajasthan scrubland and green neem trees at the sides.",
+     "count": "ONE car, ONE toppled handcart, ZERO people",
+     "condition": "Clean unbranded white hatchback with no damage; worn unpainted wooden handcart on its side with four bicycle-type wheels, NOT moving, untouched by the car",
      "keep_out": [
-      "contact with the cart",
+      "car touching the cart",
       "tyre smoke",
-      "locked wheels",
-      "oncoming traffic",
+      "car spinning round",
+      "oncoming vehicles",
       "people",
       "number plate text"
      ],
-     "accent": "bright orange of the scattered oranges",
-     "line_id": "afca3da086"
+     "worst": "The car clips the cart or passes through it",
+     "closed_by": "passes the cart with a gap as wide as a door between them",
+     "risk": "easy",
+     "accent": "bright orange of the spilled oranges",
+     "look": "",
+     "sound": "Ambient sound only: tyres gripping through a curve and fast brake pulses",
+     "line_id": "afca3da086",
+     "read_id": "33bce23e9c"
     },
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The bright orange of the scattered oranges already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame, seen from a high side angle, a white hatchback is already curving left around a toppled wooden handcart on a wide Indian highway, front wheels rolling and biting, body leaning, brake lamps lit. The view circles above in one smooth sweep, ending behind the cart with the car passing through the clear gap, untouched, scattered oranges still lying in the sun. Bright morning, Rajasthan scrubland and neem trees behind. Exact count: ONE car, ONE toppled handcart, ZERO people outside. Condition: Clean unbranded white hatchback with no damage; worn unpainted wooden handcart on its side, untouched by the car and NOT moving. There is no contact with the cart, no tyre smoke, no locked wheels, no oncoming traffic, no people, no number plate text anywhere in the frame. Ambient sound only: tyres gripping through a curve and fast brake pulses. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The bright orange of the spilled oranges already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame, seen from high behind it, a white hatchback is already driving away from us up a wide empty Indian highway and steering to the left around a toppled wooden handcart that lies in the right half of the road. Its wheels roll, its body leans a little, its red brake lamps are lit. It follows ONE smooth curve and passes the cart with a gap as wide as a door between them. At the last second it is beyond the cart, still driving away from us on the free left half. The view stays high and glides slowly forward. Bright clear morning, spilled oranges lying by the cart, Rajasthan scrubland and green neem trees at the sides. Exact count: ONE car, ONE toppled handcart, ZERO people. Condition: Clean unbranded white hatchback with no damage; worn unpainted wooden handcart on its side with four bicycle-type wheels, NOT moving, untouched by the car. There is no car touching the cart, no tyre smoke, no car spinning round, no oncoming vehicles, no people, no number plate text anywhere in the frame. Ambient sound only: tyres gripping through a curve and fast brake pulses. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      14
     ]
@@ -505,24 +589,29 @@
     "id": "c16",
     "label": "Locked tyre ploughs up gravel wedge",
     "brief": {
-     "says": "On loose gravel a locked wheel piles stones in front of itself, and that heap slows the car.",
-     "scene": "In the first frame, close to the ground on a loose gravel road in Ladakh, a car's locked front tyre is already ploughing forward without rotating, shoving up a growing wedge of rattling stones ahead of its tread. The ground is cut cleanly along the wheel so the tyre's sunken depth is visible. The view travels beside it in one move, ending on the tall heap of stones jammed against the rubber. Sharp high-altitude sunlight, bare brown mountains behind.",
-     "count": "ONE tyre, ONE heap of stones",
-     "condition": "Dusty black car tyre, whole and not turning, sunk five centimetres into loose fist-small grey stones; the heap is gravel pushed by the tyre, NOT a built speed breaker",
-     "sound": "Ambient sound only: heavy crunching and rattling stones",
+     "says": "On loose gravel a locked wheel pushes up a heap of stones that stops the car",
+     "scene": "In the first frame, seen level from the side and close to the ground on a loose gravel road in Ladakh, a car's locked front tyre is already ploughing slowly forward from right to left without turning, pushing a low heap of loose grey stones ahead of its tread. The heap touches the tyre and grows the whole time, from ankle height to half the height of the tyre. At the last second the tyre stands still, jammed against the tall heap. The view travels beside the tyre in one straight line, tyre and heap whole in the picture from first to last. Sharp clear sunlight, bare brown mountains and a deep blue sky behind.",
+     "count": "ONE tyre, ONE heap of stones in front of it",
+     "condition": "Dusty black car tyre, whole, never rotating, sunk a little into walnut-sized loose stones; the rest of the car stays outside the top of the picture; the heap is NOT a built speed breaker",
      "keep_out": [
       "rotating tyre",
-      "tyre burst",
+      "heap behind the tyre",
+      "second tyre",
       "smooth asphalt",
       "people",
-      "train",
       "snow",
       "text on the tyre"
      ],
+     "worst": "The tyre rolls up over the stones instead of pushing them",
+     "closed_by": "already ploughing slowly forward from right to left without turning",
+     "risk": "hard",
      "accent": "deep blue of the mountain sky",
-     "line_id": "5fe1ad49d9"
+     "look": "",
+     "sound": "Ambient sound only: heavy crunching and rattling stones",
+     "line_id": "5fe1ad49d9",
+     "read_id": "bfe463d860"
     },
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The deep blue of the mountain sky already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame, close to the ground on a loose gravel road in Ladakh, a car's locked front tyre is already ploughing forward without rotating, shoving up a growing wedge of rattling stones ahead of its tread. The ground is cut cleanly along the wheel so the tyre's sunken depth is visible. The view travels beside it in one move, ending on the tall heap of stones jammed against the rubber. Sharp high-altitude sunlight, bare brown mountains behind. Exact count: ONE tyre, ONE heap of stones. Condition: Dusty black car tyre, whole and not turning, sunk five centimetres into loose fist-small grey stones; the heap is gravel pushed by the tyre, NOT a built speed breaker. There is no rotating tyre, no tyre burst, no smooth asphalt, no people, no train, no snow, no text on the tyre anywhere in the frame. Ambient sound only: heavy crunching and rattling stones. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The deep blue of the mountain sky already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame, seen level from the side and close to the ground on a loose gravel road in Ladakh, a car's locked front tyre is already ploughing slowly forward from right to left without turning, pushing a low heap of loose grey stones ahead of its tread. The heap touches the tyre and grows the whole time, from ankle height to half the height of the tyre. At the last second the tyre stands still, jammed against the tall heap. The view travels beside the tyre in one straight line, tyre and heap whole in the picture from first to last. Sharp clear sunlight, bare brown mountains and a deep blue sky behind. Exact count: ONE tyre, ONE heap of stones in front of it. Condition: Dusty black car tyre, whole, never rotating, sunk a little into walnut-sized loose stones; the rest of the car stays outside the top of the picture; the heap is NOT a built speed breaker. There is no rotating tyre, no heap behind the tyre, no second tyre, no smooth asphalt, no people, no snow, no text on the tyre anywhere in the frame. Ambient sound only: heavy crunching and rattling stones. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      15
     ]
@@ -531,25 +620,31 @@
     "id": "c17",
     "label": "Rolling wheels run long on gravel",
     "brief": {
-     "says": "With anti-lock the wheel keeps rolling, no heap of stones forms, and the car needs more distance to stop.",
-     "scene": "In the first frame, low in front of a white hatchback braking on a pale gravel road in Spiti, its near front wheel is already rolling over the loose stones and throwing dust, the ground ahead of the tyre staying flat as it runs past a single marker cone at the roadside. The view glides backward ahead of the wheel in one straight move, ending on the car finally stopped with the cone left small and far behind it in the dust. Clear cold daylight, layered brown valley walls behind.",
+     "says": "With ABS the wheels keep rolling, no heap forms, and the car may need more distance to stop",
+     "scene": "In the first frame, seen from low behind ONE orange marker cone that stands large at the left edge of a pale gravel road in Spiti, a white hatchback has already rolled past the cone and is braking as it drives straight away from us, its red brake lamps lit, light dust behind its turning wheels. It keeps rolling well beyond the cone, slower and slower, and stops three car lengths further on, small in the distance. The gravel it leaves behind is flat, with two shallow tyre lines and no heap. The view stays low and still behind the cone. Clear cold white daylight, layered brown valley walls behind.",
      "count": "ONE car, ONE marker cone, ZERO people, ZERO other vehicles",
-     "condition": "Dusty unbranded white hatchback, undamaged, front wheel always turning until the stop; loose grey gravel lying flat ahead of the tyre, NOT piled into a heap; the cone is bendy plastic, upright and untouched",
-     "sound": "Ambient sound only: long gravel crunch, pulsing brakes, small stones pinging",
+     "condition": "Dusty unbranded white hatchback, undamaged, wheels turning until it stands; flat loose grey gravel; plain bendy plastic cone, upright and untouched",
      "keep_out": [
-      "stone heap ahead of the tyre",
-      "frozen locked wheel",
+      "heap of stones",
+      "locked wheels",
       "car hitting the cone",
-      "cliff edge close to the car",
+      "car reversing",
+      "cliff edge",
       "people",
       "other vehicles",
       "road signs",
       "text"
      ],
+     "worst": "The car stops beside the cone, so the longer distance is not seen",
+     "closed_by": "stops three car lengths further on, small in the distance",
+     "risk": "easy",
      "accent": "orange of the marker cone",
-     "line_id": "1b34e6e955"
+     "look": "",
+     "sound": "Ambient sound only: long gravel crunch, pulsing brakes, small stones pinging",
+     "line_id": "1b34e6e955",
+     "read_id": "20583159aa"
     },
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The orange of the marker cone already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame, low in front of a white hatchback braking on a pale gravel road in Spiti, its near front wheel is already rolling over the loose stones and throwing dust, the ground ahead of the tyre staying flat as it runs past a single marker cone at the roadside. The view glides backward ahead of the wheel in one straight move, ending on the car finally stopped with the cone left small and far behind it in the dust. Clear cold daylight, layered brown valley walls behind. Exact count: ONE car, ONE marker cone, ZERO people, ZERO other vehicles. Condition: Dusty unbranded white hatchback, undamaged, front wheel always turning until the stop; loose grey gravel lying flat ahead of the tyre, NOT piled into a heap; the cone is bendy plastic, upright and untouched. There is no stone heap ahead of the tyre, no frozen locked wheel, no car hitting the cone, no cliff edge close to the car, no people, no other vehicles, no road signs, no text anywhere in the frame. Ambient sound only: long gravel crunch, pulsing brakes, small stones pinging. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The orange of the marker cone already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame, seen from low behind ONE orange marker cone that stands large at the left edge of a pale gravel road in Spiti, a white hatchback has already rolled past the cone and is braking as it drives straight away from us, its red brake lamps lit, light dust behind its turning wheels. It keeps rolling well beyond the cone, slower and slower, and stops three car lengths further on, small in the distance. The gravel it leaves behind is flat, with two shallow tyre lines and no heap. The view stays low and still behind the cone. Clear cold white daylight, layered brown valley walls behind. Exact count: ONE car, ONE marker cone, ZERO people, ZERO other vehicles. Condition: Dusty unbranded white hatchback, undamaged, wheels turning until it stands; flat loose grey gravel; plain bendy plastic cone, upright and untouched. There is no heap of stones, no locked wheels, no car hitting the cone, no car reversing, no cliff edge, no people, no other vehicles, no road signs, no text anywhere in the frame. Ambient sound only: long gravel crunch, pulsing brakes, small stones pinging. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      16
     ]
@@ -558,23 +653,28 @@
     "id": "c18",
     "label": "Car stops short on wet ghat",
     "brief": {
-     "says": "Keep the shaking pedal pressed and the car stays in your control.",
-     "scene": "In the first frame, on a wet ghat road in the Western Ghats, a white hatchback is already braking toward a large fallen leafy branch, nose dipped, wheels rolling in quick pulses, water spraying forward. The view glides low from the branch toward the car in one straight move, ending on its front bumper as it rocks to a full stop with a clear gap of wet road before the leaves. Bright light after rain, misty green slopes behind.",
+     "says": "Next time the pedal shakes keep it pressed: the car stops safely in time",
+     "scene": "In the first frame, seen low across a large fallen leafy branch that lies along the bottom of the picture on a wet ghat road in the Western Ghats, a white hatchback is already braking straight towards us, nose pressed down, wheels rolling, headlamps lit, water spraying from its tyres. It slows evenly and stops with two metres of empty wet road between its bumper and the leaves, its body rocking back ONCE. The view stays behind the branch and pushes in slightly. The branch lies completely still the whole time. Bright clear light after rain, misty green slopes behind.",
      "count": "ONE car, ONE fallen branch, ZERO people outside",
-     "condition": "Clean unbranded white hatchback, wet and undamaged; the branch is fresh and leafy, lying flat and still, NOT a whole tree falling",
-     "sound": "Ambient sound only: wet tyres slowing, brake pulses ending, dripping leaves",
+     "condition": "Clean unbranded white right-hand drive hatchback, wet, undamaged, dark reflecting windscreen; the branch is fresh and leafy, lying flat, NOT a whole tree",
      "keep_out": [
-      "contact with the branch",
+      "car touching the branch",
       "falling rocks",
       "people",
       "other vehicles",
       "number plate text",
       "logos"
      ],
+     "worst": "The car drives over the branch towards us",
+     "closed_by": "stops with two metres of empty wet road between its bumper and the leaves",
+     "risk": "easy",
      "accent": "fresh green of the wet leaves",
-     "line_id": "0be849160c"
+     "look": "",
+     "sound": "Ambient sound only: wet tyres slowing, brake pulses ending, dripping leaves",
+     "line_id": "0be849160c",
+     "read_id": "4c5e499d4e"
     },
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The fresh green of the wet leaves already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame, on a wet ghat road in the Western Ghats, a white hatchback is already braking toward a large fallen leafy branch, nose dipped, wheels rolling in quick pulses, water spraying forward. The view glides low from the branch toward the car in one straight move, ending on its front bumper as it rocks to a full stop with a clear gap of wet road before the leaves. Bright light after rain, misty green slopes behind. Exact count: ONE car, ONE fallen branch, ZERO people outside. Condition: Clean unbranded white hatchback, wet and undamaged; the branch is fresh and leafy, lying flat and still, NOT a whole tree falling. There is no contact with the branch, no falling rocks, no people, no other vehicles, no number plate text, no logos anywhere in the frame. Ambient sound only: wet tyres slowing, brake pulses ending, dripping leaves. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The fresh green of the wet leaves already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame, seen low across a large fallen leafy branch that lies along the bottom of the picture on a wet ghat road in the Western Ghats, a white hatchback is already braking straight towards us, nose pressed down, wheels rolling, headlamps lit, water spraying from its tyres. It slows evenly and stops with two metres of empty wet road between its bumper and the leaves, its body rocking back ONCE. The view stays behind the branch and pushes in slightly. The branch lies completely still the whole time. Bright clear light after rain, misty green slopes behind. Exact count: ONE car, ONE fallen branch, ZERO people outside. Condition: Clean unbranded white right-hand drive hatchback, wet, undamaged, dark reflecting windscreen; the branch is fresh and leafy, lying flat, NOT a whole tree. There is no car touching the branch, no falling rocks, no people, no other vehicles, no number plate text, no logos anywhere in the frame. Ambient sound only: wet tyres slowing, brake pulses ending, dripping leaves. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      17
     ]
@@ -615,6 +715,11 @@
     "fact": "A front brake is a steel disc turning with the wheel, squeezed by pads inside a fixed caliper.",
     "when": "brake disc",
     "say": "caliper"
+   },
+   {
+    "fact": "The brake is the middle one of three pedals",
+    "when": "brake pedal(?! arm)",
+    "say": "middle"
    }
   ],
   "captions": false,

@@ -47,7 +47,7 @@
    "card": null,
    "shots": [
     {
-     "vo": "आप कार में बैठे पेट्रोल भरवा रहे हैं, और ठीक आपके नीचे दबे हजारों लीटर के टैंक में एक चिंगारी गिर रही है!"
+     "vo": "आप कार में बैठे पेट्रोल भरवा रहे हैं, और नीचे ज़मीन में दबे हजारों लीटर के टैंक में एक चिंगारी गिर जाए, तो?"
     },
     {
      "vo": "देखने में तो अगले ही पल ज़मीन फटनी चाहिए, कार हवा में उछलनी चाहिए और पेट्रोल पंप आग का गोला बन जाना चाहिए।"
@@ -56,7 +56,7 @@
      "vo": "लेकिन पेट्रोल से भरे टैंक में वो चिंगारी आम तौर पर चुपचाप बुझ जाती है, और उसे बुझाने वाला खुद पेट्रोल ही है।"
     },
     {
-     "vo": "आग को हवा भी चाहिए, इसलिए जलते दीये को गिलास से ढक दो, तो तेल बचा रहता है पर लौ बुझ जाती है।"
+     "vo": "आग को हवा भी चाहिए, पर खचाखच भरी बस में जैसे नया यात्री नहीं घुस पाता, वैसे इस टैंक में हवा को जगह नहीं मिलती।"
     },
     {
      "vo": "टैंक के अंदर पेट्रोल लगातार भाप बनकर उड़ता है, और ये भाप इतनी घनी हो जाती है कि जलने लायक हवा बचती नहीं।"
@@ -77,7 +77,7 @@
      "vo": "अब कार के पेट्रोल वाले मुंह पर वो भाप खुली हवा में घुलती है, और उतनी पतली हो जाती है जितनी आग को चाहिए।"
     },
     {
-     "vo": "तभी पेट्रोल भरते-भरते ड्राइवर वापस सीट पर बैठता है, और उठते वक्त कपड़े और सीट की रगड़ उसके शरीर में बिजली भर देती है।"
+     "vo": "जिन देशों में लोग खुद पेट्रोल भरते हैं, वहां ड्राइवर बीच में सीट पर बैठता है, और उठते वक्त कपड़ों की रगड़ उसमें बिजली भर देती है।"
     },
     {
      "vo": "ये वही Static Electricity है जो सर्दियों में स्वेटर उतारते समय चटचट करती है, और अब वो उंगली नोज़ल की तरफ बढ़ रही है।"
@@ -118,24 +118,29 @@
     "label": "Spark falls into buried tank",
     "brief": {
      "says": "A spark is falling into the huge petrol tank buried right under the car",
-     "scene": "Huge cutaway through the ground of an unbranded petrol pump in Pune in bright daylight, the car above and the giant tank below both in view. In the first frame a petrol nozzle is already pumping into the rear side of a white hatchback with one seated person's dark silhouette in its front window, while a large bright orange spark is already falling inside the giant underground steel tank right beneath the car. The view pushes in fast on the falling spark in one straight path, ending very close on it just above the dark rippling petrol.",
-     "count": "ONE white hatchback, ONE seated silhouette, ONE petrol nozzle with ONE hose, ONE underground steel tank, ONE large spark",
-     "condition": "Buried horizontal cylindrical steel tank, dull grey, wider than the car is long, more than half full of clear pale petrol; it is NOT an open pit and NOT a water tank; the person sits calm inside the car",
-     "sound": "Ambient sound only: petrol rushing through a hose, a sharp crackle, a hollow metal echo",
+     "scene": "In the first frame, in ONE upright cutaway through the ground of an unbranded petrol pump in Pune, ONE large bright orange spark is already falling inside a giant underground steel tank, exactly below a white hatchback that stands on the forecourt above. The car is seen from its left side with ONE calm driver sitting inside, and ONE attendant in a plain grey uniform stands at its left rear, holding the petrol nozzle still in the car's filler. The spark falls straight down through the empty upper half of the tank and is still above the dark rippling petrol at the last second. The view pushes in fast on the spark in one straight line. Bright clear daylight.",
+     "count": "ONE white hatchback, ONE driver inside, ONE attendant, ONE nozzle with ONE hose, ONE underground steel tank, ONE spark",
+     "condition": "Horizontal cylindrical steel tank, dull grey, longer than the car, half full of clear pale petrol, closed all round and buried in brown soil under a concrete forecourt; NOT an open pit",
      "keep_out": [
       "explosion",
       "flames",
       "text or logos",
-      "neon glow",
       "second car",
-      "people outside the car",
+      "second spark",
+      "other people",
       "water pipes",
       "cracks or stains in the concrete"
      ],
+     "worst": "The spark reaches the petrol and it catches fire",
+     "closed_by": "is still above the dark rippling petrol at the last second",
+     "risk": "hard",
      "accent": "orange of the burning spark",
-     "line_id": "3517ab23c4"
+     "look": "",
+     "sound": "Ambient sound only: petrol rushing through a hose, a sharp crackle, a hollow metal echo",
+     "line_id": "ae2e94ef11",
+     "read_id": "a1620e73d5"
     },
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The orange of the burning spark already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. Huge cutaway through the ground of an unbranded petrol pump in Pune in bright daylight, the car above and the giant tank below both in view. In the first frame a petrol nozzle is already pumping into the rear side of a white hatchback with one seated person's dark silhouette in its front window, while a large bright orange spark is already falling inside the giant underground steel tank right beneath the car. The view pushes in fast on the falling spark in one straight path, ending very close on it just above the dark rippling petrol. Exact count: ONE white hatchback, ONE seated silhouette, ONE petrol nozzle with ONE hose, ONE underground steel tank, ONE large spark. Condition: Buried horizontal cylindrical steel tank, dull grey, wider than the car is long, more than half full of clear pale petrol; it is NOT an open pit and NOT a water tank; the person sits calm inside the car. There is no explosion, no flames, no text or logos, no neon glow, no second car, no people outside the car, no water pipes, no cracks or stains in the concrete anywhere in the frame. Ambient sound only: petrol rushing through a hose, a sharp crackle, a hollow metal echo. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The orange of the burning spark already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame, in ONE upright cutaway through the ground of an unbranded petrol pump in Pune, ONE large bright orange spark is already falling inside a giant underground steel tank, exactly below a white hatchback that stands on the forecourt above. The car is seen from its left side with ONE calm driver sitting inside, and ONE attendant in a plain grey uniform stands at its left rear, holding the petrol nozzle still in the car's filler. The spark falls straight down through the empty upper half of the tank and is still above the dark rippling petrol at the last second. The view pushes in fast on the spark in one straight line. Bright clear daylight. Exact count: ONE white hatchback, ONE driver inside, ONE attendant, ONE nozzle with ONE hose, ONE underground steel tank, ONE spark. Condition: Horizontal cylindrical steel tank, dull grey, longer than the car, half full of clear pale petrol, closed all round and buried in brown soil under a concrete forecourt; NOT an open pit. There is no explosion, no flames, no text or logos, no second car, no second spark, no other people, no water pipes, no cracks or stains in the concrete anywhere in the frame. Ambient sound only: petrol rushing through a hose, a sharp crackle, a hollow metal echo. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      0
     ]
@@ -145,21 +150,26 @@
     "label": "Model station bursts into fireball",
     "brief": {
      "says": "You would expect the ground to burst, the car to jump and the pump to become a fireball",
-     "scene": "An open sand test yard in Rajasthan in hard midday sun. In the first frame the ground under a tabletop-size model of an unbranded petrol pump is already bursting upward and tossing a toy car into the air. The view pulls straight back as an orange fireball swallows the little canopy, ending on the whole model wrapped in flame and flying sand.",
+     "scene": "In the first frame the sand under a tabletop-size handmade model of an unbranded petrol pump is already bursting upward and tossing ONE white toy car into the air. An orange fireball swallows the little wooden canopy, and at the last second the whole model is wrapped in flame and flying sand. The view stays low and level at the edge of the table-size sand bed and pushes in slightly; model, toy car and fireball stay whole inside the picture. Thick plain wooden edges of the sand bed show that everything is small. An open sand test yard in Rajasthan, hard clear white midday sun, low dunes far behind.",
      "count": "ONE miniature petrol pump model, ONE white toy car, ZERO people",
-     "condition": "Obviously a small handmade model of painted wood and tin standing on sand; it is NOT a real building",
-     "sound": "Ambient sound only: a deep thump, roaring flame, sand pattering down",
+     "condition": "Obviously a small handmade model of painted wood and tin, brush marks visible, a toy car of tin without anyone in it; it is NOT a real building",
      "keep_out": [
       "people",
       "real vehicles",
       "real buildings",
-      "text or logos",
-      "slow motion"
+      "second toy car",
+      "text or logos"
      ],
+     "worst": "It looks like a real petrol pump blowing up",
+     "closed_by": "Thick plain wooden edges of the sand bed show that everything is small",
+     "risk": "easy",
      "accent": "orange of the fireball",
-     "line_id": "96c55f5707"
+     "look": "",
+     "sound": "Ambient sound only: a deep thump, roaring flame, sand pattering down",
+     "line_id": "96c55f5707",
+     "read_id": "73138956d4"
     },
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The orange of the fireball already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. An open sand test yard in Rajasthan in hard midday sun. In the first frame the ground under a tabletop-size model of an unbranded petrol pump is already bursting upward and tossing a toy car into the air. The view pulls straight back as an orange fireball swallows the little canopy, ending on the whole model wrapped in flame and flying sand. Exact count: ONE miniature petrol pump model, ONE white toy car, ZERO people. Condition: Obviously a small handmade model of painted wood and tin standing on sand; it is NOT a real building. There is no people, no real vehicles, no real buildings, no text or logos, no slow motion anywhere in the frame. Ambient sound only: a deep thump, roaring flame, sand pattering down. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The orange of the fireball already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame the sand under a tabletop-size handmade model of an unbranded petrol pump is already bursting upward and tossing ONE white toy car into the air. An orange fireball swallows the little wooden canopy, and at the last second the whole model is wrapped in flame and flying sand. The view stays low and level at the edge of the table-size sand bed and pushes in slightly; model, toy car and fireball stay whole inside the picture. Thick plain wooden edges of the sand bed show that everything is small. An open sand test yard in Rajasthan, hard clear white midday sun, low dunes far behind. Exact count: ONE miniature petrol pump model, ONE white toy car, ZERO people. Condition: Obviously a small handmade model of painted wood and tin, brush marks visible, a toy car of tin without anyone in it; it is NOT a real building. There is no people, no real vehicles, no real buildings, no second toy car, no text or logos anywhere in the frame. Ambient sound only: a deep thump, roaring flame, sand pattering down. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      1
     ]
@@ -169,47 +179,60 @@
     "label": "Spark dies above the petrol",
     "brief": {
      "says": "Inside the tank full of petrol the spark simply goes out",
-     "scene": "Inside a large steel storage tank seen through a machined window in its side, lit by clean white work light. In the first frame a bright orange spark is already sinking through thick pale haze. The view glides sideways with it as it shrinks and fades to a grey speck, ending on the calm unburned petrol surface below.",
-     "count": "ONE spark, ONE steel tank",
-     "condition": "Old grey steel tank wall with weld seams, clear pale petrol below, dense whitish haze above; the haze is NOT smoke from a fire",
-     "sound": "Ambient sound only: a fading fizz, a soft hollow echo, quiet liquid ripples",
+     "scene": "In the first frame, inside a large closed steel storage tank seen level through a machined window in its side, ONE bright orange spark is already sinking through thick pale haze. It sinks slowly and straight down, shrinks, turns dull red and goes out as a tiny grey speck halfway between the roof and the petrol, leaving only the calm haze to the last second. Nothing catches fire. The still petrol surface lies along the bottom of the picture from the first frame to the last. The view stays level and pushes in slightly towards the spark. Clean white work light, dull grey steel wall behind.",
+     "count": "ONE spark, ONE steel tank, ZERO people",
+     "condition": "Old grey steel tank wall, dry; clear pale petrol with a flat surface; dense whitish vapour above it, NOT smoke from a fire",
      "keep_out": [
       "flames",
       "explosion",
+      "second spark",
       "people",
       "text",
       "neon glow",
       "bubbles"
      ],
+     "worst": "The spark lights the haze or the petrol",
+     "closed_by": "goes out as a tiny grey speck halfway between the roof and the petrol",
+     "risk": "easy",
      "accent": "orange of the dying spark",
-     "line_id": "b661e62ce3"
+     "look": "",
+     "sound": "Ambient sound only: a fading fizz, a soft hollow echo, quiet liquid ripples",
+     "line_id": "b661e62ce3",
+     "read_id": "4b2810dd37"
     },
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The orange of the dying spark already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. Inside a large steel storage tank seen through a machined window in its side, lit by clean white work light. In the first frame a bright orange spark is already sinking through thick pale haze. The view glides sideways with it as it shrinks and fades to a grey speck, ending on the calm unburned petrol surface below. Exact count: ONE spark, ONE steel tank. Condition: Old grey steel tank wall with weld seams, clear pale petrol below, dense whitish haze above; the haze is NOT smoke from a fire. There is no flames, no explosion, no people, no text, no neon glow, no bubbles anywhere in the frame. Ambient sound only: a fading fizz, a soft hollow echo, quiet liquid ripples. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The orange of the dying spark already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame, inside a large closed steel storage tank seen level through a machined window in its side, ONE bright orange spark is already sinking through thick pale haze. It sinks slowly and straight down, shrinks, turns dull red and goes out as a tiny grey speck halfway between the roof and the petrol, leaving only the calm haze to the last second. Nothing catches fire. The still petrol surface lies along the bottom of the picture from the first frame to the last. The view stays level and pushes in slightly towards the spark. Clean white work light, dull grey steel wall behind. Exact count: ONE spark, ONE steel tank, ZERO people. Condition: Old grey steel tank wall, dry; clear pale petrol with a flat surface; dense whitish vapour above it, NOT smoke from a fire. There is no flames, no explosion, no second spark, no people, no text, no neon glow, no bubbles anywhere in the frame. Ambient sound only: a fading fizz, a soft hollow echo, quiet liquid ripples. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      2
     ]
    },
    {
     "id": "c4",
-    "label": "Glass covers a burning diya",
+    "label": "New passenger cannot enter packed bus",
     "brief": {
-     "says": "Cover a burning oil lamp with a glass and the oil stays but the flame dies",
-     "scene": "A bright wooden table beside a window in an Indian home in Nagpur, morning daylight. In the first frame one hand is already lowering a clear upturned glass over a burning clay diya. The view pushes in steadily as the flame shrinks inside the glass, ending close on the smoking wick with the oil still shining around it.",
-     "count": "ONE clay diya, ONE drinking glass, ONE hand",
-     "condition": "Small red terracotta diya, half full of golden oil with one cotton wick; plain clear steel-free glass tumbler, NOT a candle jar",
-     "sound": "Ambient sound only: a glass touching wood, a faint flame flutter, distant birds",
+     "says": "Fire needs air too, but air finds no room in this tank, as a new passenger finds no room in a packed bus",
+     "scene": "In the first frame ONE young Indian man in a yellow shirt already stands on the pavement at a city bus stop with one foot on the step of a packed red bus, holding the rail beside its open doorway. Three calm passengers stand shoulder to shoulder in the doorway and fill it from side to side; behind them the bus is packed with standing passengers up to the windows. He leans in ONCE, finds no space, and leans back out; nobody inside moves aside. At the last second he is still outside, both feet on the pavement. The bus stands completely still the whole time. The view is level and square to the doorway and pushes in slightly. Clear morning daylight, Nagpur, green trees behind.",
+     "count": "ONE bus, ONE open doorway, THREE passengers filling the doorway, ONE man outside",
+     "condition": "Plain unlettered red Indian city bus, clean, a little worn, its doors folded open; everybody calm, nobody pushed or hurt; the only man on the pavement is the one in the yellow shirt",
      "keep_out": [
-      "second lamp",
-      "face",
-      "second hand",
-      "text",
-      "candles",
-      "spilled oil"
+      "train",
+      "railway platform",
+      "people hanging outside the bus",
+      "people falling",
+      "empty space in the doorway",
+      "second bus",
+      "destination board text",
+      "logos"
      ],
-     "accent": "terracotta red of the diya",
-     "line_id": "b7b918d634"
+     "worst": "He squeezes in and gets on the bus",
+     "closed_by": "At the last second he is still outside, both feet on the pavement",
+     "risk": "hard",
+     "accent": "red of the bus",
+     "sound": "Ambient sound only: idling bus engine, low crowd murmur, a distant horn",
+     "look": "",
+     "line_id": "67e3a7ac84",
+     "read_id": "66c2007c06"
     },
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The terracotta red of the diya already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. A bright wooden table beside a window in an Indian home in Nagpur, morning daylight. In the first frame one hand is already lowering a clear upturned glass over a burning clay diya. The view pushes in steadily as the flame shrinks inside the glass, ending close on the smoking wick with the oil still shining around it. Exact count: ONE clay diya, ONE drinking glass, ONE hand. Condition: Small red terracotta diya, half full of golden oil with one cotton wick; plain clear steel-free glass tumbler, NOT a candle jar. There is no second lamp, no face, no second hand, no text, no candles, no spilled oil anywhere in the frame. Ambient sound only: a glass touching wood, a faint flame flutter, distant birds. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The red of the bus already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame ONE young Indian man in a yellow shirt already stands on the pavement at a city bus stop with one foot on the step of a packed red bus, holding the rail beside its open doorway. Three calm passengers stand shoulder to shoulder in the doorway and fill it from side to side; behind them the bus is packed with standing passengers up to the windows. He leans in ONCE, finds no space, and leans back out; nobody inside moves aside. At the last second he is still outside, both feet on the pavement. The bus stands completely still the whole time. The view is level and square to the doorway and pushes in slightly. Clear morning daylight, Nagpur, green trees behind. Exact count: ONE bus, ONE open doorway, THREE passengers filling the doorway, ONE man outside. Condition: Plain unlettered red Indian city bus, clean, a little worn, its doors folded open; everybody calm, nobody pushed or hurt; the only man on the pavement is the one in the yellow shirt. There is no train, no railway platform, no people hanging outside the bus, no people falling, no empty space in the doorway, no second bus, no destination board text, no logos anywhere in the frame. Ambient sound only: idling bus engine, low crowd murmur, a distant horn. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      3
     ]
@@ -219,22 +242,28 @@
     "label": "Vapour fills the tank space",
     "brief": {
      "says": "Petrol keeps evaporating until its vapour crowds out the air",
-     "scene": "A long cutaway of an underground steel tank buried in brown soil in India, lit by clean daylight from the cut side. In the first frame dense pale vapour is already curling up from the petrol along the whole length. The view travels quickly from one end of the tank to the other as the haze thickens up to the curved roof, ending on the far end packed white.",
-     "count": "ONE underground steel tank",
-     "condition": "Horizontal cylindrical steel tank, about ten metres long, dull grey, half full of clear pale petrol; the vapour is NOT smoke and NOT steam from boiling",
-     "sound": "Ambient sound only: soft hissing, slow liquid lapping, a low metal hum",
+     "scene": "In the first frame, in a level cutaway of an underground steel tank buried in brown soil in India, dense white vapour is already curling up from the whole petrol surface. The vapour rises and thickens evenly the whole time, from a knee-deep layer over the petrol up to the curved steel roof, until at the last second the entire space above the petrol is packed solid white and no clear air is left. The petrol below lies calm and never boils. The curved roof, the petrol and the soil above are in the picture from the first frame to the last. The view stays level and pushes in slightly. Clean clear daylight from the cut side.",
+     "count": "ONE underground steel tank, ONE petrol surface, ZERO people",
+     "condition": "Horizontal cylindrical steel tank, dull grey, closed, half full of clear pale petrol; the vapour is NOT smoke and NOT steam from boiling",
      "keep_out": [
       "fire",
       "sparks",
       "people",
       "text or labels",
       "boiling bubbles",
-      "hologram"
+      "hologram",
+      "vapour leaving the tank"
      ],
+     "worst": "It looks like boiling water giving off steam",
+     "closed_by": "The petrol below lies calm and never boils",
+     "risk": "easy",
      "accent": "",
-     "line_id": "5a12a1b1df"
+     "look": "",
+     "sound": "Ambient sound only: soft hissing, slow liquid lapping, a low metal hum",
+     "line_id": "5a12a1b1df",
+     "read_id": "fb55432249"
     },
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The main subject's own colour is the ONE strong accent, clean against neutral surroundings. A long cutaway of an underground steel tank buried in brown soil in India, lit by clean daylight from the cut side. In the first frame dense pale vapour is already curling up from the petrol along the whole length. The view travels quickly from one end of the tank to the other as the haze thickens up to the curved roof, ending on the far end packed white. Exact count: ONE underground steel tank. Condition: Horizontal cylindrical steel tank, about ten metres long, dull grey, half full of clear pale petrol; the vapour is NOT smoke and NOT steam from boiling. There is no fire, no sparks, no people, no text or labels, no boiling bubbles, no hologram anywhere in the frame. Ambient sound only: soft hissing, slow liquid lapping, a low metal hum. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The main subject's own colour is the ONE strong accent, clean against neutral surroundings. In the first frame, in a level cutaway of an underground steel tank buried in brown soil in India, dense white vapour is already curling up from the whole petrol surface. The vapour rises and thickens evenly the whole time, from a knee-deep layer over the petrol up to the curved steel roof, until at the last second the entire space above the petrol is packed solid white and no clear air is left. The petrol below lies calm and never boils. The curved roof, the petrol and the soil above are in the picture from the first frame to the last. The view stays level and pushes in slightly. Clean clear daylight from the cut side. Exact count: ONE underground steel tank, ONE petrol surface, ZERO people. Condition: Horizontal cylindrical steel tank, dull grey, closed, half full of clear pale petrol; the vapour is NOT smoke and NOT steam from boiling. There is no fire, no sparks, no people, no text or labels, no boiling bubbles, no hologram, no vapour leaving the tank anywhere in the frame. Ambient sound only: soft hissing, slow liquid lapping, a low metal hum. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      4
     ]
@@ -244,22 +273,28 @@
     "label": "Sparks fail in thick vapour",
     "brief": {
      "says": "Above about eight percent vapour in air, petrol vapour does not burn even with a spark",
-     "scene": "A bright engineering laboratory in Bengaluru with white walls and window daylight. In the first frame blue-white sparks are already snapping between two metal pins inside a sealed thick glass chamber full of dense pale haze. The view circles a quarter turn around the chamber while the sparks keep snapping, ending close on the pins with no flame anywhere.",
+     "scene": "In the first frame small blue-white sparks are already snapping across the gap between two metal pins inside ONE sealed thick glass chamber full of dense pale vapour. The sparks keep snapping at the same small gap to the last second, and the vapour around them stays pale and calm and never catches fire. The chamber stands completely still on a steel table. The view pushes in along one straight line through the clear front of the picture to just outside the glass, ending close on the two pins. A bright engineering laboratory in Bengaluru, white walls, clear window daylight.",
      "count": "ONE glass chamber, TWO metal pins, ZERO people",
-     "condition": "Clean thick-walled glass cylinder with bolted steel end caps, filled with whitish vapour; it is NOT a light bulb and NOT a plasma ball",
-     "sound": "Ambient sound only: quick electric snapping, a quiet laboratory fan",
+     "condition": "Clean upright thick-walled glass cylinder with bolted steel end caps, whole; pins of plain steel fixed one above the other; it is NOT a light bulb and NOT a plasma ball",
      "keep_out": [
       "flames",
       "explosion",
       "screens",
       "numbers",
       "people",
-      "purple plasma"
+      "purple plasma",
+      "second chamber"
      ],
+     "worst": "The vapour lights up or the whole chamber glows like a plasma ball",
+     "closed_by": "stays pale and calm and never catches fire",
+     "risk": "easy",
      "accent": "electric blue of the sparks",
-     "line_id": "7324e22512"
+     "look": "",
+     "sound": "Ambient sound only: quick electric snapping, a quiet laboratory fan",
+     "line_id": "7324e22512",
+     "read_id": "f2d3001ecc"
     },
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The electric blue of the sparks already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. A bright engineering laboratory in Bengaluru with white walls and window daylight. In the first frame blue-white sparks are already snapping between two metal pins inside a sealed thick glass chamber full of dense pale haze. The view circles a quarter turn around the chamber while the sparks keep snapping, ending close on the pins with no flame anywhere. Exact count: ONE glass chamber, TWO metal pins, ZERO people. Condition: Clean thick-walled glass cylinder with bolted steel end caps, filled with whitish vapour; it is NOT a light bulb and NOT a plasma ball. There is no flames, no explosion, no screens, no numbers, no people, no purple plasma anywhere in the frame. Ambient sound only: quick electric snapping, a quiet laboratory fan. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The electric blue of the sparks already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame small blue-white sparks are already snapping across the gap between two metal pins inside ONE sealed thick glass chamber full of dense pale vapour. The sparks keep snapping at the same small gap to the last second, and the vapour around them stays pale and calm and never catches fire. The chamber stands completely still on a steel table. The view pushes in along one straight line through the clear front of the picture to just outside the glass, ending close on the two pins. A bright engineering laboratory in Bengaluru, white walls, clear window daylight. Exact count: ONE glass chamber, TWO metal pins, ZERO people. Condition: Clean upright thick-walled glass cylinder with bolted steel end caps, whole; pins of plain steel fixed one above the other; it is NOT a light bulb and NOT a plasma ball. There is no flames, no explosion, no screens, no numbers, no people, no purple plasma, no second chamber anywhere in the frame. Ambient sound only: quick electric snapping, a quiet laboratory fan. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      5
     ]
@@ -269,23 +304,29 @@
     "label": "Air drawn down vent pipe",
     "brief": {
      "says": "As petrol leaves for a car the tank empties a little, and outside air is sucked in through a tall pipe",
-     "scene": "Wide ground cutaway of an unbranded petrol pump in Jaipur in clear afternoon light, with a nozzle filling a white hatchback above and an underground steel tank below. In the first frame the petrol level in the tank is already visibly dropping while a stream of light dusty mist is being sucked into the cap of a tall vent pipe beside the car. The view follows the mist down the full pipe in one fast path, ending inside the tank as the mist pours into the widening space above the sinking petrol.",
-     "count": "ONE white hatchback, ONE nozzle, ONE vent pipe, ONE underground steel tank",
-     "condition": "Slim upright galvanised steel vent pipe, about four metres tall, with a small round metal cap, its underground part cut open to show the mist moving down; it is NOT a chimney, and the mist moves only inward and downward, NOT out of the pipe",
-     "sound": "Ambient sound only: a strong breathy suck of air, a hollow pipe tone, petrol draining",
+     "scene": "In the first frame, in ONE upright cutaway through the ground of an unbranded petrol pump in Jaipur, thin pale mist showing the outside air is already being sucked into the round cap of ONE tall steel vent pipe. The pipe stands on the forecourt and runs straight down through the soil into an underground steel tank; its front is cut open along its whole length, so that the mist is seen streaming down inside it, always downward, and spreading into the space above the petrol. The petrol has sunk: a dark wet line on the tank wall shows its old level a hand's width above the surface. Cap, pipe and tank are whole in the picture from first to last; the view pushes in slightly. Clear daylight, blue sky.",
+     "count": "ONE vent pipe, ONE underground steel tank, ZERO people, ZERO cars",
+     "condition": "Slim upright galvanised steel pipe, twice as tall as a man, with a small round metal cap, NOT a chimney; horizontal closed grey steel tank, half full of clear pale petrol, buried in brown soil",
      "keep_out": [
       "dark smoke",
       "fire",
       "people",
+      "vehicles",
       "text or logos",
       "electric wires",
-      "second car",
+      "second pipe",
       "mist rising out of the pipe"
      ],
+     "worst": "The mist comes out at the top like smoke from a chimney",
+     "closed_by": "streaming down inside it, always downward",
+     "risk": "hard",
      "accent": "blue of the clear sky",
-     "line_id": "991ef84c9e"
+     "look": "",
+     "sound": "Ambient sound only: a strong breathy suck of air, a hollow pipe tone, petrol draining",
+     "line_id": "991ef84c9e",
+     "read_id": "0a6d6fb182"
     },
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The blue of the clear sky already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. Wide ground cutaway of an unbranded petrol pump in Jaipur in clear afternoon light, with a nozzle filling a white hatchback above and an underground steel tank below. In the first frame the petrol level in the tank is already visibly dropping while a stream of light dusty mist is being sucked into the cap of a tall vent pipe beside the car. The view follows the mist down the full pipe in one fast path, ending inside the tank as the mist pours into the widening space above the sinking petrol. Exact count: ONE white hatchback, ONE nozzle, ONE vent pipe, ONE underground steel tank. Condition: Slim upright galvanised steel vent pipe, about four metres tall, with a small round metal cap, its underground part cut open to show the mist moving down; it is NOT a chimney, and the mist moves only inward and downward, NOT out of the pipe. There is no dark smoke, no fire, no people, no text or logos, no electric wires, no second car, no mist rising out of the pipe anywhere in the frame. Ambient sound only: a strong breathy suck of air, a hollow pipe tone, petrol draining. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The blue of the clear sky already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame, in ONE upright cutaway through the ground of an unbranded petrol pump in Jaipur, thin pale mist showing the outside air is already being sucked into the round cap of ONE tall steel vent pipe. The pipe stands on the forecourt and runs straight down through the soil into an underground steel tank; its front is cut open along its whole length, so that the mist is seen streaming down inside it, always downward, and spreading into the space above the petrol. The petrol has sunk: a dark wet line on the tank wall shows its old level a hand's width above the surface. Cap, pipe and tank are whole in the picture from first to last; the view pushes in slightly. Clear daylight, blue sky. Exact count: ONE vent pipe, ONE underground steel tank, ZERO people, ZERO cars. Condition: Slim upright galvanised steel pipe, twice as tall as a man, with a small round metal cap, NOT a chimney; horizontal closed grey steel tank, half full of clear pale petrol, buried in brown soil. There is no dark smoke, no fire, no people, no vehicles, no text or logos, no electric wires, no second pipe, no mist rising out of the pipe anywhere in the frame. Ambient sound only: a strong breathy suck of air, a hollow pipe tone, petrol draining. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      6
     ]
@@ -295,10 +336,9 @@
     "label": "Petrol refills space with vapour",
     "brief": {
      "says": "The petrol below keeps giving off new vapour and fills the empty space again",
-     "scene": "Fixed side view of a big rectangular glass tank on a stone workbench in an Indian fuel testing laboratory in Dehradun, bright window light, a dark grey wall behind. In the first frame a jet of clear air from a thin steel tube in the lid is already carving an obvious empty pocket into dense white vapour above the petrol. The view pushes in slightly as thick new white vapour surges up off the petrol surface and quickly swallows the pocket, ending with the whole space under the lid packed solid white.",
-     "count": "ONE rectangular glass tank, ONE thin steel tube, ZERO people",
-     "condition": "Thick clear glass tank with a steel lid, one third full of pale petrol; the vapour is dense, white and sharp-edged around the clear pocket; it is NOT an aquarium and the petrol is NOT boiling",
-     "sound": "Ambient sound only: a sharp air hiss, a soft rushing swell, light liquid ripples",
+     "scene": "In the first frame, seen level from the side, a clear empty pocket as big as a football hangs under the steel lid of ONE big rectangular glass tank, in the middle of dense white vapour above the petrol. Thick new white vapour is already surging up off the petrol surface; it closes in on the pocket from below and from both sides, and the pocket shrinks the whole time, until at the last second it is gone and the whole space under the lid is solid white. The petrol lies flat and calm. The tank is whole in the picture and the view stays still. A stone workbench in an Indian fuel testing laboratory in Dehradun, bright clear window light, dark grey wall behind.",
+     "count": "ONE rectangular glass tank, ONE clear pocket, ZERO people",
+     "condition": "Thick clear glass tank with a closed steel lid, one third full of pale petrol; the vapour is dense and white, its edge around the pocket sharp; it is NOT an aquarium and the petrol is NOT boiling",
      "keep_out": [
       "fish",
       "fire",
@@ -306,12 +346,19 @@
       "labels",
       "boiling bubbles",
       "coloured gas",
-      "second tank"
+      "second tank",
+      "vapour outside the tank"
      ],
+     "worst": "The clear pocket grows or stays, so the space is not filled",
+     "closed_by": "the pocket shrinks the whole time, until at the last second it is gone",
+     "risk": "easy",
      "accent": "",
-     "line_id": "1d565c82c9"
+     "look": "",
+     "sound": "Ambient sound only: a sharp air hiss, a soft rushing swell, light liquid ripples",
+     "line_id": "1d565c82c9",
+     "read_id": "619c8df39e"
     },
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The main subject's own colour is the ONE strong accent, clean against neutral surroundings. Fixed side view of a big rectangular glass tank on a stone workbench in an Indian fuel testing laboratory in Dehradun, bright window light, a dark grey wall behind. In the first frame a jet of clear air from a thin steel tube in the lid is already carving an obvious empty pocket into dense white vapour above the petrol. The view pushes in slightly as thick new white vapour surges up off the petrol surface and quickly swallows the pocket, ending with the whole space under the lid packed solid white. Exact count: ONE rectangular glass tank, ONE thin steel tube, ZERO people. Condition: Thick clear glass tank with a steel lid, one third full of pale petrol; the vapour is dense, white and sharp-edged around the clear pocket; it is NOT an aquarium and the petrol is NOT boiling. There is no fish, no fire, no people, no labels, no boiling bubbles, no coloured gas, no second tank anywhere in the frame. Ambient sound only: a sharp air hiss, a soft rushing swell, light liquid ripples. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The main subject's own colour is the ONE strong accent, clean against neutral surroundings. In the first frame, seen level from the side, a clear empty pocket as big as a football hangs under the steel lid of ONE big rectangular glass tank, in the middle of dense white vapour above the petrol. Thick new white vapour is already surging up off the petrol surface; it closes in on the pocket from below and from both sides, and the pocket shrinks the whole time, until at the last second it is gone and the whole space under the lid is solid white. The petrol lies flat and calm. The tank is whole in the picture and the view stays still. A stone workbench in an Indian fuel testing laboratory in Dehradun, bright clear window light, dark grey wall behind. Exact count: ONE rectangular glass tank, ONE clear pocket, ZERO people. Condition: Thick clear glass tank with a closed steel lid, one third full of pale petrol; the vapour is dense and white, its edge around the pocket sharp; it is NOT an aquarium and the petrol is NOT boiling. There is no fish, no fire, no people, no labels, no boiling bubbles, no coloured gas, no second tank, no vapour outside the tank anywhere in the frame. Ambient sound only: a sharp air hiss, a soft rushing swell, light liquid ripples. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      7
     ]
@@ -321,22 +368,29 @@
     "label": "Petrol pushes vapour out",
     "brief": {
      "says": "Petrol entering the car's tank pushes the vapour inside it out through the filler",
-     "scene": "A white hatchback at an unbranded petrol pump in Indore in daylight, its rear side opened as a clean cutaway. In the first frame petrol is already pouring from a metal nozzle down the filler pipe into the car's fuel tank. The view climbs from the rising petrol up along the filler pipe as pale vapour is squeezed upward past the stream, ending at the filler mouth with vapour curling out.",
-     "count": "ONE white hatchback, ONE nozzle, ONE car fuel tank",
-     "condition": "Black plastic car fuel tank with a neat cut window, half full of clear pale petrol, one curved filler pipe; it is NOT an engine part",
-     "sound": "Ambient sound only: rushing liquid, gurgling in a pipe, a soft hiss",
+     "scene": "In the first frame, seen level from the left rear side of a white hatchback at an unbranded petrol pump in Indore, a clean cutaway in the car's side shows ONE wide slanting filler pipe leading down into ONE black fuel tank. A thin stream of pale petrol is already running from a silver nozzle spout down the lower wall of the pipe, touching it all the way, and the petrol in the tank rises. Pale vapour is pushed up along the upper wall of the same pipe and curls out around the spout at the filler mouth to the last second. The nozzle stays completely still, its handle outside the picture. The view pushes in slightly. Clear daylight.",
+     "count": "ONE white hatchback, ONE nozzle spout, ONE filler pipe, ONE car fuel tank",
+     "condition": "Black plastic fuel tank with a neat cut window, half full of clear pale petrol; clean white car paint around the filler; it is NOT an engine part",
      "keep_out": [
       "fire",
       "people",
+      "hands",
       "text or logos",
       "second nozzle",
       "engine",
-      "smoke from exhaust"
+      "petrol spilling outside",
+      "exhaust smoke"
      ],
+     "worst": "Only petrol is seen going in and no vapour coming out",
+     "closed_by": "curls out around the spout at the filler mouth to the last second",
+     "risk": "hard",
      "accent": "red of the nozzle's rubber cover",
-     "line_id": "ca2ad605a8"
+     "look": "",
+     "sound": "Ambient sound only: rushing liquid, gurgling in a pipe, a soft hiss",
+     "line_id": "ca2ad605a8",
+     "read_id": "1064bcf8ea"
     },
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The red of the nozzle's rubber cover already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. A white hatchback at an unbranded petrol pump in Indore in daylight, its rear side opened as a clean cutaway. In the first frame petrol is already pouring from a metal nozzle down the filler pipe into the car's fuel tank. The view climbs from the rising petrol up along the filler pipe as pale vapour is squeezed upward past the stream, ending at the filler mouth with vapour curling out. Exact count: ONE white hatchback, ONE nozzle, ONE car fuel tank. Condition: Black plastic car fuel tank with a neat cut window, half full of clear pale petrol, one curved filler pipe; it is NOT an engine part. There is no fire, no people, no text or logos, no second nozzle, no engine, no smoke from exhaust anywhere in the frame. Ambient sound only: rushing liquid, gurgling in a pipe, a soft hiss. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The red of the nozzle's rubber cover already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame, seen level from the left rear side of a white hatchback at an unbranded petrol pump in Indore, a clean cutaway in the car's side shows ONE wide slanting filler pipe leading down into ONE black fuel tank. A thin stream of pale petrol is already running from a silver nozzle spout down the lower wall of the pipe, touching it all the way, and the petrol in the tank rises. Pale vapour is pushed up along the upper wall of the same pipe and curls out around the spout at the filler mouth to the last second. The nozzle stays completely still, its handle outside the picture. The view pushes in slightly. Clear daylight. Exact count: ONE white hatchback, ONE nozzle spout, ONE filler pipe, ONE car fuel tank. Condition: Black plastic fuel tank with a neat cut window, half full of clear pale petrol; clean white car paint around the filler; it is NOT an engine part. There is no fire, no people, no hands, no text or logos, no second nozzle, no engine, no petrol spilling outside, no exhaust smoke anywhere in the frame. Ambient sound only: rushing liquid, gurgling in a pipe, a soft hiss. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      8
     ]
@@ -346,10 +400,9 @@
     "label": "Vapour thins at filler mouth",
     "brief": {
      "says": "At the filler mouth the vapour mixes with open air and becomes thin enough to burn",
-     "scene": "Extreme close view of the open filler mouth of a white car outdoors in Ahmedabad, low sunlight from behind. In the first frame thick wavering vapour is already spilling over the metal rim around an inserted nozzle spout. The view pulls straight back from the rim in one steady move as the vapour spreads into thin shimmering threads, ending on those threads sinking down the white car body.",
-     "count": "ONE filler mouth, ONE nozzle spout",
-     "condition": "Round metal-rimmed fuel opening in clean white car paint, silver spout inside; the vapour is faint and shimmering and is NOT smoke",
-     "sound": "Ambient sound only: flowing petrol, a light breeze, distant traffic",
+     "scene": "In the first frame, very close and square to the left rear side of a white car, thick pale wavering vapour is already spilling over the metal rim of its open round filler mouth, around ONE silver nozzle spout that sits in it. The vapour sinks down along the white paint, and with every hand's width it spreads wider and grows thinner, until near the bottom of the picture it is only a faint shimmer in the clear air. It keeps flowing to the last second. The spout stays completely still and its handle goes out of the picture at the top edge. The view stays square to the car and pushes in slightly. Outdoors in Ahmedabad, clear white daylight.",
+     "count": "ONE filler mouth, ONE nozzle spout, ONE stream of vapour",
+     "condition": "Round metal-rimmed fuel opening with its small flap open, clean white car paint; the vapour is pale and see-through, heavier than air, and is NOT smoke",
      "keep_out": [
       "people",
       "fire",
@@ -360,10 +413,16 @@
       "charging cable",
       "second nozzle"
      ],
+     "worst": "The vapour rises like smoke or steam",
+     "closed_by": "The vapour sinks down along the white paint",
+     "risk": "hard",
      "accent": "",
-     "line_id": "808ae0a216"
+     "look": "",
+     "sound": "Ambient sound only: flowing petrol, a light breeze, distant traffic",
+     "line_id": "808ae0a216",
+     "read_id": "1ca12aa355"
     },
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The main subject's own colour is the ONE strong accent, clean against neutral surroundings. Extreme close view of the open filler mouth of a white car outdoors in Ahmedabad, low sunlight from behind. In the first frame thick wavering vapour is already spilling over the metal rim around an inserted nozzle spout. The view pulls straight back from the rim in one steady move as the vapour spreads into thin shimmering threads, ending on those threads sinking down the white car body. Exact count: ONE filler mouth, ONE nozzle spout. Condition: Round metal-rimmed fuel opening in clean white car paint, silver spout inside; the vapour is faint and shimmering and is NOT smoke. There is no people, no fire, no sparks, no hands, no text or logos, no dark smoke, no charging cable, no second nozzle anywhere in the frame. Ambient sound only: flowing petrol, a light breeze, distant traffic. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The main subject's own colour is the ONE strong accent, clean against neutral surroundings. In the first frame, very close and square to the left rear side of a white car, thick pale wavering vapour is already spilling over the metal rim of its open round filler mouth, around ONE silver nozzle spout that sits in it. The vapour sinks down along the white paint, and with every hand's width it spreads wider and grows thinner, until near the bottom of the picture it is only a faint shimmer in the clear air. It keeps flowing to the last second. The spout stays completely still and its handle goes out of the picture at the top edge. The view stays square to the car and pushes in slightly. Outdoors in Ahmedabad, clear white daylight. Exact count: ONE filler mouth, ONE nozzle spout, ONE stream of vapour. Condition: Round metal-rimmed fuel opening with its small flap open, clean white car paint; the vapour is pale and see-through, heavier than air, and is NOT smoke. There is no people, no fire, no sparks, no hands, no text or logos, no dark smoke, no charging cable, no second nozzle anywhere in the frame. Ambient sound only: flowing petrol, a light breeze, distant traffic. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      9
     ]
@@ -373,10 +432,9 @@
     "label": "Driver slides off fabric seat",
     "brief": {
      "says": "While petrol is still filling, the driver gets up and the rubbing of clothes on the seat charges his body with electricity",
-     "scene": "Close view from the open front door of a white hatchback at an unbranded petrol pump in Lucknow, bright daylight, with a petrol nozzle filling the car's rear side visible through the back window. In the first frame an Indian man of about 35, short black hair, trimmed beard, plain blue cotton shirt, grey trousers, is already rising from the driver's seat, his shirt peeling off the fabric with tiny blue static sparks crackling between shirt and seat. The view pushes straight in past the parting cloth to his forearm, ending very close on his arm hairs standing straight up.",
-     "count": "ONE man, ONE driver's seat, ONE white hatchback, ONE nozzle",
-     "condition": "Dry woven grey fabric seat, slightly worn, NOT leather and NOT wet; the static sparks are tiny blue pinpoints only between shirt and seat; the man is calm and unhurt",
-     "sound": "Ambient sound only: cloth peeling off fabric, quick tiny static crackles, petrol flowing faintly",
+     "scene": "In the first frame, seen close from the open front door of a right-hand drive white hatchback at an unbranded petrol pump, an Indian man of about 35, short black hair, trimmed beard, plain blue cotton shirt, grey trousers, is already rising from the driver's seat, his back a hand's width away from the grey fabric. Tiny blue-white static sparks crackle in the gap between his shirt and the seat, and his shirt clings to the fabric and peels off it. He moves in ONE direction only, up and out towards us, and never sits back down. The view pushes in along one straight line to the gap between shirt and seat, ending very close on the last tiny sparks. Bright clear daylight, the seat in the shade of the car roof.",
+     "count": "ONE man, ONE driver's seat, ONE white hatchback",
+     "condition": "Dry woven grey fabric seat, slightly worn, NOT leather; the sparks are tiny pinpoints only between shirt and seat; the man is calm and unhurt",
      "keep_out": [
       "large lightning bolts",
       "glowing body",
@@ -384,12 +442,18 @@
       "second person",
       "text or logos",
       "fire",
-      "sparks near the nozzle"
+      "steering wheel on the left side"
      ],
+     "worst": "He sits down instead of getting up",
+     "closed_by": "up and out towards us, and never sits back down",
+     "risk": "hard",
      "accent": "blue of the driver's shirt",
-     "line_id": "e53e866e4e"
+     "look": "",
+     "sound": "Ambient sound only: cloth peeling off fabric, quick tiny static crackles, petrol flowing faintly",
+     "line_id": "4966cf37c4",
+     "read_id": "0227210ab2"
     },
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The blue of the driver's shirt already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. Close view from the open front door of a white hatchback at an unbranded petrol pump in Lucknow, bright daylight, with a petrol nozzle filling the car's rear side visible through the back window. In the first frame an Indian man of about 35, short black hair, trimmed beard, plain blue cotton shirt, grey trousers, is already rising from the driver's seat, his shirt peeling off the fabric with tiny blue static sparks crackling between shirt and seat. The view pushes straight in past the parting cloth to his forearm, ending very close on his arm hairs standing straight up. Exact count: ONE man, ONE driver's seat, ONE white hatchback, ONE nozzle. Condition: Dry woven grey fabric seat, slightly worn, NOT leather and NOT wet; the static sparks are tiny blue pinpoints only between shirt and seat; the man is calm and unhurt. There is no large lightning bolts, no glowing body, no phone, no second person, no text or logos, no fire, no sparks near the nozzle anywhere in the frame. Ambient sound only: cloth peeling off fabric, quick tiny static crackles, petrol flowing faintly. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The blue of the driver's shirt already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame, seen close from the open front door of a right-hand drive white hatchback at an unbranded petrol pump, an Indian man of about 35, short black hair, trimmed beard, plain blue cotton shirt, grey trousers, is already rising from the driver's seat, his back a hand's width away from the grey fabric. Tiny blue-white static sparks crackle in the gap between his shirt and the seat, and his shirt clings to the fabric and peels off it. He moves in ONE direction only, up and out towards us, and never sits back down. The view pushes in along one straight line to the gap between shirt and seat, ending very close on the last tiny sparks. Bright clear daylight, the seat in the shade of the car roof. Exact count: ONE man, ONE driver's seat, ONE white hatchback. Condition: Dry woven grey fabric seat, slightly worn, NOT leather; the sparks are tiny pinpoints only between shirt and seat; the man is calm and unhurt. There is no large lightning bolts, no glowing body, no phone, no second person, no text or logos, no fire, no steering wheel on the left side anywhere in the frame. Ambient sound only: cloth peeling off fabric, quick tiny static crackles, petrol flowing faintly. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      10
     ]
@@ -398,23 +462,29 @@
     "id": "c12",
     "label": "Sweater crackles with static",
     "brief": {
-     "says": "It is the same static electricity that crackles in a winter sweater",
-     "scene": "A dim bedroom in Shimla on a winter morning with pale window light. In the first frame one hand is already pulling a thick red woollen sweater off a synthetic blanket. The view moves in along the parting cloth as tiny blue-white sparks snap between the wool and the blanket, ending very close on the last strands of wool standing straight toward the blanket.",
-     "count": "ONE red sweater, ONE blanket, ONE hand",
-     "condition": "Thick dry hand-knitted red wool, fuzzy fibres, plain grey synthetic blanket; the sparks are tiny pinpoints, NOT lightning",
-     "sound": "Ambient sound only: quick dry crackling, rustling wool",
+     "says": "It is the same static electricity that crackles when you take off a sweater in winter",
+     "scene": "In the first frame, seen from behind at chest height, ONE young Indian man standing in his bedroom in Shimla on a winter morning is already pulling a thick red woollen sweater up over his full-sleeved grey shirt, both hands holding its lower edge. The sweater moves up in ONE direction, from his waist to his shoulder blades, and tiny blue-white sparks snap in the gap between the red wool and the grey shirt the whole time. At the last second it hangs at his shoulders, the fine wool fibres standing out towards the shirt. The view pushes in along one straight line to the sparks. Dim clear window light, a dark wooden cupboard behind.",
+     "count": "ONE man, TWO hands, ONE red sweater, ONE grey shirt",
+     "condition": "Thick dry hand-knitted red wool with fuzzy fibres; the shirt stays on, tucked into dark trousers; the sparks are tiny pinpoints, NOT lightning",
      "keep_out": [
       "face",
       "big lightning",
       "fire",
       "text",
       "electric wires",
-      "second hand"
+      "extra hands",
+      "second sweater"
      ],
+     "worst": "Big lightning bolts wrap the man",
+     "closed_by": "the sparks are tiny pinpoints, NOT lightning",
+     "risk": "hard",
      "accent": "red of the woollen sweater",
-     "line_id": "8b24565597"
+     "look": "",
+     "sound": "Ambient sound only: quick dry crackling, rustling wool",
+     "line_id": "8b24565597",
+     "read_id": "d691292cb1"
     },
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The red of the woollen sweater already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. A dim bedroom in Shimla on a winter morning with pale window light. In the first frame one hand is already pulling a thick red woollen sweater off a synthetic blanket. The view moves in along the parting cloth as tiny blue-white sparks snap between the wool and the blanket, ending very close on the last strands of wool standing straight toward the blanket. Exact count: ONE red sweater, ONE blanket, ONE hand. Condition: Thick dry hand-knitted red wool, fuzzy fibres, plain grey synthetic blanket; the sparks are tiny pinpoints, NOT lightning. There is no face, no big lightning, no fire, no text, no electric wires, no second hand anywhere in the frame. Ambient sound only: quick dry crackling, rustling wool. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The red of the woollen sweater already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame, seen from behind at chest height, ONE young Indian man standing in his bedroom in Shimla on a winter morning is already pulling a thick red woollen sweater up over his full-sleeved grey shirt, both hands holding its lower edge. The sweater moves up in ONE direction, from his waist to his shoulder blades, and tiny blue-white sparks snap in the gap between the red wool and the grey shirt the whole time. At the last second it hangs at his shoulders, the fine wool fibres standing out towards the shirt. The view pushes in along one straight line to the sparks. Dim clear window light, a dark wooden cupboard behind. Exact count: ONE man, TWO hands, ONE red sweater, ONE grey shirt. Condition: Thick dry hand-knitted red wool with fuzzy fibres; the shirt stays on, tucked into dark trousers; the sparks are tiny pinpoints, NOT lightning. There is no face, no big lightning, no fire, no text, no electric wires, no extra hands, no second sweater anywhere in the frame. Ambient sound only: quick dry crackling, rustling wool. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      11
     ]
@@ -424,23 +494,29 @@
     "label": "Tiny spark lights test filler",
     "brief": {
      "says": "A tiny spark near the filler metal can light the vapour",
-     "scene": "An empty concrete safety test bay in Hyderabad in daylight, with a loose white car side panel bolted to a steel stand. In the first frame a rounded brass rod on a mechanical arm is already closing the last gap to the metal rim of the panel's filler opening. The view pushes straight in as a tiny blue spark jumps across and a soft orange flame puffs from the opening, ending on the flame dancing at the rim.",
-     "count": "ONE car side panel, ONE brass rod, ZERO people",
-     "condition": "A bare cut-off car body panel on a stand, clearly a test piece; it is NOT a complete car and has no seats or wheels",
-     "sound": "Ambient sound only: a sharp tiny snap, a soft whoosh, a fluttering flame",
+     "scene": "In the first frame the rounded tip of ONE brass rod, fixed level on a steel stand, is already only a thumb's width from the metal rim of an open round filler mouth in a loose white car side panel. The rod slides a little closer and stops without touching the rim. ONE tiny blue spark jumps across the last thin gap, and a soft orange flame as big as a hand rises from the filler mouth and flutters there to the last second. The view pushes in slightly in one straight line. An empty concrete safety test bay in Hyderabad, clear daylight, plain grey wall behind.",
+     "count": "ONE car side panel, ONE brass rod, ONE spark, ONE small flame, ZERO people",
+     "condition": "A bare cut-off white panel bolted to a steel frame, clearly a test piece; it is NOT a complete car and has no seats or wheels; the rod is one straight solid bar with a tip like a fingertip",
      "keep_out": [
       "people",
       "hands",
       "whole car",
       "big explosion",
+      "second flame",
       "text or logos",
       "fuel hose",
       "cracks or stains in the concrete"
      ],
+     "worst": "A big explosion hides the tiny spark",
+     "closed_by": "a soft orange flame as big as a hand rises from the filler mouth",
+     "risk": "hard",
      "accent": "orange of the small flame",
-     "line_id": "84aced39eb"
+     "look": "",
+     "sound": "Ambient sound only: a sharp tiny snap, a soft whoosh, a fluttering flame",
+     "line_id": "84aced39eb",
+     "read_id": "05b5360c42"
     },
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The orange of the small flame already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. An empty concrete safety test bay in Hyderabad in daylight, with a loose white car side panel bolted to a steel stand. In the first frame a rounded brass rod on a mechanical arm is already closing the last gap to the metal rim of the panel's filler opening. The view pushes straight in as a tiny blue spark jumps across and a soft orange flame puffs from the opening, ending on the flame dancing at the rim. Exact count: ONE car side panel, ONE brass rod, ZERO people. Condition: A bare cut-off car body panel on a stand, clearly a test piece; it is NOT a complete car and has no seats or wheels. There is no people, no hands, no whole car, no big explosion, no text or logos, no fuel hose, no cracks or stains in the concrete anywhere in the frame. Ambient sound only: a sharp tiny snap, a soft whoosh, a fluttering flame. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The orange of the small flame already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame the rounded tip of ONE brass rod, fixed level on a steel stand, is already only a thumb's width from the metal rim of an open round filler mouth in a loose white car side panel. The rod slides a little closer and stops without touching the rim. ONE tiny blue spark jumps across the last thin gap, and a soft orange flame as big as a hand rises from the filler mouth and flutters there to the last second. The view pushes in slightly in one straight line. An empty concrete safety test bay in Hyderabad, clear daylight, plain grey wall behind. Exact count: ONE car side panel, ONE brass rod, ONE spark, ONE small flame, ZERO people. Condition: A bare cut-off white panel bolted to a steel frame, clearly a test piece; it is NOT a complete car and has no seats or wheels; the rod is one straight solid bar with a tip like a fingertip. There is no people, no hands, no whole car, no big explosion, no second flame, no text or logos, no fuel hose, no cracks or stains in the concrete anywhere in the frame. Ambient sound only: a sharp tiny snap, a soft whoosh, a fluttering flame. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      12
     ]
@@ -449,25 +525,30 @@
     "id": "c14",
     "label": "Overflow spreads across the concrete",
     "brief": {
-     "says": "Petrol splashes out, so the nozzle shuts itself off when the tank is full, without any electricity",
-     "scene": "One tight side view of the fuel filler of a white hatchback on an unbranded forecourt in Bhopal, bright daylight, the filler neck opened as a clean cutaway so the spout is visible. In the first frame petrol is already splashing out of the filler around a nozzle that sits in it by itself. The view pushes in slightly on the spout as its stream cuts off sharply, ending on the still nozzle with the last drops falling from the filler rim.",
-     "count": "ONE white hatchback, ONE nozzle, ONE filler opening, ZERO people",
-     "condition": "Silver aluminium nozzle with a red rubber cover and one black rubber hose, resting in the filler and staying there; clear pale petrol, NOT water and NOT dark oil; the nozzle has NO wires and NO battery",
-     "sound": "Ambient sound only: petrol gushing and splashing, one loud metal clack, a few drips",
+     "says": "The nozzle shuts itself off when the tank is full, without any electricity, before petrol can spill",
+     "scene": "In the first frame ONE silver petrol nozzle with a red rubber cover sits firmly in the open filler at the left rear of a white hatchback on an unbranded forecourt in Bhopal, petrol already running through it, its black hose trembling. The long trigger lever under its handle is held up by a small catch. The lever drops down by itself ONCE, by the length of a finger, and the hose goes still at the same moment; not a drop spills. Lever and hose stay still to the last second. ONE attendant in a plain grey uniform stands beside the car, both hands behind his back, only his chest and arms in the picture. The view pushes in fast in one straight line to the lever. Bright clear daylight.",
+     "count": "ONE white hatchback, ONE nozzle, ONE lever, ONE hose, ONE attendant",
+     "condition": "Used aluminium nozzle, whole, resting in the filler and staying there; it has NO wires and NO battery; dry clean white car paint around it",
      "keep_out": [
-      "hands",
-      "people",
+      "hand on the nozzle",
+      "petrol splashing",
       "fire",
       "sparks",
       "electric wires",
       "second nozzle",
-      "text or logos",
-      "black oil"
+      "second person",
+      "text or logos"
      ],
+     "worst": "The attendant's hand works the lever, so it is not automatic",
+     "closed_by": "The lever drops down by itself ONCE",
+     "risk": "hard",
      "accent": "red of the nozzle's rubber cover",
-     "line_id": "0431419870"
+     "sound": "Ambient sound only: petrol rushing through a hose, ONE loud metal clack, silence",
+     "look": "",
+     "line_id": "0431419870",
+     "read_id": "8df9a831a0"
     },
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The red of the nozzle's rubber cover already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. One tight side view of the fuel filler of a white hatchback on an unbranded forecourt in Bhopal, bright daylight, the filler neck opened as a clean cutaway so the spout is visible. In the first frame petrol is already splashing out of the filler around a nozzle that sits in it by itself. The view pushes in slightly on the spout as its stream cuts off sharply, ending on the still nozzle with the last drops falling from the filler rim. Exact count: ONE white hatchback, ONE nozzle, ONE filler opening, ZERO people. Condition: Silver aluminium nozzle with a red rubber cover and one black rubber hose, resting in the filler and staying there; clear pale petrol, NOT water and NOT dark oil; the nozzle has NO wires and NO battery. There is no hands, no people, no fire, no sparks, no electric wires, no second nozzle, no text or logos, no black oil anywhere in the frame. Ambient sound only: petrol gushing and splashing, one loud metal clack, a few drips. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The red of the nozzle's rubber cover already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame ONE silver petrol nozzle with a red rubber cover sits firmly in the open filler at the left rear of a white hatchback on an unbranded forecourt in Bhopal, petrol already running through it, its black hose trembling. The long trigger lever under its handle is held up by a small catch. The lever drops down by itself ONCE, by the length of a finger, and the hose goes still at the same moment; not a drop spills. Lever and hose stay still to the last second. ONE attendant in a plain grey uniform stands beside the car, both hands behind his back, only his chest and arms in the picture. The view pushes in fast in one straight line to the lever. Bright clear daylight. Exact count: ONE white hatchback, ONE nozzle, ONE lever, ONE hose, ONE attendant. Condition: Used aluminium nozzle, whole, resting in the filler and staying there; it has NO wires and NO battery; dry clean white car paint around it. There is no hand on the nozzle, no petrol splashing, no fire, no sparks, no electric wires, no second nozzle, no second person, no text or logos anywhere in the frame. Ambient sound only: petrol rushing through a hose, ONE loud metal clack, silence. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      13
     ]
@@ -477,23 +558,29 @@
     "label": "Petrol covers nozzle's tiny hole",
     "brief": {
      "says": "A small hole at the nozzle tip sucks in air until rising petrol covers it",
-     "scene": "Macro cutaway inside a car's filler pipe on an Indian workshop bench, clean white light. In the first frame petrol is already pouring from a silver nozzle spout while fine mist streams into a tiny round hole near the spout's tip. The view holds tight on the tip and sinks slightly to meet the rising petrol, ending as the liquid surface swallows the tiny hole and the mist stops.",
-     "count": "ONE nozzle spout, ONE tiny side hole",
-     "condition": "Smooth silver aluminium spout with one pin-size hole on its side close to the end; the hole is NOT a screw and NOT damage",
-     "sound": "Ambient sound only: rushing petrol, a thin sucking hiss that is cut off",
+     "scene": "In the first frame, extremely close through a clean cut window in a car's filler neck, ONE silver nozzle spout points straight down from the top edge of the picture, and petrol is already running out of its open lower end. ONE tiny round hole sits on the side of the spout facing us, a finger's width above the end, and a thin thread of fine mist is being sucked into it. The petrol surface below rises evenly the whole time, from the bottom of the picture up past the end of the spout, and at the last second it has just covered the tiny hole, and the thread of mist is gone. Spout and view stay completely still. An Indian workshop bench, clean white light.",
+     "count": "ONE nozzle spout, ONE tiny side hole, ONE rising petrol surface",
+     "condition": "Smooth silver aluminium spout; the hole is pin-size, round and dark, NOT a screw and NOT damage; clear pale petrol, NOT foamy",
      "keep_out": [
       "people",
       "hands",
       "fire",
-      "many holes",
+      "second hole",
+      "petrol coming out of the side hole",
       "text",
       "bubbling foam",
       "arrows"
      ],
+     "worst": "Petrol squirts out of the little hole",
+     "closed_by": "a thin thread of fine mist is being sucked into it",
+     "risk": "hard",
      "accent": "",
-     "line_id": "f8f258b6bc"
+     "look": "",
+     "sound": "Ambient sound only: rushing petrol, a thin sucking hiss that is cut off",
+     "line_id": "f8f258b6bc",
+     "read_id": "29918c946a"
     },
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The main subject's own colour is the ONE strong accent, clean against neutral surroundings. Macro cutaway inside a car's filler pipe on an Indian workshop bench, clean white light. In the first frame petrol is already pouring from a silver nozzle spout while fine mist streams into a tiny round hole near the spout's tip. The view holds tight on the tip and sinks slightly to meet the rising petrol, ending as the liquid surface swallows the tiny hole and the mist stops. Exact count: ONE nozzle spout, ONE tiny side hole. Condition: Smooth silver aluminium spout with one pin-size hole on its side close to the end; the hole is NOT a screw and NOT damage. There is no people, no hands, no fire, no many holes, no text, no bubbling foam, no arrows anywhere in the frame. Ambient sound only: rushing petrol, a thin sucking hiss that is cut off. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The main subject's own colour is the ONE strong accent, clean against neutral surroundings. In the first frame, extremely close through a clean cut window in a car's filler neck, ONE silver nozzle spout points straight down from the top edge of the picture, and petrol is already running out of its open lower end. ONE tiny round hole sits on the side of the spout facing us, a finger's width above the end, and a thin thread of fine mist is being sucked into it. The petrol surface below rises evenly the whole time, from the bottom of the picture up past the end of the spout, and at the last second it has just covered the tiny hole, and the thread of mist is gone. Spout and view stay completely still. An Indian workshop bench, clean white light. Exact count: ONE nozzle spout, ONE tiny side hole, ONE rising petrol surface. Condition: Smooth silver aluminium spout; the hole is pin-size, round and dark, NOT a screw and NOT damage; clear pale petrol, NOT foamy. There is no people, no hands, no fire, no second hole, no petrol coming out of the side hole, no text, no bubbling foam, no arrows anywhere in the frame. Ambient sound only: rushing petrol, a thin sucking hiss that is cut off. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      14
     ]
@@ -503,10 +590,9 @@
     "label": "Valve snaps shut inside nozzle",
     "brief": {
      "says": "The stronger suction moves a membrane and the valve snaps shut",
-     "scene": "A real fuel nozzle handle with a machined window cut into its metal body, clamped on a workbench in Coimbatore in bright daylight. In the first frame petrol is already racing through the handle past an open valve. The view travels from a round rubber membrane being sucked inward, along the steel pin it releases, ending on the spring-loaded valve slammed closed with the flow stopped dead.",
-     "count": "ONE nozzle handle, ONE rubber membrane, ONE valve",
-     "condition": "Used aluminium nozzle body with a clean cut window, black rubber disc, steel pin and coil spring; it has NO wires, circuit board or battery",
-     "sound": "Ambient sound only: rushing liquid, one loud metal clack, silence with a few drips",
+     "scene": "In the first frame, seen level from the side through a clean window cut in the metal body of ONE fuel nozzle clamped on a workbench, pale petrol is already racing from left to right through a channel under ONE raised round valve plate. ONE upright steel pin joins the valve plate below to ONE round black rubber membrane above; all three are one connected piece. The membrane is sucked down into a hollow, and pin and valve plate drop with it ONCE. The plate closes the channel with a hard snap, the petrol right of it runs out, and everything stays closed and still to the last second. The view stays still. A workshop in Coimbatore, bright clear daylight.",
+     "count": "ONE nozzle body, ONE rubber membrane, ONE steel pin, ONE valve plate, ZERO people",
+     "condition": "Used aluminium body with smooth cut edges and a red rubber cover on its handle; the valve plate is a flat solid disc as wide as the channel, NOT a wheel and NOT a tap",
      "keep_out": [
       "people",
       "wires",
@@ -514,12 +600,19 @@
       "hands",
       "text or logos",
       "sparks",
-      "second nozzle"
+      "second valve",
+      "petrol leaking out"
      ],
+     "worst": "The valve opens and closes again and again and the petrol keeps flowing",
+     "closed_by": "everything stays closed and still to the last second",
+     "risk": "hard",
      "accent": "red of the nozzle's rubber cover",
-     "line_id": "6d7b0fe76e"
+     "look": "",
+     "sound": "Ambient sound only: rushing liquid, one loud metal clack, silence with a few drips",
+     "line_id": "6d7b0fe76e",
+     "read_id": "d4ed00df76"
     },
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The red of the nozzle's rubber cover already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. A real fuel nozzle handle with a machined window cut into its metal body, clamped on a workbench in Coimbatore in bright daylight. In the first frame petrol is already racing through the handle past an open valve. The view travels from a round rubber membrane being sucked inward, along the steel pin it releases, ending on the spring-loaded valve slammed closed with the flow stopped dead. Exact count: ONE nozzle handle, ONE rubber membrane, ONE valve. Condition: Used aluminium nozzle body with a clean cut window, black rubber disc, steel pin and coil spring; it has NO wires, circuit board or battery. There is no people, no wires, no circuit board, no hands, no text or logos, no sparks, no second nozzle anywhere in the frame. Ambient sound only: rushing liquid, one loud metal clack, silence with a few drips. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The red of the nozzle's rubber cover already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame, seen level from the side through a clean window cut in the metal body of ONE fuel nozzle clamped on a workbench, pale petrol is already racing from left to right through a channel under ONE raised round valve plate. ONE upright steel pin joins the valve plate below to ONE round black rubber membrane above; all three are one connected piece. The membrane is sucked down into a hollow, and pin and valve plate drop with it ONCE. The plate closes the channel with a hard snap, the petrol right of it runs out, and everything stays closed and still to the last second. The view stays still. A workshop in Coimbatore, bright clear daylight. Exact count: ONE nozzle body, ONE rubber membrane, ONE steel pin, ONE valve plate, ZERO people. Condition: Used aluminium body with smooth cut edges and a red rubber cover on its handle; the valve plate is a flat solid disc as wide as the channel, NOT a wheel and NOT a tap. There is no people, no wires, no circuit board, no hands, no text or logos, no sparks, no second valve, no petrol leaking out anywhere in the frame. Ambient sound only: rushing liquid, one loud metal clack, silence with a few drips. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      15
     ]
@@ -529,11 +622,12 @@
     "label": "Driver touches bare door metal",
     "brief": {
      "says": "After getting out, touch the metal of the car door first",
-     "scene": "Beside a parked white hatchback at an unbranded petrol pump in Chandigarh, sunny daylight. In the first frame an Indian man of about 35, short black hair, trimmed beard, plain blue cotton shirt, grey trousers, is already stepping clear of the open front door with his palm moving to its bare metal edge. The view swings from behind his shoulder to the door, ending close on his palm resting flat on the metal, far from the fuel opening at the rear.",
-     "count": "ONE man, ONE white hatchback",
-     "condition": "Clean white car door with a bare silver metal latch edge; he is calm and safe, the car is switched off",
-     "sound": "Ambient sound only: a door opening, one faint static tick, light traffic",
+     "scene": "In the first frame an Indian man of about 35, short black hair, trimmed beard, plain blue cotton shirt, grey trousers, stands beside the open right front door of a parked right-hand drive white hatchback at an unbranded petrol pump in Chandigarh, both feet on the ground, and his open palm is already moving to the bare metal edge of the door. The palm lands flat on the metal within the first two seconds and rests there completely still to the last second. The car's filler is on its other side, out of sight. The view pushes in along one straight line from behind his shoulder to the palm on the metal. Clear sunny daylight, green trees behind.",
+     "count": "ONE man, ONE palm on the door, ONE white hatchback, ONE open door",
+     "condition": "Clean white car door, wide open, with a bare silver metal edge; he is calm and safe; the car is switched off, its lamps dark",
      "keep_out": [
+      "hand on the window glass",
+      "nozzle",
       "phone",
       "fire",
       "big sparks",
@@ -541,10 +635,16 @@
       "text or logos",
       "cigarette"
      ],
+     "worst": "He holds the plastic handle or the glass, not bare metal",
+     "closed_by": "The palm lands flat on the metal",
+     "risk": "easy",
      "accent": "blue of the driver's shirt",
-     "line_id": "b7a95214a7"
+     "look": "",
+     "sound": "Ambient sound only: a door opening, one faint static tick, light traffic",
+     "line_id": "b7a95214a7",
+     "read_id": "d2d732ce49"
     },
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The blue of the driver's shirt already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. Beside a parked white hatchback at an unbranded petrol pump in Chandigarh, sunny daylight. In the first frame an Indian man of about 35, short black hair, trimmed beard, plain blue cotton shirt, grey trousers, is already stepping clear of the open front door with his palm moving to its bare metal edge. The view swings from behind his shoulder to the door, ending close on his palm resting flat on the metal, far from the fuel opening at the rear. Exact count: ONE man, ONE white hatchback. Condition: Clean white car door with a bare silver metal latch edge; he is calm and safe, the car is switched off. There is no phone, no fire, no big sparks, no second person, no text or logos, no cigarette anywhere in the frame. Ambient sound only: a door opening, one faint static tick, light traffic. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The blue of the driver's shirt already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame an Indian man of about 35, short black hair, trimmed beard, plain blue cotton shirt, grey trousers, stands beside the open right front door of a parked right-hand drive white hatchback at an unbranded petrol pump in Chandigarh, both feet on the ground, and his open palm is already moving to the bare metal edge of the door. The palm lands flat on the metal within the first two seconds and rests there completely still to the last second. The car's filler is on its other side, out of sight. The view pushes in along one straight line from behind his shoulder to the palm on the metal. Clear sunny daylight, green trees behind. Exact count: ONE man, ONE palm on the door, ONE white hatchback, ONE open door. Condition: Clean white car door, wide open, with a bare silver metal edge; he is calm and safe; the car is switched off, its lamps dark. There is no hand on the window glass, no nozzle, no phone, no fire, no big sparks, no second person, no text or logos, no cigarette anywhere in the frame. Ambient sound only: a door opening, one faint static tick, light traffic. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      16
     ]
@@ -554,24 +654,29 @@
     "label": "Car leaves above quiet tank",
     "brief": {
      "says": "You stop the spark above by touching the door metal, while the tank below looks after itself",
-     "scene": "Ground cutaway of an unbranded petrol pump in Pune in clear white late-afternoon daylight, street and trees behind. In the first frame an Indian man of about 35, short black hair, trimmed beard, plain blue cotton shirt, grey trousers, standing beside a white hatchback, is already pressing his palm on the bare metal edge of its open front door with one tiny static snap, far from the nozzle at the rear. The view drops from his palm down through the concrete and soil in one quick straight path, ending on the huge underground steel tank lying sealed and calm in the earth.",
-     "count": "ONE man, ONE white hatchback, ONE nozzle, ONE underground steel tank",
-     "condition": "Horizontal cylindrical steel tank, dull grey, sealed, more than half full of clear pale petrol seen through a clean cut window, buried in brown soil, NOT an open pit; the static snap is a tiny pinpoint at the door metal, and the man is calm and safe",
-     "sound": "Ambient sound only: one faint static tick, a low rush downward, a deep soft slosh of liquid",
+     "scene": "In the first frame, in ONE upright cutaway through the ground of an unbranded petrol pump in Pune, an Indian man of about 35, short black hair, trimmed beard, plain blue cotton shirt, grey trousers, stands on the forecourt at the open right front door of a white hatchback, seen from its right side, and his palm is already closing on the bare metal edge of the door with ONE tiny static snap. The palm stays there to the last second. Exactly below him, under concrete and brown soil, lies ONE huge underground steel tank, its petrol swaying gently behind a clean cut window. Man, car and tank are all in the picture from the first frame; the view pushes in along one straight line towards the calm tank. Clear white daylight, street trees behind.",
+     "count": "ONE man, ONE white hatchback, ONE underground steel tank",
+     "condition": "Horizontal cylindrical dull grey tank, closed all round, more than half full of clear pale petrol, NOT an open pit; the snap is a pinpoint at the door metal; the man is calm and safe",
      "keep_out": [
       "fire",
       "large sparks",
+      "spark in the tank",
       "second person",
       "phone",
       "text or logos",
       "second car",
-      "neon glow",
       "cracks or stains in the concrete"
      ],
+     "worst": "A spark or fire appears in the tank again",
+     "closed_by": "no spark in the tank",
+     "risk": "easy",
      "accent": "blue of the driver's shirt",
-     "line_id": "e51f8153cb"
+     "look": "",
+     "sound": "Ambient sound only: one faint static tick, a low rush downward, a deep soft slosh of liquid",
+     "line_id": "e51f8153cb",
+     "read_id": "e3423d5726"
     },
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The blue of the driver's shirt already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. Ground cutaway of an unbranded petrol pump in Pune in clear white late-afternoon daylight, street and trees behind. In the first frame an Indian man of about 35, short black hair, trimmed beard, plain blue cotton shirt, grey trousers, standing beside a white hatchback, is already pressing his palm on the bare metal edge of its open front door with one tiny static snap, far from the nozzle at the rear. The view drops from his palm down through the concrete and soil in one quick straight path, ending on the huge underground steel tank lying sealed and calm in the earth. Exact count: ONE man, ONE white hatchback, ONE nozzle, ONE underground steel tank. Condition: Horizontal cylindrical steel tank, dull grey, sealed, more than half full of clear pale petrol seen through a clean cut window, buried in brown soil, NOT an open pit; the static snap is a tiny pinpoint at the door metal, and the man is calm and safe. There is no fire, no large sparks, no second person, no phone, no text or logos, no second car, no neon glow, no cracks or stains in the concrete anywhere in the frame. Ambient sound only: one faint static tick, a low rush downward, a deep soft slosh of liquid. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The blue of the driver's shirt already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. In the first frame, in ONE upright cutaway through the ground of an unbranded petrol pump in Pune, an Indian man of about 35, short black hair, trimmed beard, plain blue cotton shirt, grey trousers, stands on the forecourt at the open right front door of a white hatchback, seen from its right side, and his palm is already closing on the bare metal edge of the door with ONE tiny static snap. The palm stays there to the last second. Exactly below him, under concrete and brown soil, lies ONE huge underground steel tank, its petrol swaying gently behind a clean cut window. Man, car and tank are all in the picture from the first frame; the view pushes in along one straight line towards the calm tank. Clear white daylight, street trees behind. Exact count: ONE man, ONE white hatchback, ONE underground steel tank. Condition: Horizontal cylindrical dull grey tank, closed all round, more than half full of clear pale petrol, NOT an open pit; the snap is a pinpoint at the door metal; the man is calm and safe. There is no fire, no large sparks, no spark in the tank, no second person, no phone, no text or logos, no second car, no cracks or stains in the concrete anywhere in the frame. Ambient sound only: one faint static tick, a low rush downward, a deep soft slosh of liquid. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      17
     ]
@@ -607,6 +712,11 @@
     "fact": "The underground storage tank is a horizontal steel cylinder buried in soil, not an open pit",
     "when": "underground",
     "say": "steel"
+   },
+   {
+    "fact": "The car is an Indian right-hand-drive car: the driver's door is on its right side, the fuel filler on its left rear",
+    "when": "driver's seat|front door",
+    "say": "right"
    }
   ],
   "captions": false,
