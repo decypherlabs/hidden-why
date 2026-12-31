@@ -72,8 +72,16 @@ def extra_speech(text, got):
     # "बदलकर कर दिया" is heard "बदल कर कर" (13 Dec 2026, ll-001 line 20): a doubled word the script has right after a
     # word ending the same way is the script's own
     joined = {y for x0, y in zip(a, a[1:]) if x0 != y and x0.endswith(y)}
+    # a doubled word the script itself has, heard with another spelling ("जगह-जगह" heard "जगा जगा", 31 Dec 2026, gk-68
+    # line 26): each written pair excuses one heard pair that starts alike and is mostly the same letters
+    import difflib
+    own = [x for x, y in zip(a, a[1:]) if x == y and (x, y) not in set(zip(b, b[1:]))]
     for x, y in zip(b, b[1:]):
         if x == y and len(x) > 1 and not pairs.get((x, y)) and not x.isdigit() and x not in joined:  # "10-10 मीटर" is said twice (gk-50)
+            alike = next((o for o in own if o[0] == x[0] and difflib.SequenceMatcher(None, o, x).ratio() >= 0.6), None)
+            if alike:
+                own.remove(alike)
+                continue
             return f"stutter: {x} {x}"
     letters = lambda t: len(re.sub(r"[\s.,।॥!?…'\"\-–—:;()\[\]0-9]+", "", t))
     if letters(got) > 1.2 * letters(text) + 8:
