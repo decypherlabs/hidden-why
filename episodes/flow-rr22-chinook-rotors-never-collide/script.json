@@ -177,32 +177,33 @@
    {
     "id": "c3",
     "label": "Test model rotors collide and shatter",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The main subject's own colour is the ONE strong accent, clean against neutral surroundings. Inside an empty concrete test bay in India with sunlight from high windows, one unmanned metre-long scale model of a tandem-rotor helicopter is bolted to a steel stand, seen from the side, the whole model in view the whole time. In the first frame its two overlapping three-bladed rotors are already spinning, the rear one visibly faster. Within two seconds one rear blade hits one front blade in the overlap with a sharp crack, blades snap, and light splinters fly off across the floor. The camera makes one push-in, ending on the two rotor hubs slowing down with only short broken stumps, the body still bolted in place. No people present. Exact count: EXACTLY ONE model helicopter with TWO rotors of THREE blades; no people. Condition: A small grey-green unmanned test model with a long box body and no tail rotor, blades whole at first, bolted on a steel stand; only the blades break; the concrete bay is new and clean. There is no people, no hands, no full-size helicopter, no tail rotor, no second model, no fire, no cracked or stained concrete anywhere in the frame. Ambient sound only: rising motor whine, sharp crack, splinters skittering on concrete. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The grey-green of the model already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. Inside an empty clean concrete test bay in India with daylight from high windows, seen level from the side: ONE unmanned grey-green scale model of a tandem-rotor helicopter, as long as a table, with a long box body and no tail rotor, is bolted on a steel stand. In the first frame its two rotors have just hit each other: every blade is already broken off, and black blade pieces fly outward from the model. Each of the two rotor hubs carries only THREE broken stumps, each as short as a finger. The pieces drop to the floor, slide and lie still, while the two hubs with their short stumps turn slower and slower and stop. The view stays still. No people. Exact count: EXACTLY ONE model helicopter, TWO hubs with THREE short stumps each; no people. Condition: The body and stand are whole; no long blade is left on the model from first to last, and the broken blades stay broken on the floor. There is no people, no whole blades on the hubs, no new blades growing back, no tail rotor, no cracked or stained concrete, no second model, no fire or sparks, no letters or numbers anywhere in the frame. Ambient sound only: sharp crack, splinters skittering on concrete, motor winding down. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      2
     ],
     "brief": {
-     "says": "common sense says if one rotor runs even slightly faster the blades crash and fly apart",
-     "count": "EXACTLY ONE model helicopter with TWO rotors of THREE blades; no people",
-     "condition": "a small grey-green unmanned test model with a long box body and no tail rotor, blades whole at first, bolted on a steel stand; only the blades break; the concrete bay is new and clean",
+     "scene": "Inside an empty clean concrete test bay in India with daylight from high windows, seen level from the side: ONE unmanned grey-green scale model of a tandem-rotor helicopter, as long as a table, with a long box body and no tail rotor, is bolted on a steel stand. In the first frame its two rotors have just hit each other: every blade is already broken off, and black blade pieces fly outward from the model. Each of the two rotor hubs carries only THREE broken stumps, each as short as a finger. The pieces drop to the floor, slide and lie still, while the two hubs with their short stumps turn slower and slower and stop. The view stays still. No people.",
+     "says": "if one rotor runs even slightly faster, the blades crash and fly apart",
+     "count": "EXACTLY ONE model helicopter, TWO hubs with THREE short stumps each; no people",
+     "condition": "The body and stand are whole; no long blade is left on the model from first to last, and the broken blades stay broken on the floor",
      "keep_out": [
       "people",
-      "hands",
-      "full-size helicopter",
+      "whole blades on the hubs",
+      "new blades growing back",
       "tail rotor",
+      "cracked or stained concrete",
       "second model",
-      "fire",
-      "cracked or stained concrete"
+      "fire or sparks",
+      "letters or numbers"
      ],
+     "sound": "Ambient sound only: sharp crack, splinters skittering on concrete, motor winding down.",
+     "accent": "grey-green of the model",
+     "worst": "The blades are whole again after breaking.",
+     "closed_by": "no long blade is left on the model from first to last",
+     "risk": "hard",
      "look": "Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion.",
-     "scene": "Inside an empty concrete test bay in India with sunlight from high windows, one unmanned metre-long scale model of a tandem-rotor helicopter is bolted to a steel stand, seen from the side, the whole model in view the whole time. In the first frame its two overlapping three-bladed rotors are already spinning, the rear one visibly faster. Within two seconds one rear blade hits one front blade in the overlap with a sharp crack, blades snap, and light splinters fly off across the floor. The camera makes one push-in, ending on the two rotor hubs slowing down with only short broken stumps, the body still bolted in place. No people present.",
-     "sound": "Ambient sound only: rising motor whine, sharp crack, splinters skittering on concrete.",
-     "accent": "",
-     "worst": "both rotors vanish in an explosion, model flies off",
-     "closed_by": "one rear blade hits one front blade in the overlap",
-     "risk": "easy",
      "line_id": "6874889d81",
-     "read_id": "c7d2b3afc4"
+     "read_id": "73ef5addcf"
     }
    },
    {
@@ -426,32 +427,31 @@
    {
     "id": "c11",
     "label": "Wooden rotors mesh without touching",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The red already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. Bright tabletop in an Indian home workshop by a sunny window, seen from directly above the whole time: one simple wooden frame holds two flat three-bladed rotors side by side, one painted red and one painted yellow, their circles overlapping in the middle. In the first frame one adult Indian hand at the frame edge is already turning a small wooden crank, and both rotors turn steadily in opposite directions, each red blade passing into the empty gap between two yellow blades and out again before the next yellow blade comes. The camera makes one push-in toward the overlap, both rotors staying whole in view, ending with the blades still taking turns without contact. Exact count: EXACTLY TWO wooden rotors of THREE blades each, ONE crank, ONE hand. Condition: New clean wooden teaching model, one rotor painted plain red and one plain yellow, flat blades at nearly the same height, geared underneath so they turn opposite ways and never touch. There is no second hand, no face, no third rotor, no blades colliding, no broken blades, no real helicopter, no writing anywhere in the frame. Ambient sound only: wooden gear clicks, soft crank creak, birds outside. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The red of the front blades already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. Seen from straight above, ONE grey-green scale model of a tandem-rotor helicopter, a long box body, lies along the middle of a plain white table in India, its nose at the top of the picture. One rotor with THREE red blades sits on its front end, one rotor with THREE yellow blades on its rear end. In the first frame ONE red blade already points straight back along the body, while ONE yellow blade also points straight back, so the other TWO yellow blades make a wide V opening forward, and the red tip lies in the empty space inside that V. Both rotors turn slowly at the same even speed in opposite directions, so that a red blade and a yellow blade lie over the middle of the body by turns, never both together. The view stays still. No people. Exact count: ONE model helicopter, TWO rotors with THREE blades each, red in front and yellow at the rear. Condition: A clean new model, all six blades straight, thin, equally long and whole; each blade reaches past the middle of the body but never as far as the other rotor's hub. There is no people, no red blade lying over a yellow blade, no third rotor, no tail rotor, no bent or broken blades, no letters or numbers anywhere in the frame. Ambient sound only: soft motor hum, light regular swish of blades. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      10
     ],
     "brief": {
-     "says": "blades are set so one rotor's blade meets the other rotor's gap",
-     "count": "EXACTLY TWO wooden rotors of THREE blades each, ONE crank, ONE hand",
-     "condition": "new clean wooden teaching model, one rotor painted plain red and one plain yellow, flat blades at nearly the same height, geared underneath so they turn opposite ways and never touch",
+     "scene": "Seen from straight above, ONE grey-green scale model of a tandem-rotor helicopter, a long box body, lies along the middle of a plain white table in India, its nose at the top of the picture. One rotor with THREE red blades sits on its front end, one rotor with THREE yellow blades on its rear end. In the first frame ONE red blade already points straight back along the body, while ONE yellow blade also points straight back, so the other TWO yellow blades make a wide V opening forward, and the red tip lies in the empty space inside that V. Both rotors turn slowly at the same even speed in opposite directions, so that a red blade and a yellow blade lie over the middle of the body by turns, never both together. The view stays still. No people.",
+     "says": "blades are set so that when one rotor's blade comes to the middle, the other rotor's empty gap is there",
+     "count": "ONE model helicopter, TWO rotors with THREE blades each, red in front and yellow at the rear",
+     "condition": "A clean new model, all six blades straight, thin, equally long and whole; each blade reaches past the middle of the body but never as far as the other rotor's hub",
      "keep_out": [
-      "second hand",
-      "face",
+      "people",
+      "red blade lying over a yellow blade",
       "third rotor",
-      "blades colliding",
-      "broken blades",
-      "real helicopter",
-      "writing"
+      "tail rotor",
+      "bent or broken blades",
+      "letters or numbers"
      ],
-     "look": "Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion.",
-     "scene": "Bright tabletop in an Indian home workshop by a sunny window, seen from directly above the whole time: one simple wooden frame holds two flat three-bladed rotors side by side, one painted red and one painted yellow, their circles overlapping in the middle. In the first frame one adult Indian hand at the frame edge is already turning a small wooden crank, and both rotors turn steadily in opposite directions, each red blade passing into the empty gap between two yellow blades and out again before the next yellow blade comes. The camera makes one push-in toward the overlap, both rotors staying whole in view, ending with the blades still taking turns without contact.",
-     "sound": "Ambient sound only: wooden gear clicks, soft crank creak, birds outside.",
-     "worst": "blades collide or a third rotor appears",
-     "closed_by": "seen from directly above the whole time",
+     "sound": "Ambient sound only: soft motor hum, light regular swish of blades.",
+     "accent": "red of the front blades",
+     "worst": "A red blade and a yellow blade lie on top of each other along the middle.",
+     "closed_by": "the red tip lies in the empty space inside that V",
      "risk": "hard",
-     "accent": "",
+     "look": "Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion.",
      "line_id": "bb79158900",
-     "read_id": "39ebabec09"
+     "read_id": "8691c7dc83"
     }
    },
    {
@@ -551,33 +551,32 @@
    {
     "id": "c15",
     "label": "One engine keeps both shafts turning",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The orange already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. Open display of helicopter machinery on one steel stand in a white-walled Indian hangar, seen from above at a slant, everything in view from the first frame to the last. ONE closed cast-metal gearbox sits in the middle with ONE turbine engine at each side, each joined to it by ONE straight shaft. In the first frame the near engine already glows orange inside its casing and its shaft spins fast; the far engine is dark and its shaft stands completely still. ONE output shaft leads forward from the box and ONE leads backward, both already spinning at the same speed. The camera makes one push-in, ending on the gearbox with both output shafts still turning. No people present. Exact count: EXACTLY TWO engines, ONE gearbox, TWO engine shafts and TWO output shafts; no people. Condition: Clean intact machinery; each engine is one smooth grey metal cylinder; every shaft is a smooth steel bar with one thin red stripe winding round it, so its spin is seen; the orange glow is soft and stays inside the near engine. There is no people, no hands, no fire, no smoke, no third engine, no tail rotor, no broken parts, no orange glow in both engines anywhere in the frame. Ambient sound only: single turbine roar, gear hum, steady shaft whirr. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The orange of the glowing engine already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. Seen from straight above, helicopter machinery laid out like a plus sign on the smooth pale grey floor of an Indian hangar. ONE round cast-metal gearbox sits in the centre. ONE grey engine reaches in from the bottom edge of the picture and glows orange inside; ONE dark engine reaches in from the top edge. ONE short steel shaft joins each engine to the gearbox. TWO long steel shafts run from the gearbox out to the two side edges of the picture, one each way. In the first frame the glowing engine's shaft and both long shafts already spin at the same speed, while the dark engine's shaft stands still to the last second. Nothing else sticks out of either engine. The view pushes in very slowly on the gearbox. No people. Exact count: EXACTLY TWO engines, ONE gearbox, FOUR shafts, each with one end in the gearbox. Condition: Clean and whole; the engines are smooth grey metal cylinders, their far ends outside the picture; every shaft is a smooth steel bar with one thin red stripe winding round it, so its spin is seen; the glow is soft and only in the bottom engine. There is no people, no loose shaft with a free end, no fifth shaft, no third engine, no tail rotor, no fire or smoke, no glow in both engines anywhere in the frame. Ambient sound only: one turbine roar, gear hum, steady shaft whirr. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      14
     ],
     "brief": {
-     "says": "the one remaining engine drives both rotors through that box, so timing stays",
-     "count": "EXACTLY TWO engines, ONE gearbox, TWO engine shafts and TWO output shafts; no people",
-     "condition": "clean intact machinery; each engine is one smooth grey metal cylinder; every shaft is a smooth steel bar with one thin red stripe winding round it, so its spin is seen; the orange glow is soft and stays inside the near engine",
+     "scene": "Seen from straight above, helicopter machinery laid out like a plus sign on the smooth pale grey floor of an Indian hangar. ONE round cast-metal gearbox sits in the centre. ONE grey engine reaches in from the bottom edge of the picture and glows orange inside; ONE dark engine reaches in from the top edge. ONE short steel shaft joins each engine to the gearbox. TWO long steel shafts run from the gearbox out to the two side edges of the picture, one each way. In the first frame the glowing engine's shaft and both long shafts already spin at the same speed, while the dark engine's shaft stands still to the last second. Nothing else sticks out of either engine. The view pushes in very slowly on the gearbox. No people.",
+     "says": "the one remaining engine drives both rotors through that box, so their timing stays",
+     "count": "EXACTLY TWO engines, ONE gearbox, FOUR shafts, each with one end in the gearbox",
+     "condition": "Clean and whole; the engines are smooth grey metal cylinders, their far ends outside the picture; every shaft is a smooth steel bar with one thin red stripe winding round it, so its spin is seen; the glow is soft and only in the bottom engine",
      "keep_out": [
       "people",
-      "hands",
-      "fire",
-      "smoke",
+      "loose shaft with a free end",
+      "fifth shaft",
       "third engine",
       "tail rotor",
-      "broken parts",
-      "orange glow in both engines"
+      "fire or smoke",
+      "glow in both engines"
      ],
-     "look": "Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion.",
-     "scene": "Open display of helicopter machinery on one steel stand in a white-walled Indian hangar, seen from above at a slant, everything in view from the first frame to the last. ONE closed cast-metal gearbox sits in the middle with ONE turbine engine at each side, each joined to it by ONE straight shaft. In the first frame the near engine already glows orange inside its casing and its shaft spins fast; the far engine is dark and its shaft stands completely still. ONE output shaft leads forward from the box and ONE leads backward, both already spinning at the same speed. The camera makes one push-in, ending on the gearbox with both output shafts still turning. No people present.",
-     "sound": "Ambient sound only: single turbine roar, gear hum, steady shaft whirr.",
-     "worst": "both engines glow, or shafts lead nowhere",
-     "closed_by": "the far engine is dark and its shaft stands completely still",
+     "sound": "Ambient sound only: one turbine roar, gear hum, steady shaft whirr.",
+     "accent": "orange of the glowing engine",
+     "worst": "A loose extra shaft with a free end sticks out of the near engine.",
+     "closed_by": "Nothing else sticks out of either engine",
      "risk": "hard",
-     "accent": "",
+     "look": "Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion.",
      "line_id": "84959b7154",
-     "read_id": "06cadf0fb8"
+     "read_id": "3b332a0011"
     }
    },
    {
