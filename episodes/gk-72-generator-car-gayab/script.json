@@ -798,13 +798,13 @@
      },
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static high view from beside the line, looking along it. ONE burnt black coach with empty grille openings standing alone in the lower left of the frame, and far ahead on the same track, clearly seen beyond it, ONE long red train. Burnt coach cold and whole in shape, not burning. Both on the same ONE straight track of two steel rails on concrete sleepers in grey stones, with only bare ground right beside its stones on both sides, a long empty gap between them, green fields around. The far red train moves straight away from us at constant speed the whole time and grows smaller; the burnt coach stays still. Clear afternoon light, low sun from the left. There is no people, no flames, no smoke, no second track, no second train, no writing, no animals anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static high view from beside the line, looking along it. ONE burnt black Indian coach with empty grille openings standing alone in the lower left of the frame, and far ahead on the same track, clearly seen beyond it, ONE long red train. Burnt coach cold and whole in shape, not burning. Both on the same ONE straight track of EXACTLY TWO steel rails, one left and one right, with only bare grey stones outside them, on concrete sleepers, tall green grass right up to the stones on both sides, a long empty gap between them. The far red train moves straight away from us at constant speed the whole time and grows smaller; the burnt coach stays still. Clear afternoon light, low sun from the left. There is no people, no flames, no smoke, no second track, no second train, no writing, no animals, no third rail, no loose rail piece anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
       "brief": {
        "says": "the burnt coach was cut away and about two hours later the train went on",
        "view": "Static high view from beside the line, looking along it",
-       "subject": "ONE burnt black coach with empty grille openings standing alone in the lower left of the frame, and far ahead on the same track, clearly seen beyond it, ONE long red train",
+       "subject": "ONE burnt black Indian coach with empty grille openings standing alone in the lower left of the frame, and far ahead on the same track, clearly seen beyond it, ONE long red train",
        "condition": "burnt coach cold and whole in shape, not burning",
-       "place": "both on the same ONE straight track of two steel rails on concrete sleepers in grey stones, with only bare ground right beside its stones on both sides, a long empty gap between them, green fields around",
+       "place": "both on the same ONE straight track of EXACTLY TWO steel rails, one left and one right, with only bare grey stones outside them, on concrete sleepers, tall green grass right up to the stones on both sides, a long empty gap between them",
        "motion": "the far red train moves straight away from us at constant speed the whole time and grows smaller; the burnt coach stays still",
        "light": "clear afternoon light, low sun from the left",
        "keep_out": [
@@ -814,9 +814,15 @@
         "second track",
         "second train",
         "writing",
-        "animals"
+        "animals",
+        "third rail",
+        "loose rail piece"
        ],
-       "line_id": "a5dca73cbe"
+       "worst": "burnt coach still joined to the red train, or both move",
+       "closed_by": "a long empty gap between them",
+       "risk": "hard",
+       "line_id": "a5dca73cbe",
+       "read_id": "4530282b8a"
       }
      }
     ]
@@ -983,25 +989,30 @@
     "scenes": [
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static high level view, exactly from the side. ONE short red train of EXACTLY FIVE coaches, the first and the last with dark metal grilles in place of windows, the THREE between them with sealed dark passenger windows. Clean, whole, parked, every door closed. On ONE straight level track of two steel rails on concrete sleepers in clean grey stones, plain green field behind. A soft amber light slowly grows on the first and the last coach only, until the last second; the train stays still. Clear bright morning. There is no people, no sixth coach, no locomotive, no smoke, no second train, no writing, no animals anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level view, exactly from the side. ONE short red Indian train of EXACTLY THREE coaches, the first and the last with dark metal grilles in place of windows, the ONE between them with sealed dark passenger windows. Clean, whole, parked, every door closed. On ONE straight level track of two steel rails on concrete sleepers in clean grey stones, tall green grass filling the bottom of the frame right up to the stones of this track, plain green field behind. A soft amber light slowly grows on the first and the last coach only, until the last second; the train stays still. Clear bright morning. There is no people, no locomotive, no smoke, no second train, no writing, no animals, no fourth coach, no second track anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
       "brief": {
        "says": "there was one at each end of a Rajdhani or Shatabdi",
-       "view": "Static high level view, exactly from the side",
-       "subject": "ONE short red train of EXACTLY FIVE coaches, the first and the last with dark metal grilles in place of windows, the THREE between them with sealed dark passenger windows",
+       "view": "Static level view, exactly from the side",
+       "subject": "ONE short red Indian train of EXACTLY THREE coaches, the first and the last with dark metal grilles in place of windows, the ONE between them with sealed dark passenger windows",
        "condition": "clean, whole, parked, every door closed",
-       "place": "on ONE straight level track of two steel rails on concrete sleepers in clean grey stones, plain green field behind",
+       "place": "on ONE straight level track of two steel rails on concrete sleepers in clean grey stones, tall green grass filling the bottom of the frame right up to the stones of this track, plain green field behind",
        "motion": "a soft amber light slowly grows on the first and the last coach only, until the last second; the train stays still",
        "light": "clear bright morning",
        "keep_out": [
         "people",
-        "sixth coach",
         "locomotive",
         "smoke",
         "second train",
         "writing",
-        "animals"
+        "animals",
+        "fourth coach",
+        "second track"
        ],
-       "line_id": "16f6b6492f"
+       "worst": "wrong number of coaches, grilles on the wrong ones",
+       "closed_by": "ONE short red Indian train of EXACTLY THREE coaches",
+       "risk": "easy",
+       "line_id": "16f6b6492f",
+       "read_id": "e662d821d0"
       }
      },
      {
@@ -1087,12 +1098,12 @@
      },
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static close level view, exactly from the side. EXACTLY TWO thick black cables hanging in smooth loops between the ends of TWO red coaches, below ONE closed grey rubber passage that joins the coaches from roof to floor. Clean, whole, tightly fixed. Above ONE track of two steel rails on concrete sleepers in clean grey stones. Both cables sway very lightly together the whole time; the coaches stay still. Clear bright daylight from the left. There is no people, no hands, no third cable, no sparks, no open sky between the coaches, no smoke, no second train, no writing, no animals anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static close level view, exactly from the side. EXACTLY TWO thick black cables hanging in smooth loops between the ends of TWO red Indian coaches, below ONE closed grey rubber passage that joins the coaches from roof to floor. Clean, whole, each cable unbroken and fixed into both coaches. Above ONE track of two steel rails on concrete sleepers in clean grey stones. Both cables sway very lightly together the whole time; the coaches stay still. Clear bright daylight from the left. There is no people, no hands, no third cable, no sparks, no open sky between the coaches, no smoke, no second train, no writing, no animals, no loose cable end anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
       "brief": {
        "says": "thick black cables hanging between coaches carried this power to the last seat",
        "view": "Static close level view, exactly from the side",
-       "subject": "EXACTLY TWO thick black cables hanging in smooth loops between the ends of TWO red coaches, below ONE closed grey rubber passage that joins the coaches from roof to floor",
-       "condition": "clean, whole, tightly fixed",
+       "subject": "EXACTLY TWO thick black cables hanging in smooth loops between the ends of TWO red Indian coaches, below ONE closed grey rubber passage that joins the coaches from roof to floor",
+       "condition": "clean, whole, each cable unbroken and fixed into both coaches",
        "place": "above ONE track of two steel rails on concrete sleepers in clean grey stones",
        "motion": "both cables sway very lightly together the whole time; the coaches stay still",
        "light": "clear bright daylight from the left",
@@ -1105,9 +1116,14 @@
         "smoke",
         "second train",
         "writing",
-        "animals"
+        "animals",
+        "loose cable end"
        ],
-       "line_id": "6d4591af0d"
+       "worst": "a cable ends loose in the air, or a third one",
+       "closed_by": "each cable unbroken and fixed into both coaches",
+       "risk": "hard",
+       "line_id": "6d4591af0d",
+       "read_id": "c5bf8e8749"
       }
      },
      {
@@ -2220,13 +2236,13 @@
      },
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static wide level view, exactly from the side. ONE line of EXACTLY THREE parked red passenger coaches, and behind the last one ONE empty stretch of track as long as one coach. Clean, whole, every door closed. On ONE straight level track of two steel rails on concrete sleepers in clean grey stones, green field behind. A soft white light slowly grows on the empty stretch of track until the last second; the coaches stay still. Clear bright morning. There is no people, no fourth coach, no locomotive, no smoke, no generator grilles, no second train, no writing, no animals anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static wide level view, exactly from the side. ONE line of EXACTLY THREE parked red Indian passenger coaches, and to the right of the last one ONE empty stretch of track as long as one coach. Clean, whole, every door closed. On ONE straight level track of two steel rails on concrete sleepers in clean grey stones, tall green grass filling the bottom of the frame right up to the stones of this track, green field behind. A soft white light slowly grows on the empty stretch of track until the last second; the coaches stay still. Clear bright morning. There is no people, no fourth coach, no locomotive, no smoke, no generator grilles, no second train, no writing, no animals, no second track anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
       "brief": {
        "says": "the train stayed as long; what took the removed coach's place?",
        "view": "Static wide level view, exactly from the side",
-       "subject": "ONE line of EXACTLY THREE parked red passenger coaches, and behind the last one ONE empty stretch of track as long as one coach",
+       "subject": "ONE line of EXACTLY THREE parked red Indian passenger coaches, and to the right of the last one ONE empty stretch of track as long as one coach",
        "condition": "clean, whole, every door closed",
-       "place": "on ONE straight level track of two steel rails on concrete sleepers in clean grey stones, green field behind",
+       "place": "on ONE straight level track of two steel rails on concrete sleepers in clean grey stones, tall green grass filling the bottom of the frame right up to the stones of this track, green field behind",
        "motion": "a soft white light slowly grows on the empty stretch of track until the last second; the coaches stay still",
        "light": "clear bright morning",
        "keep_out": [
@@ -2237,9 +2253,14 @@
         "generator grilles",
         "second train",
         "writing",
-        "animals"
+        "animals",
+        "second track"
        ],
-       "line_id": "8d869b2507"
+       "worst": "a fourth coach stands on the empty stretch",
+       "closed_by": "ONE empty stretch of track as long as one coach",
+       "risk": "easy",
+       "line_id": "8d869b2507",
+       "read_id": "f984dac3af"
       }
      }
     ]
@@ -2512,13 +2533,13 @@
     "scenes": [
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static wide level view from the field. ONE plain dark red passenger coach with sealed dark windows and orange light behind them, and joined to its right ONE plain dark red generator coach with dark metal grilles in place of windows, the last coach of ONE long parked red train. Both coaches whole in shape, standing still, only the passenger coach burning; the front of the train runs out past the left edge of the frame. On ONE straight level track of two steel rails on concrete sleepers in clean grey stones, dry open fields behind. Dark smoke rises steadily from the roof of the burning passenger coach only, the whole time; the train stays still. Clear early morning, pale blue sky. There is no people, no explosion, no other burning coaches, no flying parts, no locomotive, no injured persons, no second train, no writing, no animals anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static wide level view from the field, exactly from the side. ONE plain dark red Indian passenger coach with sealed dark windows and orange light behind them, and joined to its right ONE plain dark red generator coach with dark metal grilles in place of windows, the last coach of ONE long parked red train. Both coaches whole in shape, standing still, only the passenger coach burning; the front of the train runs out past the left edge of the frame. On ONE straight level track of two steel rails on concrete sleepers in clean grey stones, tall dry yellow grass filling the bottom of the frame right up to the stones of this track, dry open fields behind. Dark smoke rises steadily from the roof of the burning passenger coach only, the whole time; the train stays still. Clear early morning, pale blue sky. There is no people, no explosion, no other burning coaches, no flying parts, no locomotive, no injured persons, no second train, no writing, no animals, no second track, no burning grass anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
       "brief": {
        "says": "on 17 May 2026 another Rajdhani burned, this time coach B-1",
-       "view": "Static wide level view from the field",
-       "subject": "ONE plain dark red passenger coach with sealed dark windows and orange light behind them, and joined to its right ONE plain dark red generator coach with dark metal grilles in place of windows, the last coach of ONE long parked red train",
+       "view": "Static wide level view from the field, exactly from the side",
+       "subject": "ONE plain dark red Indian passenger coach with sealed dark windows and orange light behind them, and joined to its right ONE plain dark red generator coach with dark metal grilles in place of windows, the last coach of ONE long parked red train",
        "condition": "both coaches whole in shape, standing still, only the passenger coach burning; the front of the train runs out past the left edge of the frame",
-       "place": "on ONE straight level track of two steel rails on concrete sleepers in clean grey stones, dry open fields behind",
+       "place": "on ONE straight level track of two steel rails on concrete sleepers in clean grey stones, tall dry yellow grass filling the bottom of the frame right up to the stones of this track, dry open fields behind",
        "motion": "dark smoke rises steadily from the roof of the burning passenger coach only, the whole time; the train stays still",
        "light": "clear early morning, pale blue sky",
        "keep_out": [
@@ -2530,9 +2551,15 @@
         "injured persons",
         "second train",
         "writing",
-        "animals"
+        "animals",
+        "second track",
+        "burning grass"
        ],
-       "line_id": "9ddff8eb55"
+       "worst": "fire on both coaches or along the whole train",
+       "closed_by": "only the passenger coach burning",
+       "risk": "hard",
+       "line_id": "9ddff8eb55",
+       "read_id": "03c083afbb"
       }
      },
      {
@@ -2599,14 +2626,14 @@
     "scenes": [
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level three-quarter view from beside the line, close to the last coach, its long side with the grilles clearly seen. ONE plain dark red Indian generator coach, rows of dark metal ventilation grilles along its side in place of windows, sides smooth and bare, the last coach of ONE long red train, running away from us. Clean, whole, every door closed. On ONE long straight track of two steel rails on concrete sleepers in clean grey stones, green fields on both sides. The train moves away from us along the straight track at constant speed the whole time, the generator coach always last; the fields stay still. Clear bright morning, blue sky. There is no people, no second track, no smoke, no locomotive at the back, no second train, no writing, no animals anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level view, exactly from the side, across a green field. ONE plain dark red Indian generator coach, rows of dark metal ventilation grilles along its side in place of windows, sides smooth and bare, whole at the right side of the first frame, the last coach of ONE long red Indian train whose other coaches run out past the left edge. Clean, whole, every door closed. On ONE straight level track of two steel rails on concrete sleepers in clean grey stones, tall green grass filling the bottom of the frame right up to the stones of this track, flat green fields behind. The joined coaches roll slowly left together at one steady speed the whole time, the generator coach always last and still in the frame at the last second; the fields stay still. Clear bright morning, blue sky. There is no people, no second track, no smoke, no locomotive at the back, no second train, no writing, no animals, no third rail, no loose rail piece anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
       "brief": {
        "says": "so it was not gone: in 2026 it still ran with a Rajdhani",
-       "view": "Static level three-quarter view from beside the line, close to the last coach, its long side with the grilles clearly seen",
-       "subject": "ONE plain dark red Indian generator coach, rows of dark metal ventilation grilles along its side in place of windows, sides smooth and bare, the last coach of ONE long red train, running away from us",
+       "view": "Static level view, exactly from the side, across a green field",
+       "subject": "ONE plain dark red Indian generator coach, rows of dark metal ventilation grilles along its side in place of windows, sides smooth and bare, whole at the right side of the first frame, the last coach of ONE long red Indian train whose other coaches run out past the left edge",
        "condition": "clean, whole, every door closed",
-       "place": "on ONE long straight track of two steel rails on concrete sleepers in clean grey stones, green fields on both sides",
-       "motion": "the train moves away from us along the straight track at constant speed the whole time, the generator coach always last; the fields stay still",
+       "place": "on ONE straight level track of two steel rails on concrete sleepers in clean grey stones, tall green grass filling the bottom of the frame right up to the stones of this track, flat green fields behind",
+       "motion": "the joined coaches roll slowly left together at one steady speed the whole time, the generator coach always last and still in the frame at the last second; the fields stay still",
        "light": "clear bright morning, blue sky",
        "keep_out": [
         "people",
@@ -2615,9 +2642,15 @@
         "locomotive at the back",
         "second train",
         "writing",
-        "animals"
+        "animals",
+        "third rail",
+        "loose rail piece"
        ],
-       "line_id": "4d02905324"
+       "worst": "the train stands beside its track, grilles out of sight",
+       "closed_by": "Static level view, exactly from the side, across a green field",
+       "risk": "easy",
+       "line_id": "4d02905324",
+       "read_id": "718484a106"
       }
      },
      {
@@ -2827,11 +2860,11 @@
      },
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static high view from a green hillside, exactly from the side of the line. EXACTLY ONE plain orange electric locomotive with a sloping flat-faced cab, sides smooth and bare, firmly joined to ONE orange and grey coach with dark metal grilles in place of windows, and behind it ONE long line of plain orange and grey passenger coaches. Brand new, clean, every door closed. On ONE straight level track of two steel rails on concrete sleepers in clean grey stones, tall green wheat filling the bottom of the frame right up to the stones of this track, green winter fields behind; ONE single overhead wire, the only wire in the whole frame, on plain steel masts; the rear roof arm is raised to it, the front roof arm lies folded flat. The train rolls very slowly right to left, the engine and the grille coach in view the whole time, always on the rails, more joined coaches still coming in behind it at the last second. Clear bright winter morning, blue sky. There is no train tail, no second nose, no people, no second track, no smoke, no digits, no second train, no writing, no animals, no second locomotive, no letters on the engine anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level view across a wheat field, exactly from the side. EXACTLY ONE plain orange Indian electric locomotive with a sloping flat-faced cab, sides smooth and bare, firmly joined to ONE orange and grey coach with dark metal grilles in place of windows, and behind it ONE long line of plain orange and grey passenger coaches. Brand new, clean, every door closed. On ONE straight level track of two steel rails on concrete sleepers in clean grey stones, tall green wheat filling the bottom of the frame right up to the stones of this track, green winter fields behind; ONE single overhead wire, the only wire in the whole frame, on plain steel masts; the rear roof arm is raised to it, the front roof arm lies folded flat. The train rolls very slowly right to left, the engine and the grille coach in view the whole time, always on the rails, more joined coaches still coming in behind it at the last second. Clear bright winter morning, blue sky. There is no train tail, no second nose, no people, no second track, no smoke, no digits, no writing, no animals, no second locomotive, no letters on the engine, no hills, no second raised arm anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
       "brief": {
        "says": "the new Delhi-Patna Amrit Bharat had one power car among its 22 coaches",
-       "view": "Static high view from a green hillside, exactly from the side of the line",
-       "subject": "EXACTLY ONE plain orange electric locomotive with a sloping flat-faced cab, sides smooth and bare, firmly joined to ONE orange and grey coach with dark metal grilles in place of windows, and behind it ONE long line of plain orange and grey passenger coaches",
+       "view": "Static level view across a wheat field, exactly from the side",
+       "subject": "EXACTLY ONE plain orange Indian electric locomotive with a sloping flat-faced cab, sides smooth and bare, firmly joined to ONE orange and grey coach with dark metal grilles in place of windows, and behind it ONE long line of plain orange and grey passenger coaches",
        "condition": "brand new, clean, every door closed",
        "place": "on ONE straight level track of two steel rails on concrete sleepers in clean grey stones, tall green wheat filling the bottom of the frame right up to the stones of this track, green winter fields behind; ONE single overhead wire, the only wire in the whole frame, on plain steel masts; the rear roof arm is raised to it, the front roof arm lies folded flat",
        "motion": "the train rolls very slowly right to left, the engine and the grille coach in view the whole time, always on the rails, more joined coaches still coming in behind it at the last second",
@@ -2843,17 +2876,18 @@
         "second track",
         "smoke",
         "digits",
-        "second train",
         "writing",
         "animals",
         "second locomotive",
-        "letters on the engine"
+        "letters on the engine",
+        "hills",
+        "second raised arm"
        ],
-       "worst": "Grille coach leaves the frame within seconds",
-       "closed_by": "the engine and the grille coach in view the whole time",
+       "worst": "the grille coach is missing or both roof arms are raised",
+       "closed_by": "firmly joined to ONE orange and grey coach with dark metal grilles",
        "risk": "hard",
        "line_id": "5d8aa61e4c",
-       "read_id": "b73001b7e7"
+       "read_id": "6c72aac00f"
       }
      }
     ]
@@ -2870,13 +2904,13 @@
     "scenes": [
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static high level view, exactly from the side. ONE short train: EXACTLY TWO plain orange electric locomotives, ONE at each end, sides smooth and bare, each sloping face pointing outwards, and EXACTLY TWO plain orange and grey passenger coaches between them. Brand new, clean, parked, roof arms folded down flat and completely still. On ONE straight level track of two steel rails on concrete sleepers in clean grey stones, plain green field behind. A soft white light slowly grows on the two engines at the ends until the last second; the train stays still. Clear bright morning, blue sky. There is no people, no smoke, no third locomotive, no generator grilles, no digits, no second train, no writing, no animals, no third coach anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level view, exactly from the side. ONE short Indian train: EXACTLY TWO plain orange electric locomotives, ONE at each end, sides smooth and bare, each sloping face pointing outwards, and EXACTLY TWO plain orange and grey passenger coaches between them. Brand new, clean, parked, roof arms folded down flat and completely still. On ONE straight level track of two steel rails on concrete sleepers in clean grey stones, tall green grass filling the bottom of the frame right up to the stones of this track, plain green field behind. A soft white light slowly grows on the two engines at the ends until the last second; the train stays still. Clear bright morning, blue sky. There is no people, no smoke, no third locomotive, no generator grilles, no digits, no second train, no writing, no animals, no third coach, no second track anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
       "brief": {
        "says": "a September 2026 plan: strong engines at both ends of the train",
-       "view": "Static high level view, exactly from the side",
-       "subject": "ONE short train: EXACTLY TWO plain orange electric locomotives, ONE at each end, sides smooth and bare, each sloping face pointing outwards, and EXACTLY TWO plain orange and grey passenger coaches between them",
+       "view": "Static level view, exactly from the side",
+       "subject": "ONE short Indian train: EXACTLY TWO plain orange electric locomotives, ONE at each end, sides smooth and bare, each sloping face pointing outwards, and EXACTLY TWO plain orange and grey passenger coaches between them",
        "condition": "brand new, clean, parked, roof arms folded down flat and completely still",
-       "place": "on ONE straight level track of two steel rails on concrete sleepers in clean grey stones, plain green field behind",
+       "place": "on ONE straight level track of two steel rails on concrete sleepers in clean grey stones, tall green grass filling the bottom of the frame right up to the stones of this track, plain green field behind",
        "motion": "a soft white light slowly grows on the two engines at the ends until the last second; the train stays still",
        "light": "clear bright morning, blue sky",
        "keep_out": [
@@ -2888,9 +2922,14 @@
         "second train",
         "writing",
         "animals",
-        "third coach"
+        "third coach",
+        "second track"
        ],
-       "line_id": "acb47c0137"
+       "worst": "an engine at one end only, or a third coach",
+       "closed_by": "EXACTLY TWO plain orange electric locomotives, ONE at each end",
+       "risk": "hard",
+       "line_id": "acb47c0137",
+       "read_id": "c4d20871d5"
       }
      },
      {
@@ -3051,14 +3090,14 @@
      },
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level view along the line from the platform end. ONE long red train seen from behind, its last coach with sealed dark passenger windows, leaving the station. Clean, whole, every door closed. On ONE long straight track of two steel rails on concrete sleepers in clean grey stones, exactly parallel to the platform edge. The coaches move straight away from us at constant speed the whole time and grow smaller, always on the rails. Clear orange and blue evening sky, low sun. There is no people, no second track, no smoke, no locomotive at the back, no second train, no writing, no animals anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level view along the line, from the middle of the track between its two rails. The flat back end of ONE long dark red Indian train leaving the station, its last coach square-on to us in the exact middle of the frame, hiding the other coaches in front of it. Clean, whole, every door closed. On ONE long straight track of EXACTLY TWO steel rails, one left and one right, with only bare grey stones outside them, on concrete sleepers, ONE empty platform edge running parallel along its left side, green fields on its right. The coach moves straight away from us at constant speed the whole time and grows smaller, its wheels always on both rails. Clear orange and blue evening sky, low sun. There is no people, no second track, no smoke, no locomotive at the back, no second train, no writing, no animals, no third rail, no loose rail piece anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
       "brief": {
        "says": "for more stories of the railway's quietly changing parts, subscribe",
-       "view": "Static level view along the line from the platform end",
-       "subject": "ONE long red train seen from behind, its last coach with sealed dark passenger windows, leaving the station",
+       "view": "Static level view along the line, from the middle of the track between its two rails",
+       "subject": "the flat back end of ONE long dark red Indian train leaving the station, its last coach square-on to us in the exact middle of the frame, hiding the other coaches in front of it",
        "condition": "clean, whole, every door closed",
-       "place": "on ONE long straight track of two steel rails on concrete sleepers in clean grey stones, exactly parallel to the platform edge",
-       "motion": "the coaches move straight away from us at constant speed the whole time and grow smaller, always on the rails",
+       "place": "on ONE long straight track of EXACTLY TWO steel rails, one left and one right, with only bare grey stones outside them, on concrete sleepers, ONE empty platform edge running parallel along its left side, green fields on its right",
+       "motion": "the coach moves straight away from us at constant speed the whole time and grows smaller, its wheels always on both rails",
        "light": "clear orange and blue evening sky, low sun",
        "keep_out": [
         "people",
@@ -3067,9 +3106,15 @@
         "locomotive at the back",
         "second train",
         "writing",
-        "animals"
+        "animals",
+        "third rail",
+        "loose rail piece"
        ],
-       "line_id": "2cc5aeff65"
+       "worst": "the coach stands beside the track or on the platform",
+       "closed_by": "its last coach square-on to us in the exact middle of the frame",
+       "risk": "hard",
+       "line_id": "2cc5aeff65",
+       "read_id": "4aeeb6fc6b"
       }
      }
     ]
