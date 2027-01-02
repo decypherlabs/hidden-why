@@ -455,33 +455,33 @@
    {
     "id": "c12",
     "label": "Gun slides backward on wet slope",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The green of the hills already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. Exact side view of ONE unmanned olive-green Indian 155 mm towed howitzer on a smooth wet brown mud slope in Arunachal Pradesh, India, in heavy monsoon rain, green misty hills far behind. The slope falls from the left edge of the picture down to the right edge. The barrel points up the slope to the left, and the two long steel legs lie behind the gun to the right. In the first frame the gun is already sliding slowly backward down the slope to the right, its wheels not turning but dragging long grooves through the mud. It slides about the length of one wheel and comes to rest, the barrel still pointing up to the left. The view stays still, on this same side, the whole gun in the picture from first to last. No people. Exact count: EXACTLY ONE howitzer with ONE barrel; no people. Condition: A whole modern gun, muddy but undamaged; the mud is soft, brown and shiny wet; gun and slope stay the same from first to last. There is no people, no gun turning round, no barrel pointing to the right, no second gun, no cliff edge, no gun tipping over, no firing or flame, no letters or numbers anywhere in the frame. Ambient sound only: heavy rain, mud squelching, metal creak. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The green of the hills already in this scene is the ONE strong accent colour, vivid and clean against neutral surroundings. Exact side view of ONE unmanned olive-green Indian 155 mm towed howitzer on a smooth wet brown mud slope in Arunachal Pradesh, India, in heavy monsoon rain, green misty hills far behind. The slope falls from the left edge of the picture down to the right edge. The barrel points up the slope to the left, and the two long steel legs lie behind the gun to the right. We see it from well back, so the whole gun is less than half as wide as the picture. In the first frame it is in the left half, already sliding backward down the slope. It slides without stopping into the right half, its locked wheels leaving TWO long deep fresh grooves in the mud across the left half, and comes to rest there, the barrel still pointing up to the left. The view stays still. No people. Exact count: EXACTLY ONE howitzer with ONE barrel; no people. Condition: A whole modern gun, muddy but undamaged; the mud is soft, brown and shiny wet, smooth and unmarked ahead of the sliding gun. There is no people, no gun standing still, no gun turning round, no barrel pointing to the right, no second gun, no gun tipping over, no firing or flame, no letters or numbers anywhere in the frame. Ambient sound only: heavy rain, mud squelching, metal creak. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      11
     ],
     "brief": {
-     "scene": "Exact side view of ONE unmanned olive-green Indian 155 mm towed howitzer on a smooth wet brown mud slope in Arunachal Pradesh, India, in heavy monsoon rain, green misty hills far behind. The slope falls from the left edge of the picture down to the right edge. The barrel points up the slope to the left, and the two long steel legs lie behind the gun to the right. In the first frame the gun is already sliding slowly backward down the slope to the right, its wheels not turning but dragging long grooves through the mud. It slides about the length of one wheel and comes to rest, the barrel still pointing up to the left. The view stays still, on this same side, the whole gun in the picture from first to last. No people.",
+     "scene": "Exact side view of ONE unmanned olive-green Indian 155 mm towed howitzer on a smooth wet brown mud slope in Arunachal Pradesh, India, in heavy monsoon rain, green misty hills far behind. The slope falls from the left edge of the picture down to the right edge. The barrel points up the slope to the left, and the two long steel legs lie behind the gun to the right. We see it from well back, so the whole gun is less than half as wide as the picture. In the first frame it is in the left half, already sliding backward down the slope. It slides without stopping into the right half, its locked wheels leaving TWO long deep fresh grooves in the mud across the left half, and comes to rest there, the barrel still pointing up to the left. The view stays still. No people.",
      "says": "if the hill soil is wet and the ground slopes away behind, the leftover kick can push the whole gun back",
      "count": "EXACTLY ONE howitzer with ONE barrel; no people",
-     "condition": "A whole modern gun, muddy but undamaged; the mud is soft, brown and shiny wet; gun and slope stay the same from first to last",
+     "condition": "A whole modern gun, muddy but undamaged; the mud is soft, brown and shiny wet, smooth and unmarked ahead of the sliding gun",
      "keep_out": [
       "people",
+      "gun standing still",
       "gun turning round",
       "barrel pointing to the right",
       "second gun",
-      "cliff edge",
       "gun tipping over",
       "firing or flame",
       "letters or numbers"
      ],
      "sound": "Ambient sound only: heavy rain, mud squelching, metal creak.",
      "accent": "green of the hills",
-     "worst": "The gun flips round and the barrel points down the slope.",
-     "closed_by": "the barrel still pointing up to the left",
+     "worst": "The gun stays almost where it is and only shakes.",
+     "closed_by": "It slides without stopping into the right half",
      "risk": "hard",
      "look": "Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion.",
      "line_id": "8820cdb8fb",
-     "read_id": "b48015913c"
+     "read_id": "0fb9d78814"
     }
    },
    {
