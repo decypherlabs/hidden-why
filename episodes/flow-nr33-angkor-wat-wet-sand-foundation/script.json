@@ -47,7 +47,7 @@
    "card": null,
    "shots": [
     {
-     "vo": "दुनिया का सबसे बड़ा धार्मिक स्मारक, अंगकोर वाट, चट्टान पर नहीं, गीली रेत पर खड़ा है। और इस वक्त उस पर मूसलाधार बारिश टूट रही है।"
+     "vo": "अंगकोर वाट पर मूसलाधार बारिश टूट रही है, और दुनिया का सबसे बड़ा धार्मिक स्मारक चट्टान पर नहीं, गीली रेत पर खड़ा है।"
     },
     {
      "vo": "गीली रेत पर भरी बाल्टी धंसकर लुढ़क जाती है, पर इस मंदिर में ऐसा अजीब पत्थर छिपा है, जो हवा लगने पर बदल जाता है।"
@@ -116,14 +116,14 @@
    {
     "id": "c1",
     "label": "Floodwater smashes Angkor Wat's sandy base",
-    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The main subject's own colour is the ONE strong accent, clean against neutral surroundings. From the very first frame brown floodwater already smashes along the stone base of the gigantic Angkor Wat temple in Cambodia, no higher than its lowest step, spray jumping off the stone, monsoon rain hammering its grey towers under a black sky. We look from one corner, so all five towers show. In front of the base a bank of wet golden sand, as high as a man, stands in the torrent, and big slabs of it break off and drop into the brown water. The view rushes forward low in one straight move, ending close on the crumbling sand edge with the towering, intact stone wall right above it. No people. Exact count: ONE Angkor Wat temple with FIVE lotus-bud stone towers, the middle one tallest, ONE bank of wet sand in front; no people. Condition: Very old, weathered but whole grey sandstone on a high stepped stone base; only the loose sand bank in front breaks away. There is no people, no boats, no bridge, no the temple cracking or leaning, no Indian or Hindu temple with a single curved tower, no modern buildings, no a sixth tower anywhere in the frame. Ambient sound only: roaring floodwater, heavy rain, wet sand slumping into water. No dialogue, no voice, no music, no on-screen text, no logos.",
+    "prompt": "A NEW, STANDALONE 8-second video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion. Colour: accurate neutral white balance, whites truly white, greys and metal truly grey, no yellow, beige or sepia tint over the picture; crisp contrast, deep clean blacks, clear bright midtones. The main subject's own colour is the ONE strong accent, clean against neutral surroundings. From the very first frame brown floodwater already smashes along the stone base of the gigantic Angkor Wat temple in Cambodia, no higher than its lowest step, spray jumping off the stone, monsoon rain hammering its grey towers under a black sky. We look from one corner, so all five towers show. The stone base stands directly on ONE thick flat bed of wet golden sand, as high as a man, no rock anywhere; the torrent is cutting the front edge of that bed, and big slabs of it break off into the brown water. The view rushes forward low in one straight move, ending close on the crumbling sand edge with the towering, intact stone wall right above it. No people. Exact count: ONE Angkor Wat temple with FIVE lotus-bud stone towers, the middle one tallest, ONE bed of wet sand under it; no people. Condition: Very old, weathered but whole grey sandstone on a high stepped stone base; only the front edge of the sand breaks away. There is no people, no boats, no bridge, no the temple cracking or leaning, no Indian or Hindu temple with a single curved tower, no modern buildings, no a sixth tower anywhere in the frame. Ambient sound only: roaring floodwater, heavy rain, wet sand slumping into water. No dialogue, no voice, no music, no on-screen text, no logos.",
     "lines": [
      0
     ],
     "brief": {
      "says": "monsoon rain hits Angkor Wat, which stands on wet sand not rock, yet it does not sink",
-     "count": "ONE Angkor Wat temple with FIVE lotus-bud stone towers, the middle one tallest, ONE bank of wet sand in front; no people",
-     "condition": "very old, weathered but whole grey sandstone on a high stepped stone base; only the loose sand bank in front breaks away",
+     "count": "ONE Angkor Wat temple with FIVE lotus-bud stone towers, the middle one tallest, ONE bed of wet sand under it; no people",
+     "condition": "very old, weathered but whole grey sandstone on a high stepped stone base; only the front edge of the sand breaks away",
      "keep_out": [
       "people",
       "boats",
@@ -134,14 +134,14 @@
       "a sixth tower"
      ],
      "look": "Vertical 9:16, photorealistic cinematic documentary style, clear neutral white light, brisk real-time speed, never slow motion.",
-     "scene": "From the very first frame brown floodwater already smashes along the stone base of the gigantic Angkor Wat temple in Cambodia, no higher than its lowest step, spray jumping off the stone, monsoon rain hammering its grey towers under a black sky. We look from one corner, so all five towers show. In front of the base a bank of wet golden sand, as high as a man, stands in the torrent, and big slabs of it break off and drop into the brown water. The view rushes forward low in one straight move, ending close on the crumbling sand edge with the towering, intact stone wall right above it. No people.",
+     "scene": "From the very first frame brown floodwater already smashes along the stone base of the gigantic Angkor Wat temple in Cambodia, no higher than its lowest step, spray jumping off the stone, monsoon rain hammering its grey towers under a black sky. We look from one corner, so all five towers show. The stone base stands directly on ONE thick flat bed of wet golden sand, as high as a man, no rock anywhere; the torrent is cutting the front edge of that bed, and big slabs of it break off into the brown water. The view rushes forward low in one straight move, ending close on the crumbling sand edge with the towering, intact stone wall right above it. No people.",
      "sound": "Ambient sound only: roaring floodwater, heavy rain, wet sand slumping into water.",
      "accent": "",
-     "worst": "flood drowns the temple, or only three towers show",
-     "closed_by": "no higher than its lowest step",
-     "risk": "easy",
-     "line_id": "e23d660d27",
-     "read_id": "2a64f6fe5e"
+     "worst": "The temple stands on solid rock, with a separate loose sandbank in front of it.",
+     "closed_by": "The stone base stands directly on ONE thick flat bed of wet golden sand",
+     "risk": "hard",
+     "line_id": "b358b4de19",
+     "read_id": "b837c641a5"
     }
    },
    {
@@ -665,7 +665,7 @@
   ],
   "captions": false,
   "cta": false,
-  "description": "दुनिया का सबसे बड़ा धार्मिक स्मारक, अंगकोर वाट, चट्टान पर नहीं, गीली रेत पर खड़ा है। और इस वक्त उस पर मूसलाधार बारिश टूट रही है। Groundwater Recharge यानी मंदिर की खाई का छिपा हुआ काम, और लेटराइट पत्थर का राज़।\n#angkorwat #cambodia #ancientindia #engineering #hindifacts #shorts #shortsfeed #nirmaanrahasya",
+  "description": "अंगकोर वाट पर मूसलाधार बारिश टूट रही है, और दुनिया का सबसे बड़ा धार्मिक स्मारक चट्टान पर नहीं, गीली रेत पर खड़ा है। Groundwater Recharge यानी मंदिर की खाई का छिपा हुआ काम, और लेटराइट पत्थर का राज़।\n#angkorwat #cambodia #ancientindia #engineering #hindifacts #shorts #shortsfeed #nirmaanrahasya",
   "tags": [
    "angkor wat facts in hindi",
    "angkor wat mandir ka rahasya",
