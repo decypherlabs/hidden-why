@@ -1084,33 +1084,34 @@
     "scenes": [
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static three-quarter view from beside the open door. EXACTLY ONE plain unlettered white and red Indian electric locomotive, one long boxy steel body with a sloping flat-faced driver's cab at each end, sides smooth and bare, on TWO six-wheeled steel bogies. Brand new, spotless shining paint, every door closed, both roof arms folded down flat and completely still. Coming out of ONE tall wide open doorway of a factory hall, on ONE straight track of two steel rails on concrete sleepers in clean grey stones, with green lawn right beside its stones on both sides; behind the engine the hall is dark and empty. The engine, its front half already outside in the first frame, rolls slowly straight out of the doorway in ONE direction at constant speed the whole time, always on its rails, its rear end still inside the hall at the last second. Clear bright morning, blue sky, sun from the left. There is no coach behind the engine, no people, no second track, no writing over the door, no flag, no animals, no smoke, no steam, no digits, no second locomotive, no raised roof arm anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level view, exactly from the side. EXACTLY ONE plain unlettered white and red Indian electric locomotive, one long boxy steel body with a sloping flat-faced driver's cab at each end, sides smooth and bare, standing alone and whole in the middle of the frame, with open empty track to the left of it and to the right of it. Brand new, spotless shining paint, every door closed, both roof arms folded down flat and completely still. Outside ONE big pale factory hall whose tall door is closed, on ONE straight level track of two steel rails in clean grey stones; short green lawn fills the bottom of the frame right up to the stones of this track. Bright sunlight slides slowly along the shining side from one cab to the other until the last second; the engine stays completely still. Clear bright morning, blue sky, sun from the left. There is no coach, no wagon, no second locomotive, no people, no second track, no writing on the hall, no letters on the engine, no flag, no animals, no smoke, no digits, no raised roof arm anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
       "brief": {
        "says": "the factory finishes a new engine every 11 hours on average",
-       "view": "Static three-quarter view from beside the open door",
-       "subject": "EXACTLY ONE plain unlettered white and red Indian electric locomotive, one long boxy steel body with a sloping flat-faced driver's cab at each end, sides smooth and bare, on TWO six-wheeled steel bogies",
-       "condition": "Brand new, spotless shining paint, every door closed, both roof arms folded down flat and completely still",
-       "place": "Coming out of ONE tall wide open doorway of a factory hall, on ONE straight track of two steel rails on concrete sleepers in clean grey stones, with green lawn right beside its stones on both sides; behind the engine the hall is dark and empty",
-       "motion": "the engine, its front half already outside in the first frame, rolls slowly straight out of the doorway in ONE direction at constant speed the whole time, always on its rails, its rear end still inside the hall at the last second",
+       "view": "Static level view, exactly from the side",
+       "subject": "EXACTLY ONE plain unlettered white and red Indian electric locomotive, one long boxy steel body with a sloping flat-faced driver's cab at each end, sides smooth and bare, standing alone and whole in the middle of the frame, with open empty track to the left of it and to the right of it",
+       "condition": "brand new, spotless shining paint, every door closed, both roof arms folded down flat and completely still",
+       "place": "outside ONE big pale factory hall whose tall door is closed, on ONE straight level track of two steel rails in clean grey stones; short green lawn fills the bottom of the frame right up to the stones of this track",
+       "motion": "bright sunlight slides slowly along the shining side from one cab to the other until the last second; the engine stays completely still",
        "light": "clear bright morning, blue sky, sun from the left",
        "keep_out": [
-        "coach behind the engine",
+        "coach",
+        "wagon",
+        "second locomotive",
         "people",
         "second track",
-        "writing over the door",
+        "writing on the hall",
+        "letters on the engine",
         "flag",
         "animals",
         "smoke",
-        "steam",
         "digits",
-        "second locomotive",
         "raised roof arm"
        ],
-       "worst": "a coach following the new engine out of the hall",
-       "closed_by": "behind the engine the hall is dark and empty",
+       "worst": "Coach or second engine reaching in from a frame edge",
+       "closed_by": "open empty track to the left of it and to the right of it",
        "risk": "hard",
        "line_id": "ba277204f5",
-       "read_id": "892a5dd976"
+       "read_id": "0ad3ad0746"
       }
      },
      {
