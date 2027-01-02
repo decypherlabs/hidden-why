@@ -1010,21 +1010,22 @@
     "scenes": [
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static low view from under the engine, looking along it at a slant with all three motors in view. EXACTLY THREE fat round grey steel motors hanging close to us in ONE straight line under a parked Indian locomotive, one behind the other, each lying across between its own pair of steel wheels; behind the third one the underside fades into black shadow. Clean, whole, standing still. Above ONE track of two steel rails on concrete sleepers in clean grey stones, the dark steel floor of the engine overhead. A warm amber glow grows slowly inside all three motors together until the last second; the wheels stay dark and completely still. Dark under the engine, clear daylight coming in from both sides. There is no fourth motor in front, no glowing wheels, no turning wheels, no people, no second track, no fire, no sparks, no smoke, no steam, no digits, no second locomotive anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static low level view from the ground between the two rails, looking along under the engine. The dark underside of ONE parked Indian locomotive, and under it ONE fat round grey steel motor, hanging low in the middle between TWO large steel wheels on ONE thick axle, one wheel standing on each rail. Clean, whole, parked, standing still. Above ONE track of EXACTLY TWO steel rails, one left and one right, on concrete sleepers in clean grey stones; behind the axle everything fades into black shadow. A warm amber glow grows slowly on the round motor until the last second; the two wheels stay dark and everything stays completely still. Dark under the engine, clear daylight coming in from both sides. There is no motor outside the wheels, no second motor in front, no glowing wheels, no turning wheels, no people, no third rail, no fire, no sparks, no smoke, no steam, no digits, no second locomotive anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
       "brief": {
        "says": "six such motors turn under your train's engine",
-       "view": "Static low view from under the engine, looking along it at a slant with all three motors in view",
-       "subject": "EXACTLY THREE fat round grey steel motors hanging close to us in ONE straight line under a parked Indian locomotive, one behind the other, each lying across between its own pair of steel wheels; behind the third one the underside fades into black shadow",
-       "condition": "clean, whole, standing still",
-       "place": "above ONE track of two steel rails on concrete sleepers in clean grey stones, the dark steel floor of the engine overhead",
-       "motion": "a warm amber glow grows slowly inside all three motors together until the last second; the wheels stay dark and completely still",
+       "view": "Static low level view from the ground between the two rails, looking along under the engine",
+       "subject": "the dark underside of ONE parked Indian locomotive, and under it ONE fat round grey steel motor, hanging low in the middle between TWO large steel wheels on ONE thick axle, one wheel standing on each rail",
+       "condition": "clean, whole, parked, standing still",
+       "place": "above ONE track of EXACTLY TWO steel rails, one left and one right, on concrete sleepers in clean grey stones; behind the axle everything fades into black shadow",
+       "motion": "a warm amber glow grows slowly on the round motor until the last second; the two wheels stay dark and everything stays completely still",
        "light": "dark under the engine, clear daylight coming in from both sides",
        "keep_out": [
-        "fourth motor in front",
+        "motor outside the wheels",
+        "second motor in front",
         "glowing wheels",
         "turning wheels",
         "people",
-        "second track",
+        "third rail",
         "fire",
         "sparks",
         "smoke",
@@ -1032,11 +1033,11 @@
         "digits",
         "second locomotive"
        ],
-       "worst": "Nearest motor hides others; motors drawn as glowing wheels",
-       "closed_by": "looking along it at a slant with all three motors in view",
+       "worst": "the motor hangs outside the wheels instead of between them",
+       "closed_by": "hanging low in the middle between TWO large steel wheels",
        "risk": "hard",
        "line_id": "db2c2e210a",
-       "read_id": "6edb586675"
+       "read_id": "88954e28ec"
       }
      },
      {
@@ -1516,30 +1517,29 @@
     "scenes": [
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static close level view, exactly from the side. Only the lowest third of ONE large black rubber truck tyre, filling the width of the frame, pressed down hard by a heavy load: its bottom is a long flat line on the road and its side wall bulges out just above it; ONE broad flat patch of amber light glows on the road all along the flat part. Clean, whole, dry, standing still. On a smooth dry tar road, plain blurred green roadside behind. The broad amber patch slowly grows brighter until the last second; the tyre stays completely still. Clear bright daylight from the left. There is no people, no second tyre, no round bottom, no empty middle of the tyre, no turning wheel, no cars, no writing on the tyre, no plate anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static view from straight below, looking up through ONE thick clear glass floor. The underside of ONE black rubber truck tyre pressed down on the upper side of the glass: ONE flat dark patch of thick rubber tread blocks, longer than it is wide, squeezed flat against the glass in the middle of the frame, the rest of the tyre curving up and away out of focus. Clean, dry, whole, standing still, the glass clear and undamaged. On ONE smooth clear glass floor, bright plain daylight sky around the tyre above it. A soft amber light grows slowly on the flat dark patch only, until the last second; the tyre and the glass stay completely still. Clear bright daylight from above. There is no tyre seen from the side, no second tyre, no turning wheel, no people, no cracks in the glass, no water, no letters on the tyre anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
       "brief": {
        "says": "a truck tyre squashes flat and grips a plate-sized patch of road",
-       "view": "Static close level view, exactly from the side",
-       "subject": "only the lowest third of ONE large black rubber truck tyre, filling the width of the frame, pressed down hard by a heavy load: its bottom is a long flat line on the road and its side wall bulges out just above it; ONE broad flat patch of amber light glows on the road all along the flat part",
-       "condition": "clean, whole, dry, standing still",
-       "place": "on a smooth dry tar road, plain blurred green roadside behind",
-       "motion": "the broad amber patch slowly grows brighter until the last second; the tyre stays completely still",
-       "light": "clear bright daylight from the left",
+       "view": "Static view from straight below, looking up through ONE thick clear glass floor",
+       "subject": "the underside of ONE black rubber truck tyre pressed down on the upper side of the glass: ONE flat dark patch of thick rubber tread blocks, longer than it is wide, squeezed flat against the glass in the middle of the frame, the rest of the tyre curving up and away out of focus",
+       "condition": "clean, dry, whole, standing still, the glass clear and undamaged",
+       "place": "on ONE smooth clear glass floor, bright plain daylight sky around the tyre above it",
+       "motion": "a soft amber light grows slowly on the flat dark patch only, until the last second; the tyre and the glass stay completely still",
+       "light": "clear bright daylight from above",
        "keep_out": [
-        "people",
+        "tyre seen from the side",
         "second tyre",
-        "round bottom",
-        "empty middle of the tyre",
         "turning wheel",
-        "cars",
-        "writing on the tyre",
-        "plate"
+        "people",
+        "cracks in the glass",
+        "water",
+        "letters on the tyre"
        ],
-       "worst": "Whole round tyre at an angle, light patch invisible",
-       "closed_by": "its bottom is a long flat line on the road",
+       "worst": "a whole tyre seen from the side, standing on glass",
+       "closed_by": "the rest of the tyre curving up and away out of focus",
        "risk": "hard",
        "line_id": "8a20d6b29c",
-       "read_id": "33a2d835ff"
+       "read_id": "3157b90301"
       }
      },
      {
@@ -1705,33 +1705,34 @@
     "scenes": [
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static high view from a green hillside beside the line. ONE very long line of plain dark red passenger coaches, all joined, already filling the frame from edge to edge in the first frame, its front already past the left edge. Clean and whole, every door closed. On ONE straight level track of two steel rails in clean grey stones, crossing wide bright yellow mustard fields; the tall mustard fills the bottom of the frame right up to the stones of this track. The coaches race from right to left at high constant speed the whole time, always on the rails, more joined coaches still coming in behind at the last second; the fields stay still. Clear bright morning, blue sky. There is no locomotive, no train front, no train tail, no second nose, no people, no animals, no second track, no smoke, no digits, no poles and wires, no writing on the coaches anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level view, exactly from the side, across a mustard field. ONE very long line of modern plain dark red Indian passenger coaches with smooth flat steel sides and ONE long row of wide sealed dark windows, all joined, already filling the frame from edge to edge in the first frame, its front already past the left edge. Clean and whole, every door closed. On ONE straight level track of two steel rails in clean grey stones, across the wide flat plain of Punjab in India, flat to the horizon; tall yellow mustard fills the bottom of the frame right up to the stones of this track. The coaches run from right to left at high constant speed the whole time, always on the rails, more joined coaches still coming in behind at the last second; the field stays still. Clear bright morning, blue sky. There is no locomotive, no train front, no train tail, no second nose, no old-fashioned coaches, no hills, no hedges, no people, no animals, no second track, no smoke, no writing on the coaches anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
       "brief": {
        "says": "it takes 24 coaches up to 130",
-       "view": "Static high view from a green hillside beside the line",
-       "subject": "ONE very long line of plain dark red passenger coaches, all joined, already filling the frame from edge to edge in the first frame, its front already past the left edge",
+       "view": "Static level view, exactly from the side, across a mustard field",
+       "subject": "ONE very long line of modern plain dark red Indian passenger coaches with smooth flat steel sides and ONE long row of wide sealed dark windows, all joined, already filling the frame from edge to edge in the first frame, its front already past the left edge",
        "condition": "clean and whole, every door closed",
-       "place": "on ONE straight level track of two steel rails in clean grey stones, crossing wide bright yellow mustard fields; the tall mustard fills the bottom of the frame right up to the stones of this track",
-       "motion": "the coaches race from right to left at high constant speed the whole time, always on the rails, more joined coaches still coming in behind at the last second; the fields stay still",
+       "place": "on ONE straight level track of two steel rails in clean grey stones, across the wide flat plain of Punjab in India, flat to the horizon; tall yellow mustard fills the bottom of the frame right up to the stones of this track",
+       "motion": "the coaches run from right to left at high constant speed the whole time, always on the rails, more joined coaches still coming in behind at the last second; the field stays still",
        "light": "clear bright morning, blue sky",
        "keep_out": [
         "locomotive",
         "train front",
         "train tail",
         "second nose",
+        "old-fashioned coaches",
+        "hills",
+        "hedges",
         "people",
         "animals",
         "second track",
         "smoke",
-        "digits",
-        "poles and wires",
         "writing on the coaches"
        ],
-       "worst": "An engine or train nose races into view",
-       "closed_by": "already filling the frame from edge to edge in the first frame, its front already past the left edge",
+       "worst": "old British coaches, or the train ends half-way",
+       "closed_by": "modern plain dark red Indian passenger coaches with smooth flat steel sides",
        "risk": "easy",
        "line_id": "dbd38eaa89",
-       "read_id": "8d73e57fb8"
+       "read_id": "94801da955"
       }
      },
      {
@@ -1771,18 +1772,19 @@
     "scenes": [
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static close level view, exactly from the side. ONE thin bent steel pipe whose open end stands just above ONE shining rail, a hand's length along the rail from the lower rim of ONE large steel wheel. Clean, whole, dry, wheel standing still. Rail on concrete sleepers in clean grey stones, dark underside of the engine above. A thin even layer of pale sand, already lying on the flat top of the rail in the first frame, slowly grows longer from the pipe's end towards the wheel until the last second, all the sand staying on top of the rail; the wheel, pipe and rail stay still. Clear bright side light from the right. There is no sand falling off the rail, no heap of sand on the stones, no people, no hands, no turning wheel, no water, no second pipe, no smoke anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Very slow push-in, close level view, exactly from the side. ONE thin even layer of pale dry sand lying on the flat top of ONE shining steel rail, from the open end of ONE thin bent steel pipe above it to the lower rim of ONE large steel wheel standing on the same rail. Sand dry and already lying still, pipe and wheel clean and whole, standing still. Rail on concrete sleepers in clean grey stones, dark underside of the engine above. Only the view moves forward, at very slow constant speed; the sand, the pipe, the wheel and the rail stay still the whole time. Clear bright side light from the right. There is no falling sand, no sand coming out of the pipe, no sand on the stones, no people, no hands, no turning wheel, no water, no second pipe, no smoke anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
       "brief": {
        "says": "the engine carries sand and drops it in front of its wheels",
-       "view": "Static close level view, exactly from the side",
-       "subject": "ONE thin bent steel pipe whose open end stands just above ONE shining rail, a hand's length along the rail from the lower rim of ONE large steel wheel",
-       "condition": "clean, whole, dry, wheel standing still",
+       "view": "Very slow push-in, close level view, exactly from the side",
+       "subject": "ONE thin even layer of pale dry sand lying on the flat top of ONE shining steel rail, from the open end of ONE thin bent steel pipe above it to the lower rim of ONE large steel wheel standing on the same rail",
+       "condition": "sand dry and already lying still, pipe and wheel clean and whole, standing still",
        "place": "rail on concrete sleepers in clean grey stones, dark underside of the engine above",
-       "motion": "a thin even layer of pale sand, already lying on the flat top of the rail in the first frame, slowly grows longer from the pipe's end towards the wheel until the last second, all the sand staying on top of the rail; the wheel, pipe and rail stay still",
+       "motion": "only the view moves forward, at very slow constant speed; the sand, the pipe, the wheel and the rail stay still the whole time",
        "light": "clear bright side light from the right",
        "keep_out": [
-        "sand falling off the rail",
-        "heap of sand on the stones",
+        "falling sand",
+        "sand coming out of the pipe",
+        "sand on the stones",
         "people",
         "hands",
         "turning wheel",
@@ -1790,11 +1792,11 @@
         "second pipe",
         "smoke"
        ],
-       "worst": "Sand pours over the rail; pipe hidden against wheel",
-       "closed_by": "all the sand staying on top of the rail",
+       "worst": "sand pours from the pipe over the rail onto the stones",
+       "closed_by": "pale dry sand lying on the flat top of ONE shining steel rail",
        "risk": "hard",
        "line_id": "1350767440",
-       "read_id": "ac16921cd5"
+       "read_id": "b83a0d8f4b"
       }
      },
      {
@@ -1950,25 +1952,32 @@
      },
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level view along the line from the ground. ONE long line of plain dark blue passenger coaches seen from behind, its last coach nearest to us, running away from us. Old but whole, every door closed. On ONE long straight track of two steel rails on concrete sleepers in grey stones, dry open plain on both sides. The coaches move straight away from us at constant speed the whole time and grow smaller, always on the rails. Clear orange evening sky, low sun from the right. There is no people, no second track, no second train, no locomotive at the back, no smoke, no animals, no writing anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level view along the line, from the middle of the track between its two rails. The flat back end of ONE plain dark blue Indian passenger train, its last coach square-on to us in the exact middle of the frame, hiding the other coaches in front of it. Old but whole, every door closed. On ONE long straight track of EXACTLY TWO steel rails, one left and one right, with only bare grey stones outside them, on concrete sleepers; dry open plain on both sides. The coach moves straight away from us at constant speed the whole time and grows smaller, its wheels always on both rails. Clear orange evening sky, low sun from the right. There is no side of the coach, no third rail, no loose rail piece, no second track, no second train, no people, no locomotive at the back, no smoke, no animals, no writing anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
       "brief": {
        "says": "this one had run about 18,000 km without that check",
-       "view": "Static level view along the line from the ground",
-       "subject": "ONE long line of plain dark blue passenger coaches seen from behind, its last coach nearest to us, running away from us",
+       "view": "Static level view along the line, from the middle of the track between its two rails",
+       "subject": "the flat back end of ONE plain dark blue Indian passenger train, its last coach square-on to us in the exact middle of the frame, hiding the other coaches in front of it",
        "condition": "old but whole, every door closed",
-       "place": "on ONE long straight track of two steel rails on concrete sleepers in grey stones, dry open plain on both sides",
-       "motion": "the coaches move straight away from us at constant speed the whole time and grow smaller, always on the rails",
+       "place": "on ONE long straight track of EXACTLY TWO steel rails, one left and one right, with only bare grey stones outside them, on concrete sleepers; dry open plain on both sides",
+       "motion": "the coach moves straight away from us at constant speed the whole time and grows smaller, its wheels always on both rails",
        "light": "clear orange evening sky, low sun from the right",
        "keep_out": [
-        "people",
+        "side of the coach",
+        "third rail",
+        "loose rail piece",
         "second track",
         "second train",
+        "people",
         "locomotive at the back",
         "smoke",
         "animals",
         "writing"
        ],
-       "line_id": "0cbac490ab"
+       "worst": "the coach stands beside the track with a third rail",
+       "closed_by": "its last coach square-on to us in the exact middle of the frame",
+       "risk": "hard",
+       "line_id": "0cbac490ab",
+       "read_id": "04f8a5be14"
       }
      },
      {
@@ -2009,25 +2018,30 @@
     "scenes": [
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static high view from straight above. ONE rectangular steel bogie frame holding THREE parallel axles, each with TWO steel wheels and ONE round grey motor lying beside it, so EXACTLY THREE motors. Brand new, clean, undamaged. On the smooth grey floor inside ONE huge bright Indian locomotive factory hall with a clean smooth grey floor, steel columns and high windows. The three motors light up softly in amber, all together, and the glow slowly grows until the last second; the bogie stays still. Clear bright daylight from the high windows on the left. There is no people, no fourth motor, no fourth axle, no engine body, no tools, no writing, no second locomotive anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level three-quarter view, a little from above. EXACTLY THREE identical wheel sets standing one behind the other with wide gaps, all whole inside the frame, each made of TWO large steel wheels joined by ONE thick axle, with ONE round grey steel motor lying close beside the axle between its two wheels, THREE motors in all. Brand new, clean, undamaged. On the smooth grey floor inside ONE huge bright Indian locomotive factory hall with a clean smooth grey floor, steel columns and high windows. The three motors light up softly in amber, all together, and the glow slowly grows until the last second; the wheels and motors stay completely still. Clear bright daylight from the high windows on the left. There is no people, no fourth wheel set, no wheel set without a motor, no steel frame around them, no engine body, no tools, no writing, no second locomotive anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
       "brief": {
        "says": "six axles, a motor for each, about two tonnes each",
-       "view": "Static high view from straight above",
-       "subject": "ONE rectangular steel bogie frame holding THREE parallel axles, each with TWO steel wheels and ONE round grey motor lying beside it, so EXACTLY THREE motors",
+       "view": "Static level three-quarter view, a little from above",
+       "subject": "EXACTLY THREE identical wheel sets standing one behind the other with wide gaps, all whole inside the frame, each made of TWO large steel wheels joined by ONE thick axle, with ONE round grey steel motor lying close beside the axle between its two wheels, THREE motors in all",
        "condition": "brand new, clean, undamaged",
        "place": "on the smooth grey floor inside ONE huge bright Indian locomotive factory hall with a clean smooth grey floor, steel columns and high windows",
-       "motion": "the three motors light up softly in amber, all together, and the glow slowly grows until the last second; the bogie stays still",
+       "motion": "the three motors light up softly in amber, all together, and the glow slowly grows until the last second; the wheels and motors stay completely still",
        "light": "clear bright daylight from the high windows on the left",
        "keep_out": [
         "people",
-        "fourth motor",
-        "fourth axle",
+        "fourth wheel set",
+        "wheel set without a motor",
+        "steel frame around them",
         "engine body",
         "tools",
         "writing",
         "second locomotive"
        ],
-       "line_id": "d7020d9fb5"
+       "worst": "one wheel set has no motor, or it sits outside the wheels",
+       "closed_by": "ONE round grey steel motor lying close beside the axle between its two wheels",
+       "risk": "hard",
+       "line_id": "d7020d9fb5",
+       "read_id": "7b7084fe06"
       }
      },
      {
@@ -2093,26 +2107,31 @@
     "scenes": [
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Very slow push-in, three-quarter view. EXACTLY TWO finished six-wheeled steel bogies standing one behind the other with a wide gap, each with thick coil springs above its wheels. Brand new, clean grey paint, whole. On two steel rails set level into the smooth floor inside ONE huge bright Indian locomotive factory hall with a clean smooth grey floor, steel columns and high windows. Only the view moves forward, at very slow constant speed; everything in the first frame stays still the whole time. Clear bright daylight from the high windows on the left. There is no people, no third bogie, no engine body, no sparks, no tools, no writing, no passenger coach, no second locomotive anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Very slow push-in, level view exactly from the side. ONE finished long low grey steel bogie with EXACTLY THREE equal steel wheels in a row on its near side, one at the front, one in the middle, one at the back, and thick steel coil springs above the wheels. Brand new, clean grey paint, whole. On two steel rails set level into the smooth floor inside ONE huge bright Indian locomotive factory hall with a clean smooth grey floor, steel columns and high windows. Only the view moves forward, at very slow constant speed; everything in the first frame stays still the whole time. Clear bright daylight from the high windows on the left. There is no second bogie, no fourth wheel, no bogie with two wheels, no engine body, no people, no sparks, no tools, no writing, no second locomotive anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
       "brief": {
        "says": "wheels, springs, brakes and three motors go in; two such bogies carry the engine",
-       "view": "Very slow push-in, three-quarter view",
-       "subject": "EXACTLY TWO finished six-wheeled steel bogies standing one behind the other with a wide gap, each with thick coil springs above its wheels",
+       "view": "Very slow push-in, level view exactly from the side",
+       "subject": "ONE finished long low grey steel bogie with EXACTLY THREE equal steel wheels in a row on its near side, one at the front, one in the middle, one at the back, and thick steel coil springs above the wheels",
        "condition": "brand new, clean grey paint, whole",
        "place": "on two steel rails set level into the smooth floor inside ONE huge bright Indian locomotive factory hall with a clean smooth grey floor, steel columns and high windows",
        "motion": "only the view moves forward, at very slow constant speed; everything in the first frame stays still the whole time",
        "light": "clear bright daylight from the high windows on the left",
        "keep_out": [
-        "people",
-        "third bogie",
+        "second bogie",
+        "fourth wheel",
+        "bogie with two wheels",
         "engine body",
+        "people",
         "sparks",
         "tools",
         "writing",
-        "passenger coach",
         "second locomotive"
        ],
-       "line_id": "fac08180a6"
+       "worst": "the bogie comes out with two wheels",
+       "closed_by": "EXACTLY THREE equal steel wheels in a row on its near side",
+       "risk": "easy",
+       "line_id": "fac08180a6",
+       "read_id": "8f7da8c4f5"
       }
      },
      {
@@ -2244,35 +2263,32 @@
     "scenes": [
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level view, exactly from the side, across a rice field. EXACTLY ONE plain unlettered white and red Indian electric locomotive, sides smooth and bare, at the front of ONE long line of plain dark red passenger coaches firmly joined behind it. Clean, whole, every door closed. On ONE straight level track of two steel rails on sleepers in grey stones, low blue hills behind; ONE bright green rice field with still water between the plants fills the bottom of the frame right up to the stones of this track; ONE single overhead wire, the only wire in the whole frame; the rear roof arm is raised to it, the front roof arm lies folded flat. The train races from the right edge to the left edge at high constant speed the whole time, always on the rails, more joined coaches still coming in behind it at the last second. Clear bright morning, sun from the left. There is no train tail, no second nose, no people, no second track, no smoke, no digits, no second locomotive, no cable above the wire, no sparks, no writing on the coaches, no second raised arm, no letters on the engine, no animals anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level view, exactly from the side, across a rice field. EXACTLY ONE plain unlettered white and red Indian electric locomotive, sides smooth and bare, at the front of ONE long line of plain dark red Indian passenger coaches with one long row of windows firmly joined behind it. Clean, whole, every door closed. On ONE straight level track of two steel rails on sleepers in grey stones, low blue hills behind; ONE bright green rice field with still water between the plants fills the bottom of the frame right up to the stones of this track; ONE single overhead wire, the only wire in the whole frame; the rear roof arm is raised to it, the front roof arm lies folded flat. The train, its engine already whole in view at the right in the first frame, moves to the left at steady moderate speed the whole time, always on the rails, more joined coaches still coming in behind it at the last second. Clear bright morning, sun from the left. There is no train tail, no second nose, no people, no second track, no digits, no cable above the wire, no writing on the coaches, no second raised arm, no animals, no smoke anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
       "brief": {
        "says": "with another gear the freight engine now pulls your express",
        "view": "Static level view, exactly from the side, across a rice field",
-       "subject": "EXACTLY ONE plain unlettered white and red Indian electric locomotive, sides smooth and bare, at the front of ONE long line of plain dark red passenger coaches firmly joined behind it",
+       "subject": "EXACTLY ONE plain unlettered white and red Indian electric locomotive, sides smooth and bare, at the front of ONE long line of plain dark red Indian passenger coaches with one long row of windows firmly joined behind it",
        "condition": "clean, whole, every door closed",
        "place": "on ONE straight level track of two steel rails on sleepers in grey stones, low blue hills behind; ONE bright green rice field with still water between the plants fills the bottom of the frame right up to the stones of this track; ONE single overhead wire, the only wire in the whole frame; the rear roof arm is raised to it, the front roof arm lies folded flat",
-       "motion": "the train races from the right edge to the left edge at high constant speed the whole time, always on the rails, more joined coaches still coming in behind it at the last second",
+       "motion": "the train, its engine already whole in view at the right in the first frame, moves to the left at steady moderate speed the whole time, always on the rails, more joined coaches still coming in behind it at the last second",
        "light": "clear bright morning, sun from the left",
        "keep_out": [
         "train tail",
         "second nose",
         "people",
         "second track",
-        "smoke",
         "digits",
-        "second locomotive",
         "cable above the wire",
-        "sparks",
         "writing on the coaches",
         "second raised arm",
-        "letters on the engine",
-        "animals"
+        "animals",
+        "smoke"
        ],
-       "worst": "Gibberish letters on racing engine; second wire",
-       "closed_by": "sides smooth and bare, at the front of ONE long line",
+       "worst": "frame starts empty, the engine stops or ends up inside its train",
+       "closed_by": "its engine already whole in view at the right in the first frame",
        "risk": "hard",
        "line_id": "e4c35e1361",
-       "read_id": "e29c4dd235"
+       "read_id": "eeef493f2b"
       }
      },
      {
@@ -2444,16 +2460,18 @@
      },
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static close cutaway view, exactly from the front. EXACTLY THREE upright copper coils standing side by side in ONE open steel tank, only the middle one lit in clear blue light. Brand new, clean, whole. Plain dark steel walls behind. The blue light in the middle coil slowly grows brighter until the last second; all three coils stay completely still. Clear side light from the left, dark behind. There is no people, no fourth coil, no flames, no sparks, no bubbles, no wires hanging, no writing anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static close cutaway view, exactly from the front. EXACTLY THREE upright copper coils standing side by side in ONE steel tank with a clear glass front, each ONE tall straight round column of copper wire wound in tight level turns, fully covered by clear golden oil; only the middle column glows blue. Brand new, clean, whole. Inside the tank, plain dark steel walls behind. The blue light on the middle column slowly grows brighter until the last second; the two outer columns stay plain copper and all three stay completely still. Clear side light from the left, dark behind. There is no ring-shaped coils, no blue light on the outer coils, no people, no fourth coil, no flames, no sparks, no bubbles, no wires hanging, no writing anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
       "brief": {
        "says": "one part of the transformer is there for you",
        "view": "Static close cutaway view, exactly from the front",
-       "subject": "EXACTLY THREE upright copper coils standing side by side in ONE open steel tank, only the middle one lit in clear blue light",
+       "subject": "EXACTLY THREE upright copper coils standing side by side in ONE steel tank with a clear glass front, each ONE tall straight round column of copper wire wound in tight level turns, fully covered by clear golden oil; only the middle column glows blue",
        "condition": "brand new, clean, whole",
-       "place": "plain dark steel walls behind",
-       "motion": "the blue light in the middle coil slowly grows brighter until the last second; all three coils stay completely still",
+       "place": "inside the tank, plain dark steel walls behind",
+       "motion": "the blue light on the middle column slowly grows brighter until the last second; the two outer columns stay plain copper and all three stay completely still",
        "light": "clear side light from the left, dark behind",
        "keep_out": [
+        "ring-shaped coils",
+        "blue light on the outer coils",
         "people",
         "fourth coil",
         "flames",
@@ -2462,7 +2480,11 @@
         "wires hanging",
         "writing"
        ],
-       "line_id": "d53340d04d"
+       "worst": "reels of thread, or coils standing in an open box without oil",
+       "closed_by": "ONE steel tank with a clear glass front",
+       "risk": "easy",
+       "line_id": "d53340d04d",
+       "read_id": "25a94e6a9b"
       }
      }
     ]
@@ -2562,11 +2584,11 @@
     "scenes": [
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static close level view. ONE round red balloon fixed on ONE small wooden stand, with ONE short thin open white tube coming out of its right side, and ONE tiny white feather hanging on ONE thin thread just in front of the tube's open end. Balloon full, clean, whole. On ONE plain wooden table, plain pale blue wall behind. Only the feather flutters, blown steadily to the right, away from the tube, the whole time; the balloon, the tube and the stand stay still. Clear bright daylight from the left. There is no people, no hands, no second balloon, no bursting, no flying balloon, no writing, no second tube, no second feather anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static close level view. ONE round red balloon fixed on ONE small wooden stand, with ONE short thin open white tube coming out of its right side, and ONE tiny white feather hanging on ONE thin thread that comes down from the top edge of the frame, just in front of the tube's open end. Balloon full, clean, whole. On ONE plain wooden table, plain pale blue wall behind. Only the feather flutters, blown steadily to the right, away from the tube, the whole time; the balloon, the tube and the stand stay still. Clear bright daylight from the left. There is no people, no hands, no second balloon, no bursting, no flying balloon, no writing, no second tube, no second feather anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
       "brief": {
        "says": "air comes out of a hole in a full balloon, never in",
        "view": "Static close level view",
-       "subject": "ONE round red balloon fixed on ONE small wooden stand, with ONE short thin open white tube coming out of its right side, and ONE tiny white feather hanging on ONE thin thread just in front of the tube's open end",
+       "subject": "ONE round red balloon fixed on ONE small wooden stand, with ONE short thin open white tube coming out of its right side, and ONE tiny white feather hanging on ONE thin thread that comes down from the top edge of the frame, just in front of the tube's open end",
        "condition": "balloon full, clean, whole",
        "place": "on ONE plain wooden table, plain pale blue wall behind",
        "motion": "only the feather flutters, blown steadily to the right, away from the tube, the whole time; the balloon, the tube and the stand stay still",
@@ -2581,7 +2603,11 @@
         "second tube",
         "second feather"
        ],
-       "line_id": "56e36d289b"
+       "worst": "the feather floats loose or the balloon flies off",
+       "closed_by": "ONE thin thread that comes down from the top edge of the frame",
+       "risk": "hard",
+       "line_id": "56e36d289b",
+       "read_id": "4cae652f15"
       }
      },
      {
@@ -2644,13 +2670,13 @@
      },
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Very slow push-in, straight from the front. ONE plain unlettered white and red Indian electric locomotive, one long boxy steel body with a sloping flat-faced driver's cab at each end, sides smooth and bare, on TWO six-wheeled steel bogies, all its lamps dark and its cab windows black. Brand new, clean, parked, everything switched off, roof arms folded down flat and completely still. On two steel rails set level into the smooth floor inside ONE huge bright Indian locomotive factory hall with a clean smooth grey floor, steel columns and high windows. Only the view moves forward, at very slow constant speed; everything in the first frame stays still the whole time. Dim clear blue evening light from the high windows. There is no people, no lit headlights, no sparks, no writing, no smoke, no steam, no digits, no second locomotive, no coaches anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Very slow push-in, straight from the front. ONE plain unlettered white and red Indian electric locomotive, one long boxy steel body with a sloping flat-faced driver's cab at each end, sides smooth and bare, all its lamps dark and its cab windows black. Brand new, clean, parked, everything switched off, roof arms folded down flat and completely still. On two steel rails set level into the smooth floor inside ONE huge half-dark Indian locomotive factory hall with a clean smooth grey floor, steel columns and high windows. Only the view moves forward, at very slow constant speed; everything in the first frame stays still the whole time. Dim clear blue evening light from the high windows. There is no people, no lit headlights, no sparks, no writing, no smoke, no steam, no digits, no second locomotive, no coaches, no flag, no raised roof arm anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
       "brief": {
        "says": "every machine is in, yet the engine stands lifeless",
        "view": "Very slow push-in, straight from the front",
-       "subject": "ONE plain unlettered white and red Indian electric locomotive, one long boxy steel body with a sloping flat-faced driver's cab at each end, sides smooth and bare, on TWO six-wheeled steel bogies, all its lamps dark and its cab windows black",
+       "subject": "ONE plain unlettered white and red Indian electric locomotive, one long boxy steel body with a sloping flat-faced driver's cab at each end, sides smooth and bare, all its lamps dark and its cab windows black",
        "condition": "brand new, clean, parked, everything switched off, roof arms folded down flat and completely still",
-       "place": "on two steel rails set level into the smooth floor inside ONE huge bright Indian locomotive factory hall with a clean smooth grey floor, steel columns and high windows",
+       "place": "on two steel rails set level into the smooth floor inside ONE huge half-dark Indian locomotive factory hall with a clean smooth grey floor, steel columns and high windows",
        "motion": "only the view moves forward, at very slow constant speed; everything in the first frame stays still the whole time",
        "light": "dim clear blue evening light from the high windows",
        "keep_out": [
@@ -2662,9 +2688,15 @@
         "steam",
         "digits",
         "second locomotive",
-        "coaches"
+        "coaches",
+        "flag",
+        "raised roof arm"
        ],
-       "line_id": "cc09b1529d"
+       "worst": "a brightly lit hall and an engine with its lights on",
+       "closed_by": "all its lamps dark and its cab windows black",
+       "risk": "easy",
+       "line_id": "cc09b1529d",
+       "read_id": "59bd581ad5"
       }
      }
     ]
@@ -2682,13 +2714,13 @@
     "scenes": [
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static low level view from the side. EXACTLY TWO long round grey steel air tanks fixed level under the side of ONE parked white and red engine. Brand new, clean, closed. Above ONE straight track of two steel rails on concrete sleepers in clean grey stones. Sunlight moves slowly along the two smooth tanks from one end to the other the whole time; tanks and engine stay still. Clear bright morning sun from the left. There is no people, no third tank, no leaking air, no smoke, no digits, no turning wheels, no second locomotive, no second train anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static close low view, exactly from the side. EXACTLY TWO long round grey steel air tanks fixed level under the side of ONE parked white and red Indian engine. Brand new, clean, closed. Between the wheels, which stay outside the frame, above ONE straight track of two steel rails on concrete sleepers in clean grey stones. Sunlight moves slowly along the two smooth tanks from one end to the other the whole time; tanks and engine stay still. Clear bright morning sun from the left. There is no people, no third tank, no leaking air, no smoke, no digits, no turning wheels, no second locomotive, no second train anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
       "brief": {
        "says": "to wake it needs air, and to make air it must be awake",
-       "view": "Static low level view from the side",
-       "subject": "EXACTLY TWO long round grey steel air tanks fixed level under the side of ONE parked white and red engine",
+       "view": "Static close low view, exactly from the side",
+       "subject": "EXACTLY TWO long round grey steel air tanks fixed level under the side of ONE parked white and red Indian engine",
        "condition": "brand new, clean, closed",
-       "place": "above ONE straight track of two steel rails on concrete sleepers in clean grey stones",
+       "place": "between the wheels, which stay outside the frame, above ONE straight track of two steel rails on concrete sleepers in clean grey stones",
        "motion": "sunlight moves slowly along the two smooth tanks from one end to the other the whole time; tanks and engine stay still",
        "light": "clear bright morning sun from the left",
        "keep_out": [
@@ -2701,7 +2733,11 @@
         "second locomotive",
         "second train"
        ],
-       "line_id": "81d8413be3"
+       "worst": "four-wheeled engine fills the picture, tanks small or three",
+       "closed_by": "Between the wheels, which stay outside the frame",
+       "risk": "easy",
+       "line_id": "81d8413be3",
+       "read_id": "4375714223"
       }
      },
      {
@@ -2724,7 +2760,11 @@
         "birds",
         "shadow on the roof"
        ],
-       "line_id": "5b63e1f680"
+       "worst": "the folded arm opens by itself and touches the wire",
+       "closed_by": "the folded arm, the roof and the wire stay completely still",
+       "risk": "hard",
+       "line_id": "5b63e1f680",
+       "read_id": "f5fe163151"
       }
      },
      {
@@ -2747,7 +2787,11 @@
         "writing",
         "second locomotive"
        ],
-       "line_id": "50ddec67d3"
+       "worst": "wheels or a third drum beside the compressors",
+       "closed_by": "EXACTLY TWO large round grey steel air compressors fixed side by side",
+       "risk": "easy",
+       "line_id": "50ddec67d3",
+       "read_id": "10e28f5f90"
       }
      }
     ]
@@ -2782,7 +2826,11 @@
         "broken glass",
         "writing"
        ],
-       "line_id": "130b6ce60f"
+       "worst": "the key is outside or in the lock",
+       "closed_by": "behind the glass ONE single brass key lying on ONE small table",
+       "risk": "easy",
+       "line_id": "130b6ce60f",
+       "read_id": "ecfec4f29b"
       }
      },
      {
@@ -2805,19 +2853,23 @@
         "smoke",
         "writing"
        ],
-       "line_id": "d1e3675648"
+       "worst": "a tangle of cables and a second machine",
+       "closed_by": "joined by ONE single red cable that lies flat",
+       "risk": "easy",
+       "line_id": "d1e3675648",
+       "read_id": "0ba5f85d28"
       }
      },
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static close view, straight on. ONE round pressure dial with a plain blank white face and ONE thin red needle, fixed on ONE steel pipe. Brand new, clean, whole glass. On the plain grey steel wall of ONE clean machine room. The red needle rises slowly and evenly in ONE direction only until the last second; the dial and the pipe stay still. Clear white light from the left. There is no people, no numbers, no marks on the dial, no second dial, no hands, no leaking air, no writing anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static close view, straight on. ONE round pressure dial with a plain blank white face and ONE thin red needle, fixed on ONE steel pipe. Brand new, clean, whole glass. On the plain grey steel wall of ONE clean machine room. The red needle turns slowly and evenly from the lower left up to the top in ONE direction only until the last second; the dial and the pipe stay still. Clear white light from the left. There is no people, no numbers, no marks on the dial, no second dial, no hands, no leaking air, no writing anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
       "brief": {
        "says": "in minutes it fills enough air to lift the arm",
        "view": "Static close view, straight on",
        "subject": "ONE round pressure dial with a plain blank white face and ONE thin red needle, fixed on ONE steel pipe",
        "condition": "brand new, clean, whole glass",
        "place": "on the plain grey steel wall of ONE clean machine room",
-       "motion": "the red needle rises slowly and evenly in ONE direction only until the last second; the dial and the pipe stay still",
+       "motion": "the red needle turns slowly and evenly from the lower left up to the top in ONE direction only until the last second; the dial and the pipe stay still",
        "light": "clear white light from the left",
        "keep_out": [
         "people",
@@ -2828,7 +2880,11 @@
         "leaking air",
         "writing"
        ],
-       "line_id": "06278b559d"
+       "worst": "gibberish numbers on the dial, or the needle swings back",
+       "closed_by": "turns slowly and evenly from the lower left up to the top",
+       "risk": "hard",
+       "line_id": "06278b559d",
+       "read_id": "fea9e5c0bc"
       }
      }
     ]
@@ -2845,14 +2901,14 @@
     "scenes": [
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level view, exactly from the side. ONE thin steel pantograph arm standing half open on ONE clean white engine roof, and above it ONE single wire, the only wire in the whole frame. Clean, whole, brand new. Open plain blue sky behind, empty sky above the wire. The arm rises smoothly straight up in ONE direction only and its flat top strip rests against the wire at the last second; the roof and the wire stay still. Clear bright morning light from the left. There is no people, no second arm, no second wire, no cable above the wire, no sparks, no birds, no shadow on the roof anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level view, exactly from the side. ONE thin steel pantograph arm standing half open on ONE clean white engine roof, and above it ONE single wire, the only wire in the whole frame. Clean, whole, brand new. Open plain blue sky behind, empty sky above the wire. The arm rises smoothly straight up in ONE direction only and its flat top strip stops against the underside of the wire at the last second; the roof and the wire stay still. Clear bright morning light from the left. There is no people, no second arm, no second wire, no cable above the wire, no sparks, no birds, no shadow on the roof anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
       "brief": {
        "says": "the steel arm on the roof opens, rises and touches the wire",
        "view": "Static level view, exactly from the side",
        "subject": "ONE thin steel pantograph arm standing half open on ONE clean white engine roof, and above it ONE single wire, the only wire in the whole frame",
        "condition": "clean, whole, brand new",
        "place": "open plain blue sky behind, empty sky above the wire",
-       "motion": "the arm rises smoothly straight up in ONE direction only and its flat top strip rests against the wire at the last second; the roof and the wire stay still",
+       "motion": "the arm rises smoothly straight up in ONE direction only and its flat top strip stops against the underside of the wire at the last second; the roof and the wire stay still",
        "light": "clear bright morning light from the left",
        "keep_out": [
         "people",
@@ -2863,18 +2919,22 @@
         "birds",
         "shadow on the roof"
        ],
-       "line_id": "6f687d691b"
+       "worst": "the arm pushes through the wire or stops far below it",
+       "closed_by": "its flat top strip stops against the underside of the wire",
+       "risk": "hard",
+       "line_id": "6f687d691b",
+       "read_id": "509072579a"
       }
      },
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static straight view from the front. ONE plain unlettered white and red Indian electric locomotive, one long boxy steel body with a sloping flat-faced driver's cab at each end, sides smooth and bare, on TWO six-wheeled steel bogies, with TWO round headlights and ONE wide cab windscreen, all dark in the first frame. Brand new, clean, parked; rear roof arm raised to ONE wire, front arm folded. On ONE straight level track of two steel rails on concrete sleepers in clean grey stones, with bare ground close on both sides, dark blue evening sky behind. The headlights and the cab light grow slowly from dark to bright until the last second; the engine stays completely still. Deep blue clear evening, bright white lamps. There is no people, no second track, no wagons, no animals, no smoke, no steam, no digits, no second locomotive, no coaches anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static straight view from the front. ONE plain unlettered white and red Indian electric locomotive, one long boxy steel body with a sloping flat-faced driver's cab at each end, sides smooth and bare, with TWO round headlights and ONE wide cab windscreen, all dark in the first frame. Brand new, clean, parked; rear roof arm raised to ONE wire, front roof arm lying folded flat. On ONE straight level track of two steel rails on concrete sleepers in clean grey stones, tall green grass growing close on both sides right up to its stones, dark blue evening sky behind. The headlights and the cab light grow slowly from dark to bright until the last second; the engine stays completely still. Deep blue clear evening, bright white lamps. There is no people, no second track, no wagons, no animals, no smoke, no steam, no digits, no second locomotive, no coaches, no second raised roof arm, no second wire anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
       "brief": {
        "says": "now the compressors wake, the fans turn, the cab lights come on",
        "view": "Static straight view from the front",
-       "subject": "ONE plain unlettered white and red Indian electric locomotive, one long boxy steel body with a sloping flat-faced driver's cab at each end, sides smooth and bare, on TWO six-wheeled steel bogies, with TWO round headlights and ONE wide cab windscreen, all dark in the first frame",
-       "condition": "brand new, clean, parked; rear roof arm raised to ONE wire, front arm folded",
-       "place": "on ONE straight level track of two steel rails on concrete sleepers in clean grey stones, with bare ground close on both sides, dark blue evening sky behind",
+       "subject": "ONE plain unlettered white and red Indian electric locomotive, one long boxy steel body with a sloping flat-faced driver's cab at each end, sides smooth and bare, with TWO round headlights and ONE wide cab windscreen, all dark in the first frame",
+       "condition": "brand new, clean, parked; rear roof arm raised to ONE wire, front roof arm lying folded flat",
+       "place": "on ONE straight level track of two steel rails on concrete sleepers in clean grey stones, tall green grass growing close on both sides right up to its stones, dark blue evening sky behind",
        "motion": "the headlights and the cab light grow slowly from dark to bright until the last second; the engine stays completely still",
        "light": "deep blue clear evening, bright white lamps",
        "keep_out": [
@@ -2886,13 +2946,15 @@
         "steam",
         "digits",
         "second locomotive",
-        "coaches"
+        "coaches",
+        "second raised roof arm",
+        "second wire"
        ],
-       "worst": "both roof arms raised on the waking engine, with stray wires",
-       "closed_by": "rear roof arm raised to ONE wire, front arm folded",
+       "worst": "both roof arms raised, or a second wire",
+       "closed_by": "front roof arm lying folded flat",
        "risk": "hard",
        "line_id": "48b099ebb6",
-       "read_id": "3b9fd4e826"
+       "read_id": "f133bc55e3"
       }
      }
     ]
@@ -2909,13 +2971,13 @@
     "scenes": [
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Very slow push-in, low three-quarter view from beside the track. ONE plain unlettered white and red Indian electric locomotive, one long boxy steel body with a sloping flat-faced driver's cab at each end, sides smooth and bare, on TWO six-wheeled steel bogies, both headlights shining bright white. Brand new, clean, parked, both roof arms folded flat. On ONE straight level track of two steel rails on concrete sleepers in clean grey stones, with bare ground close on both sides, open green land behind. Only the view moves forward, at very slow constant speed; everything in the first frame stays still the whole time. Clear early morning, low sun from the right. There is no people, no wagons, no animals, no second track, no smoke, no steam, no digits, no second locomotive, no coaches anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Very slow push-in, low three-quarter view from beside the track. ONE plain unlettered white and red Indian electric locomotive, one long boxy steel body with a sloping flat-faced driver's cab at each end, sides smooth and bare, both headlights shining bright white. Brand new, clean, parked, both roof arms folded flat. On ONE straight level track of two steel rails on concrete sleepers in clean grey stones, tall green grass growing close on both sides right up to its stones and hiding the wheels, open green land behind. Only the view moves forward, at very slow constant speed; everything in the first frame stays still the whole time. Clear early morning, low sun from the right. There is no people, no wagons, no animals, no second track, no smoke, no steam, no digits, no second locomotive, no coaches anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
       "brief": {
        "says": "a heap of iron minutes ago, now 6,000 horsepower",
        "view": "Very slow push-in, low three-quarter view from beside the track",
-       "subject": "ONE plain unlettered white and red Indian electric locomotive, one long boxy steel body with a sloping flat-faced driver's cab at each end, sides smooth and bare, on TWO six-wheeled steel bogies, both headlights shining bright white",
+       "subject": "ONE plain unlettered white and red Indian electric locomotive, one long boxy steel body with a sloping flat-faced driver's cab at each end, sides smooth and bare, both headlights shining bright white",
        "condition": "brand new, clean, parked, both roof arms folded flat",
-       "place": "on ONE straight level track of two steel rails on concrete sleepers in clean grey stones, with bare ground close on both sides, open green land behind",
+       "place": "on ONE straight level track of two steel rails on concrete sleepers in clean grey stones, tall green grass growing close on both sides right up to its stones and hiding the wheels, open green land behind",
        "motion": "only the view moves forward, at very slow constant speed; everything in the first frame stays still the whole time",
        "light": "clear early morning, low sun from the right",
        "keep_out": [
@@ -2929,23 +2991,23 @@
         "second locomotive",
         "coaches"
        ],
-       "worst": "both roof arms standing raised with no wire",
-       "closed_by": "both roof arms folded flat",
+       "worst": "a short engine with only two wheels on each bogie",
+       "closed_by": "right up to its stones and hiding the wheels",
        "risk": "hard",
        "line_id": "8ef6840144",
-       "read_id": "e5c80130f9"
+       "read_id": "c02ce5214d"
       }
      },
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static low level view, close to the rail. ONE large steel wheel of a parked engine on ONE shining rail, and ONE wedge-shaped wooden block lying loose on the stones well apart from the wheel. Old but whole, wheel standing still. Rail on concrete sleepers in clean grey stones, sloping down very gently to the right. Dry leaves move lightly over the stones in the wind the whole time; the wheel and the wooden block stay completely still. Late afternoon, low clear sun from the left, long shadows. There is no turning wheel, no people, no second wooden block, no smoke, no sparks, no animals, no second locomotive anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static low level view, close to the rail. ONE large steel wheel of a parked engine standing on ONE shining rail, and ONE small wooden wedge, thick at one end and thin at the other like a slice of cake, lying unused on the grey stones in front of the rail, an arm's length away from the wheel. Old but whole, wheel standing still. Rail unbroken past both edges of the frame, on concrete sleepers in clean grey stones, sloping down very gently to the right. Dry leaves move lightly over the stones in the wind the whole time; the wheel and the wooden wedge stay completely still. Late afternoon, low clear sun from the left, long shadows. There is no turning wheel, no people, no second wooden block, no smoke, no sparks, no animals, no second locomotive anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
       "brief": {
        "says": "moving something this heavy is easy, holding it is not",
        "view": "Static low level view, close to the rail",
-       "subject": "ONE large steel wheel of a parked engine on ONE shining rail, and ONE wedge-shaped wooden block lying loose on the stones well apart from the wheel",
+       "subject": "ONE large steel wheel of a parked engine standing on ONE shining rail, and ONE small wooden wedge, thick at one end and thin at the other like a slice of cake, lying unused on the grey stones in front of the rail, an arm's length away from the wheel",
        "condition": "old but whole, wheel standing still",
-       "place": "rail on concrete sleepers in clean grey stones, sloping down very gently to the right",
-       "motion": "dry leaves move lightly over the stones in the wind the whole time; the wheel and the wooden block stay completely still",
+       "place": "rail unbroken past both edges of the frame, on concrete sleepers in clean grey stones, sloping down very gently to the right",
+       "motion": "dry leaves move lightly over the stones in the wind the whole time; the wheel and the wooden wedge stay completely still",
        "light": "late afternoon, low clear sun from the left, long shadows",
        "keep_out": [
         "turning wheel",
@@ -2956,7 +3018,11 @@
         "animals",
         "second locomotive"
        ],
-       "line_id": "87f66222a0"
+       "worst": "the wedge lies on the rail or under the wheel",
+       "closed_by": "lying unused on the grey stones in front of the rail",
+       "risk": "easy",
+       "line_id": "87f66222a0",
+       "read_id": "86cad4a7d9"
       }
      }
     ]
@@ -2974,13 +3040,13 @@
     "scenes": [
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static three-quarter view from the platform. EXACTLY ONE plain unlettered white and red Indian electric locomotive, one long boxy steel body with a sloping flat-faced driver's cab at each end, sides smooth and bare, on TWO six-wheeled steel bogies, at the front of ONE long line of plain dark blue passenger coaches firmly joined behind it, standing completely still. Old but clean, whole, every door closed, both roof arms folded flat. On ONE level track of two steel rails on concrete sleepers in clean grey stones, the platform on one side of it and only grass on the other, exactly parallel to the platform edge of a small dry Karnataka station; open sky without wires ahead. Only the leaves of one tree move lightly in the wind the whole time; the train stands completely still. Clear bright afternoon, blue sky. There is no people, no second track, no animals, no smoke, no digits, no second locomotive, no writing on boards or coaches anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static three-quarter view from the platform. EXACTLY ONE plain unlettered white and red Indian electric locomotive, one long boxy steel body with a sloping flat-faced driver's cab at each end, sides smooth and bare, at the front of ONE long line of plain dark blue Indian passenger coaches firmly joined behind it, standing completely still. Old but clean, whole, every door closed, both roof arms folded flat. On ONE level track of two steel rails on concrete sleepers in clean grey stones, the platform on one side of it and only grass on the other, exactly parallel to the platform edge of a small dry Karnataka station, the platform hiding its wheels; open sky without wires ahead. Only the leaves of one tree move lightly in the wind the whole time; the train stands completely still. Clear bright afternoon, blue sky. There is no people, no second track, no animals, no smoke, no digits, no second locomotive, no writing on boards or coaches, no letters on the engine, no overhead wires, no electric poles anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
       "brief": {
        "says": "the mail train reached Wadi; ahead there was no electric wire",
        "view": "Static three-quarter view from the platform",
-       "subject": "EXACTLY ONE plain unlettered white and red Indian electric locomotive, one long boxy steel body with a sloping flat-faced driver's cab at each end, sides smooth and bare, on TWO six-wheeled steel bogies, at the front of ONE long line of plain dark blue passenger coaches firmly joined behind it, standing completely still",
+       "subject": "EXACTLY ONE plain unlettered white and red Indian electric locomotive, one long boxy steel body with a sloping flat-faced driver's cab at each end, sides smooth and bare, at the front of ONE long line of plain dark blue Indian passenger coaches firmly joined behind it, standing completely still",
        "condition": "old but clean, whole, every door closed, both roof arms folded flat",
-       "place": "on ONE level track of two steel rails on concrete sleepers in clean grey stones, the platform on one side of it and only grass on the other, exactly parallel to the platform edge of a small dry Karnataka station; open sky without wires ahead",
+       "place": "on ONE level track of two steel rails on concrete sleepers in clean grey stones, the platform on one side of it and only grass on the other, exactly parallel to the platform edge of a small dry Karnataka station, the platform hiding its wheels; open sky without wires ahead",
        "motion": "only the leaves of one tree move lightly in the wind the whole time; the train stands completely still",
        "light": "clear bright afternoon, blue sky",
        "keep_out": [
@@ -2990,25 +3056,28 @@
         "smoke",
         "digits",
         "second locomotive",
-        "writing on boards or coaches"
+        "writing on boards or coaches",
+        "letters on the engine",
+        "overhead wires",
+        "electric poles"
        ],
-       "worst": "both roof arms raised although the line ahead has no wire",
-       "closed_by": "both roof arms folded flat",
+       "worst": "second track or wires over the train, four-wheeled engine",
+       "closed_by": "the platform hiding its wheels",
        "risk": "hard",
        "line_id": "38b9ede40c",
-       "read_id": "81e19c3753"
+       "read_id": "739beada2e"
       }
      },
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static wide level view, exactly from the side. EXACTLY ONE plain unlettered dark blue Indian diesel locomotive with a long narrow bonnet, sides smooth and bare, nothing painted on it, at the front of ONE long line of plain dark blue passenger coaches firmly joined behind it. Old but clean, whole, every door closed. On ONE straight level track of two steel rails on concrete sleepers in clean grey stones, tall dry yellow grass filling the bottom of the frame right up to the stones of this track, dry open Karnataka plain behind, no poles and no wires. The train moves from the left edge to the right edge at constant speed the whole time, always on the rails, more joined coaches still coming in behind it at the last second. Clear bright afternoon, blue sky. There is no train tail, no second nose, no people, no animals, no second track, no overhead wires, no thick smoke, no second train, no digits, no writing on the coaches, no roof arm, no letters on the engine anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static wide level view, exactly from the side. EXACTLY ONE plain unlettered dark blue Indian diesel locomotive with a long narrow bonnet, sides smooth and bare, nothing painted on it, at the front of ONE long line of plain dark blue Indian passenger coaches with one long row of windows firmly joined behind it. Old but clean, whole, every door closed. On ONE straight level track of two steel rails on concrete sleepers in clean grey stones, tall dry yellow grass filling the bottom of the frame right up to the stones of this track, dry open Karnataka plain behind, no poles and no wires. The train, its engine already in the middle of the first frame, moves to the right at steady moderate speed the whole time, always on the rails, more joined coaches still coming in behind it at the last second. Clear bright afternoon, blue sky. There is no train tail, no second nose, no people, no animals, no second track, no overhead wires, no thick smoke, no second train, no digits, no writing on the coaches, no roof arm, no letters on the engine anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
       "brief": {
        "says": "a diesel engine took the passengers onward",
        "view": "Static wide level view, exactly from the side",
-       "subject": "EXACTLY ONE plain unlettered dark blue Indian diesel locomotive with a long narrow bonnet, sides smooth and bare, nothing painted on it, at the front of ONE long line of plain dark blue passenger coaches firmly joined behind it",
+       "subject": "EXACTLY ONE plain unlettered dark blue Indian diesel locomotive with a long narrow bonnet, sides smooth and bare, nothing painted on it, at the front of ONE long line of plain dark blue Indian passenger coaches with one long row of windows firmly joined behind it",
        "condition": "old but clean, whole, every door closed",
        "place": "on ONE straight level track of two steel rails on concrete sleepers in clean grey stones, tall dry yellow grass filling the bottom of the frame right up to the stones of this track, dry open Karnataka plain behind, no poles and no wires",
-       "motion": "the train moves from the left edge to the right edge at constant speed the whole time, always on the rails, more joined coaches still coming in behind it at the last second",
+       "motion": "the train, its engine already in the middle of the first frame, moves to the right at steady moderate speed the whole time, always on the rails, more joined coaches still coming in behind it at the last second",
        "light": "clear bright afternoon, blue sky",
        "keep_out": [
         "train tail",
@@ -3024,11 +3093,11 @@
         "roof arm",
         "letters on the engine"
        ],
-       "worst": "Boxy electric engine instead of a diesel",
-       "closed_by": "Indian diesel locomotive with a long narrow bonnet",
-       "risk": "easy",
+       "worst": "frame starts empty, British coaches, or a second nose",
+       "closed_by": "its engine already in the middle of the first frame",
+       "risk": "hard",
        "line_id": "75676ca603",
-       "read_id": "aeb56f1aae"
+       "read_id": "287894e12b"
       }
      },
      {
@@ -3057,8 +3126,8 @@
         "raised roof arm",
         "letters on the engine"
        ],
-       "worst": "Engine stops half-way or leaves the frame",
-       "closed_by": "already rolling in the middle of the first frame",
+       "worst": "only two wheels on each bogie, or the engine stops",
+       "closed_by": "three wheels in a row on each",
        "risk": "hard",
        "line_id": "17aacb5d23",
        "read_id": "0adb17447c"
@@ -3079,13 +3148,13 @@
     "scenes": [
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Very slow push-in at eye level. ONE Indian station master, a man in a white uniform shirt, sitting upright and holding ONE black telephone receiver to his ear, his other hand flat on the desk. Tidy old office, clean and whole. At ONE wooden desk in a small Karnataka station office, an empty platform seen through the window. Only the view moves forward at very slow constant speed; the man stays still and listens the whole time. Clear bright afternoon light from the window. There is no second person, no mobile phone, no papers with writing, no screens, no train, no second receiver, no clock anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Very slow push-in at eye level. ONE Indian station master, a man in a white uniform shirt, sitting upright and holding ONE black telephone receiver to his ear, his other hand flat on the desk. Tidy old office, clean and whole. At ONE wooden desk with ONE plain black telephone on it in a small Karnataka station office, an empty platform seen through the window. Only the view moves forward at very slow constant speed; the man stays still and listens the whole time. Clear bright afternoon light from the window. There is no second person, no mobile phone, no papers with writing, no screens, no train, no second receiver, no clock anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
       "brief": {
        "says": "word races ahead: clear the line, stop the oncoming trains",
        "view": "Very slow push-in at eye level",
        "subject": "ONE Indian station master, a man in a white uniform shirt, sitting upright and holding ONE black telephone receiver to his ear, his other hand flat on the desk",
        "condition": "tidy old office, clean and whole",
-       "place": "at ONE wooden desk in a small Karnataka station office, an empty platform seen through the window",
+       "place": "at ONE wooden desk with ONE plain black telephone on it in a small Karnataka station office, an empty platform seen through the window",
        "motion": "only the view moves forward at very slow constant speed; the man stays still and listens the whole time",
        "light": "clear bright afternoon light from the window",
        "keep_out": [
@@ -3097,18 +3166,22 @@
         "second receiver",
         "clock"
        ],
-       "line_id": "fc922e025d"
+       "worst": "a second receiver, or a cord that leads nowhere",
+       "closed_by": "ONE wooden desk with ONE plain black telephone on it",
+       "risk": "easy",
+       "line_id": "fc922e025d",
+       "read_id": "216c081855"
       }
      },
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level view from the road, straight across the track. EXACTLY ONE plain unlettered white and red Indian electric locomotive, one long boxy steel body with a sloping flat-faced driver's cab at each end, sides smooth and bare, on TWO six-wheeled steel bogies, cab windows showing an empty seat, and between us and the track ONE closed red and white striped road barrier lying level across the road. Old but clean, whole; barrier down and closed, roof arms folded down flat and completely still. On ONE straight level track of two steel rails on concrete sleepers in clean grey stones, with bare ground close on both sides, crossing ONE empty dry country road. The lone engine, half in view at the first frame, rolls left to right behind the barrier, never stopping, always on its rails, part of it still in the frame at the last second; the barrier stays down. Clear bright afternoon, blue sky. There is no people, no cars, no animals, no second track, no smoke, no steam, no digits, no second locomotive, no coaches, no second barrier, no open barrier, no overhead wire, no raised roof arm anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level view from the road, straight across the track. EXACTLY ONE plain unlettered white and red Indian electric locomotive, one long boxy steel body with a sloping flat-faced driver's cab at each end, sides smooth and bare, cab windows showing an empty seat, and between us and the track ONE closed red and white striped road barrier lying level across the road. Old but clean, whole; barrier down and closed, roof arms folded down flat and completely still. On ONE straight level track of two steel rails on concrete sleepers in clean grey stones, tall dry yellow grass filling the bottom of the frame right up to the stones of this track on both sides of ONE empty dry country road. The lone engine, half in view at the first frame, rolls left to right behind the barrier, never stopping, always on its rails, part of it still in the frame at the last second; the barrier stays down. Clear bright afternoon, blue sky. There is no people, no cars, no animals, no second track, no smoke, no steam, no digits, no second locomotive, no coaches, no second barrier, no open barrier, no overhead wire, no raised roof arm anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
       "brief": {
        "says": "with no driver it went over two road crossings",
        "view": "Static level view from the road, straight across the track",
-       "subject": "EXACTLY ONE plain unlettered white and red Indian electric locomotive, one long boxy steel body with a sloping flat-faced driver's cab at each end, sides smooth and bare, on TWO six-wheeled steel bogies, cab windows showing an empty seat, and between us and the track ONE closed red and white striped road barrier lying level across the road",
+       "subject": "EXACTLY ONE plain unlettered white and red Indian electric locomotive, one long boxy steel body with a sloping flat-faced driver's cab at each end, sides smooth and bare, cab windows showing an empty seat, and between us and the track ONE closed red and white striped road barrier lying level across the road",
        "condition": "old but clean, whole; barrier down and closed, roof arms folded down flat and completely still",
-       "place": "on ONE straight level track of two steel rails on concrete sleepers in clean grey stones, with bare ground close on both sides, crossing ONE empty dry country road",
+       "place": "on ONE straight level track of two steel rails on concrete sleepers in clean grey stones, tall dry yellow grass filling the bottom of the frame right up to the stones of this track on both sides of ONE empty dry country road",
        "motion": "the lone engine, half in view at the first frame, rolls left to right behind the barrier, never stopping, always on its rails, part of it still in the frame at the last second; the barrier stays down",
        "light": "clear bright afternoon, blue sky",
        "keep_out": [
@@ -3126,11 +3199,11 @@
         "overhead wire",
         "raised roof arm"
        ],
-       "worst": "the lone engine stops half-way across the road behind the barrier",
-       "closed_by": "never stopping",
+       "worst": "the engine breaks through the barrier or stops half-way",
+       "closed_by": "rolls left to right behind the barrier, never stopping",
        "risk": "hard",
        "line_id": "bce3bce57a",
-       "read_id": "33bf7cf8aa"
+       "read_id": "b8a5076236"
       }
      },
      {
@@ -3153,7 +3226,11 @@
         "falling",
         "railway track"
        ],
-       "line_id": "554ab3ddab"
+       "worst": "a third rider, or the motorcycle leaves the frame early",
+       "closed_by": "carrying EXACTLY TWO Indian men in helmets",
+       "risk": "easy",
+       "line_id": "554ab3ddab",
+       "read_id": "b436ba8c9f"
       }
      }
     ]
@@ -3171,14 +3248,14 @@
     "scenes": [
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static medium level view from the side. ONE Indian loco pilot, a man in a light blue shirt, seen from behind, climbing ONE short steel ladder to the open cab door of ONE white and red engine. Engine old but clean, standing still. Beside ONE straight track of two steel rails on concrete sleepers in clean grey stones, dry plain behind. The man climbs slowly up the ladder step by step until the last second, both hands on the side rails; the engine stays completely still. Late clear afternoon sun from the left. There is no second person, no motorcycle, no falling, no smoke, no digits, no animals, no second locomotive, no second train anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static medium level view from the side. ONE Indian loco pilot, a man in a light blue shirt, seen from behind, climbing ONE short steel ladder to the open cab door of ONE white and red engine. Engine old but clean, standing still. Beside ONE straight track of two steel rails on concrete sleepers in clean grey stones, dry plain behind. The man, with both feet already on the ladder in the first frame, climbs slowly up step by step until the last second, both hands on the side rails; the engine stays completely still. Late clear afternoon sun from the left. There is no second person, no motorcycle, no falling, no smoke, no digits, no animals, no second locomotive, no second train anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
       "brief": {
        "says": "the driver climbed onto the engine and stopped it",
        "view": "Static medium level view from the side",
        "subject": "ONE Indian loco pilot, a man in a light blue shirt, seen from behind, climbing ONE short steel ladder to the open cab door of ONE white and red engine",
        "condition": "engine old but clean, standing still",
        "place": "beside ONE straight track of two steel rails on concrete sleepers in clean grey stones, dry plain behind",
-       "motion": "the man climbs slowly up the ladder step by step until the last second, both hands on the side rails; the engine stays completely still",
+       "motion": "the man, with both feet already on the ladder in the first frame, climbs slowly up step by step until the last second, both hands on the side rails; the engine stays completely still",
        "light": "late clear afternoon sun from the left",
        "keep_out": [
         "second person",
@@ -3190,18 +3267,22 @@
         "second locomotive",
         "second train"
        ],
-       "line_id": "8bd04b7a6e"
+       "worst": "he steps in the air, arms and ladder melt together",
+       "closed_by": "with both feet already on the ladder in the first frame",
+       "risk": "hard",
+       "line_id": "8bd04b7a6e",
+       "read_id": "f06be9900d"
       }
      },
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Very slow push-in at eye level. EXACTLY TWO Indian railway officers, a man and a woman in white shirts, seen from behind, standing well apart and looking at the wheels of ONE parked white and red engine. Engine clean, whole, standing still. Beside ONE straight track of two steel rails on concrete sleepers in clean grey stones, dry plain behind. Only the view moves forward, at very slow constant speed; everything in the first frame stays still the whole time. Late clear afternoon, low sun from the left. There is no third person, no papers, no phones, no smoke, no digits, no animals, no second locomotive, no second train anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Very slow push-in at eye level. EXACTLY TWO Indian railway officers, a man and a woman in white shirts, seen from behind, standing well apart and looking at the long bare side of ONE parked white and red Indian engine. Engine clean, whole, standing still. Its wheels hidden by tall dry grass, beside ONE straight track of two steel rails on concrete sleepers in clean grey stones, dry plain behind. Only the view moves forward, at very slow constant speed; everything in the first frame stays still the whole time. Late clear afternoon, low sun from the left. There is no third person, no papers, no phones, no smoke, no digits, no animals, no second locomotive, no second train anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
       "brief": {
        "says": "nobody was hurt; officers could not say why it moved, an inquiry was set up",
        "view": "Very slow push-in at eye level",
-       "subject": "EXACTLY TWO Indian railway officers, a man and a woman in white shirts, seen from behind, standing well apart and looking at the wheels of ONE parked white and red engine",
+       "subject": "EXACTLY TWO Indian railway officers, a man and a woman in white shirts, seen from behind, standing well apart and looking at the long bare side of ONE parked white and red Indian engine",
        "condition": "engine clean, whole, standing still",
-       "place": "beside ONE straight track of two steel rails on concrete sleepers in clean grey stones, dry plain behind",
+       "place": "its wheels hidden by tall dry grass, beside ONE straight track of two steel rails on concrete sleepers in clean grey stones, dry plain behind",
        "motion": "only the view moves forward, at very slow constant speed; everything in the first frame stays still the whole time",
        "light": "late clear afternoon, low sun from the left",
        "keep_out": [
@@ -3214,34 +3295,43 @@
         "second locomotive",
         "second train"
        ],
-       "line_id": "ee1df0b2e1"
+       "worst": "an engine with two-wheeled bogies and digits on its side",
+       "closed_by": "looking at the long bare side of ONE parked white and red Indian engine",
+       "risk": "easy",
+       "line_id": "ee1df0b2e1",
+       "read_id": "52558d8a34"
       }
      },
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level cutaway view, exactly from the side. ONE plain unlettered white and red Indian electric locomotive, one long boxy steel body with a sloping flat-faced driver's cab at each end, sides smooth and bare, on TWO six-wheeled steel bogies, with ONE raised thin roof arm touching ONE single wire, the only wire in the whole frame above, the only wire in the frame. Clean, whole, standing still. On ONE straight level track of two steel rails on concrete sleepers in clean grey stones, dark blue evening sky behind. ONE line of soft blue light travels steadily up from the wheels through the body and the roof arm into the wire the whole time; the engine stays still. Deep blue clear evening, blue glow. There is no people, no second wire, no lightning, no sparks, no second roof arm, no shadow on the roof, no coaches, no smoke, no digits, no second locomotive, no cable above the wire anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level view, exactly from the side. ONE plain unlettered white and red Indian electric locomotive, one long boxy steel body with a sloping flat-faced driver's cab at each end, sides smooth and bare, its rear roof arm raised to ONE single wire, the only wire in the whole frame, its front roof arm lying folded flat. Clean, whole, standing still. On ONE straight level track of two steel rails on concrete sleepers in clean grey stones, tall dark green grass filling the bottom of the frame right up to the stones of this track; dark blue evening sky behind. ONE line of soft blue light travels steadily up from the wheels through the body and the rear roof arm into the wire the whole time; the engine stays still. Deep blue clear evening, blue glow. There is no people, no second wire, no lightning, no sparks, no second raised arm, no shadow on the roof, no coaches, no smoke, no digits, no second locomotive, no cable above the wire, no second track anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
       "brief": {
        "says": "when slowing, its motors become the brake and send power back to the wire",
-       "view": "Static level cutaway view, exactly from the side",
-       "subject": "ONE plain unlettered white and red Indian electric locomotive, one long boxy steel body with a sloping flat-faced driver's cab at each end, sides smooth and bare, on TWO six-wheeled steel bogies, with ONE raised thin roof arm touching ONE single wire, the only wire in the whole frame above, the only wire in the frame",
+       "view": "Static level view, exactly from the side",
+       "subject": "ONE plain unlettered white and red Indian electric locomotive, one long boxy steel body with a sloping flat-faced driver's cab at each end, sides smooth and bare, its rear roof arm raised to ONE single wire, the only wire in the whole frame, its front roof arm lying folded flat",
        "condition": "clean, whole, standing still",
-       "place": "on ONE straight level track of two steel rails on concrete sleepers in clean grey stones, dark blue evening sky behind",
-       "motion": "ONE line of soft blue light travels steadily up from the wheels through the body and the roof arm into the wire the whole time; the engine stays still",
+       "place": "on ONE straight level track of two steel rails on concrete sleepers in clean grey stones, tall dark green grass filling the bottom of the frame right up to the stones of this track; dark blue evening sky behind",
+       "motion": "ONE line of soft blue light travels steadily up from the wheels through the body and the rear roof arm into the wire the whole time; the engine stays still",
        "light": "deep blue clear evening, blue glow",
        "keep_out": [
         "people",
         "second wire",
         "lightning",
         "sparks",
-        "second roof arm",
+        "second raised arm",
         "shadow on the roof",
         "coaches",
         "smoke",
         "digits",
         "second locomotive",
-        "cable above the wire"
+        "cable above the wire",
+        "second track"
        ],
-       "line_id": "9b49ad7f8a"
+       "worst": "inside of the engine drawn, or both roof arms raised",
+       "closed_by": "its front roof arm lying folded flat",
+       "risk": "hard",
+       "line_id": "9b49ad7f8a",
+       "read_id": "bfa8abaeca"
       }
      }
     ]
@@ -3277,19 +3367,23 @@
         "screens",
         "numbers"
        ],
-       "line_id": "c8ecaf9f8f"
+       "worst": "gibberish letters on the book",
+       "closed_by": "ONE thick closed book with a plain blank dark red cover",
+       "risk": "easy",
+       "line_id": "c8ecaf9f8f",
+       "read_id": "8b3d9e2b29"
       }
      },
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static close view, straight on. ONE round black steel hand wheel on the wall of a cab, and ONE brown hand of an Indian loco pilot holding its rim. Old but whole, clean. Inside ONE plain grey driver's cab. The hand turns the wheel slowly in ONE direction only the whole time and never lets go; the wall stays still. Clear daylight from the side window. There is no second hand, no steering column, no road, no second wheel, no writing, no numbers, no face anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static close view, straight on. ONE round black steel hand wheel on the wall of a cab, and ONE brown hand of an Indian loco pilot holding its rim, the arm coming in from the right edge of the frame. Old but whole, clean. Inside ONE plain grey driver's cab. The hand turns the wheel slowly by ONE quarter turn in ONE direction only the whole time and never lets go; the wall stays still. Clear daylight from the side window. There is no second hand, no steering column, no road, no second wheel, no writing, no numbers, no face anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
       "brief": {
        "says": "even this engine has a hand brake that a person tightens",
        "view": "Static close view, straight on",
-       "subject": "ONE round black steel hand wheel on the wall of a cab, and ONE brown hand of an Indian loco pilot holding its rim",
+       "subject": "ONE round black steel hand wheel on the wall of a cab, and ONE brown hand of an Indian loco pilot holding its rim, the arm coming in from the right edge of the frame",
        "condition": "old but whole, clean",
        "place": "inside ONE plain grey driver's cab",
-       "motion": "the hand turns the wheel slowly in ONE direction only the whole time and never lets go; the wall stays still",
+       "motion": "the hand turns the wheel slowly by ONE quarter turn in ONE direction only the whole time and never lets go; the wall stays still",
        "light": "clear daylight from the side window",
        "keep_out": [
         "second hand",
@@ -3300,30 +3394,40 @@
         "numbers",
         "face"
        ],
-       "line_id": "cd1ecd0843"
+       "worst": "a loose hand slides round the rim, or a car's steering wheel",
+       "closed_by": "by ONE quarter turn in ONE direction only",
+       "risk": "hard",
+       "line_id": "cd1ecd0843",
+       "read_id": "f60b673273"
       }
      },
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static low close view, exactly from the side. ONE gloved hand of an Indian worker pushing ONE wedge-shaped wooden block along the rail towards ONE large steel wheel of a parked engine. Wood dry and whole, wheel standing still. On ONE steel rail on concrete sleepers in clean grey stones. The hand slides the block straight along the rail in ONE direction at slow constant speed until it touches the wheel at the last second; the wheel stays still. Clear bright daylight from the left. There is no second hand, no face, no turning wheel, no hammer, no second block, no smoke, no second locomotive anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Very slow push-in, low close view, exactly from the side. ONE small wedge of pale wood, thick at one end and thin at the other like a slice of cake, lying on the flat top of ONE steel rail, its thin end pushed tight under the curved bottom of ONE large steel wheel, and ONE gloved hand of an Indian worker resting flat against its thick end. Wood dry and whole, wheel standing still. On ONE steel rail on concrete sleepers in clean grey stones. Only the view moves forward, at very slow constant speed; the hand, the wedge and the wheel stay still the whole time. Clear bright daylight from the left. There is no second hand, no face, no turning wheel, no hammer, no square block, no second wedge, no wood on the stones, no smoke, no second locomotive anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
       "brief": {
        "says": "tighten the hand brake and put wooden wedges under the wheel",
-       "view": "Static low close view, exactly from the side",
-       "subject": "ONE gloved hand of an Indian worker pushing ONE wedge-shaped wooden block along the rail towards ONE large steel wheel of a parked engine",
+       "view": "Very slow push-in, low close view, exactly from the side",
+       "subject": "ONE small wedge of pale wood, thick at one end and thin at the other like a slice of cake, lying on the flat top of ONE steel rail, its thin end pushed tight under the curved bottom of ONE large steel wheel, and ONE gloved hand of an Indian worker resting flat against its thick end",
        "condition": "wood dry and whole, wheel standing still",
        "place": "on ONE steel rail on concrete sleepers in clean grey stones",
-       "motion": "the hand slides the block straight along the rail in ONE direction at slow constant speed until it touches the wheel at the last second; the wheel stays still",
+       "motion": "only the view moves forward, at very slow constant speed; the hand, the wedge and the wheel stay still the whole time",
        "light": "clear bright daylight from the left",
        "keep_out": [
         "second hand",
         "face",
         "turning wheel",
         "hammer",
-        "second block",
+        "square block",
+        "second wedge",
+        "wood on the stones",
         "smoke",
         "second locomotive"
        ],
-       "line_id": "a0c9b65344"
+       "worst": "a square block beside the rail, hand with wrong fingers",
+       "closed_by": "lying on the flat top of ONE steel rail",
+       "risk": "hard",
+       "line_id": "a0c9b65344",
+       "read_id": "b87c1915b1"
       }
      }
     ]
@@ -3361,19 +3465,23 @@
         "turning wheel",
         "second wheel"
        ],
-       "line_id": "26b43f3c35"
+       "worst": "the brake block hangs free with a gap to the wheel",
+       "closed_by": "pressed firmly against the rim of ONE large steel wheel",
+       "risk": "hard",
+       "line_id": "26b43f3c35",
+       "read_id": "69d3c8fa51"
       }
      },
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static close cutaway view, exactly from the side. ONE thick steel coil spring inside ONE open steel cylinder, pushing ONE straight steel rod out of its left end. Brand new, clean, whole. Plain dark background, cylinder lying level. The spring slowly grows longer and pushes the rod straight out in ONE direction only until the last second; the cylinder stays still. Clear side light from the left. There is no people, no hands, no second spring, no second rod, no flying parts, no sparks, no writing anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static close cutaway view, exactly from the side. ONE thick steel coil spring inside ONE open steel cylinder, pushing ONE straight steel rod out of its left end. Brand new, clean, whole. Plain dark background, cylinder lying level. The spring, its right end fixed, slowly grows longer to the left and pushes the rod straight out in ONE direction only until the last second; the cylinder stays still. Clear side light from the left. There is no people, no hands, no second spring, no second rod, no flying parts, no sparks, no writing anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
       "brief": {
        "says": "when the air is gone the spring puts the brake on by itself",
        "view": "Static close cutaway view, exactly from the side",
        "subject": "ONE thick steel coil spring inside ONE open steel cylinder, pushing ONE straight steel rod out of its left end",
        "condition": "brand new, clean, whole",
        "place": "plain dark background, cylinder lying level",
-       "motion": "the spring slowly grows longer and pushes the rod straight out in ONE direction only until the last second; the cylinder stays still",
+       "motion": "the spring, its right end fixed, slowly grows longer to the left and pushes the rod straight out in ONE direction only until the last second; the cylinder stays still",
        "light": "clear side light from the left",
        "keep_out": [
         "people",
@@ -3384,7 +3492,11 @@
         "sparks",
         "writing"
        ],
-       "line_id": "92d9122948"
+       "worst": "the spring leaves the cylinder or shrinks back",
+       "closed_by": "its right end fixed, slowly grows longer to the left",
+       "risk": "hard",
+       "line_id": "92d9122948",
+       "read_id": "8ae0f16fd3"
       }
      },
      {
@@ -3408,7 +3520,11 @@
         "animals",
         "second train"
        ],
-       "line_id": "2175e024e5"
+       "worst": "both engines the same colour, or a third one",
+       "closed_by": "ONE white and red and ONE green",
+       "risk": "hard",
+       "line_id": "2175e024e5",
+       "read_id": "7351a8645b"
       }
      }
     ]
@@ -3426,13 +3542,13 @@
     "scenes": [
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static three-quarter view from the front. ONE plain unlettered white and red Indian electric locomotive, one long boxy steel body with a sloping flat-faced driver's cab at each end, sides smooth and bare, on TWO six-wheeled steel bogies, its cab lit by ONE weak light, both headlights dark. Brand new, clean, parked, roof arms folded down flat and completely still. On two steel rails set level into the smooth floor inside ONE huge bright Indian locomotive factory hall with a clean smooth grey floor, steel columns and high windows. The weak cab light slowly grows a little brighter until the last second; the engine stays completely still. Half-dark hall, clear blue evening light from the high windows. There is no people, no bright headlights, no sparks, no writing, no smoke, no steam, no digits, no second locomotive, no coaches anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level view, straight from the front. ONE plain unlettered white and red Indian electric locomotive, one long boxy steel body with a sloping flat-faced driver's cab at each end, sides smooth and bare, its cab lit by ONE weak light, both headlights dark. Brand new, clean, parked, roof arms folded down flat and completely still. On two steel rails set level into the smooth floor inside ONE huge half-dark Indian locomotive factory hall with a clean smooth grey floor, steel columns and high windows. The weak cab light slowly grows a little brighter until the last second; the engine stays completely still. Half-dark hall, clear blue evening light from the high windows. There is no people, no bright headlights, no sparks, no writing, no smoke, no steam, no digits, no second locomotive, no coaches, no flag, no raised roof arm anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
       "brief": {
        "says": "a new engine is not given full power the first time it is woken",
-       "view": "Static three-quarter view from the front",
-       "subject": "ONE plain unlettered white and red Indian electric locomotive, one long boxy steel body with a sloping flat-faced driver's cab at each end, sides smooth and bare, on TWO six-wheeled steel bogies, its cab lit by ONE weak light, both headlights dark",
+       "view": "Static level view, straight from the front",
+       "subject": "ONE plain unlettered white and red Indian electric locomotive, one long boxy steel body with a sloping flat-faced driver's cab at each end, sides smooth and bare, its cab lit by ONE weak light, both headlights dark",
        "condition": "brand new, clean, parked, roof arms folded down flat and completely still",
-       "place": "on two steel rails set level into the smooth floor inside ONE huge bright Indian locomotive factory hall with a clean smooth grey floor, steel columns and high windows",
+       "place": "on two steel rails set level into the smooth floor inside ONE huge half-dark Indian locomotive factory hall with a clean smooth grey floor, steel columns and high windows",
        "motion": "the weak cab light slowly grows a little brighter until the last second; the engine stays completely still",
        "light": "half-dark hall, clear blue evening light from the high windows",
        "keep_out": [
@@ -3444,9 +3560,15 @@
         "steam",
         "digits",
         "second locomotive",
-        "coaches"
+        "coaches",
+        "flag",
+        "raised roof arm"
        ],
-       "line_id": "d4f9c149e2"
+       "worst": "bright hall, lights full on, four-wheeled engine",
+       "closed_by": "its cab lit by ONE weak light, both headlights dark",
+       "risk": "easy",
+       "line_id": "d4f9c149e2",
+       "read_id": "71016e746b"
       }
      },
      {
@@ -3469,16 +3591,20 @@
         "numbers",
         "second lamp"
        ],
-       "line_id": "42da00e96e"
+       "worst": "a tangle of loose wires with gibberish labels",
+       "closed_by": "straight neat rows of red, blue and yellow wires",
+       "risk": "easy",
+       "line_id": "42da00e96e",
+       "read_id": "7dd9a0a864"
       }
      },
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static close level view, exactly from the side. ONE curved black brake block standing just beside the shining rim of ONE large steel wheel, the centre of the wheel out of the frame. Brand new, clean, wheel standing still. Under the floor of ONE parked engine, dark underside behind. The brake block moves slowly straight towards the rim until it rests on it at the last second; the wheel stays still. Clear bright side light from the left. There is no people, no turning wheel, no sparks, no smoke, no second wheel, no writing, no second locomotive anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static close level view, exactly from the side. ONE curved black brake block standing a hand's width away from the shining rim of ONE large steel wheel, the centre of the wheel out of the frame. Brand new, clean, wheel standing still. Under the floor of ONE parked engine, dark underside behind. The brake block moves slowly straight towards the rim until it rests on it at the last second; the wheel stays still. Clear bright side light from the left. There is no people, no turning wheel, no sparks, no smoke, no second wheel, no writing, no second locomotive anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
       "brief": {
        "says": "pipes, valves and brakes are filled with air and checked",
        "view": "Static close level view, exactly from the side",
-       "subject": "ONE curved black brake block standing just beside the shining rim of ONE large steel wheel, the centre of the wheel out of the frame",
+       "subject": "ONE curved black brake block standing a hand's width away from the shining rim of ONE large steel wheel, the centre of the wheel out of the frame",
        "condition": "brand new, clean, wheel standing still",
        "place": "under the floor of ONE parked engine, dark underside behind",
        "motion": "the brake block moves slowly straight towards the rim until it rests on it at the last second; the wheel stays still",
@@ -3492,7 +3618,11 @@
         "writing",
         "second locomotive"
        ],
-       "line_id": "f033bacf0d"
+       "worst": "the block already touches, or pushes into the wheel",
+       "closed_by": "standing a hand's width away from the shining rim",
+       "risk": "hard",
+       "line_id": "f033bacf0d",
+       "read_id": "5f81d23939"
       }
      }
     ]
@@ -3510,13 +3640,13 @@
     "scenes": [
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static three-quarter view from a little above. ONE plain unlettered white and red Indian electric locomotive, one long boxy steel body with a sloping flat-faced driver's cab at each end, sides smooth and bare, on TWO six-wheeled steel bogies, standing under ONE steel frame of water pipes. Brand new, wet and shining, every door closed, roof arms folded down flat and completely still. On two steel rails set level into the smooth wet grey floor of ONE large closed test shed, plain dark wall behind. Even rain falls straight down onto the roof the whole time, splashes on it and runs down the sides touching them all the way; the engine stays still. Bright clear lamps from the left against a dark background. There is no people, no open doors, no flood, no sparks, no writing, no smoke, no steam, no digits, no second locomotive, no coaches, no raised roof arm anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static three-quarter view from a little above. ONE plain unlettered white and red Indian electric locomotive, one long boxy steel body with a sloping flat-faced driver's cab at each end, sides smooth and bare, standing under ONE steel frame of water pipes. Brand new, wet and shining, every door closed, roof arms folded down flat and completely still. Its wheels in deep black shadow, on two steel rails set level into the smooth wet grey floor of ONE large closed test shed, plain dark wall behind. Even rain falls straight down onto the roof the whole time, splashes on it and runs down the sides touching them all the way; the engine stays still. Bright clear lamps from the left against a dark background. There is no people, no open doors, no flood, no sparks, no writing, no smoke, no steam, no digits, no second locomotive, no coaches, no raised roof arm, no thick white streams of water anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
       "brief": {
        "says": "artificial rain is poured on the engine to test its roof",
        "view": "Static three-quarter view from a little above",
-       "subject": "ONE plain unlettered white and red Indian electric locomotive, one long boxy steel body with a sloping flat-faced driver's cab at each end, sides smooth and bare, on TWO six-wheeled steel bogies, standing under ONE steel frame of water pipes",
+       "subject": "ONE plain unlettered white and red Indian electric locomotive, one long boxy steel body with a sloping flat-faced driver's cab at each end, sides smooth and bare, standing under ONE steel frame of water pipes",
        "condition": "brand new, wet and shining, every door closed, roof arms folded down flat and completely still",
-       "place": "on two steel rails set level into the smooth wet grey floor of ONE large closed test shed, plain dark wall behind",
+       "place": "its wheels in deep black shadow, on two steel rails set level into the smooth wet grey floor of ONE large closed test shed, plain dark wall behind",
        "motion": "even rain falls straight down onto the roof the whole time, splashes on it and runs down the sides touching them all the way; the engine stays still",
        "light": "bright clear lamps from the left against a dark background",
        "keep_out": [
@@ -3530,18 +3660,23 @@
         "digits",
         "second locomotive",
         "coaches",
-        "raised roof arm"
+        "raised roof arm",
+        "thick white streams of water"
        ],
-       "line_id": "faf7ea5491"
+       "worst": "rain as thick white streams beside the engine, two-wheeled bogies",
+       "closed_by": "Its wheels in deep black shadow",
+       "risk": "hard",
+       "line_id": "faf7ea5491",
+       "read_id": "7d68f0b96f"
       }
      },
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Very slow push-in at eye level. ONE plain unlettered white and red Indian electric locomotive, one long boxy steel body with a sloping flat-faced driver's cab at each end, sides smooth and bare, on TWO six-wheeled steel bogies, both headlights bright, and EXACTLY THREE Indian engineers, two men and one woman in orange vests and white helmets, seen from behind, standing well apart in front of it. Brand new, clean, parked, roof arms folded down flat and completely still. On two steel rails set level into the smooth floor inside ONE huge bright Indian locomotive factory hall with a clean smooth grey floor, steel columns and high windows. Only the view moves forward, at very slow constant speed; everything in the first frame stays still the whole time. Clear bright daylight and white headlights. There is no fourth person, no tools in hands, no sparks, no writing, no smoke, no steam, no digits, no second locomotive, no coaches anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Very slow push-in at eye level, straight from the front. ONE plain unlettered white and red Indian electric locomotive, one long boxy steel body with a sloping flat-faced driver's cab at each end, sides smooth and bare, both headlights bright, and EXACTLY THREE Indian engineers, two men and one woman in orange vests and white helmets, seen from behind, standing well apart on the open floor between us and it. Brand new, clean, parked, roof arms folded down flat and completely still. On two steel rails set level into the smooth floor inside ONE huge bright Indian locomotive factory hall with a clean smooth grey floor, steel columns and high windows. Only the view moves forward, at very slow constant speed; everything in the first frame stays still the whole time. Clear bright daylight and white headlights. There is no fourth person, no tools in hands, no sparks, no writing, no smoke, no steam, no digits, no second locomotive, no coaches, no flag, no raised roof arm, no letters on the vests anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
       "brief": {
        "says": "at the end everything runs together",
-       "view": "Very slow push-in at eye level",
-       "subject": "ONE plain unlettered white and red Indian electric locomotive, one long boxy steel body with a sloping flat-faced driver's cab at each end, sides smooth and bare, on TWO six-wheeled steel bogies, both headlights bright, and EXACTLY THREE Indian engineers, two men and one woman in orange vests and white helmets, seen from behind, standing well apart in front of it",
+       "view": "Very slow push-in at eye level, straight from the front",
+       "subject": "ONE plain unlettered white and red Indian electric locomotive, one long boxy steel body with a sloping flat-faced driver's cab at each end, sides smooth and bare, both headlights bright, and EXACTLY THREE Indian engineers, two men and one woman in orange vests and white helmets, seen from behind, standing well apart on the open floor between us and it",
        "condition": "brand new, clean, parked, roof arms folded down flat and completely still",
        "place": "on two steel rails set level into the smooth floor inside ONE huge bright Indian locomotive factory hall with a clean smooth grey floor, steel columns and high windows",
        "motion": "only the view moves forward, at very slow constant speed; everything in the first frame stays still the whole time",
@@ -3555,20 +3690,27 @@
         "steam",
         "digits",
         "second locomotive",
-        "coaches"
+        "coaches",
+        "flag",
+        "raised roof arm",
+        "letters on the vests"
        ],
-       "line_id": "57253c2e2e"
+       "worst": "engineers stand on the rails or a fourth person appears",
+       "closed_by": "EXACTLY THREE Indian engineers, two men and one woman",
+       "risk": "easy",
+       "line_id": "57253c2e2e",
+       "read_id": "b2505375be"
       }
      },
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static view from behind the driver. ONE Indian loco pilot, a man in a light blue shirt, seen from behind, sitting still at ONE clean grey control desk with every lamp dark. Clean, whole, tidy cab. Inside ONE driver's cab; through the wide windscreen ONE straight track of two steel rails on concrete sleepers in grey stones between green fields. The track runs steadily towards us outside the windscreen at constant speed the whole time; the man and the desk stay still. Clear bright daylight ahead. There is no second person, no second train, no steering wheel, no numbers, no screens with writing, no animals, no second track anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static view from behind the driver. ONE Indian loco pilot, a man in a light blue shirt, seen from behind, sitting still at ONE clean grey control desk with every lamp dark. Clean, whole, tidy cab. Inside ONE driver's cab; through the wide windscreen ONE straight track of EXACTLY TWO steel rails on concrete sleepers in grey stones between green fields. The track runs steadily towards us outside the windscreen at constant speed the whole time; the man and the desk stay still. Clear bright daylight ahead. There is no second person, no second train, no steering wheel, no numbers, no screens with writing, no animals, no second track, no third rail anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
       "brief": {
        "says": "if a motor works loose, how does the driver find out?",
        "view": "Static view from behind the driver",
        "subject": "ONE Indian loco pilot, a man in a light blue shirt, seen from behind, sitting still at ONE clean grey control desk with every lamp dark",
        "condition": "clean, whole, tidy cab",
-       "place": "inside ONE driver's cab; through the wide windscreen ONE straight track of two steel rails on concrete sleepers in grey stones between green fields",
+       "place": "inside ONE driver's cab; through the wide windscreen ONE straight track of EXACTLY TWO steel rails on concrete sleepers in grey stones between green fields",
        "motion": "the track runs steadily towards us outside the windscreen at constant speed the whole time; the man and the desk stay still",
        "light": "clear bright daylight ahead",
        "keep_out": [
@@ -3578,9 +3720,14 @@
         "numbers",
         "screens with writing",
         "animals",
-        "second track"
+        "second track",
+        "third rail"
        ],
-       "line_id": "0554037a2c"
+       "worst": "a second track or third rail ahead, or running backwards",
+       "closed_by": "ONE straight track of EXACTLY TWO steel rails",
+       "risk": "hard",
+       "line_id": "0554037a2c",
+       "read_id": "5c5c62b94b"
       }
      }
     ]
@@ -3616,7 +3763,11 @@
         "writing",
         "second hole"
        ],
-       "line_id": "bf02e3fa72"
+       "worst": "a lit lamp or buttons on the desk",
+       "closed_by": "ONE small round empty hole where a lamp could sit, nothing lit",
+       "risk": "easy",
+       "line_id": "bf02e3fa72",
+       "read_id": "b3093437e2"
       }
      },
      {
@@ -3639,7 +3790,11 @@
         "sparks",
         "writing"
        ],
-       "line_id": "943dec6c73"
+       "worst": "the switch touches the motor or stands away from it",
+       "closed_by": "directly below ONE large round grey motor, a small gap between them",
+       "risk": "easy",
+       "line_id": "943dec6c73",
+       "read_id": "78c8b48634"
       }
      },
      {
@@ -3662,7 +3817,11 @@
         "writing",
         "second motor"
        ],
-       "line_id": "cbabbaab93"
+       "worst": "the motor drops at once or stops above the switch",
+       "closed_by": "sinks slowly straight down until the gap is closed",
+       "risk": "hard",
+       "line_id": "cbabbaab93",
+       "read_id": "95bd42a4b3"
       }
      }
     ]
@@ -3697,7 +3856,11 @@
         "smoke",
         "steering wheel"
        ],
-       "line_id": "91f4747cb7"
+       "worst": "a row of lamps, or the lamp is red from the start",
+       "closed_by": "ONE plain grey control desk, the only lamp on the desk",
+       "risk": "easy",
+       "line_id": "91f4747cb7",
+       "read_id": "6bba091227"
       }
      },
      {
@@ -3721,7 +3884,11 @@
         "digits",
         "raised roof arm"
        ],
-       "line_id": "6ae15ad418"
+       "worst": "engines overlap, a fourth one, or digits on the fronts",
+       "closed_by": "standing side by side with wide gaps, all facing us",
+       "risk": "easy",
+       "line_id": "6ae15ad418",
+       "read_id": "5116a50a6e"
       }
      }
     ]
@@ -3756,18 +3923,22 @@
         "writing",
         "smoke"
        ],
-       "line_id": "874def6e11"
+       "worst": "a candle or second lamp, switch not recognisable",
+       "closed_by": "beside it ONE small clay oil lamp with ONE steady small flame",
+       "risk": "easy",
+       "line_id": "874def6e11",
+       "read_id": "3d11ea048a"
       }
      },
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static high view from above the line, looking straight along the track. EXACTLY ONE plain unlettered white and red Indian electric locomotive, one long boxy steel body with a sloping flat-faced driver's cab at each end, sides smooth and bare, on TWO six-wheeled steel bogies. Brand new, shining clean, every door closed, roof arms folded down flat and completely still. On ONE straight track of two steel rails on concrete sleepers in clean grey stones between two rows of tall green trees, factory roofs far behind. The lone engine rolls straight towards us at slow constant speed the whole time, always on its rails, whole inside the frame and still well away from us at the last second. Clear bright morning, blue sky, sun from the right. There is no people, no second track, no animals, no writing, no smoke, no steam, no digits, no second locomotive, no coaches, no raised roof arm anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static high view from above the line, looking straight along the track. EXACTLY ONE plain unlettered white and red Indian electric locomotive, one long boxy steel body with a sloping flat-faced driver's cab at each end, sides smooth and bare. Brand new, shining clean, every door closed, roof arms folded down flat and completely still. On ONE straight track of EXACTLY TWO steel rails, one left and one right, with only bare grey stones outside them, on concrete sleepers between two rows of tall green trees, factory roofs far behind. The lone engine rolls straight towards us at slow constant speed the whole time, always on its rails, whole inside the frame and still well away from us at the last second. Clear bright morning, blue sky, sun from the right. There is no people, no second track, no animals, no writing, no smoke, no steam, no digits, no second locomotive, no coaches, no raised roof arm, no third rail anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
       "brief": {
        "says": "the new engine leaves the factory and goes to join your train",
        "view": "Static high view from above the line, looking straight along the track",
-       "subject": "EXACTLY ONE plain unlettered white and red Indian electric locomotive, one long boxy steel body with a sloping flat-faced driver's cab at each end, sides smooth and bare, on TWO six-wheeled steel bogies",
+       "subject": "EXACTLY ONE plain unlettered white and red Indian electric locomotive, one long boxy steel body with a sloping flat-faced driver's cab at each end, sides smooth and bare",
        "condition": "brand new, shining clean, every door closed, roof arms folded down flat and completely still",
-       "place": "on ONE straight track of two steel rails on concrete sleepers in clean grey stones between two rows of tall green trees, factory roofs far behind",
+       "place": "on ONE straight track of EXACTLY TWO steel rails, one left and one right, with only bare grey stones outside them, on concrete sleepers between two rows of tall green trees, factory roofs far behind",
        "motion": "the lone engine rolls straight towards us at slow constant speed the whole time, always on its rails, whole inside the frame and still well away from us at the last second",
        "light": "clear bright morning, blue sky, sun from the right",
        "keep_out": [
@@ -3780,9 +3951,14 @@
         "digits",
         "second locomotive",
         "coaches",
-        "raised roof arm"
+        "raised roof arm",
+        "third rail"
        ],
-       "line_id": "22918c195d"
+       "worst": "the engine turns off the rails or a third rail appears",
+       "closed_by": "EXACTLY TWO steel rails, one left and one right",
+       "risk": "hard",
+       "line_id": "22918c195d",
+       "read_id": "b70fc5aad7"
       }
      }
     ]
@@ -3820,22 +3996,22 @@
         "coaches",
         "letters on the engine"
        ],
-       "worst": "Engine starts rolling, or two-wheeled bogies",
-       "closed_by": "the engine stays completely still",
-       "risk": "easy",
+       "worst": "only two wheels on each bogie, or an arm raised",
+       "closed_by": "three wheels in a row on each",
+       "risk": "hard",
        "line_id": "718009a994",
        "read_id": "a9baa75874"
       }
      },
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Very slow push-in, low three-quarter view from the platform across to the track. The front end of ONE parked white and red engine with its sloping cab, sides smooth and bare, and low under it ONE thin bent steel pipe, its open end just above the rail, directly in front of the first large steel wheel. Clean, whole, dry, standing still. On ONE straight track of two steel rails on concrete sleepers in clean grey stones, beside a clean empty platform edge. Only the view moves forward, at very slow constant speed; everything in the first frame stays still the whole time. Clear bright morning sun from the left. There is no people, no hands, no falling sand, no turning wheel, no second pipe, no digits, no smoke, no second locomotive, no second train anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Very slow push-in, low close view from the grass beside the track. The front end of ONE parked white and red Indian engine with its sloping cab, sides smooth and bare, and low under it ONE thin bent steel pipe, its open end just above the rail, directly in front of the first large steel wheel. Clean, whole, dry, standing still. On ONE straight track of two steel rails on concrete sleepers in clean grey stones, a clean empty platform edge behind it. Only the view moves forward, at very slow constant speed; everything in the first frame stays still the whole time. Clear bright morning sun from the left. There is no people, no hands, no falling sand, no turning wheel, no second pipe, no digits, no smoke, no second locomotive, no second train anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
       "brief": {
        "says": "look for the thin pipe bent towards the rail in front of the wheel",
-       "view": "Very slow push-in, low three-quarter view from the platform across to the track",
-       "subject": "the front end of ONE parked white and red engine with its sloping cab, sides smooth and bare, and low under it ONE thin bent steel pipe, its open end just above the rail, directly in front of the first large steel wheel",
+       "view": "Very slow push-in, low close view from the grass beside the track",
+       "subject": "the front end of ONE parked white and red Indian engine with its sloping cab, sides smooth and bare, and low under it ONE thin bent steel pipe, its open end just above the rail, directly in front of the first large steel wheel",
        "condition": "clean, whole, dry, standing still",
-       "place": "on ONE straight track of two steel rails on concrete sleepers in clean grey stones, beside a clean empty platform edge",
+       "place": "on ONE straight track of two steel rails on concrete sleepers in clean grey stones, a clean empty platform edge behind it",
        "motion": "only the view moves forward, at very slow constant speed; everything in the first frame stays still the whole time",
        "light": "clear bright morning sun from the left",
        "keep_out": [
@@ -3849,7 +4025,11 @@
         "second locomotive",
         "second train"
        ],
-       "line_id": "f41dc1ce5f"
+       "worst": "the platform hides the pipe, or the pipe is behind the wheel",
+       "closed_by": "directly in front of the first large steel wheel",
+       "risk": "hard",
+       "line_id": "f41dc1ce5f",
+       "read_id": "a1240336f2"
       }
      }
     ]
@@ -3866,11 +4046,11 @@
     "scenes": [
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static three-quarter view from behind the train. ONE plain dark red coach at the very end of a parked train, with rows of dark metal ventilation grilles along its side where windows would be. Clean, whole, every door closed. On ONE level track of two steel rails on concrete sleepers in clean grey stones, the platform on one side of it and only grass on the other, exactly parallel to an empty platform edge. Only the leaves of one tree move lightly in the wind the whole time; the coach stays completely still. Clear bright morning, sun from the left. There is no people, no smoke, no second train, no writing, no animals, no passenger windows on the grille side, no second track, no locomotive anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static three-quarter view from behind the train. ONE plain dark red Indian coach at the very end of a parked train, with rows of dark metal ventilation grilles along its side where windows would be. Clean, whole, every door closed. On ONE level track of two steel rails on concrete sleepers in clean grey stones, the platform on one side of it and only grass on the other, exactly parallel to an empty platform edge. Only the leaves of one tree move lightly in the wind the whole time; the coach stays completely still. Clear bright morning, sun from the left. There is no people, no smoke, no second train, no writing, no animals, no passenger windows on the grille side, no second track, no locomotive anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
       "brief": {
        "says": "at the other end there used to be one noisy coach, now missing from many trains",
        "view": "Static three-quarter view from behind the train",
-       "subject": "ONE plain dark red coach at the very end of a parked train, with rows of dark metal ventilation grilles along its side where windows would be",
+       "subject": "ONE plain dark red Indian coach at the very end of a parked train, with rows of dark metal ventilation grilles along its side where windows would be",
        "condition": "clean, whole, every door closed",
        "place": "on ONE level track of two steel rails on concrete sleepers in clean grey stones, the platform on one side of it and only grass on the other, exactly parallel to an empty platform edge",
        "motion": "only the leaves of one tree move lightly in the wind the whole time; the coach stays completely still",
@@ -3885,23 +4065,23 @@
         "second track",
         "locomotive"
        ],
-       "worst": "a locomotive coupled onto the end coach",
-       "closed_by": "no locomotive",
-       "risk": "hard",
+       "worst": "ordinary passenger windows, or a British coach",
+       "closed_by": "rows of dark metal ventilation grilles along its side",
+       "risk": "easy",
        "line_id": "1d684052bc",
-       "read_id": "4d9289fc0f"
+       "read_id": "fb074b8ea1"
       }
      },
      {
       "secs": 8,
-      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level view along the line from the ground. ONE plain dark red coach with dark metal ventilation grilles, the last coach of ONE long red train, running away from us. Clean, whole, every door closed. On ONE long straight track of two steel rails on concrete sleepers in clean grey stones, green fields on both sides. The coaches move straight away from us at constant speed the whole time and grow smaller, always on the rails. Clear orange evening sky, low sun from the left. There is no people, no second track, no second train, no locomotive at the back, no smoke, no animals, no writing anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
+      "prompt": "Generate a NEW, STANDALONE 8-second 16:9 landscape video clip of ONE continuous scene. Do not continue, extend or combine any earlier video. Static level view along the line, from the middle of the track between its two rails. The flat back end of ONE long dark red Indian train, its last coach square-on to us in the exact middle of the frame, hiding the other coaches in front of it. Clean, whole, every door closed. On ONE long straight track of EXACTLY TWO steel rails, one left and one right, with only bare grey stones outside them, on concrete sleepers, green fields on both sides. The coach moves straight away from us at constant speed the whole time and grows smaller, its wheels always on both rails. Clear orange evening sky, low sun from the left. There is no people, no second track, no second train, no locomotive at the back, no smoke, no animals, no writing, no third rail, no loose rail piece anywhere in the frame. Every object is solid, complete and clearly separated from the others with open space around it: nothing overlaps, passes through, merges, duplicates, appears, vanishes or changes shape from the first frame to the last. One continuous shot with zero cuts. Plain unlettered trains, machines and buildings; ONE constant direction of travel, wheels always on the rails. Photorealistic, cinematic documentary footage, rich vivid true-to-life colour, strong clean contrast, deep blacks, neutral white balance with whites truly white, never faded or washed out, 16:9 landscape, no text, no letters, no numbers, no signs with writing, no logos, no watermark, no subtitles, nobody speaks to the camera, ambient sound only, no music.",
       "brief": {
        "says": "where that coach went is the next story",
-       "view": "Static level view along the line from the ground",
-       "subject": "ONE plain dark red coach with dark metal ventilation grilles, the last coach of ONE long red train, running away from us",
+       "view": "Static level view along the line, from the middle of the track between its two rails",
+       "subject": "the flat back end of ONE long dark red Indian train, its last coach square-on to us in the exact middle of the frame, hiding the other coaches in front of it",
        "condition": "clean, whole, every door closed",
-       "place": "on ONE long straight track of two steel rails on concrete sleepers in clean grey stones, green fields on both sides",
-       "motion": "the coaches move straight away from us at constant speed the whole time and grow smaller, always on the rails",
+       "place": "on ONE long straight track of EXACTLY TWO steel rails, one left and one right, with only bare grey stones outside them, on concrete sleepers, green fields on both sides",
+       "motion": "the coach moves straight away from us at constant speed the whole time and grows smaller, its wheels always on both rails",
        "light": "clear orange evening sky, low sun from the left",
        "keep_out": [
         "people",
@@ -3910,9 +4090,15 @@
         "locomotive at the back",
         "smoke",
         "animals",
-        "writing"
+        "writing",
+        "third rail",
+        "loose rail piece"
        ],
-       "line_id": "2da5645f94"
+       "worst": "the coach stands beside the track with a third rail",
+       "closed_by": "its last coach square-on to us in the exact middle of the frame",
+       "risk": "hard",
+       "line_id": "2da5645f94",
+       "read_id": "4030696c60"
       }
      }
     ]
